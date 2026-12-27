@@ -21,11 +21,14 @@ const SYMBOLE = {
   orte: '<path d="M12 21s-6.5-5.4-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/>',
   felder: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
   zwei: '<rect x="8" y="3.5" width="11.5" height="14" rx="2"/><path d="M16 20.5H7a2.5 2.5 0 0 1-2.5-2.5V7M11.5 8.5h4.5M11.5 12.5h4.5"/>',
+  belege: '<path d="M4 8.5h3.5l1.5-2.5h6l1.5 2.5H20v11H4z"/><circle cx="12" cy="13.5" r="3.2"/>',
+  team: '<circle cx="9" cy="8.5" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M15 5.8a3 3 0 0 1 0 5.4M17 14.2a5.5 5.5 0 0 1 3.5 4.8"/>',
+  ueber: '<circle cx="11" cy="12" r="7.5"/><path d="M11 8v4l2.5 1.5M18.5 4v5M16 6.5h5"/>',
   monat: '<path d="M5 20V11M12 20V5M19 20v-6"/>',
   glocke: '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4"/>',
   papier: '<path d="M7 9V4h10v5M7 17H5a1.5 1.5 0 0 1-1.5-1.5V11A2 2 0 0 1 5.5 9h13a2 2 0 0 1 2 2v4.5A1.5 1.5 0 0 1 19 17h-2"/><path d="M7 14h10v6.5H7z"/>',
 };
-const TOENE = { orte: 'terrakotta', felder: 'schiefer', zwei: 'petrol', monat: 'violett', glocke: 'gold', papier: 'blau' };
+const TOENE = { orte: 'terrakotta', felder: 'schiefer', zwei: 'petrol', belege: 'gold', team: 'petrol', ueber: 'blau', monat: 'violett', glocke: 'terrakotta', papier: 'schiefer' };
 const symbol = (id) => `<span class="symbol ton-${TOENE[id]}"><svg viewBox="0 0 24 24" aria-hidden="true">${SYMBOLE[id]}</svg></span>`;
 
 const rahmen = (sprache, seite, inhalt) => {

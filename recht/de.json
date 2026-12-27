@@ -72,6 +72,9 @@
         "Profil: Name, Tätigkeit, Firma, Telefonnummer, Personalnummer und Kfz-Kennzeichen.",
         "Einsatzorte: Name, Anschrift, Telefonnummer, Abteilung oder Kostenstelle, Ansprechperson mit Position, Zeitzone und Entfernung.",
         "Stundenzettel: Datum, Beginn, Ende und Pausen, Name des Dienstes, Bemerkungen und die Felder, die du dazuschaltest, etwa Arbeitsweg, Fahrzeit, Bereitschaft, Auftrag, ausgeführte Arbeiten und Material.",
+        "Spesen und Fotos: Datum, Zweck, Betrag und Währung einer Ausgabe, Fotos von Belegen, vom Arbeitsergebnis und von Papierstundenzetteln, dazu deine Bildunterschriften.",
+        "Team: Namen und Arbeitszeiten der Personen, die du auf einen gemeinsamen Stundenzettel schreibst.",
+        "Vertragsangaben: Sollstunden, Zuschläge und Feiertage, falls du sie einträgst. Daraus berechnet die App nur deine eigene Übersicht. Im PDF stehen sie nicht.",
         "Unterschriften mit Name, Funktion und Datum.",
         "Monatsübersicht: die Stunden, die du aus deiner Lohnabrechnung einträgst.",
         "Einstellungen: zum Beispiel Sprache, Darstellung, Branche, Dienste und die Uhrzeit für Erinnerungen."
@@ -94,9 +97,19 @@
       ]
     },
     {
+      "titel": "Kamera und Fotos",
+      "absaetze": [
+        "Ein Foto kommt nur in die App, wenn du es selbst aufnimmst oder auswählst. Dafür öffnet die App die Kamera oder die Bildauswahl deines Geräts. Sie durchsucht deine Fotos nicht und sieht nur das Bild, das du auswählst.",
+        "Vor dem Speichern verkleinert die App das Bild und legt es neu an. Dabei entfallen der Aufnahmeort und andere Zusatzangaben der Kamera. Die App liest aus dem Bild nichts aus, auch keine Uhrzeiten oder Beträge, und erkennt keine Personen.",
+        "Die Fotos liegen im Speicherbereich der App. Löschst du ein Foto, eine Ausgabe oder den Stundenzettel, löscht die App auch das zugehörige Bild. Das Original in deiner Fotosammlung bleibt davon unberührt."
+      ]
+    },
+    {
       "titel": "Angaben über andere Personen",
       "absaetze": [
         "Auf einem Stundenzettel können Angaben zu anderen stehen, etwa Name, Funktion und Unterschrift der Person, die deine Zeiten bestätigt. Trage nur ein, was für den Stundenzettel nötig ist. Für diese Angaben bist du verantwortlich, bei beruflicher Nutzung gegebenenfalls auch deine Firma.",
+        "Führst du einen Stundenzettel für ein Team, stehen dort Namen und Arbeitszeiten deiner Kolleginnen und Kollegen. Kläre vorher mit deiner Firma, dass du das darfst, und gib den Zettel nur an die Stelle weiter, für die er bestimmt ist.",
+        "Fotografiere niemanden ohne Einverständnis und nichts Vertrauliches, etwa Unterlagen der Kundschaft oder Bereiche, in denen Fotografieren verboten ist.",
         "Trage keine Angaben über Patientinnen und Patienten, Bewohner oder Kundschaft ein, die nicht auf einen Stundenzettel gehören."
       ]
     },
@@ -104,15 +117,15 @@
       "titel": "Wenn du etwas teilst, druckst oder sicherst",
       "absaetze": [
         "Beim Teilen übergibt die App das fertige PDF an die App, die du auswählst, zum Beispiel ein E-Mail-Programm oder WhatsApp. Beim Drucken geht es an den Druckdienst deines Geräts. Ab dann gelten die Bestimmungen des jeweiligen Anbieters und des Empfängers.",
-        "Die Ausfertigung für den Einsatzort enthält weder Arbeitsweg, Abwesenheit, Personalnummer noch Kfz-Kennzeichen.",
-        "Mit „Daten sichern“ erstellst du eine Datei mit allen Einträgen und Unterschriften. Sie ist nicht verschlüsselt. Bewahre sie an einem Ort auf, dem du vertraust."
+        "Die Ausfertigung für den Einsatzort enthält weder Arbeitsweg, Abwesenheit, Personalnummer und Kfz-Kennzeichen noch Spesen und Fotos. In der Ausfertigung für die Firma sind sie enthalten. Steht ein Team auf dem Zettel, enthalten beide Ausfertigungen dessen Namen und Arbeitszeiten.",
+        "Mit „Daten sichern“ erstellst du eine Datei mit allen Einträgen, Unterschriften und Fotos. Sie ist nicht verschlüsselt. Bewahre sie an einem Ort auf, dem du vertraust."
       ]
     },
     {
       "titel": "Berechtigungen und Mitteilungen",
       "absaetze": [
-        "Die App fragt nur nach der Erlaubnis für Mitteilungen, und erst dann, wenn du eine Erinnerung einschaltest. Die Erinnerungen plant dein Gerät selbst, ohne Server. In der Mitteilung steht der Name des Einsatzorts. Je nach Einstellung deines Geräts ist er auf dem Sperrbildschirm zu sehen.",
-        "Auf Standort, Kamera, Mikrofon, Fotos und Kontakte greift die App nicht zu."
+        "Die App fragt nach der Erlaubnis für Mitteilungen erst dann, wenn du eine Erinnerung einschaltest. Die Erinnerungen plant dein Gerät selbst, ohne Server. In der Mitteilung steht der Name des Einsatzorts. Je nach Einstellung deines Geräts ist er auf dem Sperrbildschirm zu sehen.",
+        "Kamera und Fotos nutzt die App nur, wenn du ein Foto hinzufügst. Je nach Gerät wirst du dabei nach der Erlaubnis für die Kamera gefragt. Auf Standort, Mikrofon und Kontakte greift die App nicht zu."
       ]
     },
     {
@@ -132,8 +145,8 @@
     {
       "titel": "Kauf in der App",
       "absaetze": [
-        "Der erste Stundenzettel ist kostenlos. Die Vollversion kaufst du über den App Store oder Google Play. Die App fragt dort nach dem Preis und ob du die Vollversion gekauft hast. Diese Abfrage läuft zwischen deinem Gerät und Apple oder Google, nicht über einen Server von uns. Deine Stundenzettel werden dabei nicht übertragen.",
-        "Auf deinem Gerät merkt sich die App, ob die Vollversion gekauft und der kostenlose Stundenzettel verbraucht ist. Das bleibt auch bestehen, wenn du alle Daten löschst, damit dein Kauf nicht verloren geht. Es verschwindet, wenn du die App entfernst. Der Zugriff darauf ist nötig, damit die App das tut, was du von ihr möchtest (§ 25 Abs. 2 Nr. 2 TDDDG)."
+        "Der erste Stundenzettel in der App und ein leerer Zettel zum Ausdrucken sind kostenlos. Die Vollversion kaufst du über den App Store oder Google Play. Die App fragt dort nach dem Preis und ob du die Vollversion gekauft hast. Diese Abfrage läuft zwischen deinem Gerät und Apple oder Google, nicht über einen Server von uns. Deine Stundenzettel werden dabei nicht übertragen.",
+        "Auf deinem Gerät merkt sich die App, ob die Vollversion gekauft und ob der kostenlose Stundenzettel und der kostenlose leere Zettel vergeben sind. Das bleibt auch bestehen, wenn du alle Daten löschst, damit dein Kauf nicht verloren geht. Es verschwindet, wenn du die App entfernst. Der Zugriff darauf ist nötig, damit die App das tut, was du von ihr möchtest (§ 25 Abs. 2 Nr. 2 TDDDG)."
       ]
     },
     {

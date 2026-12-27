@@ -72,6 +72,9 @@
         "Profile: name, job title, company, phone number, staff number and vehicle registration.",
         "Workplaces: name, address, phone number, department or cost centre, contact person and position, time zone and distance.",
         "Timesheets: date, start, end and breaks, name of the shift, notes and the fields you switch on, such as travel distance, travel time, on-call time, job, work done and materials.",
+        "Expenses and photos: date, purpose, amount and currency of an expense, photos of receipts, of your work and of paper timesheets, and your captions.",
+        "Team: names and working hours of the people you put on a shared timesheet.",
+        "Contract details: target hours, extra pay and public holidays, if you enter them. The app uses them only to calculate your own overview. They do not appear in the PDF.",
         "Signatures with name, role and date.",
         "Monthly overview: the hours you enter from your payslip.",
         "Settings: for example language, appearance, industry, shifts and the time for reminders."
@@ -94,9 +97,19 @@
       ]
     },
     {
+      "titel": "Camera and photos",
+      "absaetze": [
+        "A photo only enters the app if you take or choose it yourself. For this the app opens your device's camera or image picker. It does not search your photos and only sees the image you choose.",
+        "Before saving, the app reduces the image in size and creates it anew. The location and other extra details added by the camera are dropped. The app reads nothing from the image, including times or amounts, and does not identify people.",
+        "The photos are kept in the app's storage. If you delete a photo, an expense or the timesheet, the app also deletes the image that belongs to it. The original in your photo library is not affected."
+      ]
+    },
+    {
       "titel": "Details about other people",
       "absaetze": [
         "A timesheet may contain details about others, such as the name, role and signature of the person who confirms your hours. Only enter what the timesheet needs. You are responsible for these details, and for professional use possibly your company as well.",
+        "If you keep a timesheet for a team, it contains the names and working hours of your colleagues. Check with your company beforehand that you may do this, and only pass the timesheet on to those it is meant for.",
+        "Do not photograph anyone without their consent or anything confidential, such as customer documents or areas where photography is prohibited.",
         "Do not enter details about patients, residents or customers that do not belong on a timesheet."
       ]
     },
@@ -104,15 +117,15 @@
       "titel": "When you share, print or back up",
       "absaetze": [
         "When you share, the app hands the finished PDF to the app you choose, for example an email app or WhatsApp. When you print, it goes to your device's print service. From then on the terms of that provider and of the recipient apply.",
-        "The copy for the workplace contains no travel distance, time away, staff number or vehicle registration.",
-        "“Back up data” creates a file with all entries and signatures. It is not encrypted. Keep it in a place you trust."
+        "The copy for the workplace contains no travel distance, time away, staff number, vehicle registration, expenses or photos. The copy for your company includes them. If there is a team on the timesheet, both copies contain its names and working hours.",
+        "“Back up data” creates a file with all entries, signatures and photos. It is not encrypted. Keep it in a place you trust."
       ]
     },
     {
       "titel": "Permissions and notifications",
       "absaetze": [
-        "The app only asks for permission to send notifications, and only when you switch on a reminder. Your device schedules the reminders itself, without a server. The notification shows the name of the workplace. Depending on your device settings it is visible on the lock screen.",
-        "The app does not access your location, camera, microphone, photos or contacts."
+        "The app asks for permission to send notifications only when you switch on a reminder. Your device schedules the reminders itself, without a server. The notification shows the name of the workplace. Depending on your device settings it is visible on the lock screen.",
+        "The app uses the camera and photos only when you add a photo. Depending on your device, you will be asked for permission to use the camera. The app does not access your location, microphone or contacts."
       ]
     },
     {
@@ -132,8 +145,8 @@
     {
       "titel": "Buying in the app",
       "absaetze": [
-        "The first timesheet is free. You buy the full version through the App Store or Google Play. The app asks there for the price and whether you have bought the full version. This request runs between your device and Apple or Google, not through a server of ours. Your timesheets are not transmitted.",
-        "On your device, the app remembers whether the full version has been bought and the free timesheet has been used. This is kept even if you delete all data, so that your purchase is not lost. It disappears when you remove the app. This access is necessary for the app to do what you want it to do (Section 25 (2) no. 2 TDDDG)."
+        "The first timesheet in the app and one blank timesheet to print are free. You buy the full version through the App Store or Google Play. The app asks there for the price and whether you have bought the full version. This request runs between your device and Apple or Google, not through a server of ours. Your timesheets are not transmitted.",
+        "On your device, the app remembers whether the full version has been bought and whether the free timesheet and the free blank timesheet have been used. This is kept even if you delete all data, so that your purchase is not lost. It disappears when you remove the app. This access is necessary for the app to do what you want it to do (Section 25 (2) no. 2 TDDDG)."
       ]
     },
     {
