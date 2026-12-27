@@ -74,8 +74,9 @@ export const TEXTE = {
           ['Wie ziehe ich auf ein neues Handy um?', 'Sichere deine Daten auf dem alten Gerät, übertrage die Datei auf das neue und tippe dort unter „Einstellungen“ auf „Sicherung einspielen“.'],
           ['Was passiert, wenn ich die App lösche?', 'Dann werden auch deine Einträge vom Gerät gelöscht. Leg vorher eine Sicherung an.'],
         ]],
-        ['Sprachen', [
-          ['In welchen Sprachen gibt es HourNote?', 'Auf Deutsch und Englisch. Die Sprache des PDFs wählst du getrennt von der Sprache der App.'],
+        ['Geräte und Sprachen', [
+          ['Auf welchen Geräten läuft HourNote?', 'Auf iPhones ab iOS 16 und auf Android-Handys ab Android 8.'],
+          ['In welchen Sprachen gibt es HourNote?', 'In zehn Sprachen: Deutsch, Englisch, Spanisch, Französisch, Portugiesisch, Russisch, Chinesisch, Japanisch, Hindi und Arabisch. Die Sprache des PDFs wählst du getrennt von der Sprache der App.'],
         ]],
       ],
     },
@@ -164,8 +165,9 @@ export const TEXTE = {
           ['How do I move to a new phone?', 'Back up your data on the old device, transfer the file to the new one and tap “Restore backup” in “Settings” there.'],
           ['What happens if I delete the app?', 'Your entries are deleted from the device as well. Make a backup first.'],
         ]],
-        ['Languages', [
-          ['Which languages does HourNote support?', 'German and English. You can choose the PDF language separately from the app language.'],
+        ['Devices and languages', [
+          ['Which devices does HourNote run on?', 'iPhones with iOS 16 or later and Android phones with Android 8 or later.'],
+          ['Which languages does HourNote support?', 'Ten: German, English, Spanish, French, Portuguese, Russian, Chinese, Japanese, Hindi and Arabic. You can choose the PDF language separately from the app language.'],
         ]],
       ],
     },
