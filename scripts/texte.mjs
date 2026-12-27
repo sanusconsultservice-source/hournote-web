@@ -34,9 +34,9 @@ export const TEXTE = {
       datenLink: 'Datenschutzerklärung lesen',
       preisTitel: 'Ein Preis, kein Abo',
       frei: 'Kostenlos',
-      freiPunkte: ['Dein erster Stundenzettel, mit Unterschriften und PDF', 'Leere Zettel zum Ausdrucken', 'Monatsübersicht und Sicherung', 'Ansehen, ändern, teilen und löschen, was du eingetragen hast'],
+      freiPunkte: ['Dein erster Stundenzettel, mit Unterschriften und PDF', 'Monatsübersicht und Sicherung', 'Ansehen, ändern, teilen und löschen, was du eingetragen hast'],
       voll: 'Vollversion', preis: '9,99 €', einmalig: 'einmalig',
-      vollPunkte: ['Beliebig viele Stundenzettel', 'Beliebig viele Einsatzorte je Woche', 'Einmal bezahlen, kein Abo'],
+      vollPunkte: ['Beliebig viele Stundenzettel', 'Beliebig viele Einsatzorte je Woche', 'Leere Zettel zum Ausdrucken', 'Einmal bezahlen, kein Abo'],
       preisFuss: 'Geplanter Preis in Deutschland. In anderen Ländern kann er abweichen. Vor dem Kauf zeigt dir der Store den genauen Preis.',
       mehr: 'Häufige Fragen und Kontakt',
     },
@@ -49,7 +49,7 @@ export const TEXTE = {
       faq: [
         ['Kauf und Preis', [
           ['Was kostet HourNote?', 'Dein erster Stundenzettel ist kostenlos, also eine Woche an einem Einsatzort, mit Unterschriften und PDF. Danach kostet die Vollversion einmalig 9,99 €. Es gibt kein Abo. In anderen Ländern kann der Preis abweichen, der Store zeigt ihn dir vor dem Kauf.'],
-          ['Was kann ich ohne Kauf weiter nutzen?', 'Alles, was du eingetragen hast, kannst du immer ansehen, ändern, teilen, sichern und löschen. Auch der leere Zettel zum Ausdrucken und die Monatsübersicht bleiben frei. Die Vollversion brauchst du für jeden weiteren Stundenzettel, auch für einen zweiten Einsatzort in derselben Woche.'],
+          ['Was kann ich ohne Kauf weiter nutzen?', 'Alles, was du eingetragen hast, kannst du immer ansehen, ändern, teilen, sichern und löschen. Auch die Monatsübersicht bleibt frei. Die Vollversion brauchst du für jeden weiteren Stundenzettel, auch für einen zweiten Einsatzort in derselben Woche, und für leere Zettel zum Ausdrucken.'],
           ['Ich habe ein neues Handy. Muss ich noch einmal kaufen?', 'Nein, solange du dasselbe Konto im selben Store nutzt. Öffne „Einstellungen“ › „Vollversion“ und tippe auf „Kauf wiederherstellen“. Zwischen Apple und Google lässt sich der Kauf nicht übertragen.'],
           ['Wie bekomme ich mein Geld zurück?', 'Den Kauf wickelt der Store ab. Eine Erstattung beantragst du deshalb bei Apple unter reportaproblem.apple.com oder in deinem Google-Play-Konto. Klappt das nicht, schreib uns.'],
         ]],
@@ -116,9 +116,9 @@ export const TEXTE = {
       datenLink: 'Read the privacy policy',
       preisTitel: 'One price, no subscription',
       frei: 'Free',
-      freiPunkte: ['Your first timesheet, with signatures and PDF', 'Blank timesheets to print', 'Monthly overview and backup', 'View, change, share and delete what you have entered'],
+      freiPunkte: ['Your first timesheet, with signatures and PDF', 'Monthly overview and backup', 'View, change, share and delete what you have entered'],
       voll: 'Full version', preis: '€9.99', einmalig: 'one-off',
-      vollPunkte: ['As many timesheets as you like', 'As many workplaces per week as you like', 'Pay once, no subscription'],
+      vollPunkte: ['As many timesheets as you like', 'As many workplaces per week as you like', 'Blank timesheets to print', 'Pay once, no subscription'],
       preisFuss: 'Planned price in Germany. It may differ in other countries. The store shows you the exact price before you buy.',
       mehr: 'Common questions and contact',
     },
@@ -131,7 +131,7 @@ export const TEXTE = {
       faq: [
         ['Buying and price', [
           ['What does HourNote cost?', 'Your first timesheet is free: one week at one workplace, with signatures and PDF. After that, the full version costs €9.99 once. There is no subscription. The price may differ in other countries, and the store shows it before you buy.'],
-          ['What can I still use without buying?', 'You can always view, change, share, back up and delete everything you have entered. The blank timesheet and the monthly overview stay free too. You need the full version for every further timesheet, including a second workplace in the same week.'],
+          ['What can I still use without buying?', 'You can always view, change, share, back up and delete everything you have entered. The monthly overview stays free too. You need the full version for every further timesheet, including a second workplace in the same week, and for blank timesheets to print.'],
           ['I have a new phone. Do I have to buy again?', 'No, as long as you use the same account in the same store. Open “Settings” › “Full version” and tap “Restore purchase”. Purchases cannot be moved between Apple and Google.'],
           ['How do I get a refund?', 'The store handles the purchase, so please request a refund from Apple at reportaproblem.apple.com or in your Google Play account. If that does not work, write to us.'],
         ]],
