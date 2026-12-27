@@ -1,0 +1,264 @@
+{
+  "name": "Română",
+  "ort": "ro_RO",
+  "untertitel": "Fișe de pontaj de semnat",
+  "zumInhalt": "Mergi la conținut",
+  "sprache": "Limbă",
+  "menue": "Pagini",
+  "nav": {
+    "start": "Acasă",
+    "support": "Asistență",
+    "datenschutz": "Confidențialitate",
+    "impressum": "Furnizor"
+  },
+  "start": {
+    "titel": "HourNote: completezi fișa de pontaj, o semnezi și o trimiți ca PDF",
+    "beschreibung": "HourNote este aplicația de pontaj pentru toți cei care lucrează în locuri diferite. Introdu orele, obține semnătura pe loc și distribuie PDF-ul. 9,99 € o singură dată, fără abonament.",
+    "h1": "Fișa ta de pontaj, semnată direct la fața locului",
+    "lead": "Introdu-ți orele, obține semnătura pe telefon și trimite fișa gata completată ca PDF. Pentru toți cei care lucrează în locuri diferite.",
+    "kurz": [
+      "9,99 € o singură dată, fără abonament",
+      "Prima fișă de pontaj este gratuită",
+      "Datele sunt pe telefonul tău, fără cont"
+    ],
+    "bald": "În curând pentru iPhone și Android",
+    "baldText": "Încă nu este disponibilă. Când va fi, vei găsi aici linkurile către App Store și Google Play.",
+    "bilder": {
+      "start": "Ecranul de pornire cu orele săptămânii",
+      "zettel": "Fișă de pontaj cu zilele și totalul săptămânii",
+      "unterschrift": "Semnătură cu degetul",
+      "vorschau": "Previzualizarea PDF-ului final"
+    },
+    "bilderHinweis": "Imagini din aplicație. Toate numele și orele sunt inventate.",
+    "wegTitel": "Cum funcționează",
+    "weg": [
+      [
+        "Introdu orele",
+        "Sunt suficiente începutul, sfârșitul și pauza. Zilele identice le completezi dintr-odată. Aplicația adună orele, și la turele de noapte."
+      ],
+      [
+        "Obține semnătura",
+        "Tu și locul de muncă semnați cu degetul pe telefon. După aceea, fișa este blocată."
+      ],
+      [
+        "Trimite mai departe",
+        "Trimite PDF-ul prin e-mail sau WhatsApp ori tipărește-l. Exemplarul tău rămâne în arhivă."
+      ]
+    ],
+    "kannTitel": "Ce poate face HourNote",
+    "kann": [
+      [
+        "orte",
+        "Mai multe locuri de muncă",
+        "Le adaugi o dată și le folosești mereu. O săptămână în mai multe locuri încape pe o fișă comună sau pe fișe separate."
+      ],
+      [
+        "felder",
+        "Pentru orice domeniu",
+        "Îngrijire, construcții, tehnică, curățenie, pază și altele: activezi doar câmpurile de care ai nevoie, de exemplu comandă, materiale sau timp de deplasare."
+      ],
+      [
+        "zwei",
+        "Două exemplare",
+        "Firma primește toate datele. Locul de muncă primește fișa fără navetă, marcă, număr de înmatriculare, cheltuieli și fotografii."
+      ],
+      [
+        "belege",
+        "Cheltuieli și fotografii",
+        "Cheltuielile cu fotografia bonului și imaginile lucrării finalizate se atașează la PDF-ul pentru firma ta."
+      ],
+      [
+        "team",
+        "Fișă de echipă",
+        "O singură fișă pentru mai multe persoane de la același loc de muncă, de exemplu pe șantier."
+      ],
+      [
+        "ueber",
+        "Ore suplimentare și sporuri",
+        "Introdu norma de ore și sporurile din contractul tău. Aplicația numără apoi orele suplimentare și orele cu spor."
+      ],
+      [
+        "monat",
+        "Rezumat lunar",
+        "Compară-ți orele cu fluturașul de salariu."
+      ],
+      [
+        "glocke",
+        "Memento",
+        "Dacă vrei, telefonul te anunță înainte să se termine ultima tură, dacă semnătura încă lipsește."
+      ],
+      [
+        "papier",
+        "Și pe hârtie",
+        "Tipărește o fișă goală și completeaz-o de mână. O fișă pe hârtie deja completată o păstrezi ca fotografie."
+      ]
+    ],
+    "datenTitel": "Datele tale sunt salvate pe telefonul tău",
+    "datenText": "Fără cont, fără server al nostru, fără reclame, fără urmărire. Nu putem vedea ce introduci. Se transmite doar ceea ce distribui, tipărești sau salvezi tu într-o copie.",
+    "datenLink": "Citește politica de confidențialitate",
+    "preisTitel": "9,99 € o singură dată, fără abonament",
+    "frei": "Gratuit",
+    "freiPunkte": [
+      "Prima ta fișă de pontaj, cu semnături și PDF",
+      "O fișă goală de tipărit",
+      "Rezumat lunar și copie de siguranță",
+      "Vizualizare, modificare, distribuire și ștergere a datelor introduse"
+    ],
+    "voll": "Versiunea completă",
+    "preis": "9,99 €",
+    "einmalig": "o singură dată",
+    "vollPunkte": [
+      "Oricâte fișe de pontaj",
+      "Oricâte locuri de muncă pe săptămână",
+      "Oricâte fișe goale de tipărit",
+      "Plătești o dată, fără abonament"
+    ],
+    "preisFuss": "Preț planificat în Germania. În alte țări poate fi diferit. Înainte de cumpărare, magazinul îți arată prețul exact.",
+    "mehr": "Întrebări frecvente și contact"
+  },
+  "support": {
+    "titel": "Asistență HourNote",
+    "beschreibung": "Ajutor pentru HourNote: întrebări frecvente despre achiziție, utilizare și copia de siguranță, plus date de contact.",
+    "h1": "Asistență",
+    "lead": "Aici găsești răspunsuri la întrebările frecvente. Dacă a ta nu se află printre ele, scrie-ne.",
+    "rolle": "Fondator · Sanus Consult",
+    "email": "E-mail",
+    "telefon": "Telefon",
+    "land": "Germania",
+    "hinweis": "În caz de eroare, ne ajută modelul dispozitivului, versiunea sistemului de operare și o scurtă descriere a momentului în care apare. Te rugăm să nu ne trimiți fișe de pontaj completate.",
+    "faqTitel": "Întrebări frecvente",
+    "faq": [
+      [
+        "Achiziție și preț",
+        [
+          [
+            "Cât costă HourNote?",
+            "HourNote costă 9,99 €, o singură dată. Plătești o dată și apoi folosești versiunea completă fără alte costuri. Nu există abonament. Mai întâi poți încerca aplicația gratuit. Prețul este valabil pentru Germania. În alte țări poate fi diferit, iar magazinul ți-l arată înainte de cumpărare."
+          ],
+          [
+            "Ce este gratuit?",
+            "Descărcarea, prima ta fișă de pontaj și o fișă goală de tipărit. Prima fișă acoperă o săptămână la un loc de muncă, cu semnături și PDF."
+          ],
+          [
+            "Ce pot folosi în continuare fără să cumpăr?",
+            "Tot ce ai introdus poți oricând să vezi, să modifici, să distribui, să salvezi într-o copie și să ștergi. Și rezumatul lunar rămâne gratuit. Ai nevoie de versiunea completă pentru fiecare fișă de pontaj următoare, inclusiv pentru un al doilea loc de muncă în aceeași săptămână, și pentru alte fișe goale de tipărit."
+          ],
+          [
+            "Am un telefon nou. Trebuie să cumpăr din nou?",
+            "Nu, atât timp cât folosești același cont în același magazin. Deschide „{e}” › „{v}” și atinge „{k}”. Achiziția nu poate fi transferată între Apple și Google."
+          ],
+          [
+            "Cum îmi recuperez banii?",
+            "Achiziția este gestionată de magazin. De aceea, rambursarea se cere la Apple pe reportaproblem.apple.com sau în contul tău Google Play. Dacă nu reușești, scrie-ne."
+          ]
+        ]
+      ],
+      [
+        "Fișe de pontaj și semnături",
+        [
+          [
+            "Cum semnează locul de muncă?",
+            "Dă telefonul pentru o clipă. Persoana își scrie numele și semnează cu degetul. Dacă la voi se semnează doar pe hârtie, tipărește fișa și apoi pune-o în arhivă cu „{p}”."
+          ],
+          [
+            "Firma mea acceptă o semnătură pe telefon?",
+            "Firma ta decide acest lucru. Cel mai bine întrebi înainte de prima lucrare. Dacă cere semnătură pe hârtie, poți tipări orice fișă."
+          ],
+          [
+            "Mai pot modifica o fișă semnată?",
+            "Da, cu „{a}”. Toate semnăturile sunt eliminate și ambele părți trebuie să semneze din nou. Astfel, semnătura corespunde mereu orelor din fișă."
+          ],
+          [
+            "Cum calculează aplicația turele de noapte și pauzele?",
+            "Dacă sfârșitul este înainte de început, tura trece de miezul nopții. Se socotește la ziua în care a început. Pauzele le introduci ca durată sau cu ore, iar ele se scad."
+          ],
+          [
+            "Calculează aplicația orele suplimentare și sporurile?",
+            "Da, cu valorile din contractul tău pe care le introduci chiar tu. Aplicația nu propune procente și nu le verifică. Numără ore, nu bani. În PDF nu apare nimic din toate acestea, rezumatul este doar pentru tine."
+          ],
+          [
+            "Pot fotografia o fișă pe hârtie?",
+            "Da. Păstrezi fotografia la săptămâna și locul de muncă potrivite. Aplicația nu îi citește conținutul. Introdu tu orele, ca totalul și rezumatul lunar să fie corecte."
+          ],
+          [
+            "Pentru ce meserii este aplicația?",
+            "Pentru toți cei cărora li se confirmă orele în locuri diferite. În „{e}” îți alegi domeniul și se activează câmpurile potrivite. Fiecare câmp poate fi schimbat separat."
+          ]
+        ]
+      ],
+      [
+        "Date și copie de siguranță",
+        [
+          [
+            "Datele mele rămân pe telefon?",
+            "Da. Ce introduci se salvează pe telefonul tău și nu ne este transmis. Nu există cont și nici server al nostru, așa că nu putem vedea datele. Se transmite doar ceea ce distribui, tipărești sau salvezi tu într-o copie. Dacă pe telefon este activă copia de rezervă Apple sau Google, datele tale pot fi incluse în ea."
+          ],
+          [
+            "Pot bloca aplicația?",
+            "Da. În „{e}” activezi Face ID, Touch ID, amprenta sau codul dispozitivului. Aplicația le cere la deschidere și după o pauză."
+          ],
+          [
+            "Cum fac o copie de siguranță a fișelor de pontaj?",
+            "În „{e}” atinge „{s}” și păstrează fișierul într-un loc în care ai încredere. Fișierul nu este criptat și conține și semnături și fotografii."
+          ],
+          [
+            "Cum trec la un telefon nou?",
+            "Fă o copie de siguranță pe dispozitivul vechi, transferă fișierul pe cel nou și atinge acolo, în „{e}”, „{r}”."
+          ],
+          [
+            "Ce se întâmplă dacă șterg aplicația?",
+            "Se șterg de pe dispozitiv și datele introduse. Fă mai întâi o copie de siguranță."
+          ]
+        ]
+      ],
+      [
+        "Dispozitive și limbi",
+        [
+          [
+            "Pe ce dispozitive funcționează HourNote?",
+            "Pe iPhone și iPad cu versiunea 16 a sistemului de operare sau mai nouă și pe dispozitive Android cu Android 8 sau mai nou."
+          ],
+          [
+            "În ce limbi este disponibil HourNote?",
+            "În zece limbi: germană, engleză, spaniolă, franceză, portugheză, rusă, chineză, japoneză, hindi și arabă. Limba PDF-ului se alege separat de limba aplicației."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "Politica de confidențialitate HourNote",
+    "beschreibung": "Politica de confidențialitate pentru aplicația HourNote și acest site.",
+    "h1": "Politica de confidențialitate",
+    "lead": "Este valabilă pentru aplicația HourNote și pentru acest site."
+  },
+  "impressum": {
+    "titel": "Date despre furnizorul HourNote",
+    "beschreibung": "Date despre furnizorul aplicației HourNote și al acestui site.",
+    "h1": "Date despre furnizor",
+    "lead": "Sunt valabile pentru aplicația HourNote și pentru acest site."
+  },
+  "webDatenschutz": {
+    "titel": "Acest site",
+    "absaetze": [
+      "Site-ul este găzduit pe GitHub Pages, un serviciu al GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Când deschizi o pagină, GitHub prelucrează în jurnale datele necesare din punct de vedere tehnic, printre care adresa ta IP, ora, pagina deschisă, browserul și sistemul de operare.",
+      "Acest lucru este necesar pentru a afișa site-ul și a-l menține în siguranță. Temeiul juridic este interesul nostru legitim în acest sens (art. 6 alin. (1) lit. f) GDPR). Nu avem influență asupra volumului jurnalelor și a duratei de păstrare. Datele pot fi transferate în SUA. Detalii găsești în declarația de confidențialitate GitHub (docs.github.com/site-policy).",
+      "Site-ul nu folosește cookie-uri, nu măsoară vizitele și nu încarcă fonturi, imagini sau scripturi de la alți furnizori. Abia când atingi un link către alt site se aplică regulile acelui site."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Linkuri",
+    "absaetze": [
+      "Acest site conține linkuri către pagini ale altor furnizori. Acești furnizori răspund de conținutul lor. Când am pus linkurile, nu se vedeau încălcări ale legii. Dacă aflăm de vreuna, eliminăm linkul."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pagina nu a fost găsită",
+    "text": "Această pagină nu există (sau nu mai există).",
+    "link": "La pagina de pornire"
+  },
+  "storeApple": "Descarcă HourNote din App Store",
+  "storeGoogle": "Descarcă HourNote de pe Google Play",
+  "nochNicht": "Aplicația nu este încă disponibilă în română. Deocamdată o poți folosi, de exemplu, în engleză.",
+  "bilderEnglisch": "Imagini din versiunea în engleză a aplicației. Toate numele și orele sunt inventate."
+}

@@ -1,0 +1,195 @@
+{
+  "impressum": [
+    {
+      "titel": "Údaje podle § 5 DDG (německý zákon o digitálních službách)",
+      "absaetze": [
+        "{firma}\nMajitel: {inhaber}\n{strasse}\n{ort}\nNěmecko"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "DPH",
+      "absaetze": [
+        "Identifikační číslo pro DPH podle § 27 a německého zákona o DPH: {ustId}"
+      ]
+    },
+    {
+      "titel": "Odpovědnost za obsah podle § 18 odst. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Řešení spotřebitelských sporů",
+      "absaetze": [
+        "Nejsme povinni účastnit se řízení před subjektem pro řešení spotřebitelských sporů a neúčastníme se jich."
+      ]
+    },
+    {
+      "titel": "Odpovědnost za obsah",
+      "absaetze": [
+        "Obsah této aplikace byl vytvořen pečlivě. Přesto nemůžeme zaručit, že je správný, úplný a aktuální.",
+        "{app} pomáhá zapisovat a sčítat pracovní dobu. Aplikace nenahrazuje právní ani daňové poradenství. Než výkaz práce podepíšete nebo předáte dál, zkontrolujte své údaje."
+      ]
+    },
+    {
+      "titel": "Autorské právo",
+      "absaetze": [
+        "Texty, obrázky a části programu této aplikace podléhají německému autorskému právu. Kopírování, úpravy a šíření nad rámec autorského práva vyžadují písemný souhlas poskytovatele. Vaše vlastní výkazy práce patří vám a můžete je libovolně používat."
+      ]
+    },
+    {
+      "titel": "Stav",
+      "absaetze": [
+        "Prosinec 2026. Pokud se jazykové verze liší, platí německá verze, nestanoví-li kogentní právní předpisy jinak."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Stručně",
+      "absaetze": [
+        "{app} ukládá vaše výkazy práce do vašeho zařízení. Není tu žádný účet ani žádný náš server. Vaše záznamy nevidíme.",
+        "Přenáší se jen to, co sami sdílíte, tisknete nebo zálohujete. Aplikace neobsahuje reklamy ani analytické služby."
+      ]
+    },
+    {
+      "titel": "Správce údajů",
+      "absaetze": [
+        "{firma}\nMajitel: {inhaber}\n{strasse}\n{ort}\nNěmecko\nTelefon: {telefon}\nE-mail: {email}",
+        "Odpovídáme za zpracování, které sami provádíme, například když nám napíšete e-mail. Záznamy v aplikaci máte jen vy."
+      ]
+    },
+    {
+      "titel": "Jaké údaje jsou v aplikaci",
+      "absaetze": [
+        "Aplikace ukládá jen to, co sami zadáte. Všechny údaje jsou dobrovolné. Výkaz práce potřebuje alespoň jméno, pracoviště a pracovní dobu.",
+        "Profil: jméno, povolání, firma, telefonní číslo, osobní číslo a registrační značka.",
+        "Pracoviště: název, adresa, telefonní číslo, oddělení nebo nákladové středisko, kontaktní osoba s funkcí, časové pásmo a vzdálenost.",
+        "Výkazy práce: datum, začátek, konec a přestávky, název směny, poznámky a pole, která zapnete, například cesta do práce, doba jízdy, pohotovost, zakázka, provedené práce a materiál.",
+        "Výdaje a fotky: datum, účel, částka a měna výdaje, fotky účtenek, výsledku práce a papírových výkazů a vaše popisky k nim.",
+        "Tým: jména a pracovní doba lidí, které zapíšete do společného výkazu práce.",
+        "Údaje ze smlouvy: norma hodin, příplatky a svátky, pokud je zadáte. Aplikace z nich počítá jen váš vlastní přehled. V PDF nejsou.",
+        "Podpisy se jménem, funkcí a datem.",
+        "Měsíční přehled: hodiny, které zadáte z výplatní pásky.",
+        "Nastavení: například jazyk, vzhled, obor, směny a čas připomínek."
+      ]
+    },
+    {
+      "titel": "Uložení v zařízení",
+      "absaetze": [
+        "Všechny záznamy leží v chráněném úložišti aplikace ve vašem zařízení. Aplikace je nepřenáší nám ani třetím stranám. Funguje bez internetu, připojení potřebuje jen k nákupu.",
+        "Přístup k tomuto úložišti je nutný, aby aplikace dělala to, co od ní chcete (§ 25 odst. 2 č. 2 TDDDG, německý zákon).",
+        "Pokud používáte zálohování operačního systému, například zálohu iCloud od Applu nebo zálohu v účtu Google, mohou v ní být i data této aplikace, stejně jako data jiných aplikací. Zda se záloha provádí, určujete v nastavení zařízení. Platí podmínky společnosti Apple nebo Google. My k ní nemáme přístup.",
+        "Aplikace nemá vlastní heslo. Chraňte proto své zařízení zámkem obrazovky."
+      ]
+    },
+    {
+      "titel": "Podpisy",
+      "absaetze": [
+        "Podpisy se ukládají jako nakreslené čáry, aby byly na výkazu práce. Tlak ani rychlost psaní aplikace nezaznamenává. Podpisy neporovnává a nikoho podle nich nerozpoznává.",
+        "Každý podpis patří právě k jednomu výkazu práce. Pro žádný jiný ho aplikace nenabízí."
+      ]
+    },
+    {
+      "titel": "Fotoaparát a fotky",
+      "absaetze": [
+        "Fotka se do aplikace dostane, jen když ji sami pořídíte nebo vyberete. Aplikace k tomu otevře fotoaparát nebo výběr obrázků ve vašem zařízení. Vaše fotky neprochází a vidí jen obrázek, který vyberete.",
+        "Před uložením aplikace obrázek zmenší a vytvoří znovu. Zmizí přitom místo pořízení a další doplňkové údaje fotoaparátu. Aplikace z obrázku nic nečte, ani časy nebo částky, a nerozpoznává osoby.",
+        "Fotky leží v úložišti aplikace. Když smažete fotku, výdaj nebo výkaz práce, aplikace smaže i příslušný obrázek. Originál ve vaší sbírce fotek zůstane beze změny."
+      ]
+    },
+    {
+      "titel": "Údaje o jiných lidech",
+      "absaetze": [
+        "Ve výkazu práce mohou být údaje o jiných lidech, například jméno, funkce a podpis osoby, která vám potvrzuje hodiny. Zadávejte jen to, co je pro výkaz práce potřeba. Za tyto údaje odpovídáte vy, při služebním použití podle okolností také vaše firma.",
+        "Pokud vedete výkaz práce pro tým, jsou v něm jména a pracovní doba vašich kolegů. Předem si s firmou ujasněte, že to smíte dělat, a výkaz předávejte jen tam, kam patří.",
+        "Nefotografujte nikoho bez souhlasu ani nic důvěrného, například podklady zákazníků nebo místa, kde je fotografování zakázáno.",
+        "Nezadávejte údaje o pacientech, obyvatelích zařízení nebo zákaznících, které do výkazu práce nepatří."
+      ]
+    },
+    {
+      "titel": "Když něco sdílíte, tisknete nebo zálohujete",
+      "absaetze": [
+        "Při sdílení předá aplikace hotové PDF aplikaci, kterou vyberete, například e-mailovému programu nebo WhatsAppu. Při tisku jde do tiskové služby vašeho zařízení. Od té chvíle platí pravidla daného poskytovatele a příjemce.",
+        "Vyhotovení pro pracoviště neobsahuje cestu do práce, nepřítomnost doma, osobní číslo a registrační značku ani výdaje a fotky. Vyhotovení pro firmu je obsahuje. Je-li ve výkazu tým, obsahují obě vyhotovení jeho jména a pracovní dobu.",
+        "Tlačítkem „Zálohovat data“ vytvoříte soubor se všemi záznamy, podpisy a fotkami. Není šifrovaný. Uložte ho na místo, kterému důvěřujete."
+      ]
+    },
+    {
+      "titel": "Oprávnění a oznámení",
+      "absaetze": [
+        "Aplikace se na povolení oznámení zeptá, až když zapnete připomínku. Připomínky plánuje samo zařízení, bez serveru. V oznámení je název pracoviště. Podle nastavení zařízení může být vidět na zamčené obrazovce.",
+        "Fotoaparát a fotky používá aplikace, jen když přidáváte fotku. Podle zařízení se vás přitom zeptá na povolení fotoaparátu. K poloze, mikrofonu ani kontaktům aplikace nepřistupuje.",
+        "Pokud to zapnete, otevře se aplikace jen pomocí Face ID, Touch ID, otisku prstu nebo kódu zařízení. Kontrolu provádí operační systém. Aplikace se dozví jen to, zda se zdařila, a nedostává žádné údaje o obličeji ani otisku prstu."
+      ]
+    },
+    {
+      "titel": "Bez reklam, bez sledování",
+      "absaetze": [
+        "Aplikace neobsahuje reklamy, analytické služby ani identifikátory, podle kterých by vás bylo možné poznat. Nevytváříme profily a nečiníme automatizovaná rozhodnutí."
+      ]
+    },
+    {
+      "titel": "App Store a Google Play",
+      "absaetze": [
+        "Aplikaci získáte přes App Store od Applu nebo přes Google Play. Při stažení, platbě a aktualizaci zpracovává příslušný provozovatel údaje, například váš účet, platební údaje a čas. Odpovídá za to sám. Platí zásady ochrany osobních údajů společností Apple (apple.com/legal/privacy) a Google (policies.google.com/privacy).",
+        "Od provozovatelů dostáváme přehledy prodejů a u jednotlivých objednávek můžeme vidět údaje jako číslo objednávky, čas, částku a zemi, například kvůli vrácení peněz. Platební údaje, jako čísla účtů nebo karet, nedostáváme. Právním základem je čl. 6 odst. 1 písm. b) GDPR (smlouva) a písm. c) GDPR (daňové povinnosti).",
+        "Pokud jste v zařízení povolili sdílení diagnostických údajů s vývojáři aplikací, poskytují nám Apple a Google hlášení o pádech. Obsahují technické údaje, jako model zařízení a verzi operačního systému, ale žádné výkazy práce. Právním základem je náš oprávněný zájem na bezchybné aplikaci (čl. 6 odst. 1 písm. f) GDPR). Můžete to kdykoli vypnout v nastavení zařízení."
+      ]
+    },
+    {
+      "titel": "Nákup v aplikaci",
+      "absaetze": [
+        "První výkaz práce v aplikaci a jeden prázdný výkaz k tisku jsou zdarma. Plnou verzi koupíte přes App Store nebo Google Play. Aplikace se tam ptá na cenu a na to, zda jste plnou verzi koupili. Tento dotaz probíhá mezi vaším zařízením a společností Apple nebo Google, ne přes náš server. Vaše výkazy práce se přitom nepřenášejí.",
+        "Ve vašem zařízení si aplikace pamatuje, zda je plná verze koupená a zda byl využit výkaz práce zdarma a prázdný výkaz zdarma. Zůstane to uloženo, i když smažete všechna data, aby se váš nákup neztratil. Zmizí to, když aplikaci odstraníte. Přístup k tomu je nutný, aby aplikace dělala to, co od ní chcete (§ 25 odst. 2 č. 2 TDDDG, německý zákon)."
+      ]
+    },
+    {
+      "titel": "Když nám napíšete",
+      "absaetze": [
+        "Když nám napíšete e-mail, zpracujeme vaši adresu a obsah, abychom vám odpověděli. Právním základem je čl. 6 odst. 1 písm. b) GDPR, pokud jde o váš nákup, jinak čl. 6 odst. 1 písm. f) GDPR. Naším oprávněným zájmem je odpovídat na dotazy a zlepšovat aplikaci.",
+        "Naše e-mailová schránka je u společnosti Google (Gmail). Údaje se přitom mohou předávat do USA. Více najdete v zásadách ochrany soukromí společnosti Google (policies.google.com/privacy).",
+        "Zprávy mažeme, jakmile je už nepotřebujeme a nebrání tomu zákonná lhůta pro uchování. Neposílejte nám prosím vyplněné výkazy práce."
+      ]
+    },
+    {
+      "titel": "Jak dlouho údaje zůstávají",
+      "absaetze": [
+        "Vaše záznamy zůstávají v zařízení, dokud je nesmažete. Můžete mazat jednotlivé výkazy práce, pracoviště a směny nebo v „Nastavení“ všechna data najednou. I když aplikaci odstraníte, její data se ze zařízení smažou.",
+        "Výjimkou jsou kopie, které jste vytvořili dříve: sdílená PDF, soubory záloh a zálohy zařízení."
+      ]
+    },
+    {
+      "titel": "Vaše práva",
+      "absaetze": [
+        "Máte právo na přístup (čl. 15 GDPR), opravu (čl. 16), výmaz (čl. 17), omezení zpracování (čl. 18) a přenositelnost údajů (čl. 20).",
+        "U záznamů v aplikaci uplatňujete tato práva přímo sami: prohlížíte, měníte, zálohujete a mažete je ve svém zařízení. S tím vám nemůžeme pomoci, protože je nemáme. Ve všech ostatních věcech stačí jednoduchá zpráva na {email}."
+      ]
+    },
+    {
+      "titel": "Právo vznést námitku",
+      "absaetze": [
+        "Pokud zpracováváme údaje na základě oprávněného zájmu (čl. 6 odst. 1 písm. f) GDPR), můžete proti tomu kdykoli vznést námitku z důvodů týkajících se vaší konkrétní situace (čl. 21 GDPR). Stačí jednoduchá zpráva na {email}."
+      ]
+    },
+    {
+      "titel": "Právo podat stížnost",
+      "absaetze": [
+        "Můžete podat stížnost u dozorového úřadu pro ochranu osobních údajů, například tam, kde bydlíte nebo pracujete. Pro nás je příslušný zemský pověřenec pro ochranu osobních údajů a svobodu informací spolkové země Porýní-Falc v Německu."
+      ]
+    },
+    {
+      "titel": "Změny",
+      "absaetze": [
+        "Toto prohlášení upravujeme, když se změní aplikace nebo právní předpisy. Aktuální znění najdete vždy zde v aplikaci.",
+        "Stav: prosinec 2026. Pokud se jazykové verze liší, platí německá verze, nestanoví-li kogentní právní předpisy jinak."
+      ]
+    }
+  ]
+}

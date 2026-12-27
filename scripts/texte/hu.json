@@ -1,0 +1,264 @@
+{
+  "name": "Magyar",
+  "ort": "hu_HU",
+  "untertitel": "Aláírható munkaidőlapok",
+  "zumInhalt": "Ugrás a tartalomhoz",
+  "sprache": "Nyelv",
+  "menue": "Oldalak",
+  "nav": {
+    "start": "Kezdőlap",
+    "support": "Segítség",
+    "datenschutz": "Adatvédelem",
+    "impressum": "Impresszum"
+  },
+  "start": {
+    "titel": "HourNote: munkaidőlap kitöltése, aláíratása és küldése PDF-ben",
+    "beschreibung": "A HourNote munkaidőlap-alkalmazás mindenkinek, aki változó helyeken dolgozik. Írja be az órákat, írassa alá a helyszínen, és ossza meg a PDF-et. Egyszeri 9,99 €, előfizetés nélkül.",
+    "h1": "A munkaidőlapja, azonnal a helyszínen aláírva",
+    "lead": "Írja be az idejét, írassa alá a telefonon, és küldje el a kész lapot PDF-ben. Mindenkinek, aki változó helyeken dolgozik.",
+    "kurz": [
+      "Egyszeri 9,99 €, előfizetés nélkül",
+      "Az első munkaidőlap ingyenes",
+      "Adatok a telefonján, fiók nélkül"
+    ],
+    "bald": "Hamarosan iPhone-ra és Androidra",
+    "baldText": "Még nem elérhető. Amint az lesz, itt találja az App Store és a Google Play linkjeit.",
+    "bilder": {
+      "start": "Kezdőképernyő a heti órákkal",
+      "zettel": "Munkaidőlap a napokkal és a heti összeggel",
+      "unterschrift": "Aláírás ujjal",
+      "vorschau": "A kész PDF előnézete"
+    },
+    "bilderHinweis": "Képek az alkalmazásból. Minden név és időpont kitalált.",
+    "wegTitel": "Így működik",
+    "weg": [
+      [
+        "Beírás",
+        "Elég a kezdés, a befejezés és a szünet. Az egyforma napokat egyszerre töltheti ki. Az órákat az alkalmazás adja össze, éjszakai műszaknál is."
+      ],
+      [
+        "Aláíratás",
+        "Ön és a munkahely ujjal írnak alá a telefonon. Ezután a lap zárolva van."
+      ],
+      [
+        "Továbbítás",
+        "Küldje el a PDF-et e-mailben vagy WhatsAppon, vagy nyomtassa ki. Az Ön példánya az archívumban marad."
+      ]
+    ],
+    "kannTitel": "Mit tud a HourNote",
+    "kann": [
+      [
+        "orte",
+        "Több munkahely",
+        "Egyszer veszi fel, és újra meg újra használhatja. A több helyen töltött hét elfér egy közös lapon vagy külön lapokon."
+      ],
+      [
+        "felder",
+        "Minden ágazatnak",
+        "Ápolás, építőipar, műszaki munka, takarítás, őrzés és más: csak a szükséges mezőket kapcsolja be, például megbízás, anyag vagy utazási idő."
+      ],
+      [
+        "zwei",
+        "Két példány",
+        "A cég minden adatot megkap. A munkahely a lapot munkába járás, törzsszám, rendszám, költségek és fotók nélkül kapja meg."
+      ],
+      [
+        "belege",
+        "Költségek és fotók",
+        "A lefotózott bizonylattal rögzített kiadások és a kész munka képei mellékletként kerülnek a cégnek szánt PDF-be."
+      ],
+      [
+        "team",
+        "Csapatlap",
+        "Egy lap több embernek ugyanazon a munkahelyen, például építkezésen."
+      ],
+      [
+        "ueber",
+        "Túlórák és pótlékok",
+        "Írja be a szerződése szerinti előírt órákat és pótlékokat. Az alkalmazás ezután számolja a túlórákat és a pótlékos órákat."
+      ],
+      [
+        "monat",
+        "Havi áttekintés",
+        "Vesse össze az óráit a bérjegyzékkel."
+      ],
+      [
+        "glocke",
+        "Emlékeztető",
+        "Ha szeretné, a telefonja szól az utolsó műszak vége előtt, ha még hiányzik az aláírás."
+      ],
+      [
+        "papier",
+        "Papíron is",
+        "Nyomtasson üres lapot, és töltse ki kézzel. A kész papírlapot fotóként őrizheti meg."
+      ]
+    ],
+    "datenTitel": "Az adatai a telefonján vannak tárolva",
+    "datenText": "Nincs fiók, nincs saját szerverünk, nincs reklám, nincs követés. Nem látjuk, amit beír. Csak az kerül továbbításra, amit Ön megoszt, kinyomtat vagy biztonsági mentésbe tesz.",
+    "datenLink": "Az adatvédelmi nyilatkozat elolvasása",
+    "preisTitel": "Egyszeri 9,99 €, előfizetés nélkül",
+    "frei": "Ingyenes",
+    "freiPunkte": [
+      "Az első munkaidőlapja, aláírásokkal és PDF-fel",
+      "Egy üres lap nyomtatáshoz",
+      "Havi áttekintés és biztonsági mentés",
+      "A beírt adatok megtekintése, módosítása, megosztása és törlése"
+    ],
+    "voll": "Teljes verzió",
+    "preis": "9,99 €",
+    "einmalig": "egyszeri",
+    "vollPunkte": [
+      "Tetszőleges számú munkaidőlap",
+      "Hetente tetszőleges számú munkahely",
+      "Tetszőleges számú üres lap nyomtatáshoz",
+      "Egyszer fizet, előfizetés nélkül"
+    ],
+    "preisFuss": "Tervezett ár Németországban. Más országokban eltérhet. Vásárlás előtt az áruház megmutatja a pontos árat.",
+    "mehr": "Gyakori kérdések és kapcsolat"
+  },
+  "support": {
+    "titel": "HourNote segítség",
+    "beschreibung": "Segítség a HourNote-hoz: gyakori kérdések a vásárlásról, a használatról és a mentésről, valamint kapcsolat.",
+    "h1": "Segítség",
+    "lead": "Itt találja a gyakori kérdésekre adott válaszokat. Ha az Öné nincs közöttük, írjon nekünk.",
+    "rolle": "Alapító · Sanus Consult",
+    "email": "E-mail",
+    "telefon": "Telefon",
+    "land": "Németország",
+    "hinweis": "Hiba esetén segít nekünk a készülék modellje, az operációs rendszer verziója és egy rövid leírás arról, mikor jelentkezik. Kérjük, ne küldjön nekünk kitöltött munkaidőlapokat.",
+    "faqTitel": "Gyakori kérdések",
+    "faq": [
+      [
+        "Vásárlás és ár",
+        [
+          [
+            "Mennyibe kerül a HourNote?",
+            "A HourNote egyszeri 9,99 €. Egyszer fizet, és utána további költség nélkül használja a teljes verziót. Előfizetés nincs. Előtte ingyen kipróbálhatja az alkalmazást. Az ár Németországra vonatkozik. Más országokban eltérhet, az áruház a vásárlás előtt megmutatja."
+          ],
+          [
+            "Mi ingyenes?",
+            "A letöltés, az első munkaidőlapja és egy üres lap nyomtatáshoz. Az első munkaidőlap egy hetet fed le egy munkahelyen, aláírásokkal és PDF-fel."
+          ],
+          [
+            "Mit használhatok tovább vásárlás nélkül?",
+            "Mindent, amit beírt, bármikor megtekinthet, módosíthat, megoszthat, elmenthet és törölhet. A havi áttekintés is ingyenes marad. A teljes verzió minden további munkaidőlaphoz kell, ugyanazon a héten egy második munkahelyhez is, valamint a további üres lapokhoz."
+          ],
+          [
+            "Új telefonom van. Újra meg kell vennem?",
+            "Nem, ha ugyanazt a fiókot használja ugyanabban az áruházban. Nyissa meg: „{e}” › „{v}”, és koppintson erre: „{k}”. A vásárlás nem vihető át az Apple és a Google között."
+          ],
+          [
+            "Hogyan kapom vissza a pénzemet?",
+            "A vásárlást az áruház intézi. Ezért a visszatérítést az Apple-nél a reportaproblem.apple.com oldalon vagy a Google Play-fiókjában kérheti. Ha nem sikerül, írjon nekünk."
+          ]
+        ]
+      ],
+      [
+        "Munkaidőlap és aláírás",
+        [
+          [
+            "Hogyan ír alá a munkahely?",
+            "Adja át egy pillanatra a telefonját. Az illető beírja a nevét, és ujjal aláír. Ha Önöknél csak papíron lehet, nyomtassa ki a lapot, majd tegye az archívumba ezzel: „{p}”."
+          ],
+          [
+            "Elfogadja a cégem a telefonos aláírást?",
+            "Ezt a cége dönti el. Érdemes az első munka előtt megkérdezni. Ha papíron kér aláírást, bármelyik lapot kinyomtathatja."
+          ],
+          [
+            "Módosíthatok még egy aláírt lapot?",
+            "Igen, ezzel: „{a}”. Ekkor minden aláírás törlődik, és mindkét félnek újra alá kell írnia. Így az aláírás mindig megfelel a lapon szereplő időknek."
+          ],
+          [
+            "Hogyan számolja az alkalmazás az éjszakai műszakot és a szünetet?",
+            "Ha a befejezés korábbi, mint a kezdés, a műszak átnyúlik éjfélen. Ahhoz a naphoz számít, amelyen elkezdődött. A szünetet időtartamként vagy időpontokkal írhatja be, és levonódik."
+          ],
+          [
+            "Kiszámolja az alkalmazás a túlórákat és a pótlékokat?",
+            "Igen, azokkal az értékekkel, amelyeket Ön ír be a szerződéséből. Az alkalmazás nem javasol és nem ellenőriz mértékeket. Órákat számol, nem pénzt. A PDF-ben ebből semmi sem szerepel, az áttekintés csak Önnek szól."
+          ],
+          [
+            "Lefotózhatok egy papírlapot?",
+            "Igen. A fotót a megfelelő héthez és munkahelyhez mentheti. Az alkalmazás nem olvassa ki. Írja be az órákat Ön, hogy az összeg és a havi áttekintés pontos legyen."
+          ],
+          [
+            "Milyen foglalkozásoknak készült az alkalmazás?",
+            "Mindenkinek, aki változó helyeken igazoltatja az óráit. A „{e}” alatt válassza ki az ágazatát, és bekapcsolnak a megfelelő mezők. Minden mező külön is módosítható."
+          ]
+        ]
+      ],
+      [
+        "Adatok és mentés",
+        [
+          [
+            "A telefonon maradnak az adataim?",
+            "Igen. Amit beír, a telefonján tárolódik, és nem kerül hozzánk. Nincs fiók és nincs saját szerverünk, ezért nem látjuk. Csak az kerül továbbításra, amit Ön megoszt, kinyomtat vagy biztonsági mentésbe tesz. Ha a telefonján be van kapcsolva az Apple vagy a Google eszközmentése, az adatai abban szerepelhetnek."
+          ],
+          [
+            "Zárolhatom az alkalmazást?",
+            "Igen. A „{e}” alatt kapcsolja be a Face ID-t, a Touch ID-t, az ujjlenyomatot vagy a készülék kódját. Az alkalmazás megnyitáskor és szünet után kéri."
+          ],
+          [
+            "Hogyan készítek mentést a munkaidőlapjaimról?",
+            "A „{e}” alatt koppintson erre: „{s}”, és a fájlt megbízható helyen őrizze. A fájl nincs titkosítva, és aláírásokat és fotókat is tartalmaz."
+          ],
+          [
+            "Hogyan váltok új telefonra?",
+            "Készítsen mentést a régi készüléken, vigye át a fájlt az újra, és ott a „{e}” alatt koppintson erre: „{r}”."
+          ],
+          [
+            "Mi történik, ha törlöm az alkalmazást?",
+            "A beírt adatai is törlődnek a készülékről. Előtte készítsen biztonsági mentést."
+          ]
+        ]
+      ],
+      [
+        "Készülékek és nyelvek",
+        [
+          [
+            "Milyen készülékeken fut a HourNote?",
+            "A rendszer 16-os vagy újabb verzióját futtató iPhone-okon és iPadeken, valamint Android 8-as vagy újabb Android-készülékeken."
+          ],
+          [
+            "Milyen nyelveken érhető el a HourNote?",
+            "Tíz nyelven: német, angol, spanyol, francia, portugál, orosz, kínai, japán, hindi és arab. A PDF nyelve az alkalmazás nyelvétől külön választható."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "A HourNote adatvédelmi nyilatkozata",
+    "beschreibung": "Adatvédelmi nyilatkozat a HourNote alkalmazáshoz és ehhez a webhelyhez.",
+    "h1": "Adatvédelmi nyilatkozat",
+    "lead": "A HourNote alkalmazásra és erre a webhelyre érvényes."
+  },
+  "impressum": {
+    "titel": "A HourNote impresszuma",
+    "beschreibung": "A HourNote alkalmazás és e webhely impresszuma.",
+    "h1": "Impresszum",
+    "lead": "A HourNote alkalmazásra és erre a webhelyre érvényes."
+  },
+  "webDatenschutz": {
+    "titel": "Ez a webhely",
+    "absaetze": [
+      "A webhelyet a GitHub Pages szolgálja ki, a GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA szolgáltatása. Amikor megnyit egy oldalt, a GitHub naplókban kezeli a műszakilag szükséges adatokat, köztük az IP-címét, az időpontot, a megnyitott oldalt, a böngészőt és az operációs rendszert.",
+      "Ez a webhely megjelenítéséhez és biztonságos működtetéséhez szükséges. A jogalap az ehhez fűződő jogos érdekünk (GDPR 6. cikk (1) bekezdés f) pont). A naplók terjedelmére és megőrzési idejére nincs befolyásunk. Eközben adatok kerülhetnek az USA-ba. Részletek a GitHub adatvédelmi nyilatkozatában (docs.github.com/site-policy).",
+      "A webhely nem használ sütiket, nem méri a látogatásokat, és nem tölt be betűtípust, képet vagy szkriptet más szolgáltatótól. Csak akkor érvényesek egy másik oldal feltételei, ha rákoppint egy oda vezető linkre."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Linkek",
+    "absaetze": [
+      "Ez a webhely más szolgáltatók oldalaira mutató linkeket tartalmaz. A tartalmukért ezek a szolgáltatók felelnek. A linkek elhelyezésekor nem volt felismerhető jogsértés. Ha tudomást szerzünk ilyenről, eltávolítjuk a linket."
+    ]
+  },
+  "fehlt": {
+    "titel": "Az oldal nem található",
+    "text": "Ez az oldal nem létezik (vagy már nem létezik).",
+    "link": "A kezdőlapra"
+  },
+  "storeApple": "A HourNote letöltése az App Store-ból",
+  "storeGoogle": "A HourNote letöltése a Google Playről",
+  "nochNicht": "Az alkalmazás magyarul még nem érhető el. Egyelőre például angolul használhatja.",
+  "bilderEnglisch": "Képek az alkalmazás angol változatából. Minden név és időpont kitalált."
+}

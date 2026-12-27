@@ -1,14 +1,16 @@
 /** Erzeugt alle Seiten aus texte/*.json, angaben.mjs und recht/*.json (Kopien aus der App): `node scripts/bauen.mjs`. Braucht keine Pakete. */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { ADRESSE, ANBIETER, APP_NAME, STORES } from './angaben.mjs';
+import { ADRESSE, ANBIETER, APP_NAME, APP_SPRACHEN, STORES } from './angaben.mjs';
 
 /** Reihenfolge in der Sprachauswahl. Neue Sprache: texte/<kürzel>.json, recht/<kürzel>.json und die Bilder dazulegen, hier eintragen. */
-const SPRACHEN = ['de', 'en', 'es', 'fr', 'pt', 'ru', 'zh', 'ja', 'hi', 'ar'];
+const SPRACHEN = [
+  'de', 'en', 'es', 'fr', 'pt', 'it', 'nl', 'pl', 'cs', 'hu', 'ro', 'tr', 'ru', 'uk', 'ar', 'fa', 'ur', 'hi', 'bn', 'th', 'vi', 'id', 'zh', 'ja', 'ko',
+];
 /** Kennung im HTML, wo sie vom Kürzel abweicht. */
 const KENNUNG = { pt: 'pt-BR', zh: 'zh-Hans' };
-const RECHTS_NACH_LINKS = ['ar'];
+const RECHTS_NACH_LINKS = ['ar', 'fa', 'ur'];
 /** Fraunces kann nur Latein. Dort stehen auch Überschriften in der Textschrift (siehe style.css). */
-const OHNE_FRAUNCES = ['ru', 'zh', 'ja', 'hi', 'ar'];
+const OHNE_FRAUNCES = ['ru', 'uk', 'ar', 'fa', 'ur', 'hi', 'bn', 'th', 'zh', 'ja', 'ko'];
 const DATEI = { start: 'index.html', support: 'support.html', datenschutz: 'privacy.html', impressum: 'legal-notice.html' };
 const DATEI_DE = { ...DATEI, datenschutz: 'datenschutz.html', impressum: 'impressum.html' };
 
@@ -18,6 +20,10 @@ const TEXTE = Object.fromEntries(SPRACHEN.map((s) => [s, {
   kennung: KENNUNG[s] ?? s,
   seiten: s === 'de' ? DATEI_DE : Object.fromEntries(Object.entries(DATEI).map(([k, v]) => [k, `${s}/${v}`])),
 }]));
+/** Was die App noch nicht kann, zeigt die Website auf Englisch: Bilder und Namen der Knöpfe. */
+const inApp = (sprache) => APP_SPRACHEN.includes(sprache);
+const KNOEPFE = lies('scripts/knoepfe.json');
+const mitKnoepfen = (s, sprache) => s.replace(/\{(\w)\}/g, (_, k) => (inApp(sprache) ? KNOEPFE[sprache][k] : `<bdi lang="en">${KNOEPFE.en[k]}</bdi>`));
 const SEITEN = ['start', 'support', 'datenschutz', 'impressum'];
 const h = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const oeffentlich = (pfad) => ADRESSE + pfad.replace(/(^|\/)index\.html$/, '$1');
@@ -115,7 +121,7 @@ const stores = (t, w, sprache) => {
 };
 
 const bild = (t, w, sprache, id, art = 'loading="lazy"') =>
-  `<img src="${w}img/screens/${sprache}-${id}.jpg" alt="${h(t.start.bilder[id])}" width="585" height="1266" decoding="async" ${art}>`;
+  `<img src="${w}img/screens/${inApp(sprache) ? sprache : 'en'}-${id}.jpg" alt="${h(t.start.bilder[id])}" width="585" height="1266" decoding="async" ${art}>`;
 
 const start = (t, w, link, sprache) => {
   const s = t.start;
@@ -125,7 +131,7 @@ const start = (t, w, link, sprache) => {
     <h1>${s.h1}</h1>
     <p class="lead">${s.lead}</p>
     <ul class="kurz">${s.kurz.map((p) => `<li>${p}</li>`).join('')}</ul>
-    ${stores(t, w, sprache)}
+    ${stores(t, w, sprache)}${inApp(sprache) ? '' : `\n    <p class="klein noch-nicht">${t.nochNicht}</p>`}
   </div>
   <div class="handy">${bild(t, w, sprache, 'start', 'fetchpriority="high"')}</div>
 </section>
@@ -135,7 +141,7 @@ const start = (t, w, link, sprache) => {
   <ol class="weg">
     ${s.weg.map(([titel, text], i) => `<li>${bild(t, w, sprache, ['zettel', 'unterschrift', 'vorschau'][i])}<h3>${titel}</h3><p>${text}</p></li>`).join('\n    ')}
   </ol>
-  <p class="klein">${s.bilderHinweis}</p>
+  <p class="klein">${inApp(sprache) ? s.bilderHinweis : t.bilderEnglisch}</p>
 </section>
 
 <section aria-labelledby="kann">
@@ -163,8 +169,10 @@ const start = (t, w, link, sprache) => {
 <p class="mehr"><a href="${link('support')}">${s.mehr}</a></p>`;
 };
 
-const support = (t, w) => {
+const support = (t, w, link, sprache) => {
   const s = t.support;
+  const zuSprachen = s.faq.at(-1)[1].at(-1)[0];
+  const antwort = (f, a) => mitKnoepfen(verlinkt(a), sprache) + (f === zuSprachen && !inApp(sprache) ? ` ${t.nochNicht}` : '');
   return `
 <h1>${s.h1}</h1>
 <p class="lead">${s.lead}</p>
@@ -179,7 +187,7 @@ const support = (t, w) => {
 </div>
 <p class="klein">${s.hinweis}</p>
 <h2>${s.faqTitel}</h2>
-${s.faq.map(([gruppe, fragen], g) => `<h3>${gruppe}</h3>\n<div class="fragen">${fragen.map(([f, a], i) => `<details${g + i === 0 ? ' open' : ''}><summary>${f}</summary><p>${verlinkt(a)}</p></details>`).join('\n')}</div>`).join('\n')}`;
+${s.faq.map(([gruppe, fragen], g) => `<h3>${gruppe}</h3>\n<div class="fragen">${fragen.map(([f, a], i) => `<details${g + i === 0 ? ' open' : ''}><summary>${f}</summary><p>${antwort(f, a)}</p></details>`).join('\n')}</div>`).join('\n')}`;
 };
 
 const einsetzen = (s) => s.replace(/\{(\w+)\}/g, (ganz, k) => ({ app: APP_NAME, ...ANBIETER })[k] ?? ganz);
@@ -212,9 +220,11 @@ writeFileSync('404.html', `<!DOCTYPE html>
 <link rel="stylesheet" href="${ADRESSE}style.css">
 </head>
 <body>
-<main class="breite schmal fehlt">
+<main class="breite fehlt">
 <h1>404</h1>
+<div>
 ${SPRACHEN.map((s) => `<section lang="${TEXTE[s].kennung}"${RECHTS_NACH_LINKS.includes(s) ? ' dir="rtl"' : ''}><h2>${TEXTE[s].fehlt.titel}</h2><p>${TEXTE[s].fehlt.text} <a href="${oeffentlich(TEXTE[s].seiten.start)}">${TEXTE[s].fehlt.link}</a></p></section>`).join('\n')}
+</div>
 </main>
 </body>
 </html>

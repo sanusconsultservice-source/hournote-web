@@ -1,0 +1,195 @@
+{
+  "impressum": [
+    {
+      "titel": "Informații conform § 5 DDG (legea germană privind serviciile digitale)",
+      "absaetze": [
+        "{firma}\nProprietar: {inhaber}\n{strasse}\n{ort}\nGermania"
+      ]
+    },
+    {
+      "titel": "Contact",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "TVA",
+      "absaetze": [
+        "Număr de identificare în scopuri de TVA conform § 27 a din legea germană privind TVA: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsabil pentru conținut conform § 18 alin. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Soluționarea litigiilor cu consumatorii",
+      "absaetze": [
+        "Nu suntem obligați să participăm la proceduri de soluționare a litigiilor în fața unui organism de soluționare a litigiilor cu consumatorii și nu participăm la acestea."
+      ]
+    },
+    {
+      "titel": "Răspunderea pentru conținut",
+      "absaetze": [
+        "Conținutul acestei aplicații a fost realizat cu grijă. Totuși, nu putem garanta că este corect, complet și actual.",
+        "{app} te ajută să notezi și să aduni orele de lucru. Aplicația nu înlocuiește consultanța juridică sau fiscală. Verifică-ți datele înainte să semnezi o fișă de pontaj sau să o dai mai departe."
+      ]
+    },
+    {
+      "titel": "Drepturi de autor",
+      "absaetze": [
+        "Textele, imaginile și părțile de program ale acestei aplicații sunt supuse dreptului de autor german. Copierea, modificarea și distribuirea în afara limitelor dreptului de autor necesită acordul scris al furnizorului. Fișele tale de pontaj îți aparțin și le poți folosi cum dorești."
+      ]
+    },
+    {
+      "titel": "Actualizare",
+      "absaetze": [
+        "Decembrie 2026. Dacă versiunile lingvistice diferă, se aplică versiunea germană, cu excepția cazului în care norme imperative prevăd altfel."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Pe scurt",
+      "absaetze": [
+        "{app} salvează fișele tale de pontaj pe dispozitivul tău. Nu există cont și nici un server al nostru. Nu îți vedem înregistrările.",
+        "Se transmite doar ceea ce partajezi, tipărești sau salvezi tu într-o copie de siguranță. Aplicația nu conține reclame și nici servicii de analiză."
+      ]
+    },
+    {
+      "titel": "Operatorul de date",
+      "absaetze": [
+        "{firma}\nProprietar: {inhaber}\n{strasse}\n{ort}\nGermania\nTelefon: {telefon}\nE-mail: {email}",
+        "Suntem responsabili pentru prelucrarea pe care o efectuăm noi înșine, de exemplu când ne scrii un e-mail. Înregistrările din aplicație se află numai la tine."
+      ]
+    },
+    {
+      "titel": "Ce date se află în aplicație",
+      "absaetze": [
+        "Aplicația salvează doar ceea ce introduci tu. Toate datele sunt opționale. Pentru o fișă de pontaj este nevoie cel puțin de un nume, un loc de muncă și un interval de lucru.",
+        "Profil: nume, profesie, firmă, număr de telefon, număr de angajat și număr de înmatriculare.",
+        "Locuri de muncă: denumire, adresă, număr de telefon, departament sau centru de cost, persoană de contact cu funcția ei, fus orar și distanță.",
+        "Fișe de pontaj: data, începutul, sfârșitul și pauzele, denumirea turei, observații și câmpurile pe care le activezi, de exemplu drumul la muncă, timpul de deplasare, garda, comanda, lucrările efectuate și materialele.",
+        "Cheltuieli și fotografii: data, scopul, suma și moneda unei cheltuieli, fotografii ale bonurilor, ale rezultatelor lucrării și ale fișelor pe hârtie, precum și textele scrise de tine sub ele.",
+        "Echipă: numele și orele de lucru ale persoanelor pe care le introduci într-o fișă de pontaj comună.",
+        "Date din contract: norma de ore, sporurile și sărbătorile legale, dacă le introduci. Aplicația calculează din ele doar situația ta proprie. Ele nu apar în PDF.",
+        "Semnături cu nume, funcție și dată.",
+        "Situația lunară: orele pe care le introduci de pe fluturașul de salariu.",
+        "Setări: de exemplu limba, aspectul, domeniul, turele și ora mementourilor."
+      ]
+    },
+    {
+      "titel": "Stocarea pe dispozitiv",
+      "absaetze": [
+        "Toate înregistrările se află în spațiul protejat al aplicației de pe dispozitivul tău. Aplicația nu le transmite nici nouă, nici unor terți. Funcționează fără internet, doar pentru cumpărare are nevoie de conexiune.",
+        "Accesul la acest spațiu este necesar pentru ca aplicația să facă ceea ce îi ceri (§ 25 alin. 2 nr. 2 TDDDG, lege germană).",
+        "Dacă folosești copia de siguranță a sistemului de operare, de exemplu copia iCloud de la Apple sau copia din contul tău Google, ea poate conține datele acestei aplicații, la fel ca pe cele ale altor aplicații. Tu stabilești în setările dispozitivului dacă se face această copie. Se aplică condițiile Apple sau Google. Noi nu avem acces la ea.",
+        "Aplicația nu are o parolă proprie. De aceea, protejează-ți dispozitivul cu blocarea ecranului."
+      ]
+    },
+    {
+      "titel": "Semnături",
+      "absaetze": [
+        "Semnăturile sunt salvate ca linii desenate, ca să apară pe fișa de pontaj. Aplicația nu înregistrează presiunea sau viteza scrisului. Nu compară semnăturile și nu recunoaște pe nimeni după ele.",
+        "Fiecare semnătură aparține unei singure fișe de pontaj. Aplicația nu o propune pentru nicio altă fișă."
+      ]
+    },
+    {
+      "titel": "Camera și fotografiile",
+      "absaetze": [
+        "O fotografie ajunge în aplicație numai dacă o faci sau o alegi tu. Pentru aceasta, aplicația deschide camera sau selectorul de imagini al dispozitivului. Nu îți răsfoiește fotografiile și vede doar imaginea pe care o alegi.",
+        "Înainte de salvare, aplicația micșorează imaginea și o creează din nou. Astfel dispar locul fotografierii și alte date suplimentare ale camerei. Aplicația nu citește nimic din imagine, nici ore, nici sume, și nu recunoaște persoane.",
+        "Fotografiile se află în spațiul aplicației. Dacă ștergi o fotografie, o cheltuială sau o fișă de pontaj, aplicația șterge și imaginea aferentă. Originalul din colecția ta de fotografii rămâne neatins."
+      ]
+    },
+    {
+      "titel": "Date despre alte persoane",
+      "absaetze": [
+        "Pe o fișă de pontaj pot apărea date despre alte persoane, de exemplu numele, funcția și semnătura persoanei care îți confirmă orele. Introdu doar ce este necesar pentru fișa de pontaj. Pentru aceste date răspunzi tu, iar la utilizarea profesională, după caz, și firma ta.",
+        "Dacă ții o fișă de pontaj pentru o echipă, în ea apar numele și orele de lucru ale colegilor tăi. Clarifică din timp cu firma ta dacă ai voie să faci asta și dă fișa doar acolo unde trebuie să ajungă.",
+        "Nu fotografia pe nimeni fără acord și nimic confidențial, de exemplu documentele clienților sau zonele în care fotografierea este interzisă.",
+        "Nu introduce date despre pacienți, rezidenți sau clienți care nu au ce căuta pe o fișă de pontaj."
+      ]
+    },
+    {
+      "titel": "Când partajezi, tipărești sau faci o copie de siguranță",
+      "absaetze": [
+        "La partajare, aplicația transmite PDF-ul gata creat aplicației pe care o alegi, de exemplu unui program de e-mail sau WhatsApp. La tipărire, el ajunge la serviciul de tipărire al dispozitivului. Din acel moment se aplică regulile furnizorului și ale destinatarului respectiv.",
+        "Exemplarul pentru locul de muncă nu conține drumul la muncă, absența de acasă, numărul de angajat și numărul de înmatriculare, nici cheltuielile și fotografiile. Exemplarul pentru firmă le conține. Dacă pe fișă este trecută o echipă, ambele exemplare conțin numele și orele ei de lucru.",
+        "Cu „Creează copie de siguranță” creezi un fișier cu toate înregistrările, semnăturile și fotografiile. Nu este criptat. Păstrează-l într-un loc în care ai încredere."
+      ]
+    },
+    {
+      "titel": "Permisiuni și notificări",
+      "absaetze": [
+        "Aplicația cere permisiunea pentru notificări abia când activezi un memento. Mementourile sunt planificate chiar de dispozitivul tău, fără server. În notificare apare numele locului de muncă. În funcție de setările dispozitivului, acesta poate fi vizibil pe ecranul de blocare.",
+        "Aplicația folosește camera și fotografiile numai când adaugi o fotografie. În funcție de dispozitiv, ți se cere atunci permisiunea pentru cameră. Aplicația nu accesează locația, microfonul sau contactele.",
+        "Dacă activezi această opțiune, aplicația se deschide numai cu Face ID, Touch ID, amprentă sau codul dispozitivului. Verificarea este făcută de sistemul de operare. Aplicația află doar dacă a reușit și nu primește date despre față sau amprente."
+      ]
+    },
+    {
+      "titel": "Fără reclame, fără urmărire",
+      "absaetze": [
+        "Aplicația nu conține reclame, servicii de analiză sau identificatori după care să poți fi recunoscut. Nu creăm profiluri și nu luăm decizii automatizate."
+      ]
+    },
+    {
+      "titel": "App Store și Google Play",
+      "absaetze": [
+        "Primești aplicația prin App Store de la Apple sau prin Google Play. La descărcare, plată și actualizare, operatorul respectiv prelucrează date, de exemplu contul tău, datele de plată și ora. Pentru aceasta răspunde el însuși. Se aplică politicile de confidențialitate ale Apple (apple.com/legal/privacy) și Google (policies.google.com/privacy).",
+        "De la operatori primim rapoarte de vânzări și, la comenzi individuale, putem vedea date precum numărul comenzii, ora, suma și țara, de exemplu pentru o rambursare. Nu primim date de plată precum numere de cont sau de card. Temeiurile juridice sunt art. 6 alin. (1) lit. b RGPD (contract) și lit. c RGPD (obligații fiscale).",
+        "Dacă ai permis pe dispozitiv partajarea datelor de diagnosticare cu dezvoltatorii de aplicații, Apple și Google ne pun la dispoziție rapoarte de blocare. Ele conțin date tehnice, precum modelul dispozitivului și versiunea sistemului de operare, dar nu fișe de pontaj. Temeiul juridic este interesul nostru legitim pentru o aplicație fără erori (art. 6 alin. (1) lit. f RGPD). Poți dezactiva oricând această opțiune în setările dispozitivului."
+      ]
+    },
+    {
+      "titel": "Cumpărarea în aplicație",
+      "absaetze": [
+        "Prima fișă de pontaj din aplicație și o fișă goală pentru tipărit sunt gratuite. Versiunea completă se cumpără prin App Store sau Google Play. Aplicația întreabă acolo prețul și dacă ai cumpărat versiunea completă. Această interogare are loc între dispozitivul tău și Apple sau Google, nu printr-un server al nostru. Fișele tale de pontaj nu sunt transmise.",
+        "Pe dispozitiv, aplicația reține dacă versiunea completă este cumpărată și dacă fișa de pontaj gratuită și fișa goală gratuită au fost folosite. Informația rămâne și dacă ștergi toate datele, ca să nu îți pierzi cumpărarea. Dispare când ștergi aplicația. Accesul la ea este necesar pentru ca aplicația să facă ceea ce îi ceri (§ 25 alin. 2 nr. 2 TDDDG, lege germană)."
+      ]
+    },
+    {
+      "titel": "Când ne scrii",
+      "absaetze": [
+        "Dacă ne scrii un e-mail, prelucrăm adresa și conținutul pentru a-ți răspunde. Temeiul juridic este art. 6 alin. (1) lit. b RGPD, dacă este vorba despre cumpărarea ta, altfel art. 6 alin. (1) lit. f RGPD. Interesul nostru legitim este să răspundem la întrebări și să îmbunătățim aplicația.",
+        "Căsuța noastră de e-mail se află la Google (Gmail). Astfel, datele pot fi transferate în SUA. Mai multe detalii găsești în politica de confidențialitate Google (policies.google.com/privacy).",
+        "Ștergem mesajele imediat ce nu mai avem nevoie de ele și niciun termen legal de păstrare nu se opune. Te rugăm să nu ne trimiți fișe de pontaj completate."
+      ]
+    },
+    {
+      "titel": "Cât timp rămân datele",
+      "absaetze": [
+        "Înregistrările tale rămân pe dispozitiv până le ștergi. Poți șterge separat fișe de pontaj, locuri de muncă și ture sau, în „Setări”, toate datele deodată. Și dacă ștergi aplicația, datele ei sunt șterse de pe dispozitiv.",
+        "Fac excepție copiile pe care le-ai creat înainte: PDF-uri partajate, fișiere cu copii de siguranță și copii de siguranță ale dispozitivului."
+      ]
+    },
+    {
+      "titel": "Drepturile tale",
+      "absaetze": [
+        "Ai dreptul de acces (art. 15 RGPD), la rectificare (art. 16), la ștergere (art. 17), la restricționarea prelucrării (art. 18) și la portabilitatea datelor (art. 20).",
+        "Pentru înregistrările din aplicație îți exerciți aceste drepturi direct: le vezi, le modifici, le salvezi și le ștergi pe dispozitivul tău. Noi nu te putem ajuta în acest sens, pentru că nu le avem. Pentru orice altceva este suficient un mesaj simplu la {email}."
+      ]
+    },
+    {
+      "titel": "Dreptul la opoziție",
+      "absaetze": [
+        "Dacă prelucrăm date pe baza unui interes legitim (art. 6 alin. (1) lit. f RGPD), te poți opune oricând din motive legate de situația ta particulară (art. 21 RGPD). Este suficient un mesaj simplu la {email}."
+      ]
+    },
+    {
+      "titel": "Dreptul de a depune plângere",
+      "absaetze": [
+        "Poți depune o plângere la o autoritate de protecție a datelor, de exemplu acolo unde locuiești sau lucrezi. Pentru noi este competent responsabilul pentru protecția datelor și libertatea informației al landului Renania-Palatinat, Germania."
+      ]
+    },
+    {
+      "titel": "Modificări",
+      "absaetze": [
+        "Actualizăm această politică atunci când se schimbă aplicația sau legislația. Versiunea actuală o găsești întotdeauna aici, în aplicație.",
+        "Actualizare: decembrie 2026. Dacă versiunile lingvistice diferă, se aplică versiunea germană, cu excepția cazului în care norme imperative prevăd altfel."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "name": "Indonesia",
+  "ort": "id_ID",
+  "untertitel": "Lembar jam kerja untuk ditandatangani",
+  "zumInhalt": "Ke isi halaman",
+  "sprache": "Bahasa",
+  "menue": "Halaman",
+  "nav": {
+    "start": "Beranda",
+    "support": "Bantuan",
+    "datenschutz": "Privasi",
+    "impressum": "Info penyedia"
+  },
+  "start": {
+    "titel": "HourNote: isi, tanda tangani, dan kirim lembar jam kerja sebagai PDF",
+    "beschreibung": "HourNote adalah aplikasi lembar jam kerja untuk semua yang bekerja di lokasi berbeda-beda. Isi jam kerja, minta tanda tangan di tempat, dan bagikan PDF-nya. Sekali bayar €9,99, tanpa langganan.",
+    "h1": "Lembar jam kerja Anda, langsung ditandatangani di tempat",
+    "lead": "Isi jam Anda, minta tanda tangan di ponsel, lalu kirim lembar yang sudah jadi sebagai PDF. Untuk semua yang bekerja di lokasi berbeda-beda.",
+    "kurz": [
+      "Sekali bayar €9,99, tanpa langganan",
+      "Lembar jam kerja pertama gratis",
+      "Data di ponsel Anda, tanpa akun"
+    ],
+    "bald": "Segera hadir untuk iPhone dan Android",
+    "baldText": "Belum tersedia. Begitu tersedia, tautan App Store dan Google Play akan ada di sini.",
+    "bilder": {
+      "start": "Layar beranda dengan jam kerja minggu ini",
+      "zettel": "Lembar jam kerja dengan hari dan total mingguan",
+      "unterschrift": "Tanda tangan dengan jari",
+      "vorschau": "Pratinjau PDF yang sudah jadi"
+    },
+    "bilderHinweis": "Gambar dari aplikasi. Semua nama dan jam adalah rekaan.",
+    "wegTitel": "Cara kerjanya",
+    "weg": [
+      [
+        "Isi",
+        "Cukup waktu mulai, selesai, dan istirahat. Hari yang sama bisa diisi sekaligus. Aplikasi menjumlahkan jamnya, termasuk untuk shift malam."
+      ],
+      [
+        "Minta tanda tangan",
+        "Anda dan pihak lokasi kerja menandatangani dengan jari di ponsel. Setelah itu lembar terkunci."
+      ],
+      [
+        "Kirim",
+        "Kirim PDF lewat email atau WhatsApp, atau cetak. Salinan Anda tetap ada di arsip."
+      ]
+    ],
+    "kannTitel": "Yang bisa dilakukan HourNote",
+    "kann": [
+      [
+        "orte",
+        "Beberapa lokasi kerja",
+        "Buat sekali, pakai terus. Satu minggu di beberapa lokasi bisa masuk ke satu lembar bersama atau lembar terpisah."
+      ],
+      [
+        "felder",
+        "Untuk semua bidang",
+        "Perawatan, konstruksi, teknik, kebersihan, keamanan, dan lainnya: Anda hanya mengaktifkan kolom yang diperlukan, misalnya pesanan, material, atau waktu perjalanan."
+      ],
+      [
+        "zwei",
+        "Dua salinan",
+        "Perusahaan menerima semua data. Lokasi kerja menerima lembar tanpa perjalanan kerja, nomor karyawan, nomor polisi kendaraan, pengeluaran, dan foto."
+      ],
+      [
+        "belege",
+        "Pengeluaran dan foto",
+        "Pengeluaran dengan foto struk dan gambar hasil kerja dilampirkan pada PDF untuk perusahaan Anda."
+      ],
+      [
+        "team",
+        "Lembar tim",
+        "Satu lembar untuk beberapa orang di lokasi kerja yang sama, misalnya di proyek bangunan."
+      ],
+      [
+        "ueber",
+        "Lembur dan tunjangan",
+        "Isi target jam dan tunjangan dari kontrak Anda. Aplikasi lalu menghitung lembur dan jam bertunjangan."
+      ],
+      [
+        "monat",
+        "Ringkasan bulanan",
+        "Bandingkan jam Anda dengan slip gaji."
+      ],
+      [
+        "glocke",
+        "Pengingat",
+        "Jika Anda mau, ponsel mengingatkan sebelum shift terakhir selesai bila tanda tangan masih belum ada."
+      ],
+      [
+        "papier",
+        "Bisa juga di kertas",
+        "Cetak lembar kosong dan isi dengan tangan. Lembar kertas yang sudah jadi bisa disimpan sebagai foto."
+      ]
+    ],
+    "datenTitel": "Data Anda tersimpan di ponsel Anda",
+    "datenText": "Tanpa akun, tanpa server kami, tanpa iklan, tanpa pelacakan. Kami tidak bisa melihat isian Anda. Yang diteruskan hanyalah yang Anda bagikan, cetak, atau cadangkan sendiri.",
+    "datenLink": "Baca kebijakan privasi",
+    "preisTitel": "Sekali bayar €9,99, tanpa langganan",
+    "frei": "Gratis",
+    "freiPunkte": [
+      "Lembar jam kerja pertama Anda, dengan tanda tangan dan PDF",
+      "Satu lembar kosong untuk dicetak",
+      "Ringkasan bulanan dan cadangan",
+      "Melihat, mengubah, membagikan, dan menghapus yang sudah Anda isi"
+    ],
+    "voll": "Versi lengkap",
+    "preis": "€9,99",
+    "einmalig": "sekali bayar",
+    "vollPunkte": [
+      "Lembar jam kerja tanpa batas",
+      "Lokasi kerja per minggu tanpa batas",
+      "Lembar kosong untuk dicetak tanpa batas",
+      "Bayar sekali, tanpa langganan"
+    ],
+    "preisFuss": "Harga yang direncanakan di Jerman. Di negara lain bisa berbeda. Sebelum membeli, toko menampilkan harga yang tepat.",
+    "mehr": "Pertanyaan umum dan kontak"
+  },
+  "support": {
+    "titel": "Bantuan HourNote",
+    "beschreibung": "Bantuan untuk HourNote: pertanyaan umum tentang pembelian, pemakaian, dan cadangan, serta kontak.",
+    "h1": "Bantuan",
+    "lead": "Di sini ada jawaban atas pertanyaan umum. Jika pertanyaan Anda belum ada, tulis kepada kami.",
+    "rolle": "Pendiri · Sanus Consult",
+    "email": "Email",
+    "telefon": "Telepon",
+    "land": "Jerman",
+    "hinweis": "Jika ada kesalahan, model perangkat, versi sistem operasi, dan penjelasan singkat kapan itu terjadi akan membantu kami. Mohon jangan kirim lembar jam kerja yang sudah diisi.",
+    "faqTitel": "Pertanyaan umum",
+    "faq": [
+      [
+        "Pembelian dan harga",
+        [
+          [
+            "Berapa harga HourNote?",
+            "HourNote berharga €9,99, sekali bayar. Anda membayar satu kali lalu memakai versi lengkap tanpa biaya lain. Tidak ada langganan. Anda bisa mencoba aplikasinya dulu secara gratis. Harga ini berlaku untuk Jerman. Di negara lain bisa berbeda, dan toko menampilkannya sebelum Anda membeli."
+          ],
+          [
+            "Apa yang gratis?",
+            "Unduhan, lembar jam kerja pertama Anda, dan satu lembar kosong untuk dicetak. Lembar pertama mencakup satu minggu di satu lokasi kerja, dengan tanda tangan dan PDF."
+          ],
+          [
+            "Apa yang tetap bisa dipakai tanpa membeli?",
+            "Semua yang sudah Anda isi selalu bisa dilihat, diubah, dibagikan, dicadangkan, dan dihapus. Ringkasan bulanan juga tetap gratis. Versi lengkap diperlukan untuk setiap lembar jam kerja berikutnya, termasuk untuk lokasi kerja kedua di minggu yang sama, dan untuk lembar kosong berikutnya."
+          ],
+          [
+            "Saya punya ponsel baru. Apakah harus membeli lagi?",
+            "Tidak, selama Anda memakai akun yang sama di toko yang sama. Buka “{e}” › “{v}” lalu ketuk “{k}”. Pembelian tidak bisa dipindahkan antara Apple dan Google."
+          ],
+          [
+            "Bagaimana cara mendapat uang kembali?",
+            "Pembelian ditangani oleh toko. Karena itu, ajukan pengembalian dana ke Apple di reportaproblem.apple.com atau di akun Google Play Anda. Jika tidak berhasil, tulis kepada kami."
+          ]
+        ]
+      ],
+      [
+        "Lembar jam kerja dan tanda tangan",
+        [
+          [
+            "Bagaimana pihak lokasi kerja menandatangani?",
+            "Serahkan ponsel Anda sebentar. Orang tersebut mengisi namanya dan menandatangani dengan jari. Jika di tempat Anda hanya bisa di kertas, cetak lembarnya lalu simpan di arsip dengan “{p}”."
+          ],
+          [
+            "Apakah perusahaan saya menerima tanda tangan di ponsel?",
+            "Itu keputusan perusahaan Anda. Sebaiknya tanyakan sebelum tugas pertama. Jika perlu tanda tangan di kertas, setiap lembar bisa dicetak."
+          ],
+          [
+            "Apakah lembar yang sudah ditandatangani masih bisa diubah?",
+            "Ya, lewat “{a}”. Semua tanda tangan akan dihapus dan kedua pihak harus menandatangani lagi. Dengan begitu tanda tangan selalu sesuai dengan jam di lembar."
+          ],
+          [
+            "Bagaimana aplikasi menghitung shift malam dan istirahat?",
+            "Jika waktu selesai lebih awal dari waktu mulai, shift melewati tengah malam. Shift dihitung pada hari dimulainya. Istirahat diisi sebagai durasi atau dengan jam, lalu dikurangkan."
+          ],
+          [
+            "Apakah aplikasi menghitung lembur dan tunjangan?",
+            "Ya, dengan nilai dari kontrak yang Anda isi sendiri. Aplikasi tidak menyarankan atau memeriksa tarif apa pun. Yang dihitung adalah jam, bukan uang. Semua ini tidak muncul di PDF, ringkasannya hanya untuk Anda."
+          ],
+          [
+            "Bisakah saya memotret lembar kertas?",
+            "Ya. Foto disimpan di minggu dan lokasi kerja yang sesuai. Aplikasi tidak membaca isinya. Isi sendiri jamnya agar total dan ringkasan bulanan benar."
+          ],
+          [
+            "Untuk pekerjaan apa aplikasi ini?",
+            "Untuk semua yang jam kerjanya dikonfirmasi di lokasi berbeda-beda. Di “{e}”, pilih bidang Anda dan kolom yang sesuai akan aktif. Setiap kolom bisa diubah sendiri-sendiri."
+          ]
+        ]
+      ],
+      [
+        "Data dan cadangan",
+        [
+          [
+            "Apakah data saya tetap di ponsel?",
+            "Ya. Isian Anda disimpan di ponsel Anda dan tidak dikirim kepada kami. Tidak ada akun dan tidak ada server kami, jadi kami tidak bisa melihatnya. Yang diteruskan hanyalah yang Anda bagikan, cetak, atau cadangkan sendiri. Jika pencadangan perangkat dari Apple atau Google aktif di ponsel Anda, isian Anda bisa ikut di dalamnya."
+          ],
+          [
+            "Bisakah aplikasi dikunci?",
+            "Ya. Di “{e}”, aktifkan Face ID, Touch ID, sidik jari, atau kode perangkat Anda. Aplikasi akan memintanya saat dibuka dan setelah jeda."
+          ],
+          [
+            "Bagaimana cara mencadangkan lembar jam kerja?",
+            "Di “{e}”, ketuk “{s}” dan simpan berkasnya di tempat yang Anda percaya. Berkas ini tidak dienkripsi dan juga berisi tanda tangan serta foto."
+          ],
+          [
+            "Bagaimana cara pindah ke ponsel baru?",
+            "Cadangkan data di perangkat lama, pindahkan berkasnya ke perangkat baru, lalu di sana ketuk “{r}” di “{e}”."
+          ],
+          [
+            "Apa yang terjadi jika aplikasi dihapus?",
+            "Isian Anda juga terhapus dari perangkat. Buat cadangan terlebih dahulu."
+          ]
+        ]
+      ],
+      [
+        "Perangkat dan bahasa",
+        [
+          [
+            "Di perangkat apa HourNote berjalan?",
+            "Di iPhone dan iPad dengan sistem versi 16 atau lebih baru, dan di perangkat Android dengan Android 8 atau lebih baru."
+          ],
+          [
+            "HourNote tersedia dalam bahasa apa saja?",
+            "Dalam sepuluh bahasa: Jerman, Inggris, Spanyol, Prancis, Portugis, Rusia, Tionghoa, Jepang, Hindi, dan Arab. Bahasa PDF dipilih terpisah dari bahasa aplikasi."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "Kebijakan privasi HourNote",
+    "beschreibung": "Kebijakan privasi untuk aplikasi HourNote dan situs web ini.",
+    "h1": "Kebijakan privasi",
+    "lead": "Berlaku untuk aplikasi HourNote dan situs web ini."
+  },
+  "impressum": {
+    "titel": "Informasi penyedia HourNote",
+    "beschreibung": "Informasi penyedia aplikasi HourNote dan situs web ini.",
+    "h1": "Informasi penyedia",
+    "lead": "Berlaku untuk aplikasi HourNote dan situs web ini."
+  },
+  "webDatenschutz": {
+    "titel": "Situs web ini",
+    "absaetze": [
+      "Situs ini berada di GitHub Pages, layanan dari GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Saat Anda membuka halaman, GitHub memproses data yang diperlukan secara teknis dalam log, antara lain alamat IP Anda, waktu, halaman yang dibuka, browser, dan sistem operasi.",
+      "Ini diperlukan untuk menampilkan situs dan menjalankannya dengan aman. Dasar hukumnya adalah kepentingan sah kami dalam hal ini (Pasal 6 ayat 1 huruf f GDPR). Kami tidak berpengaruh atas cakupan log dan lama penyimpanannya. Data dapat dikirim ke AS. Selengkapnya ada di pernyataan privasi GitHub (docs.github.com/site-policy).",
+      "Situs ini tidak memakai cookie, tidak mengukur kunjungan, dan tidak memuat font, gambar, atau skrip dari penyedia lain. Baru ketika Anda mengetuk tautan ke situs lain, ketentuan situs itu berlaku."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Tautan",
+    "absaetze": [
+      "Situs ini berisi tautan ke halaman penyedia lain. Penyedia tersebut bertanggung jawab atas isinya. Saat kami memasang tautan, tidak terlihat adanya pelanggaran hukum. Jika kami mengetahui ada pelanggaran, tautannya kami hapus."
+    ]
+  },
+  "fehlt": {
+    "titel": "Halaman tidak ditemukan",
+    "text": "Halaman ini tidak ada (lagi).",
+    "link": "Ke beranda"
+  },
+  "storeApple": "Unduh HourNote di App Store",
+  "storeGoogle": "Dapatkan HourNote di Google Play",
+  "nochNicht": "Aplikasi belum tersedia dalam bahasa Indonesia. Untuk sementara Anda bisa memakainya dalam bahasa Inggris, misalnya.",
+  "bilderEnglisch": "Gambar dari versi bahasa Inggris aplikasi. Semua nama dan jam adalah rekaan."
+}

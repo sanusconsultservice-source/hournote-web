@@ -1,0 +1,264 @@
+{
+  "name": "Polski",
+  "ort": "pl_PL",
+  "untertitel": "Karty pracy do podpisu",
+  "zumInhalt": "Przejdź do treści",
+  "sprache": "Język",
+  "menue": "Strony",
+  "nav": {
+    "start": "Start",
+    "support": "Pomoc",
+    "datenschutz": "Prywatność",
+    "impressum": "Dane wydawcy"
+  },
+  "start": {
+    "titel": "HourNote: wypełnij kartę pracy, zbierz podpis i wyślij PDF",
+    "beschreibung": "HourNote to aplikacja z kartami pracy dla wszystkich, którzy pracują w różnych miejscach. Wpisz godziny, zbierz podpis na miejscu i udostępnij PDF. 9,99 € jednorazowo, bez abonamentu.",
+    "h1": "Twoja karta pracy, podpisana od razu na miejscu",
+    "lead": "Wpisz swoje godziny, zbierz podpis na telefonie i wyślij gotową kartę jako PDF. Dla wszystkich, którzy pracują w różnych miejscach.",
+    "kurz": [
+      "9,99 € jednorazowo, bez abonamentu",
+      "Pierwsza karta pracy bezpłatnie",
+      "Dane na Twoim telefonie, bez konta"
+    ],
+    "bald": "Wkrótce na iPhone’a i Androida",
+    "baldText": "Jeszcze niedostępna. Gdy się pojawi, znajdziesz tu linki do App Store i Google Play.",
+    "bilder": {
+      "start": "Ekran startowy z godzinami z tego tygodnia",
+      "zettel": "Karta pracy z dniami i sumą tygodnia",
+      "unterschrift": "Podpis palcem",
+      "vorschau": "Podgląd gotowego pliku PDF"
+    },
+    "bilderHinweis": "Obrazy z aplikacji. Wszystkie nazwiska i godziny są zmyślone.",
+    "wegTitel": "Jak to działa",
+    "weg": [
+      [
+        "Wpisz",
+        "Wystarczą początek, koniec i przerwa. Takie same dni wypełnisz za jednym razem. Aplikacja sumuje godziny, także przy nocnych zmianach."
+      ],
+      [
+        "Zbierz podpis",
+        "Ty i miejsce pracy podpisujecie się palcem na telefonie. Potem karta jest zablokowana."
+      ],
+      [
+        "Przekaż",
+        "Wyślij PDF e-mailem lub przez WhatsApp albo go wydrukuj. Twój egzemplarz zostaje w archiwum."
+      ]
+    ],
+    "kannTitel": "Co potrafi HourNote",
+    "kann": [
+      [
+        "orte",
+        "Kilka miejsc pracy",
+        "Dodajesz raz i używasz wielokrotnie. Tydzień w kilku miejscach zmieści się na jednej wspólnej karcie albo na osobnych."
+      ],
+      [
+        "felder",
+        "Dla każdej branży",
+        "Opieka, budowa, technika, sprzątanie, ochrona i inne: włączasz tylko potrzebne pola, na przykład zlecenie, materiały lub czas przejazdu."
+      ],
+      [
+        "zwei",
+        "Dwa egzemplarze",
+        "Firma dostaje wszystkie dane. Miejsce pracy dostaje kartę bez dojazdu, numeru pracownika, numeru rejestracyjnego, wydatków i zdjęć."
+      ],
+      [
+        "belege",
+        "Wydatki i zdjęcia",
+        "Wydatki ze zdjęciem paragonu i zdjęcia efektów pracy trafiają jako załącznik do pliku PDF dla Twojej firmy."
+      ],
+      [
+        "team",
+        "Karta zespołu",
+        "Jedna karta dla kilku osób w tym samym miejscu pracy, na przykład na budowie."
+      ],
+      [
+        "ueber",
+        "Nadgodziny i dodatki",
+        "Wpisz normę godzin i dodatki ze swojej umowy. Aplikacja policzy nadgodziny i godziny z dodatkiem."
+      ],
+      [
+        "monat",
+        "Podsumowanie miesiąca",
+        "Porównaj swoje godziny z paskiem wypłaty."
+      ],
+      [
+        "glocke",
+        "Przypomnienie",
+        "Jeśli chcesz, telefon da Ci znać przed końcem ostatniej zmiany, gdy wciąż brakuje podpisu."
+      ],
+      [
+        "papier",
+        "Także na papierze",
+        "Wydrukuj pustą kartę i wypełnij ją ręcznie. Gotową papierową kartę zachowasz jako zdjęcie."
+      ]
+    ],
+    "datenTitel": "Twoje dane są zapisane na Twoim telefonie",
+    "datenText": "Bez konta, bez naszego serwera, bez reklam, bez śledzenia. Nie widzimy tego, co wpisujesz. Przekazywane jest tylko to, co udostępnisz, wydrukujesz lub zapiszesz w kopii zapasowej.",
+    "datenLink": "Przeczytaj politykę prywatności",
+    "preisTitel": "9,99 € jednorazowo, bez abonamentu",
+    "frei": "Bezpłatnie",
+    "freiPunkte": [
+      "Twoja pierwsza karta pracy, z podpisami i PDF",
+      "Jedna pusta karta do wydruku",
+      "Podsumowanie miesiąca i kopia zapasowa",
+      "Przeglądanie, edycja, udostępnianie i usuwanie wpisów"
+    ],
+    "voll": "Pełna wersja",
+    "preis": "9,99 €",
+    "einmalig": "jednorazowo",
+    "vollPunkte": [
+      "Dowolna liczba kart pracy",
+      "Dowolna liczba miejsc pracy w tygodniu",
+      "Dowolna liczba pustych kart do wydruku",
+      "Płacisz raz, bez abonamentu"
+    ],
+    "preisFuss": "Planowana cena w Niemczech. W innych krajach może się różnić. Przed zakupem sklep pokaże Ci dokładną cenę.",
+    "mehr": "Częste pytania i kontakt"
+  },
+  "support": {
+    "titel": "Pomoc HourNote",
+    "beschreibung": "Pomoc do HourNote: częste pytania o zakup, obsługę i kopię zapasową oraz kontakt.",
+    "h1": "Pomoc",
+    "lead": "Tu znajdziesz odpowiedzi na częste pytania. Jeśli Twojego nie ma na liście, napisz do nas.",
+    "rolle": "Założyciel · Sanus Consult",
+    "email": "E-mail",
+    "telefon": "Telefon",
+    "land": "Niemcy",
+    "hinweis": "W razie błędu pomogą nam model urządzenia, wersja systemu i krótki opis, kiedy się pojawia. Prosimy, nie wysyłaj nam wypełnionych kart pracy.",
+    "faqTitel": "Częste pytania",
+    "faq": [
+      [
+        "Zakup i cena",
+        [
+          [
+            "Ile kosztuje HourNote?",
+            "HourNote kosztuje 9,99 €, jednorazowo. Płacisz raz i potem korzystasz z pełnej wersji bez dalszych kosztów. Nie ma abonamentu. Najpierw możesz wypróbować aplikację bezpłatnie. Cena dotyczy Niemiec. W innych krajach może się różnić, sklep pokazuje ją przed zakupem."
+          ],
+          [
+            "Co jest bezpłatne?",
+            "Pobranie, Twoja pierwsza karta pracy i jedna pusta karta do wydruku. Pierwsza karta obejmuje jeden tydzień w jednym miejscu pracy, z podpisami i PDF."
+          ],
+          [
+            "Z czego mogę korzystać bez zakupu?",
+            "Wszystko, co wpiszesz, możesz zawsze przeglądać, edytować, udostępniać, zapisywać w kopii i usuwać. Podsumowanie miesiąca też pozostaje bezpłatne. Pełnej wersji potrzebujesz do każdej kolejnej karty pracy, także dla drugiego miejsca pracy w tym samym tygodniu, oraz do kolejnych pustych kart do wydruku."
+          ],
+          [
+            "Mam nowy telefon. Czy muszę kupić jeszcze raz?",
+            "Nie, jeśli używasz tego samego konta w tym samym sklepie. Otwórz „{e}” › „{v}” i dotknij „{k}”. Zakupu nie da się przenieść między Apple a Google."
+          ],
+          [
+            "Jak odzyskać pieniądze?",
+            "Zakup obsługuje sklep. Dlatego o zwrot poproś Apple na stronie reportaproblem.apple.com albo na swoim koncie Google Play. Jeśli to nie zadziała, napisz do nas."
+          ]
+        ]
+      ],
+      [
+        "Karty pracy i podpisy",
+        [
+          [
+            "Jak podpisuje się miejsce pracy?",
+            "Podaj na chwilę telefon. Dana osoba wpisuje swoje imię i nazwisko i podpisuje się palcem. Jeśli u Was podpisuje się tylko na papierze, wydrukuj kartę, a potem umieść ją w archiwum przez „{p}”."
+          ],
+          [
+            "Czy moja firma uzna podpis na telefonie?",
+            "O tym decyduje Twoja firma. Najlepiej zapytaj przed pierwszym zleceniem. Jeśli wymaga podpisu na papierze, możesz wydrukować każdą kartę."
+          ],
+          [
+            "Czy mogę jeszcze zmienić podpisaną kartę?",
+            "Tak, przez „{a}”. Wszystkie podpisy zostaną wtedy usunięte i obie strony muszą podpisać się ponownie. Dzięki temu podpis zawsze zgadza się z godzinami na karcie."
+          ],
+          [
+            "Jak aplikacja liczy nocne zmiany i przerwy?",
+            "Jeśli koniec jest wcześniejszy niż początek, zmiana przechodzi przez północ. Liczy się do dnia, w którym się zaczęła. Przerwy wpisujesz jako czas trwania lub z godzinami, są odejmowane."
+          ],
+          [
+            "Czy aplikacja liczy nadgodziny i dodatki?",
+            "Tak, na podstawie wartości z umowy, które wpisujesz samodzielnie. Aplikacja nie podpowiada stawek i ich nie sprawdza. Liczy godziny, nie pieniądze. W pliku PDF tego nie ma, podsumowanie jest tylko dla Ciebie."
+          ],
+          [
+            "Czy mogę sfotografować papierową kartę?",
+            "Tak. Zdjęcie zapisujesz przy odpowiednim tygodniu i miejscu pracy. Aplikacja go nie odczytuje. Wpisz godziny samodzielnie, aby suma i podsumowanie miesiąca się zgadzały."
+          ],
+          [
+            "Dla jakich zawodów jest ta aplikacja?",
+            "Dla wszystkich, którym potwierdza się godziny w różnych miejscach. W „{e}” wybierz branżę, a odpowiednie pola się włączą. Każde pole możesz zmienić osobno."
+          ]
+        ]
+      ],
+      [
+        "Dane i kopia zapasowa",
+        [
+          [
+            "Czy moje dane zostają na telefonie?",
+            "Tak. Wpisy są zapisywane na Twoim telefonie i nie są do nas przesyłane. Nie ma konta ani naszego serwera, więc ich nie widzimy. Przekazywane jest tylko to, co udostępnisz, wydrukujesz lub zapiszesz w kopii zapasowej. Jeśli na telefonie działa kopia zapasowa urządzenia Apple lub Google, wpisy mogą się w niej znaleźć."
+          ],
+          [
+            "Czy mogę zablokować aplikację?",
+            "Tak. W „{e}” włączysz Face ID, Touch ID, odcisk palca lub kod urządzenia. Aplikacja poprosi o to przy otwarciu i po przerwie."
+          ],
+          [
+            "Jak zrobić kopię zapasową kart pracy?",
+            "W „{e}” dotknij „{s}” i przechowuj plik w miejscu, któremu ufasz. Plik nie jest zaszyfrowany i zawiera też podpisy i zdjęcia."
+          ],
+          [
+            "Jak przejść na nowy telefon?",
+            "Utwórz kopię na starym urządzeniu, przenieś plik na nowe i tam w „{e}” dotknij „{r}”."
+          ],
+          [
+            "Co się stanie, gdy usunę aplikację?",
+            "Twoje wpisy też zostaną usunięte z urządzenia. Najpierw utwórz kopię zapasową."
+          ]
+        ]
+      ],
+      [
+        "Urządzenia i języki",
+        [
+          [
+            "Na jakich urządzeniach działa HourNote?",
+            "Na iPhone’ach i iPadach z systemem w wersji 16 lub nowszej oraz na urządzeniach z Androidem 8 lub nowszym."
+          ],
+          [
+            "W jakich językach jest HourNote?",
+            "W dziesięciu: niemieckim, angielskim, hiszpańskim, francuskim, portugalskim, rosyjskim, chińskim, japońskim, hindi i arabskim. Język pliku PDF wybierasz niezależnie od języka aplikacji."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "Polityka prywatności HourNote",
+    "beschreibung": "Polityka prywatności aplikacji HourNote i tej strony internetowej.",
+    "h1": "Polityka prywatności",
+    "lead": "Dotyczy aplikacji HourNote i tej strony internetowej."
+  },
+  "impressum": {
+    "titel": "Dane wydawcy HourNote",
+    "beschreibung": "Dane wydawcy aplikacji HourNote i tej strony internetowej.",
+    "h1": "Dane wydawcy",
+    "lead": "Dotyczą aplikacji HourNote i tej strony internetowej."
+  },
+  "webDatenschutz": {
+    "titel": "Ta strona internetowa",
+    "absaetze": [
+      "Strona działa w serwisie GitHub Pages, usłudze firmy GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Gdy otwierasz stronę, GitHub przetwarza w dziennikach dane niezbędne technicznie, w tym Twój adres IP, czas, otwartą stronę, przeglądarkę i system operacyjny.",
+      "Jest to potrzebne, aby wyświetlać stronę i bezpiecznie ją prowadzić. Podstawą prawną jest nasz prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO). Nie mamy wpływu na zakres dzienników ani czas ich przechowywania. Dane mogą być przy tym przekazywane do USA. Więcej informacji zawiera oświadczenie o prywatności GitHub (docs.github.com/site-policy).",
+      "Strona nie używa plików cookie, nie mierzy odwiedzin i nie wczytuje czcionek, obrazów ani skryptów od innych dostawców. Dopiero gdy dotkniesz linku do innej strony, obowiązują jej zasady."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Linki",
+    "absaetze": [
+      "Ta strona zawiera linki do stron innych dostawców. Za ich treść odpowiadają ci dostawcy. Gdy umieszczaliśmy linki, nie było widać żadnych naruszeń prawa. Jeśli dowiemy się o naruszeniu, usuniemy link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Nie znaleziono strony",
+    "text": "Ta strona nie istnieje (lub już nie istnieje).",
+    "link": "Do strony startowej"
+  },
+  "storeApple": "Pobierz HourNote z App Store",
+  "storeGoogle": "Pobierz HourNote z Google Play",
+  "nochNicht": "Aplikacja nie jest jeszcze dostępna po polsku. Na razie możesz korzystać z niej na przykład po angielsku.",
+  "bilderEnglisch": "Obrazy z angielskiej wersji aplikacji. Wszystkie nazwiska i godziny są zmyślone."
+}

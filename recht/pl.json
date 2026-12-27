@@ -1,0 +1,195 @@
+{
+  "impressum": [
+    {
+      "titel": "Informacje zgodnie z § 5 DDG (niemiecka ustawa o usługach cyfrowych)",
+      "absaetze": [
+        "{firma}\nWłaściciel: {inhaber}\n{strasse}\n{ort}\nNiemcy"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "VAT",
+      "absaetze": [
+        "Numer identyfikacyjny VAT zgodnie z § 27 a niemieckiej ustawy o podatku obrotowym: {ustId}"
+      ]
+    },
+    {
+      "titel": "Osoba odpowiedzialna za treść zgodnie z § 18 ust. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Rozstrzyganie sporów konsumenckich",
+      "absaetze": [
+        "Nie jesteśmy zobowiązani do udziału w postępowaniu przed organem rozstrzygającym spory konsumenckie i nie bierzemy w nim udziału."
+      ]
+    },
+    {
+      "titel": "Odpowiedzialność za treść",
+      "absaetze": [
+        "Treści tej aplikacji przygotowano starannie. Nie możemy jednak zagwarantować, że są prawidłowe, kompletne i aktualne.",
+        "{app} pomaga zapisywać i sumować czas pracy. Aplikacja nie zastępuje porady prawnej ani podatkowej. Sprawdź swoje dane, zanim podpiszesz kartę pracy lub ją przekażesz."
+      ]
+    },
+    {
+      "titel": "Prawa autorskie",
+      "absaetze": [
+        "Teksty, obrazy i części programu tej aplikacji podlegają niemieckiemu prawu autorskiemu. Powielanie, zmienianie i rozpowszechnianie poza granicami prawa autorskiego wymaga pisemnej zgody dostawcy. Twoje własne karty pracy należą do Ciebie i możesz z nich dowolnie korzystać."
+      ]
+    },
+    {
+      "titel": "Stan",
+      "absaetze": [
+        "Grudzień 2026. Jeśli wersje językowe się różnią, obowiązuje wersja niemiecka, chyba że bezwzględnie obowiązujące przepisy stanowią inaczej."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "W skrócie",
+      "absaetze": [
+        "{app} zapisuje Twoje karty pracy na Twoim urządzeniu. Nie ma konta ani naszego serwera. Nie widzimy Twoich wpisów.",
+        "Przekazywane jest tylko to, co samodzielnie udostępnisz, wydrukujesz lub zapiszesz w kopii zapasowej. Aplikacja nie zawiera reklam ani usług analitycznych."
+      ]
+    },
+    {
+      "titel": "Administrator danych",
+      "absaetze": [
+        "{firma}\nWłaściciel: {inhaber}\n{strasse}\n{ort}\nNiemcy\nTelefon: {telefon}\nE-mail: {email}",
+        "Odpowiadamy za przetwarzanie, którego sami dokonujemy, na przykład gdy piszesz do nas e-mail. Wpisy w aplikacji pozostają wyłącznie u Ciebie."
+      ]
+    },
+    {
+      "titel": "Jakie dane są w aplikacji",
+      "absaetze": [
+        "Aplikacja zapisuje tylko to, co samodzielnie wpiszesz. Wszystkie dane są dobrowolne. Karta pracy wymaga co najmniej imienia i nazwiska, miejsca pracy i czasu pracy.",
+        "Profil: imię i nazwisko, zawód, firma, numer telefonu, numer pracownika i numer rejestracyjny.",
+        "Miejsca pracy: nazwa, adres, numer telefonu, dział lub centrum kosztów, osoba kontaktowa ze stanowiskiem, strefa czasowa i odległość.",
+        "Karty pracy: data, początek, koniec i przerwy, nazwa zmiany, uwagi oraz pola, które włączysz, na przykład dojazd, czas przejazdu, dyżur, zlecenie, wykonane prace i materiały.",
+        "Wydatki i zdjęcia: data, cel, kwota i waluta wydatku, zdjęcia paragonów, efektów pracy i papierowych kart pracy oraz Twoje podpisy pod zdjęciami.",
+        "Zespół: nazwiska i godziny pracy osób, które wpiszesz na wspólną kartę pracy.",
+        "Dane z umowy: norma godzin, dodatki i święta, jeśli je wpiszesz. Aplikacja oblicza z nich tylko Twoje własne podsumowanie. W pliku PDF ich nie ma.",
+        "Podpisy z nazwiskiem, funkcją i datą.",
+        "Podsumowanie miesiąca: godziny, które wpiszesz z paska wypłaty.",
+        "Ustawienia: na przykład język, wygląd, branża, zmiany i godzina przypomnień."
+      ]
+    },
+    {
+      "titel": "Przechowywanie na urządzeniu",
+      "absaetze": [
+        "Wszystkie wpisy znajdują się w chronionej pamięci aplikacji na Twoim urządzeniu. Aplikacja nie przesyła ich ani nam, ani osobom trzecim. Działa bez internetu, połączenia potrzebuje tylko do zakupu.",
+        "Dostęp do tej pamięci jest konieczny, aby aplikacja robiła to, czego od niej oczekujesz (§ 25 ust. 2 nr 2 TDDDG, ustawa niemiecka).",
+        "Jeśli korzystasz z kopii zapasowej systemu operacyjnego, na przykład kopii iCloud firmy Apple lub kopii na koncie Google, mogą się w niej znaleźć dane tej aplikacji, tak jak dane innych aplikacji. O tym, czy taka kopia powstaje, decydujesz w ustawieniach urządzenia. Obowiązują warunki Apple lub Google. My nie mamy do niej dostępu.",
+        "Aplikacja nie ma własnego hasła. Dlatego chroń urządzenie blokadą ekranu."
+      ]
+    },
+    {
+      "titel": "Podpisy",
+      "absaetze": [
+        "Podpisy są zapisywane jako narysowane linie, aby pojawiły się na karcie pracy. Aplikacja nie rejestruje nacisku ani szybkości pisania. Nie porównuje podpisów i nikogo po nich nie rozpoznaje.",
+        "Każdy podpis należy do dokładnie jednej karty pracy. Aplikacja nie proponuje go na żadnej innej."
+      ]
+    },
+    {
+      "titel": "Aparat i zdjęcia",
+      "absaetze": [
+        "Zdjęcie trafia do aplikacji tylko wtedy, gdy samodzielnie je zrobisz lub wybierzesz. Aplikacja otwiera wtedy aparat lub wybór zdjęć na urządzeniu. Nie przeszukuje Twoich zdjęć i widzi tylko obraz, który wybierzesz.",
+        "Przed zapisaniem aplikacja zmniejsza obraz i tworzy go na nowo. Usuwane są przy tym miejsce wykonania i inne dodatkowe dane aparatu. Aplikacja niczego nie odczytuje z obrazu, także godzin ani kwot, i nie rozpoznaje osób.",
+        "Zdjęcia znajdują się w pamięci aplikacji. Gdy usuniesz zdjęcie, wydatek lub kartę pracy, aplikacja usunie też powiązany obraz. Oryginał w Twojej kolekcji zdjęć pozostaje bez zmian."
+      ]
+    },
+    {
+      "titel": "Dane innych osób",
+      "absaetze": [
+        "Na karcie pracy mogą być dane innych osób, na przykład nazwisko, funkcja i podpis osoby potwierdzającej Twoje godziny. Wpisuj tylko to, co jest potrzebne na karcie pracy. Za te dane odpowiadasz Ty, a przy użytku służbowym w danym przypadku także Twoja firma.",
+        "Jeśli prowadzisz kartę pracy dla zespołu, są na niej nazwiska i godziny pracy innych osób z zespołu. Ustal wcześniej z firmą, że wolno Ci to robić, i przekazuj kartę tylko tam, dokąd jest przeznaczona.",
+        "Nie fotografuj nikogo bez zgody ani niczego poufnego, na przykład dokumentów klientów lub miejsc, w których fotografowanie jest zabronione.",
+        "Nie wpisuj danych pacjentów, mieszkańców placówek ani klientów, które nie powinny znaleźć się na karcie pracy."
+      ]
+    },
+    {
+      "titel": "Gdy coś udostępniasz, drukujesz lub tworzysz kopię zapasową",
+      "absaetze": [
+        "Przy udostępnianiu aplikacja przekazuje gotowy plik PDF wybranej przez Ciebie aplikacji, na przykład programowi pocztowemu lub WhatsAppowi. Przy drukowaniu plik trafia do usługi drukowania na urządzeniu. Od tej chwili obowiązują zasady danego dostawcy i odbiorcy.",
+        "Egzemplarz dla miejsca pracy nie zawiera dojazdu, nieobecności w domu, numeru pracownika i numeru rejestracyjnego ani wydatków i zdjęć. Egzemplarz dla firmy je zawiera. Jeśli na karcie jest zespół, oba egzemplarze zawierają nazwiska i godziny pracy jego członków.",
+        "Przyciskiem „Utwórz kopię zapasową” tworzysz plik ze wszystkimi wpisami, podpisami i zdjęciami. Nie jest on szyfrowany. Przechowuj go w miejscu, któremu ufasz."
+      ]
+    },
+    {
+      "titel": "Uprawnienia i powiadomienia",
+      "absaetze": [
+        "Aplikacja pyta o zgodę na powiadomienia dopiero wtedy, gdy włączysz przypomnienie. Przypomnienia planuje samo urządzenie, bez serwera. W powiadomieniu jest nazwa miejsca pracy. Zależnie od ustawień urządzenia może być widoczna na ekranie blokady.",
+        "Aplikacja korzysta z aparatu i zdjęć tylko wtedy, gdy dodajesz zdjęcie. Zależnie od urządzenia pojawi się pytanie o zgodę na użycie aparatu. Aplikacja nie ma dostępu do lokalizacji, mikrofonu ani kontaktów.",
+        "Jeśli to włączysz, aplikacja otworzy się tylko za pomocą Face ID, Touch ID, odcisku palca lub kodu urządzenia. Sprawdza to system operacyjny. Aplikacja dowiaduje się tylko, czy sprawdzenie się powiodło, i nie otrzymuje danych twarzy ani odcisków palców."
+      ]
+    },
+    {
+      "titel": "Bez reklam, bez śledzenia",
+      "absaetze": [
+        "Aplikacja nie zawiera reklam, usług analitycznych ani identyfikatorów, po których można by Cię rozpoznać. Nie tworzymy profili i nie podejmujemy zautomatyzowanych decyzji."
+      ]
+    },
+    {
+      "titel": "App Store i Google Play",
+      "absaetze": [
+        "Aplikację otrzymujesz przez App Store firmy Apple lub przez Google Play. Przy pobieraniu, płatności i aktualizacji dany operator przetwarza dane, na przykład Twoje konto, dane płatnicze i godzinę. Sam za to odpowiada. Obowiązują zasady ochrony prywatności Apple (apple.com/legal/privacy) i Google (policies.google.com/privacy).",
+        "Od operatorów otrzymujemy raporty sprzedaży, a przy poszczególnych zamówieniach możemy zobaczyć dane takie jak numer zamówienia, godzina, kwota i kraj, na przykład w celu zwrotu pieniędzy. Nie otrzymujemy danych płatniczych, takich jak numery kont lub kart. Podstawą prawną są art. 6 ust. 1 lit. b RODO (umowa) i lit. c RODO (obowiązki podatkowe).",
+        "Jeśli na urządzeniu włączono udostępnianie danych diagnostycznych twórcom aplikacji, Apple i Google przekazują nam raporty o awariach. Zawierają one dane techniczne, takie jak model urządzenia i wersja systemu operacyjnego, ale nie karty pracy. Podstawą prawną jest nasz prawnie uzasadniony interes, jakim jest aplikacja bez błędów (art. 6 ust. 1 lit. f RODO). Możesz to w każdej chwili wyłączyć w ustawieniach urządzenia."
+      ]
+    },
+    {
+      "titel": "Zakup w aplikacji",
+      "absaetze": [
+        "Pierwsza karta pracy w aplikacji i jedna pusta karta do wydruku są bezpłatne. Pełną wersję kupujesz przez App Store lub Google Play. Aplikacja pyta tam o cenę i o to, czy pełna wersja została kupiona. To zapytanie odbywa się między Twoim urządzeniem a Apple lub Google, nie przez nasz serwer. Twoje karty pracy nie są przy tym przesyłane.",
+        "Na urządzeniu aplikacja zapamiętuje, czy kupiono pełną wersję oraz czy wykorzystano bezpłatną kartę pracy i bezpłatną pustą kartę. Ta informacja pozostaje także po usunięciu wszystkich danych, aby Twój zakup nie przepadł. Znika, gdy usuniesz aplikację. Dostęp do niej jest konieczny, aby aplikacja robiła to, czego od niej oczekujesz (§ 25 ust. 2 nr 2 TDDDG, ustawa niemiecka)."
+      ]
+    },
+    {
+      "titel": "Gdy do nas piszesz",
+      "absaetze": [
+        "Gdy piszesz do nas e-mail, przetwarzamy Twój adres i treść, aby Ci odpowiedzieć. Podstawą prawną jest art. 6 ust. 1 lit. b RODO, jeśli chodzi o Twój zakup, a w pozostałych przypadkach art. 6 ust. 1 lit. f RODO. Nasz prawnie uzasadniony interes to odpowiadanie na pytania i ulepszanie aplikacji.",
+        "Nasza skrzynka pocztowa znajduje się w Google (Gmail). Dane mogą być przy tym przekazywane do USA. Więcej informacji zawiera polityka prywatności Google (policies.google.com/privacy).",
+        "Usuwamy wiadomości, gdy tylko nie są nam już potrzebne i nie stoi temu na przeszkodzie ustawowy okres przechowywania. Prosimy nie przysyłać nam wypełnionych kart pracy."
+      ]
+    },
+    {
+      "titel": "Jak długo dane pozostają",
+      "absaetze": [
+        "Twoje wpisy pozostają na urządzeniu, dopóki ich nie usuniesz. Możesz usuwać pojedyncze karty pracy, miejsca pracy i zmiany albo w „Ustawieniach” wszystkie dane naraz. Także po usunięciu aplikacji jej dane znikają z urządzenia.",
+        "Nie dotyczy to kopii utworzonych wcześniej: udostępnionych plików PDF, plików kopii zapasowej i kopii zapasowych urządzenia."
+      ]
+    },
+    {
+      "titel": "Twoje prawa",
+      "absaetze": [
+        "Masz prawo dostępu do danych (art. 15 RODO), ich sprostowania (art. 16), usunięcia (art. 17), ograniczenia przetwarzania (art. 18) i przenoszenia danych (art. 20).",
+        "W przypadku wpisów w aplikacji korzystasz z tych praw samodzielnie: przeglądasz je, zmieniasz, zabezpieczasz i usuwasz na swoim urządzeniu. Nie możemy w tym pomóc, bo ich nie mamy. We wszystkich innych sprawach wystarczy zwykła wiadomość na adres {email}."
+      ]
+    },
+    {
+      "titel": "Prawo do sprzeciwu",
+      "absaetze": [
+        "Jeśli przetwarzamy dane na podstawie prawnie uzasadnionego interesu (art. 6 ust. 1 lit. f RODO), możesz w każdej chwili wnieść sprzeciw z przyczyn związanych z Twoją szczególną sytuacją (art. 21 RODO). Wystarczy zwykła wiadomość na adres {email}."
+      ]
+    },
+    {
+      "titel": "Prawo do skargi",
+      "absaetze": [
+        "Możesz złożyć skargę do organu ochrony danych, na przykład tam, gdzie mieszkasz lub pracujesz. Dla nas właściwy jest krajowy pełnomocnik ds. ochrony danych i wolności informacji Nadrenii-Palatynatu w Niemczech."
+      ]
+    },
+    {
+      "titel": "Zmiany",
+      "absaetze": [
+        "Dostosowujemy tę politykę, gdy zmienia się aplikacja lub prawo. Aktualną wersję zawsze znajdziesz tutaj, w aplikacji.",
+        "Stan: grudzień 2026. Jeśli wersje językowe się różnią, obowiązuje wersja niemiecka, chyba że bezwzględnie obowiązujące przepisy stanowią inaczej."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "name": "Nederlands",
+  "ort": "nl_NL",
+  "untertitel": "Urenbriefjes om te ondertekenen",
+  "zumInhalt": "Naar de inhoud",
+  "sprache": "Taal",
+  "menue": "Pagina’s",
+  "nav": {
+    "start": "Start",
+    "support": "Hulp",
+    "datenschutz": "Privacy",
+    "impressum": "Colofon"
+  },
+  "start": {
+    "titel": "HourNote: urenbriefje invullen, laten tekenen en als pdf versturen",
+    "beschreibung": "HourNote is de urenbriefjes-app voor iedereen die op wisselende locaties werkt. Vul je uren in, laat ze ter plekke ondertekenen en deel de pdf. Eenmalig € 9,99, geen abonnement.",
+    "h1": "Je urenbriefje, meteen ter plekke ondertekend",
+    "lead": "Vul je tijden in, laat ze op je telefoon ondertekenen en verstuur het briefje als pdf. Voor iedereen die op wisselende locaties werkt.",
+    "kurz": [
+      "Eenmalig € 9,99, geen abonnement",
+      "Eerste urenbriefje gratis",
+      "Gegevens op je telefoon, zonder account"
+    ],
+    "bald": "Binnenkort voor iPhone en Android",
+    "baldText": "Nog niet verkrijgbaar. Zodra het zover is, vind je hier de links naar de App Store en Google Play.",
+    "bilder": {
+      "start": "Startscherm met de uren van de week",
+      "zettel": "Urenbriefje met dagen en weektotaal",
+      "unterschrift": "Ondertekenen met de vinger",
+      "vorschau": "Voorbeeld van de voltooide pdf"
+    },
+    "bilderHinweis": "Beelden uit de app. Alle namen en tijden zijn verzonnen.",
+    "wegTitel": "Zo werkt het",
+    "weg": [
+      [
+        "Invullen",
+        "Begin, einde en pauze zijn genoeg. Gelijke dagen vul je in één keer in. De app telt de uren op, ook bij nachtdiensten."
+      ],
+      [
+        "Laten ondertekenen",
+        "Jij en je werklocatie tekenen met de vinger op de telefoon. Daarna is het briefje vergrendeld."
+      ],
+      [
+        "Doorgeven",
+        "Stuur de pdf per e-mail of WhatsApp, of druk hem af. Jouw exemplaar blijft in het archief."
+      ]
+    ],
+    "kannTitel": "Wat HourNote kan",
+    "kann": [
+      [
+        "orte",
+        "Meerdere werklocaties",
+        "Eén keer aanmaken en steeds opnieuw gebruiken. Een week met meerdere locaties past op één gezamenlijk briefje of op aparte briefjes."
+      ],
+      [
+        "felder",
+        "Voor elke branche",
+        "Zorg, bouw, techniek, schoonmaak, beveiliging en meer: je zet alleen de velden aan die je nodig hebt, zoals opdracht, materiaal of reistijd."
+      ],
+      [
+        "zwei",
+        "Twee exemplaren",
+        "Het bedrijf krijgt alle gegevens. De werklocatie krijgt het briefje zonder reisafstand, personeelsnummer, kenteken, onkosten en foto’s."
+      ],
+      [
+        "belege",
+        "Onkosten en foto’s",
+        "Uitgaven met een foto van de bon en beelden van het werkresultaat komen als bijlage in de pdf voor je bedrijf."
+      ],
+      [
+        "team",
+        "Teambriefje",
+        "Eén briefje voor meerdere personen op dezelfde werklocatie, bijvoorbeeld in de bouw."
+      ],
+      [
+        "ueber",
+        "Overuren en toeslagen",
+        "Vul de contracturen en toeslagen uit je contract in. De app telt daarna je overuren en toeslaguren."
+      ],
+      [
+        "monat",
+        "Maandoverzicht",
+        "Vergelijk je uren met je loonstrook."
+      ],
+      [
+        "glocke",
+        "Herinnering",
+        "Als je wilt, waarschuwt je telefoon je voordat de laatste dienst eindigt en de handtekening nog ontbreekt."
+      ],
+      [
+        "papier",
+        "Ook op papier",
+        "Druk een leeg briefje af en vul het met de hand in. Een ingevuld papieren briefje bewaar je als foto."
+      ]
+    ],
+    "datenTitel": "Je gegevens staan op je telefoon",
+    "datenText": "Geen account, geen server van ons, geen reclame, geen tracking. We kunnen niet zien wat je invult. Alleen wat je zelf deelt, afdrukt of als reservekopie bewaart, wordt doorgegeven.",
+    "datenLink": "Privacyverklaring lezen",
+    "preisTitel": "Eenmalig € 9,99, geen abonnement",
+    "frei": "Gratis",
+    "freiPunkte": [
+      "Je eerste urenbriefje, met handtekeningen en pdf",
+      "Eén leeg briefje om af te drukken",
+      "Maandoverzicht en reservekopie",
+      "Bekijken, wijzigen, delen en verwijderen wat je hebt ingevuld"
+    ],
+    "voll": "Volledige versie",
+    "preis": "€ 9,99",
+    "einmalig": "eenmalig",
+    "vollPunkte": [
+      "Zoveel urenbriefjes als je wilt",
+      "Zoveel werklocaties per week als je wilt",
+      "Zoveel lege briefjes om af te drukken als je wilt",
+      "Eén keer betalen, geen abonnement"
+    ],
+    "preisFuss": "Geplande prijs in Duitsland. In andere landen kan die afwijken. Voor de aankoop toont de store je de precieze prijs.",
+    "mehr": "Veelgestelde vragen en contact"
+  },
+  "support": {
+    "titel": "Hulp bij HourNote",
+    "beschreibung": "Hulp bij HourNote: veelgestelde vragen over aankoop, gebruik en reservekopie, en contactgegevens.",
+    "h1": "Hulp",
+    "lead": "Hier vind je antwoorden op veelgestelde vragen. Staat de jouwe er niet bij, schrijf ons dan.",
+    "rolle": "Oprichter · Sanus Consult",
+    "email": "E-mail",
+    "telefon": "Telefoon",
+    "land": "Duitsland",
+    "hinweis": "Bij een fout helpen ons het model van je apparaat, de versie van het besturingssysteem en een korte beschrijving van wanneer de fout optreedt. Stuur ons alsjeblieft geen ingevulde urenbriefjes.",
+    "faqTitel": "Veelgestelde vragen",
+    "faq": [
+      [
+        "Aankoop en prijs",
+        [
+          [
+            "Wat kost HourNote?",
+            "HourNote kost eenmalig € 9,99. Je betaalt één keer en gebruikt daarna de volledige versie zonder verdere kosten. Er is geen abonnement. Je kunt de app eerst gratis proberen. De prijs geldt voor Duitsland. In andere landen kan die afwijken, de store toont hem voor de aankoop."
+          ],
+          [
+            "Wat is gratis?",
+            "Het downloaden, je eerste urenbriefje en één leeg briefje om af te drukken. Het eerste urenbriefje omvat één week op één werklocatie, met handtekeningen en pdf."
+          ],
+          [
+            "Wat kan ik zonder aankoop blijven gebruiken?",
+            "Alles wat je hebt ingevuld, kun je altijd bekijken, wijzigen, delen, als reservekopie bewaren en verwijderen. Ook het maandoverzicht blijft gratis. De volledige versie heb je nodig voor elk volgend urenbriefje, ook voor een tweede werklocatie in dezelfde week, en voor meer lege briefjes om af te drukken."
+          ],
+          [
+            "Ik heb een nieuwe telefoon. Moet ik opnieuw kopen?",
+            "Nee, zolang je hetzelfde account in dezelfde store gebruikt. Open ‘{e}’ › ‘{v}’ en tik op ‘{k}’. Tussen Apple en Google kun je de aankoop niet overzetten."
+          ],
+          [
+            "Hoe krijg ik mijn geld terug?",
+            "De store handelt de aankoop af. Een terugbetaling vraag je daarom aan bij Apple via reportaproblem.apple.com of in je Google Play-account. Lukt dat niet, schrijf ons dan."
+          ]
+        ]
+      ],
+      [
+        "Urenbriefjes en handtekeningen",
+        [
+          [
+            "Hoe ondertekent de werklocatie?",
+            "Geef je telefoon even door. De persoon vult de eigen naam in en tekent met de vinger. Kan het bij jullie alleen op papier, druk het briefje dan af en zet het daarna met ‘{p}’ in het archief."
+          ],
+          [
+            "Accepteert mijn bedrijf een handtekening op de telefoon?",
+            "Dat bepaalt je bedrijf. Vraag het het liefst voor de eerste klus. Verlangt het een handtekening op papier, dan kun je elk briefje afdrukken."
+          ],
+          [
+            "Kan ik een ondertekend briefje nog wijzigen?",
+            "Ja, via ‘{a}’. Daarbij worden alle handtekeningen verwijderd en moeten beide partijen opnieuw tekenen. Zo klopt de handtekening altijd met de tijden op het briefje."
+          ],
+          [
+            "Hoe rekent de app nachtdiensten en pauzes?",
+            "Ligt het einde voor het begin, dan loopt de dienst door na middernacht. Hij telt voor de dag waarop hij is begonnen. Pauzes vul je in als duur of met tijden, ze worden afgetrokken."
+          ],
+          [
+            "Berekent de app overuren en toeslagen?",
+            "Ja, met de waarden die je zelf uit je contract of cao invult. De app stelt geen percentages voor en controleert ze niet. Hij telt uren, geen geld. In de pdf staat daar niets van, het overzicht is alleen voor jou."
+          ],
+          [
+            "Kan ik een papieren briefje fotograferen?",
+            "Ja. Je bewaart de foto bij de juiste week en werklocatie. De app leest de foto niet uit. Vul de uren zelf in, dan kloppen het totaal en het maandoverzicht."
+          ],
+          [
+            "Voor welke beroepen is de app bedoeld?",
+            "Voor iedereen die zijn uren op wisselende locaties laat bevestigen. Onder ‘{e}’ kies je je branche, dan staan de passende velden aan. Elk veld kun je apart wijzigen."
+          ]
+        ]
+      ],
+      [
+        "Gegevens en reservekopie",
+        [
+          [
+            "Blijven mijn gegevens op de telefoon?",
+            "Ja. Wat je invult, wordt op je telefoon opgeslagen en niet naar ons verzonden. Er is geen account en geen server van ons, dus we kunnen het niet zien. Alleen wat je zelf deelt, afdrukt of als reservekopie bewaart, wordt doorgegeven. Staat op je telefoon de apparaatback-up van Apple of Google aan, dan kunnen je gegevens daarin zitten."
+          ],
+          [
+            "Kan ik de app vergrendelen?",
+            "Ja. Onder ‘{e}’ zet je Face ID, Touch ID, vingerafdruk of de code van je apparaat aan. De app vraagt er dan om bij het openen en na een pauze."
+          ],
+          [
+            "Hoe maak ik een reservekopie van mijn urenbriefjes?",
+            "Tik onder ‘{e}’ op ‘{s}’ en bewaar het bestand op een plek die je vertrouwt. Het bestand is niet versleuteld en bevat ook handtekeningen en foto’s."
+          ],
+          [
+            "Hoe stap ik over op een nieuwe telefoon?",
+            "Maak een reservekopie op het oude apparaat, zet het bestand over naar het nieuwe en tik daar onder ‘{e}’ op ‘{r}’."
+          ],
+          [
+            "Wat gebeurt er als ik de app verwijder?",
+            "Dan worden ook je gegevens van het apparaat verwijderd. Maak eerst een reservekopie."
+          ]
+        ]
+      ],
+      [
+        "Apparaten en talen",
+        [
+          [
+            "Op welke apparaten werkt HourNote?",
+            "Op iPhones en iPads vanaf versie 16 van het besturingssysteem en op Android-apparaten vanaf Android 8."
+          ],
+          [
+            "In welke talen is HourNote er?",
+            "In tien talen: Duits, Engels, Spaans, Frans, Portugees, Russisch, Chinees, Japans, Hindi en Arabisch. De taal van de pdf kies je los van de taal van de app."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "Privacyverklaring van HourNote",
+    "beschreibung": "Privacyverklaring voor de app HourNote en deze website.",
+    "h1": "Privacyverklaring",
+    "lead": "Deze geldt voor de app HourNote en voor deze website."
+  },
+  "impressum": {
+    "titel": "Colofon van HourNote",
+    "beschreibung": "Colofon van de app HourNote en deze website.",
+    "h1": "Colofon",
+    "lead": "Dit geldt voor de app HourNote en voor deze website."
+  },
+  "webDatenschutz": {
+    "titel": "Deze website",
+    "absaetze": [
+      "De website staat bij GitHub Pages, een dienst van GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Als je een pagina opent, verwerkt GitHub technisch noodzakelijke gegevens in logbestanden, waaronder je IP-adres, het tijdstip, de geopende pagina, de browser en het besturingssysteem.",
+      "Dat is nodig om de website te tonen en veilig te laten werken. De rechtsgrond is ons gerechtvaardigd belang daarbij (art. 6 lid 1 onder f AVG). Op de omvang en bewaartermijn van de logbestanden hebben we geen invloed. Daarbij kunnen gegevens naar de VS worden doorgegeven. Meer staat in de privacyverklaring van GitHub (docs.github.com/site-policy).",
+      "De website plaatst geen cookies, meet geen bezoeken en laadt geen lettertypen, afbeeldingen of scripts van andere aanbieders. Pas als je op een link naar een andere site tikt, gelden de voorwaarden van die site."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "Deze website bevat links naar pagina’s van andere aanbieders. Die aanbieders zijn verantwoordelijk voor de inhoud ervan. Toen we de links plaatsten, waren er geen overtredingen zichtbaar. Horen we van een overtreding, dan verwijderen we de link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pagina niet gevonden",
+    "text": "Deze pagina bestaat niet (meer).",
+    "link": "Naar de startpagina"
+  },
+  "storeApple": "HourNote downloaden in de App Store",
+  "storeGoogle": "HourNote downloaden via Google Play",
+  "nochNicht": "De app is er nog niet in het Nederlands. Voorlopig kun je hem bijvoorbeeld in het Engels gebruiken.",
+  "bilderEnglisch": "Beelden uit de Engelse versie van de app. Alle namen en tijden zijn verzonnen."
+}

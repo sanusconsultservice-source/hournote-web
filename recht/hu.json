@@ -1,0 +1,195 @@
+{
+  "impressum": [
+    {
+      "titel": "Adatok a DDG (német digitális szolgáltatási törvény) 5. §-a szerint",
+      "absaetze": [
+        "{firma}\nTulajdonos: {inhaber}\n{strasse}\n{ort}\nNémetország"
+      ]
+    },
+    {
+      "titel": "Kapcsolat",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "Áfa",
+      "absaetze": [
+        "Közösségi adószám a német áfatörvény 27 a §-a szerint: {ustId}"
+      ]
+    },
+    {
+      "titel": "A tartalomért felelős személy az MStV 18. § (2) bekezdése szerint",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Fogyasztói jogviták rendezése",
+      "absaetze": [
+        "Nem vagyunk kötelesek fogyasztói vitarendező testület előtti eljárásban részt venni, és nem is veszünk részt ilyenben."
+      ]
+    },
+    {
+      "titel": "Felelősség a tartalomért",
+      "absaetze": [
+        "Az alkalmazás tartalma gondos munkával készült. Ennek ellenére nem tudjuk garantálni, hogy helyes, teljes és naprakész.",
+        "A(z) {app} segít a munkaidő feljegyzésében és összesítésében. Az alkalmazás nem helyettesíti a jogi vagy adótanácsadást. Ellenőrizze az adatait, mielőtt aláír vagy továbbad egy munkaidőlapot."
+      ]
+    },
+    {
+      "titel": "Szerzői jog",
+      "absaetze": [
+        "Az alkalmazás szövegei, képei és programrészei a német szerzői jog hatálya alá tartoznak. A szerzői jog keretein kívüli másoláshoz, módosításhoz és terjesztéshez a szolgáltató írásbeli hozzájárulása szükséges. A saját munkaidőlapjai az Önéi, és szabadon használhatja őket."
+      ]
+    },
+    {
+      "titel": "Állapot",
+      "absaetze": [
+        "2026. december. Ha a nyelvi változatok eltérnek egymástól, a német változat az irányadó, kivéve, ha kötelező jogszabály másként rendelkezik."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Röviden",
+      "absaetze": [
+        "A(z) {app} az Ön készülékén tárolja a munkaidőlapjait. Nincs felhasználói fiók, és nincs saját szerverünk. A bejegyzéseit nem látjuk.",
+        "Csak az kerül továbbításra, amit Ön maga megoszt, kinyomtat vagy biztonsági mentésbe tesz. Az alkalmazás nem tartalmaz reklámot vagy elemző szolgáltatást."
+      ]
+    },
+    {
+      "titel": "Adatkezelő",
+      "absaetze": [
+        "{firma}\nTulajdonos: {inhaber}\n{strasse}\n{ort}\nNémetország\nTelefon: {telefon}\nE-mail: {email}",
+        "Azért az adatkezelésért felelünk, amelyet mi magunk végzünk, például ha Ön e-mailt ír nekünk. Az alkalmazás bejegyzései csak Önnél vannak."
+      ]
+    },
+    {
+      "titel": "Milyen adatok vannak az alkalmazásban",
+      "absaetze": [
+        "Az alkalmazás csak azt tárolja, amit Ön maga beír. Minden adat önkéntes. Egy munkaidőlaphoz legalább egy név, egy munkahely és egy munkaidő szükséges.",
+        "Profil: név, foglalkozás, cég, telefonszám, törzsszám és rendszám.",
+        "Munkahelyek: név, cím, telefonszám, részleg vagy költséghely, kapcsolattartó a beosztásával, időzóna és távolság.",
+        "Munkaidőlapok: dátum, kezdés, befejezés és szünetek, a műszak neve, megjegyzések és a bekapcsolt mezők, például munkába járás, utazási idő, készenlét, megrendelés, elvégzett munkák és anyagok.",
+        "Kiadások és fotók: egy kiadás dátuma, célja, összege és pénzneme, fotók a bizonylatokról, az elvégzett munkáról és a papíralapú lapokról, valamint az Ön képaláírásai.",
+        "Csapat: azoknak a neve és munkaideje, akiket Ön egy közös munkaidőlapra felvesz.",
+        "Szerződéses adatok: előírt órák, pótlékok és ünnepnapok, ha beírja őket. Az alkalmazás ezekből csak az Ön saját áttekintését számolja ki. A PDF-ben nem szerepelnek.",
+        "Aláírások névvel, beosztással és dátummal.",
+        "Havi áttekintés: azok az órák, amelyeket a bérjegyzékéről beír.",
+        "Beállítások: például nyelv, megjelenés, ágazat, műszakok és az emlékeztetők időpontja."
+      ]
+    },
+    {
+      "titel": "Tárolás a készüléken",
+      "absaetze": [
+        "Minden bejegyzés az alkalmazás védett tárhelyén van az Ön készülékén. Az alkalmazás nem továbbítja őket sem nekünk, sem harmadik félnek. Internet nélkül is működik, csak a vásárláshoz kell kapcsolat.",
+        "Az ehhez a tárhelyhez való hozzáférés szükséges ahhoz, hogy az alkalmazás azt tegye, amit Ön vár tőle (a német TDDDG 25. § (2) bekezdés 2. pontja).",
+        "Ha használja az operációs rendszer biztonsági mentését, például az Apple iCloud-mentését vagy a Google-fiókja mentését, abban ennek az alkalmazásnak az adatai is benne lehetnek, ahogy más alkalmazásokéi is. Azt, hogy készül-e ilyen mentés, a készülék beállításaiban határozza meg. Az Apple, illetve a Google feltételei érvényesek. Nekünk nincs hozzáférésünk.",
+        "Az alkalmazásnak nincs saját jelszava. Ezért védje a készülékét képernyőzárral."
+      ]
+    },
+    {
+      "titel": "Aláírások",
+      "absaetze": [
+        "Az aláírásokat az alkalmazás megrajzolt vonalként tárolja, hogy rajta legyenek a munkaidőlapon. Az írás nyomását és sebességét nem rögzíti. Nem hasonlítja össze az aláírásokat, és senkit nem ismer fel róluk.",
+        "Minden aláírás pontosan egy munkaidőlaphoz tartozik. Az alkalmazás egyetlen másikhoz sem ajánlja fel."
+      ]
+    },
+    {
+      "titel": "Kamera és fotók",
+      "absaetze": [
+        "Fotó csak akkor kerül az alkalmazásba, ha Ön maga elkészíti vagy kiválasztja. Ehhez az alkalmazás megnyitja a készülék kameráját vagy képválasztóját. Nem nézi végig a fotóit, és csak a kiválasztott képet látja.",
+        "Mentés előtt az alkalmazás lekicsinyíti és újra létrehozza a képet. Ekkor törlődik a felvétel helye és a kamera egyéb kiegészítő adatai. Az alkalmazás semmit nem olvas ki a képből, időpontokat és összegeket sem, és nem ismer fel személyeket.",
+        "A fotók az alkalmazás tárhelyén vannak. Ha töröl egy fotót, kiadást vagy munkaidőlapot, az alkalmazás a hozzá tartozó képet is törli. Az eredeti a fotógyűjteményében változatlan marad."
+      ]
+    },
+    {
+      "titel": "Más emberek adatai",
+      "absaetze": [
+        "Egy munkaidőlapon más emberek adatai is szerepelhetnek, például annak a neve, beosztása és aláírása, aki igazolja az Ön óráit. Csak azt írja be, ami a munkaidőlaphoz szükséges. Ezekért az adatokért Ön felel, munkahelyi használat esetén adott esetben a cége is.",
+        "Ha egy csapat munkaidőlapját vezeti, azon a munkatársai neve és munkaideje szerepel. Előre tisztázza a cégével, hogy ezt megteheti, és csak oda adja tovább a lapot, ahová való.",
+        "Ne fényképezzen senkit hozzájárulás nélkül, és semmi bizalmasat, például ügyfelek iratait vagy olyan területeket, ahol tilos a fényképezés.",
+        "Ne írjon be betegekről, gondozottakról vagy ügyfelekről olyan adatot, amely nem tartozik a munkaidőlapra."
+      ]
+    },
+    {
+      "titel": "Ha megoszt, nyomtat vagy ment valamit",
+      "absaetze": [
+        "Megosztáskor az alkalmazás átadja a kész PDF-et az Ön által választott alkalmazásnak, például egy levelezőprogramnak vagy a WhatsAppnak. Nyomtatáskor a készülék nyomtatási szolgáltatásához kerül. Ettől kezdve az adott szolgáltató és a címzett szabályai érvényesek.",
+        "A munkahelynek szánt példány nem tartalmazza a munkába járást, az otthontól való távollétet, a törzsszámot és a rendszámot, sem a kiadásokat és a fotókat. A cégnek szánt példány tartalmazza ezeket. Ha csapat is szerepel a lapon, mindkét példány tartalmazza a csapattagok nevét és munkaidejét.",
+        "A „Biztonsági mentés” gombbal fájlt hoz létre az összes bejegyzéssel, aláírással és fotóval. A fájl nincs titkosítva. Olyan helyen őrizze, amelyben megbízik."
+      ]
+    },
+    {
+      "titel": "Engedélyek és értesítések",
+      "absaetze": [
+        "Az alkalmazás csak akkor kér engedélyt az értesítésekhez, ha bekapcsol egy emlékeztetőt. Az emlékeztetőket maga a készülék ütemezi, szerver nélkül. Az értesítésben a munkahely neve szerepel. A készülék beállításától függően ez a zárolt képernyőn is látható lehet.",
+        "A kamerát és a fotókat az alkalmazás csak akkor használja, ha Ön fotót ad hozzá. Készüléktől függően ilyenkor engedélyt kér a kamerához. A helyzetéhez, a mikrofonhoz és a névjegyeihez az alkalmazás nem fér hozzá.",
+        "Ha bekapcsolja, az alkalmazás csak Face ID-val, Touch ID-val, ujjlenyomattal vagy a készülék kódjával nyílik meg. Az ellenőrzést az operációs rendszer végzi. Az alkalmazás csak azt tudja meg, hogy sikerült-e, arc- vagy ujjlenyomatadatokat nem kap."
+      ]
+    },
+    {
+      "titel": "Nincs reklám, nincs követés",
+      "absaetze": [
+        "Az alkalmazásban nincs reklám, elemző szolgáltatás vagy olyan azonosító, amelyről Önt fel lehetne ismerni. Nem készítünk profilokat, és nem hozunk automatizált döntéseket."
+      ]
+    },
+    {
+      "titel": "App Store és Google Play",
+      "absaetze": [
+        "Az alkalmazást az Apple App Store-jából vagy a Google Playről szerezheti be. Letöltéskor, fizetéskor és frissítéskor az adott üzemeltető adatokat kezel, például a fiókját, a fizetési adatokat és az időpontot. Ezért ő maga felel. Az Apple (apple.com/legal/privacy) és a Google (policies.google.com/privacy) adatvédelmi szabályai érvényesek.",
+        "Az üzemeltetőktől értékesítési kimutatásokat kapunk, és egyes megrendeléseknél, például visszatérítés miatt, láthatunk olyan adatokat, mint a rendelésszám, az időpont, az összeg és az ország. Fizetési adatokat, például számla- vagy kártyaszámot nem kapunk. A jogalap a GDPR 6. cikk (1) bekezdés b) pontja (szerződés) és c) pontja (adózási kötelezettségek).",
+        "Ha a készülékén engedélyezte a diagnosztikai adatok megosztását az alkalmazásfejlesztőkkel, az Apple és a Google összeomlási jelentéseket ad át nekünk. Ezek műszaki adatokat tartalmaznak, például a készülék típusát és az operációs rendszer verzióját, de munkaidőlapokat nem. A jogalap a hibátlan alkalmazáshoz fűződő jogos érdekünk (GDPR 6. cikk (1) bekezdés f) pont). Ezt a készülék beállításaiban bármikor kikapcsolhatja."
+      ]
+    },
+    {
+      "titel": "Vásárlás az alkalmazásban",
+      "absaetze": [
+        "Az első munkaidőlap az alkalmazásban és egy üres lap nyomtatáshoz ingyenes. A teljes verziót az App Store-on vagy a Google Playen keresztül vásárolhatja meg. Az alkalmazás ott kérdezi le az árat és azt, hogy megvásárolta-e a teljes verziót. Ez a lekérdezés az Ön készüléke és az Apple vagy a Google között zajlik, nem a mi szerverünkön keresztül. A munkaidőlapjai eközben nem kerülnek továbbításra.",
+        "Az alkalmazás a készülékén megjegyzi, hogy megvásárolták-e a teljes verziót, és hogy felhasználták-e az ingyenes munkaidőlapot és az ingyenes üres lapot. Ez akkor is megmarad, ha minden adatot töröl, hogy a vásárlása ne vesszen el. Az alkalmazás eltávolításakor törlődik. Az ehhez való hozzáférés szükséges ahhoz, hogy az alkalmazás azt tegye, amit Ön vár tőle (a német TDDDG 25. § (2) bekezdés 2. pontja)."
+      ]
+    },
+    {
+      "titel": "Ha ír nekünk",
+      "absaetze": [
+        "Ha e-mailt ír nekünk, a címét és az üzenet tartalmát azért kezeljük, hogy válaszolni tudjunk. A jogalap a GDPR 6. cikk (1) bekezdés b) pontja, ha a vásárlásáról van szó, egyébként a GDPR 6. cikk (1) bekezdés f) pontja. Jogos érdekünk, hogy megválaszoljuk a kérdéseket és fejlesszük az alkalmazást.",
+        "A postafiókunk a Google-nál (Gmail) van. Ennek során adatok kerülhetnek az USA-ba. Bővebben a Google adatvédelmi szabályzatában olvashat erről (policies.google.com/privacy).",
+        "Az üzeneteket töröljük, amint már nincs rájuk szükségünk, és törvényi megőrzési idő nem akadályozza. Kérjük, ne küldjön nekünk kitöltött munkaidőlapokat."
+      ]
+    },
+    {
+      "titel": "Meddig maradnak meg az adatok",
+      "absaetze": [
+        "A bejegyzései addig maradnak a készüléken, amíg nem törli őket. Törölhet egyes munkaidőlapokat, munkahelyeket és műszakokat, vagy a „Beállítások” részben egyszerre minden adatot. Ha eltávolítja az alkalmazást, az adatai is törlődnek a készülékről.",
+        "Kivételt jelentenek a korábban készített másolatok: a megosztott PDF-ek, a mentési fájlok és a készülék biztonsági mentései."
+      ]
+    },
+    {
+      "titel": "Az Ön jogai",
+      "absaetze": [
+        "Joga van a hozzáféréshez (GDPR 15. cikk), a helyesbítéshez (16. cikk), a törléshez (17. cikk), az adatkezelés korlátozásához (18. cikk) és az adathordozhatósághoz (20. cikk).",
+        "Az alkalmazás bejegyzéseinél ezeket a jogokat közvetlenül Ön gyakorolja: a készülékén megnézi, módosítja, menti és törli őket. Ebben nem tudunk segíteni, mert nincsenek nálunk. Minden máshoz elég egy kötetlen üzenet a következő címre: {email}."
+      ]
+    },
+    {
+      "titel": "Tiltakozási jog",
+      "absaetze": [
+        "Ha jogos érdek alapján kezelünk adatokat (GDPR 6. cikk (1) bekezdés f) pont), a saját helyzetével kapcsolatos okokból bármikor tiltakozhat ellene (GDPR 21. cikk). Elég egy kötetlen üzenet a következő címre: {email}."
+      ]
+    },
+    {
+      "titel": "Panasztételi jog",
+      "absaetze": [
+        "Panaszt tehet egy adatvédelmi hatóságnál, például ott, ahol él vagy dolgozik. Ránk nézve a németországi Rajna-vidék-Pfalz tartomány adatvédelmi és információszabadság-biztosa az illetékes."
+      ]
+    },
+    {
+      "titel": "Módosítások",
+      "absaetze": [
+        "Ezt a tájékoztatót módosítjuk, ha az alkalmazás vagy a jogi helyzet változik. Az aktuális változatot mindig itt, az alkalmazásban találja.",
+        "Állapot: 2026. december. Ha a nyelvi változatok eltérnek egymástól, a német változat az irányadó, kivéve, ha kötelező jogszabály másként rendelkezik."
+      ]
+    }
+  ]
+}

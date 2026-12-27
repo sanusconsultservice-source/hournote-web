@@ -1,0 +1,264 @@
+{
+  "name": "Čeština",
+  "ort": "cs_CZ",
+  "untertitel": "Výkazy práce k podpisu",
+  "zumInhalt": "Přejít na obsah",
+  "sprache": "Jazyk",
+  "menue": "Stránky",
+  "nav": {
+    "start": "Úvod",
+    "support": "Podpora",
+    "datenschutz": "Soukromí",
+    "impressum": "Provozovatel"
+  },
+  "start": {
+    "titel": "HourNote: vyplňte výkaz práce, nechte ho podepsat a pošlete jako PDF",
+    "beschreibung": "HourNote je aplikace s výkazy práce pro všechny, kdo pracují na různých místech. Zapište hodiny, nechte je na místě podepsat a sdílejte PDF. Jednorázově 9,99 €, bez předplatného.",
+    "h1": "Váš výkaz práce, podepsaný rovnou na místě",
+    "lead": "Zapište své časy, nechte je podepsat na telefonu a pošlete hotový výkaz jako PDF. Pro všechny, kdo pracují na různých místech.",
+    "kurz": [
+      "Jednorázově 9,99 €, bez předplatného",
+      "První výkaz práce zdarma",
+      "Data ve vašem telefonu, bez účtu"
+    ],
+    "bald": "Připravujeme pro iPhone a Android",
+    "baldText": "Zatím není k dispozici. Jakmile bude, najdete zde odkazy na App Store a Google Play.",
+    "bilder": {
+      "start": "Úvodní obrazovka s hodinami za týden",
+      "zettel": "Výkaz práce se dny a týdenním součtem",
+      "unterschrift": "Podpis prstem",
+      "vorschau": "Náhled hotového PDF"
+    },
+    "bilderHinweis": "Obrázky z aplikace. Všechna jména a časy jsou smyšlené.",
+    "wegTitel": "Jak to funguje",
+    "weg": [
+      [
+        "Zapsat",
+        "Stačí začátek, konec a přestávka. Stejné dny vyplníte najednou. Hodiny sečte aplikace, i u nočních směn."
+      ],
+      [
+        "Nechat podepsat",
+        "Vy i pracoviště se podepíšete prstem na telefonu. Potom je výkaz uzamčený."
+      ],
+      [
+        "Předat",
+        "Pošlete PDF e-mailem nebo přes WhatsApp, případně ho vytiskněte. Vaše vyhotovení zůstane v archivu."
+      ]
+    ],
+    "kannTitel": "Co HourNote umí",
+    "kann": [
+      [
+        "orte",
+        "Více pracovišť",
+        "Jednou přidáte a používáte pořád. Týden na více místech se vejde na jeden společný výkaz nebo na samostatné."
+      ],
+      [
+        "felder",
+        "Pro každý obor",
+        "Péče, stavba, technika, úklid, ostraha a další: zapnete jen pole, která potřebujete, třeba zakázku, materiál nebo dobu jízdy."
+      ],
+      [
+        "zwei",
+        "Dvě vyhotovení",
+        "Firma dostane všechny údaje. Pracoviště dostane výkaz bez cesty do práce, osobního čísla, registrační značky, výdajů a fotek."
+      ],
+      [
+        "belege",
+        "Výdaje a fotky",
+        "Výdaje s vyfocenou účtenkou a snímky hotové práce se přiloží k PDF pro vaši firmu."
+      ],
+      [
+        "team",
+        "Týmový výkaz",
+        "Jeden výkaz pro více osob na stejném pracovišti, například na stavbě."
+      ],
+      [
+        "ueber",
+        "Přesčasy a příplatky",
+        "Zapište normu hodin a příplatky ze své smlouvy. Aplikace pak počítá přesčasy a hodiny s příplatkem."
+      ],
+      [
+        "monat",
+        "Přehled měsíce",
+        "Porovnejte své hodiny s výplatní páskou."
+      ],
+      [
+        "glocke",
+        "Připomenutí",
+        "Když chcete, telefon vás upozorní před koncem poslední směny, pokud ještě chybí podpis."
+      ],
+      [
+        "papier",
+        "I na papíře",
+        "Vytiskněte prázdný výkaz a vyplňte ho rukou. Hotový papírový výkaz si uložíte jako fotku."
+      ]
+    ],
+    "datenTitel": "Vaše data jsou uložená ve vašem telefonu",
+    "datenText": "Žádný účet, žádný náš server, žádná reklama, žádné sledování. Vaše záznamy nevidíme. Předává se jen to, co sami sdílíte, vytisknete nebo zálohujete.",
+    "datenLink": "Přečíst zásady ochrany osobních údajů",
+    "preisTitel": "Jednorázově 9,99 €, bez předplatného",
+    "frei": "Zdarma",
+    "freiPunkte": [
+      "Váš první výkaz práce, s podpisy a PDF",
+      "Jeden prázdný výkaz k tisku",
+      "Přehled měsíce a záloha",
+      "Prohlížení, úpravy, sdílení a mazání vašich záznamů"
+    ],
+    "voll": "Plná verze",
+    "preis": "9,99 €",
+    "einmalig": "jednorázově",
+    "vollPunkte": [
+      "Libovolný počet výkazů práce",
+      "Libovolný počet pracovišť za týden",
+      "Libovolný počet prázdných výkazů k tisku",
+      "Zaplatíte jednou, bez předplatného"
+    ],
+    "preisFuss": "Plánovaná cena v Německu. V jiných zemích se může lišit. Před nákupem vám obchod ukáže přesnou cenu.",
+    "mehr": "Časté otázky a kontakt"
+  },
+  "support": {
+    "titel": "Podpora HourNote",
+    "beschreibung": "Pomoc k HourNote: časté otázky o nákupu, ovládání a zálohování a kontakt.",
+    "h1": "Podpora",
+    "lead": "Zde najdete odpovědi na časté otázky. Pokud tu vaše není, napište nám.",
+    "rolle": "Zakladatel · Sanus Consult",
+    "email": "E-mail",
+    "telefon": "Telefon",
+    "land": "Německo",
+    "hinweis": "Při chybě nám pomůže model zařízení, verze operačního systému a krátký popis, kdy k ní dochází. Neposílejte nám prosím vyplněné výkazy práce.",
+    "faqTitel": "Časté otázky",
+    "faq": [
+      [
+        "Nákup a cena",
+        [
+          [
+            "Kolik HourNote stojí?",
+            "HourNote stojí jednorázově 9,99 €. Zaplatíte jednou a pak používáte plnou verzi bez dalších nákladů. Předplatné neexistuje. Nejdřív si aplikaci můžete zdarma vyzkoušet. Cena platí pro Německo. V jiných zemích se může lišit, obchod ji ukáže před nákupem."
+          ],
+          [
+            "Co je zdarma?",
+            "Stažení, váš první výkaz práce a jeden prázdný výkaz k tisku. První výkaz pokrývá jeden týden na jednom pracovišti, s podpisy a PDF."
+          ],
+          [
+            "Co mohu používat dál bez nákupu?",
+            "Vše, co jste zapsali, si můžete vždy prohlížet, upravovat, sdílet, zálohovat a mazat. Zdarma zůstává i přehled měsíce. Plnou verzi potřebujete pro každý další výkaz práce, i pro druhé pracoviště ve stejném týdnu, a pro další prázdné výkazy k tisku."
+          ],
+          [
+            "Mám nový telefon. Musím kupovat znovu?",
+            "Ne, pokud používáte stejný účet ve stejném obchodě. Otevřete „{e}“ › „{v}“ a klepněte na „{k}“. Mezi Applem a Googlem nákup přenést nelze."
+          ],
+          [
+            "Jak dostanu peníze zpět?",
+            "Nákup vyřizuje obchod. O vrácení peněz proto požádejte Apple na reportaproblem.apple.com nebo ve svém účtu Google Play. Pokud to nevyjde, napište nám."
+          ]
+        ]
+      ],
+      [
+        "Výkazy práce a podpisy",
+        [
+          [
+            "Jak se podepíše pracoviště?",
+            "Na chvíli předejte telefon. Daná osoba zapíše své jméno a podepíše se prstem. Pokud se u vás podepisuje jen na papíře, výkaz vytiskněte a potom ho uložte do archivu přes „{p}“."
+          ],
+          [
+            "Uzná moje firma podpis na telefonu?",
+            "O tom rozhoduje vaše firma. Nejlépe se zeptejte před první zakázkou. Pokud vyžaduje podpis na papíře, můžete vytisknout každý výkaz."
+          ],
+          [
+            "Mohu podepsaný výkaz ještě změnit?",
+            "Ano, přes „{a}“. Všechny podpisy se přitom odstraní a obě strany se musí podepsat znovu. Podpis tak vždy odpovídá časům ve výkazu."
+          ],
+          [
+            "Jak aplikace počítá noční směny a přestávky?",
+            "Pokud je konec dříve než začátek, směna přechází přes půlnoc. Počítá se ke dni, kdy začala. Přestávky zapisujete jako délku nebo s časem, odečtou se."
+          ],
+          [
+            "Počítá aplikace přesčasy a příplatky?",
+            "Ano, podle hodnot ze smlouvy, které zadáte sami. Aplikace sazby nenavrhuje ani nekontroluje. Počítá hodiny, ne peníze. V PDF nic z toho není, přehled je jen pro vás."
+          ],
+          [
+            "Mohu vyfotit papírový výkaz?",
+            "Ano. Fotku uložíte k příslušnému týdnu a pracovišti. Aplikace z ní nic nečte. Hodiny zapište sami, aby součet a přehled měsíce souhlasily."
+          ],
+          [
+            "Pro jaká povolání je aplikace určená?",
+            "Pro všechny, kdo si nechávají potvrzovat hodiny na různých místech. V „{e}“ vyberte svůj obor a zapnou se vhodná pole. Každé pole lze změnit zvlášť."
+          ]
+        ]
+      ],
+      [
+        "Data a záloha",
+        [
+          [
+            "Zůstávají moje data v telefonu?",
+            "Ano. Vaše záznamy se ukládají ve vašem telefonu a nepřenášejí se k nám. Neexistuje účet ani náš server, takže je nevidíme. Předává se jen to, co sami sdílíte, vytisknete nebo zálohujete. Pokud máte v telefonu zapnutou zálohu zařízení od Applu nebo Googlu, mohou v ní být záznamy obsažené."
+          ],
+          [
+            "Mohu aplikaci zamknout?",
+            "Ano. V „{e}“ zapnete Face ID, Touch ID, otisk prstu nebo kód zařízení. Aplikace o něj požádá při otevření a po pauze."
+          ],
+          [
+            "Jak si výkazy práce zálohuji?",
+            "V „{e}“ klepněte na „{s}“ a soubor uložte na místo, kterému důvěřujete. Soubor není šifrovaný a obsahuje i podpisy a fotky."
+          ],
+          [
+            "Jak přejdu na nový telefon?",
+            "Na starém zařízení vytvořte zálohu, přeneste soubor na nové a tam v „{e}“ klepněte na „{r}“."
+          ],
+          [
+            "Co se stane, když aplikaci smažu?",
+            "Ze zařízení se smažou i vaše záznamy. Nejdřív vytvořte zálohu."
+          ]
+        ]
+      ],
+      [
+        "Zařízení a jazyky",
+        [
+          [
+            "Na jakých zařízeních HourNote funguje?",
+            "Na iPhonech a iPadech s verzí systému 16 nebo novější a na zařízeních Android s Androidem 8 nebo novějším."
+          ],
+          [
+            "V jakých jazycích HourNote je?",
+            "V deseti: němčině, angličtině, španělštině, francouzštině, portugalštině, ruštině, čínštině, japonštině, hindštině a arabštině. Jazyk PDF volíte nezávisle na jazyku aplikace."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "Zásady ochrany osobních údajů HourNote",
+    "beschreibung": "Zásady ochrany osobních údajů pro aplikaci HourNote a tento web.",
+    "h1": "Zásady ochrany osobních údajů",
+    "lead": "Platí pro aplikaci HourNote a pro tento web."
+  },
+  "impressum": {
+    "titel": "Údaje o provozovateli HourNote",
+    "beschreibung": "Údaje o provozovateli aplikace HourNote a tohoto webu.",
+    "h1": "Údaje o provozovateli",
+    "lead": "Platí pro aplikaci HourNote a pro tento web."
+  },
+  "webDatenschutz": {
+    "titel": "Tento web",
+    "absaetze": [
+      "Web běží na GitHub Pages, službě společnosti GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Když otevřete stránku, GitHub zpracovává v protokolech technicky nezbytné údaje, mimo jiné vaši IP adresu, čas, otevřenou stránku, prohlížeč a operační systém.",
+      "Je to nutné k zobrazení webu a jeho bezpečnému provozu. Právním základem je náš oprávněný zájem (čl. 6 odst. 1 písm. f GDPR). Na rozsah protokolů a dobu jejich uložení nemáme vliv. Údaje se přitom mohou předávat do USA. Podrobnosti najdete v prohlášení o ochraně soukromí GitHubu (docs.github.com/site-policy).",
+      "Web nepoužívá cookies, neměří návštěvy a nenačítá písma, obrázky ani skripty od jiných poskytovatelů. Teprve když klepnete na odkaz na cizí stránku, platí její podmínky."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Odkazy",
+    "absaetze": [
+      "Tento web obsahuje odkazy na stránky jiných poskytovatelů. Za jejich obsah odpovídají tito poskytovatelé. Když jsme odkazy vložili, nebylo zřejmé žádné porušení práva. Pokud se o nějakém dozvíme, odkaz odstraníme."
+    ]
+  },
+  "fehlt": {
+    "titel": "Stránka nenalezena",
+    "text": "Tato stránka (už) neexistuje.",
+    "link": "Na úvodní stránku"
+  },
+  "storeApple": "Stáhnout HourNote v App Storu",
+  "storeGoogle": "Stáhnout HourNote na Google Play",
+  "nochNicht": "Aplikace zatím není v češtině. Prozatím ji můžete používat například v angličtině.",
+  "bilderEnglisch": "Obrázky z anglické verze aplikace. Všechna jména a časy jsou smyšlené."
+}

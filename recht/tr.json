@@ -1,0 +1,195 @@
+{
+  "impressum": [
+    {
+      "titel": "§ 5 DDG (Alman Dijital Hizmetler Yasası) uyarınca bilgiler",
+      "absaetze": [
+        "{firma}\nSahibi: {inhaber}\n{strasse}\n{ort}\nAlmanya"
+      ]
+    },
+    {
+      "titel": "İletişim",
+      "absaetze": [
+        "Telefon: {telefon}\nE-posta: {email}"
+      ]
+    },
+    {
+      "titel": "KDV",
+      "absaetze": [
+        "Alman KDV Yasası § 27 a uyarınca KDV kimlik numarası: {ustId}"
+      ]
+    },
+    {
+      "titel": "§ 18 fıkra 2 MStV uyarınca içerikten sorumlu kişi",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Tüketici uyuşmazlıklarının çözümü",
+      "absaetze": [
+        "Bir tüketici hakem kurulu önündeki uyuşmazlık çözüm sürecine katılmakla yükümlü değiliz ve bu süreçlere katılmıyoruz."
+      ]
+    },
+    {
+      "titel": "İçerik sorumluluğu",
+      "absaetze": [
+        "Bu uygulamanın içeriği özenle hazırlanmıştır. Yine de doğru, eksiksiz ve güncel olduğunu garanti edemeyiz.",
+        "{app}, çalışma sürelerinizi kaydetmenize ve toplamanıza yardımcı olur. Uygulama hukuki danışmanlığın veya vergi danışmanlığının yerini tutmaz. Bir çalışma çizelgesini imzalamadan veya başkasına vermeden önce bilgilerinizi kontrol edin."
+      ]
+    },
+    {
+      "titel": "Telif hakkı",
+      "absaetze": [
+        "Bu uygulamanın metinleri, görselleri ve program bölümleri Alman telif hakkı yasasına tabidir. Telif hakkının sınırları dışında çoğaltma, değiştirme ve yayma, sağlayıcının yazılı iznini gerektirir. Kendi çalışma çizelgeleriniz size aittir ve onları dilediğiniz gibi kullanabilirsiniz."
+      ]
+    },
+    {
+      "titel": "Güncellik",
+      "absaetze": [
+        "Aralık 2026. Dil sürümleri arasında fark varsa, emredici hukuk kuralları başka bir şey öngörmedikçe Almanca sürüm geçerlidir."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Kısaca",
+      "absaetze": [
+        "{app}, çalışma çizelgelerinizi cihazınıza kaydeder. Hesap yoktur ve bize ait bir sunucu yoktur. Girdiklerinizi göremeyiz.",
+        "Yalnızca sizin paylaştığınız, yazdırdığınız veya yedeklediğiniz şeyler aktarılır. Uygulamada reklam ve analiz hizmeti yoktur."
+      ]
+    },
+    {
+      "titel": "Veri sorumlusu",
+      "absaetze": [
+        "{firma}\nSahibi: {inhaber}\n{strasse}\n{ort}\nAlmanya\nTelefon: {telefon}\nE-posta: {email}",
+        "Kendi yaptığımız işlemeden biz sorumluyuz, örneğin bize e-posta yazdığınızda. Uygulamadaki girdiler yalnızca sizdedir."
+      ]
+    },
+    {
+      "titel": "Uygulamada hangi veriler bulunur",
+      "absaetze": [
+        "Uygulama yalnızca sizin girdiklerinizi kaydeder. Tüm bilgiler isteğe bağlıdır. Bir çalışma çizelgesi için en az bir ad, bir çalışma yeri ve bir çalışma süresi gerekir.",
+        "Profil: ad, meslek, şirket, telefon numarası, personel numarası ve araç plakası.",
+        "Çalışma yerleri: ad, adres, telefon numarası, bölüm veya masraf yeri, pozisyonuyla birlikte ilgili kişi, saat dilimi ve mesafe.",
+        "Çalışma çizelgeleri: tarih, başlangıç, bitiş ve molalar, vardiyanın adı, notlar ve açtığınız alanlar, örneğin iş yolu, yol süresi, nöbet bekleme, iş emri, yapılan işler ve malzeme.",
+        "Masraflar ve fotoğraflar: bir harcamanın tarihi, amacı, tutarı ve para birimi, fişlerin, biten işin ve kâğıt çizelgelerin fotoğrafları ve fotoğraf altına yazdıklarınız.",
+        "Ekip: ortak bir çalışma çizelgesine yazdığınız kişilerin adları ve çalışma süreleri.",
+        "Sözleşme bilgileri: girdiyseniz hedef saatler, zamlar ve resmî tatiller. Uygulama bunlardan yalnızca sizin kendi özetinizi hesaplar. PDF’de yer almazlar.",
+        "Ad, görev ve tarihle birlikte imzalar.",
+        "Aylık özet: maaş bordronuzdan girdiğiniz saatler.",
+        "Ayarlar: örneğin dil, görünüm, sektör, vardiyalar ve hatırlatma saati."
+      ]
+    },
+    {
+      "titel": "Cihazda saklama",
+      "absaetze": [
+        "Tüm girdiler, cihazınızda uygulamanın korunan depolama alanındadır. Uygulama bunları ne bize ne de üçüncü kişilere aktarır. İnternet olmadan çalışır, yalnızca satın alma için bağlantı gerekir.",
+        "Uygulamanın ondan istediğinizi yapabilmesi için bu depolama alanına erişim gereklidir (§ 25 fıkra 2 no. 2 TDDDG, Alman yasası).",
+        "İşletim sisteminizin yedeklemesini kullanıyorsanız, örneğin Apple’ın iCloud yedeklemesini veya Google hesabınızdaki yedeklemeyi, diğer uygulamalarınki gibi bu uygulamanın verileri de orada bulunabilir. Bu yedeklemenin çalışıp çalışmayacağını cihazınızın ayarlarında siz belirlersiniz. Apple’ın veya Google’ın koşulları geçerlidir. Bizim buna erişimimiz yoktur.",
+        "Uygulamanın kendi parolası yoktur. Bu nedenle cihazınızı ekran kilidiyle koruyun."
+      ]
+    },
+    {
+      "titel": "İmzalar",
+      "absaetze": [
+        "İmzalar, çalışma çizelgesinde görünmeleri için çizilmiş çizgiler olarak kaydedilir. Uygulama yazarkenki basıncı ve hızı kaydetmez. İmzaları karşılaştırmaz ve kimseyi imzasından tanımaz.",
+        "Her imza tam olarak tek bir çalışma çizelgesine aittir. Uygulama onu başka hiçbir çizelge için önermez."
+      ]
+    },
+    {
+      "titel": "Kamera ve fotoğraflar",
+      "absaetze": [
+        "Bir fotoğraf uygulamaya ancak siz çeker veya seçerseniz girer. Bunun için uygulama cihazınızın kamerasını veya görüntü seçicisini açar. Fotoğraflarınızı taramaz ve yalnızca seçtiğiniz görüntüyü görür.",
+        "Kaydetmeden önce uygulama görüntüyü küçültür ve yeniden oluşturur. Bu sırada çekim yeri ve kameranın diğer ek bilgileri silinir. Uygulama görüntüden saat veya tutar dahil hiçbir şey okumaz ve kimseyi tanımaz.",
+        "Fotoğraflar uygulamanın depolama alanındadır. Bir fotoğrafı, harcamayı veya çalışma çizelgesini silerseniz uygulama ilgili görüntüyü de siler. Fotoğraf arşivinizdeki asıl görüntü bundan etkilenmez."
+      ]
+    },
+    {
+      "titel": "Başka kişilere ait bilgiler",
+      "absaetze": [
+        "Bir çalışma çizelgesinde başkalarına ait bilgiler bulunabilir, örneğin saatlerinizi onaylayan kişinin adı, görevi ve imzası. Yalnızca çalışma çizelgesi için gerekli olanı girin. Bu bilgilerden siz, mesleki kullanımda duruma göre şirketiniz de sorumludur.",
+        "Bir ekip için çalışma çizelgesi tutuyorsanız, orada iş arkadaşlarınızın adları ve çalışma süreleri yer alır. Buna izniniz olup olmadığını önceden şirketinizle netleştirin ve çizelgeyi yalnızca ilgili yere verin.",
+        "Kimsenin izinsiz fotoğrafını çekmeyin ve müşteri belgeleri ya da fotoğraf çekmenin yasak olduğu alanlar gibi gizli şeyleri fotoğraflamayın.",
+        "Hastalar, bakım evi sakinleri veya müşteriler hakkında çalışma çizelgesine ait olmayan bilgiler girmeyin."
+      ]
+    },
+    {
+      "titel": "Bir şey paylaştığınızda, yazdırdığınızda veya yedeklediğinizde",
+      "absaetze": [
+        "Paylaşırken uygulama hazır PDF’yi seçtiğiniz uygulamaya verir, örneğin bir e-posta programına veya WhatsApp’a. Yazdırırken PDF cihazınızın yazdırma hizmetine gider. O andan itibaren ilgili sağlayıcının ve alıcının kuralları geçerlidir.",
+        "Çalışma yeri nüshasında iş yolu, evden uzakta geçen süre, personel numarası, araç plakası, masraflar ve fotoğraflar bulunmaz. Şirket nüshasında bunlar vardır. Çizelgede bir ekip varsa iki nüsha da ekiptekilerin adlarını ve çalışma sürelerini içerir.",
+        "“Verileri yedekle” ile tüm girdileri, imzaları ve fotoğrafları içeren bir dosya oluşturursunuz. Bu dosya şifrelenmemiştir. Onu güvendiğiniz bir yerde saklayın."
+      ]
+    },
+    {
+      "titel": "İzinler ve bildirimler",
+      "absaetze": [
+        "Uygulama bildirim iznini ancak bir hatırlatmayı açtığınızda ister. Hatırlatmaları sunucu olmadan cihazınız kendisi planlar. Bildirimde çalışma yerinin adı yazar. Cihazınızın ayarına göre bu ad kilit ekranında görülebilir.",
+        "Uygulama kamerayı ve fotoğrafları yalnızca bir fotoğraf eklediğinizde kullanır. Cihaza göre bu sırada kamera izni istenir. Uygulama konuma, mikrofona ve kişilere erişmez.",
+        "Bunu açarsanız uygulama yalnızca Face ID, Touch ID, parmak izi veya cihazınızın koduyla açılır. Kontrolü işletim sistemi yapar. Uygulama yalnızca kontrolün başarılı olup olmadığını öğrenir, yüz veya parmak izi verisi almaz."
+      ]
+    },
+    {
+      "titel": "Reklam yok, izleme yok",
+      "absaetze": [
+        "Uygulamada reklam, analiz hizmeti ve sizi yeniden tanımaya yarayacak kimlik bilgisi yoktur. Profil oluşturmayız ve otomatik karar almayız."
+      ]
+    },
+    {
+      "titel": "App Store ve Google Play",
+      "absaetze": [
+        "Uygulamayı Apple’ın App Store’undan veya Google Play’den alırsınız. İndirme, ödeme ve güncelleme sırasında ilgili işletmeci hesabınız, ödeme bilgileri ve zaman gibi verileri işler. Bundan kendisi sorumludur. Apple’ın (apple.com/legal/privacy) ve Google’ın (policies.google.com/privacy) gizlilik kuralları geçerlidir.",
+        "İşletmecilerden satış raporları alırız ve tek tek siparişlerde, örneğin bir iade için, sipariş numarası, zaman, tutar ve ülke gibi bilgileri görebiliriz. Hesap veya kart numarası gibi ödeme bilgilerini almayız. Hukuki dayanaklar GDPR md. 6 fıkra 1 bent b (sözleşme) ve bent c’dir (vergi yükümlülükleri).",
+        "Cihazınızda tanılama verilerinin uygulama geliştiricileriyle paylaşılmasına izin verdiyseniz Apple ve Google bize çökme raporları sunar. Bunlar cihaz modeli ve işletim sistemi sürümü gibi teknik bilgiler içerir, çalışma çizelgesi içermez. Hukuki dayanak, hatasız bir uygulamaya yönelik meşru menfaatimizdir (GDPR md. 6 fıkra 1 bent f). Bunu cihazınızın ayarlarından dilediğiniz zaman kapatabilirsiniz."
+      ]
+    },
+    {
+      "titel": "Uygulama içi satın alma",
+      "absaetze": [
+        "Uygulamadaki ilk çalışma çizelgesi ve yazdırmak için bir boş çizelge ücretsizdir. Tam sürümü App Store veya Google Play üzerinden satın alırsınız. Uygulama orada fiyatı ve tam sürümü satın alıp almadığınızı sorar. Bu sorgu bizim bir sunucumuz üzerinden değil, cihazınız ile Apple veya Google arasında yapılır. Çalışma çizelgeleriniz bu sırada aktarılmaz.",
+        "Uygulama, tam sürümün satın alınıp alınmadığını ve ücretsiz çalışma çizelgesi ile ücretsiz boş çizelgenin kullanılıp kullanılmadığını cihazınızda hatırlar. Satın almanız kaybolmasın diye bu bilgi tüm verileri silseniz de kalır. Uygulamayı kaldırdığınızda silinir. Uygulamanın ondan istediğinizi yapabilmesi için buna erişim gereklidir (§ 25 fıkra 2 no. 2 TDDDG, Alman yasası)."
+      ]
+    },
+    {
+      "titel": "Bize yazdığınızda",
+      "absaetze": [
+        "Bize e-posta yazarsanız size yanıt vermek için adresinizi ve içeriği işleriz. Hukuki dayanak, konu satın almanızsa GDPR md. 6 fıkra 1 bent b, diğer durumlarda GDPR md. 6 fıkra 1 bent f’dir. Meşru menfaatimiz soruları yanıtlamak ve uygulamayı geliştirmektir.",
+        "E-posta kutumuz Google’dadır (Gmail). Bu sırada veriler ABD’ye aktarılabilir. Ayrıntılar Google’ın gizlilik politikasındadır (policies.google.com/privacy).",
+        "Mesajları, artık gerek duymadığımızda ve yasal bir saklama süresi engel olmadığında sileriz. Lütfen bize doldurulmuş çalışma çizelgesi göndermeyin."
+      ]
+    },
+    {
+      "titel": "Verilerin saklanma süresi",
+      "absaetze": [
+        "Girdileriniz siz silene kadar cihazda kalır. Çalışma çizelgelerini, çalışma yerlerini ve vardiyaları tek tek veya “Ayarlar” bölümünden tüm verileri bir kerede silebilirsiniz. Uygulamayı kaldırdığınızda da uygulamanın verileri cihazdan silinir.",
+        "Daha önce oluşturduğunuz kopyalar bunun dışındadır: paylaşılan PDF’ler, yedek dosyaları ve cihaz yedekleri."
+      ]
+    },
+    {
+      "titel": "Haklarınız",
+      "absaetze": [
+        "Bilgi alma (GDPR md. 15), düzeltme (md. 16), silme (md. 17), işlemenin kısıtlanması (md. 18) ve veri taşınabilirliği (md. 20) haklarına sahipsiniz.",
+        "Uygulamadaki girdiler için bu hakları doğrudan kendiniz kullanırsınız: Onları cihazınızda görür, değiştirir, yedekler ve silersiniz. Bizde bulunmadıkları için bu konuda yardımcı olamayız. Diğer her şey için {email} adresine serbest biçimde bir mesaj yeterlidir."
+      ]
+    },
+    {
+      "titel": "İtiraz hakkı",
+      "absaetze": [
+        "Verileri meşru menfaate dayanarak işliyorsak (GDPR md. 6 fıkra 1 bent f), özel durumunuzdan kaynaklanan nedenlerle buna dilediğiniz zaman itiraz edebilirsiniz (GDPR md. 21). {email} adresine serbest biçimde bir mesaj yeterlidir."
+      ]
+    },
+    {
+      "titel": "Şikâyet hakkı",
+      "absaetze": [
+        "Bir veri koruma denetim makamına, örneğin yaşadığınız veya çalıştığınız yerde şikâyette bulunabilirsiniz. Bizim için yetkili makam, Almanya’nın Renanya-Palatina eyaletinin Veri Koruma ve Bilgi Edinme Özgürlüğü Görevlisidir."
+      ]
+    },
+    {
+      "titel": "Değişiklikler",
+      "absaetze": [
+        "Uygulama veya hukuki durum değiştiğinde bu açıklamayı güncelleriz. Güncel sürümü her zaman burada, uygulamada bulabilirsiniz.",
+        "Güncellik: Aralık 2026. Dil sürümleri arasında fark varsa, emredici hukuk kuralları başka bir şey öngörmedikçe Almanca sürüm geçerlidir."
+      ]
+    }
+  ]
+}

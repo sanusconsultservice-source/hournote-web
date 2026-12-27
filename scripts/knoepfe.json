@@ -1,0 +1,18 @@
+{
+  "en": {"e":"Settings","v":"Full version","k":"Restore purchase","p":"Signed on paper","a":"Make changes","s":"Back up data","r":"Restore backup"},
+  "it": {"e":"Impostazioni","v":"Versione completa","k":"Ripristina acquisto","p":"Firmato su carta","a":"Modifica","s":"Esegui backup","r":"Ripristina backup"},
+  "nl": {"e":"Instellingen","v":"Volledige versie","k":"Aankoop herstellen","p":"Op papier ondertekend","a":"Wijzigen","s":"Reservekopie maken","r":"Reservekopie terugzetten"},
+  "pl": {"e":"Ustawienia","v":"Pełna wersja","k":"Przywróć zakup","p":"Podpisana na papierze","a":"Edytuj","s":"Utwórz kopię zapasową","r":"Przywróć kopię zapasową"},
+  "tr": {"e":"Ayarlar","v":"Tam sürüm","k":"Satın almayı geri yükle","p":"Kâğıt üzerinde imzalandı","a":"Değiştir","s":"Verileri yedekle","r":"Yedeği geri yükle"},
+  "uk": {"e":"Параметри","v":"Повна версія","k":"Відновити покупку","p":"Підписано на папері","a":"Змінити","s":"Створити резервну копію","r":"Відновити резервну копію"},
+  "ro": {"e":"Setări","v":"Versiunea completă","k":"Restaurează achiziția","p":"Semnată pe hârtie","a":"Modifică","s":"Creează copie de siguranță","r":"Restaurează copia de siguranță"},
+  "cs": {"e":"Nastavení","v":"Plná verze","k":"Obnovit nákup","p":"Podepsáno na papíře","a":"Upravit","s":"Zálohovat data","r":"Obnovit zálohu"},
+  "hu": {"e":"Beállítások","v":"Teljes verzió","k":"Vásárlás visszaállítása","p":"Papíron aláírva","a":"Módosítás","s":"Biztonsági mentés","r":"Mentés visszaállítása"},
+  "ko": {"e":"설정","v":"정식 버전","k":"구매 복원","p":"종이에 서명함","a":"수정","s":"데이터 백업","r":"백업 복원"},
+  "id": {"e":"Setelan","v":"Versi lengkap","k":"Pulihkan pembelian","p":"Ditandatangani di kertas","a":"Ubah","s":"Cadangkan data","r":"Pulihkan cadangan"},
+  "vi": {"e":"Cài đặt","v":"Bản đầy đủ","k":"Khôi phục giao dịch mua","p":"Đã ký trên giấy","a":"Sửa","s":"Sao lưu dữ liệu","r":"Khôi phục bản sao lưu"},
+  "th": {"e":"ตั้งค่า","v":"เวอร์ชันเต็ม","k":"กู้คืนการซื้อ","p":"เซ็นบนกระดาษแล้ว","a":"แก้ไข","s":"สำรองข้อมูล","r":"กู้คืนข้อมูลสำรอง"},
+  "bn": {"e":"সেটিংস","v":"পূর্ণ সংস্করণ","k":"কেনাকাটা ফিরিয়ে আনুন","p":"কাগজে স্বাক্ষরিত","a":"বদলান","s":"ডেটা ব্যাকআপ করুন","r":"ব্যাকআপ ফিরিয়ে আনুন"},
+  "ur": {"e":"ترتیبات","v":"مکمل ورژن","k":"خریداری بحال کریں","p":"کاغذ پر دستخط شدہ","a":"تبدیل کریں","s":"ڈیٹا کا بیک اپ لیں","r":"بیک اپ بحال کریں"},
+  "fa": {"e":"تنظیمات","v":"نسخه کامل","k":"بازیابی خرید","p":"امضاشده روی کاغذ","a":"تغییر","s":"پشتیبان‌گیری از داده‌ها","r":"بازیابی نسخه پشتیبان"}
+}

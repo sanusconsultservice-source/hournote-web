@@ -1,0 +1,195 @@
+{
+  "impressum": [
+    {
+      "titel": "Informasi menurut § 5 DDG (Undang-Undang Layanan Digital Jerman)",
+      "absaetze": [
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman"
+      ]
+    },
+    {
+      "titel": "Kontak",
+      "absaetze": [
+        "Telepon: {telefon}\nEmail: {email}"
+      ]
+    },
+    {
+      "titel": "Pajak pertambahan nilai",
+      "absaetze": [
+        "Nomor identifikasi PPN menurut § 27 a Undang-Undang PPN Jerman: {ustId}"
+      ]
+    },
+    {
+      "titel": "Penanggung jawab konten menurut § 18 ayat 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Penyelesaian sengketa konsumen",
+      "absaetze": [
+        "Kami tidak berkewajiban dan tidak bersedia mengikuti proses penyelesaian sengketa di lembaga arbitrase konsumen."
+      ]
+    },
+    {
+      "titel": "Tanggung jawab atas konten",
+      "absaetze": [
+        "Konten aplikasi ini dibuat dengan cermat. Namun, kami tidak dapat menjamin kebenaran, kelengkapan, dan kemutakhirannya.",
+        "{app} membantu Anda mencatat dan menjumlahkan jam kerja. Aplikasi ini tidak menggantikan nasihat hukum atau pajak. Periksa data Anda sebelum menandatangani atau menyerahkan lembar jam kerja."
+      ]
+    },
+    {
+      "titel": "Hak cipta",
+      "absaetze": [
+        "Teks, gambar, dan kode program aplikasi ini dilindungi hukum hak cipta Jerman. Penggandaan, pengubahan, dan penyebaran di luar batas hukum hak cipta memerlukan persetujuan tertulis dari penyedia. Lembar jam kerja Anda adalah milik Anda dan boleh digunakan sesuka Anda."
+      ]
+    },
+    {
+      "titel": "Terakhir diperbarui",
+      "absaetze": [
+        "Desember 2026. Jika versi bahasa berbeda, versi bahasa Jerman yang berlaku, kecuali hukum yang bersifat wajib menentukan lain."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Singkatnya",
+      "absaetze": [
+        "{app} menyimpan lembar jam kerja Anda di perangkat Anda. Tidak ada akun dan tidak ada server milik kami. Kami tidak dapat melihat isian Anda.",
+        "Yang diteruskan hanyalah yang Anda sendiri bagikan, cetak, atau cadangkan. Aplikasi ini tidak memuat iklan maupun layanan analisis."
+      ]
+    },
+    {
+      "titel": "Penanggung jawab",
+      "absaetze": [
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman\nTelepon: {telefon}\nEmail: {email}",
+        "Kami bertanggung jawab atas pemrosesan yang kami lakukan sendiri, misalnya saat Anda mengirim email kepada kami. Isian di aplikasi sepenuhnya ada pada Anda."
+      ]
+    },
+    {
+      "titel": "Data yang ada di aplikasi",
+      "absaetze": [
+        "Aplikasi hanya menyimpan yang Anda isi sendiri. Semua data bersifat sukarela. Untuk sebuah lembar jam kerja diperlukan setidaknya nama, lokasi kerja, dan jam kerja.",
+        "Profil: nama, pekerjaan, perusahaan, nomor telepon, nomor karyawan, dan nomor polisi kendaraan.",
+        "Lokasi kerja: nama, alamat, nomor telepon, departemen atau pusat biaya, narahubung beserta jabatan, zona waktu, dan jarak.",
+        "Lembar jam kerja: tanggal, mulai, selesai dan istirahat, nama shift, catatan, serta kolom yang Anda aktifkan, seperti perjalanan kerja, waktu perjalanan, waktu siaga, pesanan, pekerjaan yang dilakukan, dan material.",
+        "Pengeluaran dan foto: tanggal, tujuan, jumlah dan mata uang pengeluaran, foto bukti, hasil kerja, dan lembar jam kerja kertas, serta keterangan foto Anda.",
+        "Tim: nama dan jam kerja orang yang Anda tulis di lembar jam kerja bersama.",
+        "Data kontrak: target jam, tunjangan, dan hari libur, jika Anda mengisinya. Aplikasi hanya memakainya untuk menghitung ringkasan Anda sendiri. Data ini tidak muncul di PDF.",
+        "Tanda tangan dengan nama, jabatan, dan tanggal.",
+        "Ringkasan bulanan: jam yang Anda isi dari slip gaji.",
+        "Setelan: misalnya bahasa, tampilan, bidang, shift, dan jam pengingat."
+      ]
+    },
+    {
+      "titel": "Penyimpanan di perangkat",
+      "absaetze": [
+        "Semua isian berada di ruang penyimpanan aplikasi yang terlindungi di perangkat Anda. Aplikasi tidak mengirimkannya kepada kami maupun pihak ketiga. Aplikasi berfungsi tanpa internet; hanya pembelian yang memerlukan koneksi.",
+        "Akses ke penyimpanan ini diperlukan agar aplikasi melakukan yang Anda minta (§ 25 ayat 2 nomor 2 TDDDG).",
+        "Jika Anda memakai pencadangan perangkat dari sistem operasi, seperti cadangan iCloud dari Apple atau cadangan di akun Google, data aplikasi ini dapat ikut tercakup seperti data aplikasi lain. Anda menentukan di setelan perangkat apakah pencadangan ini berjalan. Ketentuan Apple atau Google berlaku. Kami tidak memiliki akses ke sana.",
+        "Aplikasi tidak memiliki kata sandi sendiri. Karena itu, lindungi perangkat Anda dengan kunci layar."
+      ]
+    },
+    {
+      "titel": "Tanda tangan",
+      "absaetze": [
+        "Tanda tangan disimpan sebagai garis yang digambar agar muncul di lembar jam kerja. Aplikasi tidak merekam tekanan dan kecepatan menulis. Aplikasi tidak membandingkan tanda tangan dan tidak mengenali siapa pun darinya.",
+        "Setiap tanda tangan hanya milik satu lembar jam kerja. Aplikasi tidak menawarkannya untuk lembar lain."
+      ]
+    },
+    {
+      "titel": "Kamera dan foto",
+      "absaetze": [
+        "Foto hanya masuk ke aplikasi jika Anda sendiri mengambil atau memilihnya. Untuk itu aplikasi membuka kamera atau pemilih gambar perangkat Anda. Aplikasi tidak menelusuri foto Anda dan hanya melihat gambar yang Anda pilih.",
+        "Sebelum menyimpan, aplikasi memperkecil gambar dan membuatnya ulang. Lokasi pengambilan dan keterangan tambahan lain dari kamera dihilangkan. Aplikasi tidak membaca apa pun dari gambar, termasuk jam atau jumlah uang, dan tidak mengenali orang.",
+        "Foto berada di penyimpanan aplikasi. Jika Anda menghapus foto, pengeluaran, atau lembar jam kerja, aplikasi juga menghapus gambarnya. Foto asli di koleksi foto Anda tidak terpengaruh."
+      ]
+    },
+    {
+      "titel": "Data tentang orang lain",
+      "absaetze": [
+        "Lembar jam kerja dapat memuat data orang lain, seperti nama, jabatan, dan tanda tangan orang yang mengonfirmasi jam Anda. Isi hanya yang diperlukan untuk lembar jam kerja. Anda bertanggung jawab atas data ini, dan untuk penggunaan kerja mungkin juga perusahaan Anda.",
+        "Jika Anda membuat lembar jam kerja untuk tim, di dalamnya tercantum nama dan jam kerja rekan Anda. Pastikan dulu dengan perusahaan bahwa Anda boleh melakukannya, dan serahkan lembar hanya kepada pihak yang dituju.",
+        "Jangan memotret siapa pun tanpa persetujuan atau hal rahasia, seperti dokumen pelanggan atau area yang melarang pemotretan.",
+        "Jangan mengisi data tentang pasien, penghuni, atau pelanggan yang tidak perlu ada di lembar jam kerja."
+      ]
+    },
+    {
+      "titel": "Saat Anda membagikan, mencetak, atau mencadangkan",
+      "absaetze": [
+        "Saat membagikan, aplikasi menyerahkan PDF yang sudah jadi kepada aplikasi yang Anda pilih, misalnya aplikasi email atau WhatsApp. Saat mencetak, PDF dikirim ke layanan cetak perangkat Anda. Sejak itu berlaku ketentuan penyedia tersebut dan penerimanya.",
+        "Salinan untuk lokasi kerja tidak memuat perjalanan kerja, waktu jauh dari rumah, nomor karyawan, nomor polisi, pengeluaran, dan foto. Salinan untuk perusahaan memuatnya. Jika ada tim di lembar tersebut, kedua salinan memuat nama dan jam kerja anggotanya.",
+        "Dengan “Cadangkan data” Anda membuat file berisi semua isian, tanda tangan, dan foto. File ini tidak dienkripsi. Simpan di tempat yang Anda percayai."
+      ]
+    },
+    {
+      "titel": "Izin dan notifikasi",
+      "absaetze": [
+        "Aplikasi baru meminta izin notifikasi saat Anda mengaktifkan pengingat. Perangkat Anda menjadwalkan pengingat sendiri, tanpa server. Notifikasi memuat nama lokasi kerja. Tergantung setelan perangkat, nama ini terlihat di layar kunci.",
+        "Aplikasi memakai kamera dan foto hanya saat Anda menambahkan foto. Tergantung perangkat, Anda akan dimintai izin kamera. Aplikasi tidak mengakses lokasi, mikrofon, dan kontak.",
+        "Jika Anda mengaktifkannya, aplikasi hanya terbuka dengan Face ID, Touch ID, sidik jari, atau kode perangkat Anda. Pemeriksaan dilakukan oleh sistem operasi. Aplikasi hanya mengetahui apakah pemeriksaan berhasil dan tidak menerima data wajah maupun sidik jari."
+      ]
+    },
+    {
+      "titel": "Tanpa iklan, tanpa pelacakan",
+      "absaetze": [
+        "Aplikasi tidak memuat iklan, layanan analisis, maupun pengenal yang dapat dipakai untuk mengenali Anda kembali. Kami tidak membuat profil dan tidak mengambil keputusan otomatis."
+      ]
+    },
+    {
+      "titel": "App Store dan Google Play",
+      "absaetze": [
+        "Anda mendapatkan aplikasi melalui App Store dari Apple atau Google Play. Saat mengunduh, membayar, dan memperbarui, pengelola toko memproses data seperti akun pelanggan, data pembayaran, dan waktu. Pengelola tersebut bertanggung jawab atas hal itu. Kebijakan privasi Apple (apple.com/legal/privacy) dan Google (policies.google.com/privacy) berlaku.",
+        "Kami menerima laporan penjualan dari pengelola dan dapat melihat data pesanan tertentu seperti nomor pesanan, waktu, jumlah, dan negara, misalnya untuk pengembalian dana. Kami tidak menerima data pembayaran seperti nomor rekening atau kartu. Dasar hukumnya adalah Pasal 6 ayat 1 huruf b GDPR (kontrak) dan huruf c GDPR (kewajiban pajak).",
+        "Jika Anda mengizinkan perangkat membagikan data diagnostik kepada pengembang aplikasi, Apple dan Google menyediakan laporan kerusakan kepada kami. Laporan memuat data teknis seperti model perangkat dan versi sistem operasi, tetapi tidak memuat lembar jam kerja. Dasar hukumnya adalah kepentingan sah kami atas aplikasi yang bebas kesalahan (Pasal 6 ayat 1 huruf f GDPR). Anda dapat menonaktifkannya kapan saja di setelan perangkat."
+      ]
+    },
+    {
+      "titel": "Pembelian di aplikasi",
+      "absaetze": [
+        "Lembar jam kerja pertama di aplikasi dan satu lembar kosong untuk dicetak gratis. Versi lengkap dibeli melalui App Store atau Google Play. Di sana aplikasi menanyakan harga dan apakah Anda sudah membeli versi lengkap. Permintaan ini berjalan antara perangkat Anda dan Apple atau Google, bukan melalui server kami. Lembar jam kerja Anda tidak dikirimkan.",
+        "Di perangkat Anda, aplikasi mengingat apakah versi lengkap sudah dibeli dan apakah lembar jam kerja gratis serta lembar kosong gratis sudah terpakai. Catatan ini tetap ada meskipun Anda menghapus semua data, agar pembelian Anda tidak hilang. Catatan ini hilang jika Anda menghapus aplikasi. Akses ini diperlukan agar aplikasi melakukan yang Anda minta (§ 25 ayat 2 nomor 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Jika Anda menulis kepada kami",
+      "absaetze": [
+        "Jika Anda mengirim email, kami memproses alamat dan isinya untuk membalas Anda. Dasar hukumnya adalah Pasal 6 ayat 1 huruf b GDPR jika menyangkut pembelian Anda, selain itu Pasal 6 ayat 1 huruf f GDPR. Kepentingan sah kami adalah menjawab pertanyaan dan memperbaiki aplikasi.",
+        "Kotak surat kami berada di Google (Gmail). Data dapat dikirim ke Amerika Serikat. Rinciannya ada di kebijakan privasi Google (policies.google.com/privacy).",
+        "Kami menghapus pesan segera setelah tidak diperlukan lagi dan tidak ada kewajiban penyimpanan menurut hukum. Mohon jangan mengirimkan lembar jam kerja yang sudah diisi."
+      ]
+    },
+    {
+      "titel": "Berapa lama data disimpan",
+      "absaetze": [
+        "Isian Anda tetap di perangkat sampai Anda menghapusnya. Anda dapat menghapus lembar jam kerja, lokasi kerja, dan shift satu per satu, atau semua data sekaligus di “Setelan”. Jika Anda menghapus aplikasi, datanya juga dihapus dari perangkat.",
+        "Salinan yang Anda buat sebelumnya tidak terpengaruh: PDF yang dibagikan, file cadangan, dan cadangan perangkat."
+      ]
+    },
+    {
+      "titel": "Hak Anda",
+      "absaetze": [
+        "Anda berhak atas akses (Pasal 15 GDPR), perbaikan (Pasal 16), penghapusan (Pasal 17), pembatasan pemrosesan (Pasal 18), dan portabilitas data (Pasal 20).",
+        "Untuk isian di aplikasi, Anda menjalankan hak ini secara langsung: Anda melihat, mengubah, mencadangkan, dan menghapusnya di perangkat Anda. Kami tidak dapat membantu karena kami tidak memilikinya. Untuk hal lain, cukup kirim pesan bebas ke {email}."
+      ]
+    },
+    {
+      "titel": "Hak untuk menolak",
+      "absaetze": [
+        "Jika kami memproses data berdasarkan kepentingan sah (Pasal 6 ayat 1 huruf f GDPR), Anda dapat menolaknya kapan saja dengan alasan yang timbul dari situasi khusus Anda (Pasal 21 GDPR). Cukup kirim pesan bebas ke {email}."
+      ]
+    },
+    {
+      "titel": "Hak untuk mengadu",
+      "absaetze": [
+        "Anda dapat mengadu kepada otoritas pelindungan data, misalnya di tempat Anda tinggal atau bekerja. Otoritas yang berwenang untuk kami adalah Komisioner Negara Bagian untuk Pelindungan Data dan Kebebasan Informasi Rheinland-Pfalz, Jerman."
+      ]
+    },
+    {
+      "titel": "Perubahan",
+      "absaetze": [
+        "Kami menyesuaikan kebijakan ini jika aplikasi atau hukum berubah. Versi terbaru selalu ada di sini di dalam aplikasi.",
+        "Terakhir diperbarui: Desember 2026. Jika versi bahasa berbeda, versi bahasa Jerman yang berlaku, kecuali hukum yang bersifat wajib menentukan lain."
+      ]
+    }
+  ]
+}

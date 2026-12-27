@@ -1,0 +1,264 @@
+{
+  "name": "Türkçe",
+  "ort": "tr_TR",
+  "untertitel": "İmzalı çalışma çizelgeleri",
+  "zumInhalt": "İçeriğe geç",
+  "sprache": "Dil",
+  "menue": "Sayfalar",
+  "nav": {
+    "start": "Ana sayfa",
+    "support": "Destek",
+    "datenschutz": "Gizlilik",
+    "impressum": "Yasal bilgiler"
+  },
+  "start": {
+    "titel": "HourNote: çalışma çizelgesini doldurun, imzalatın, PDF olarak gönderin",
+    "beschreibung": "HourNote, farklı yerlerde çalışan herkes için çalışma çizelgesi uygulamasıdır. Saatlerinizi girin, yerinde imzalatın, PDF olarak paylaşın. Bir kez 9,99 €, abonelik yok.",
+    "h1": "Çalışma çizelgeniz, hemen yerinde imzalı",
+    "lead": "Saatlerinizi girin, telefonda imzalatın ve hazır çizelgeyi PDF olarak gönderin. Farklı yerlerde çalışan herkes için.",
+    "kurz": [
+      "Bir kez 9,99 €, abonelik yok",
+      "İlk çalışma çizelgesi ücretsiz",
+      "Veriler telefonunuzda, hesap gerekmez"
+    ],
+    "bald": "iPhone ve Android için hazırlanıyor",
+    "baldText": "Henüz mevcut değil. Hazır olduğunda App Store ve Google Play bağlantılarını burada bulacaksınız.",
+    "bilder": {
+      "start": "Haftanın saatlerini gösteren ana ekran",
+      "zettel": "Günleri ve haftalık toplamı gösteren çalışma çizelgesi",
+      "unterschrift": "Parmakla imza",
+      "vorschau": "Hazır PDF’nin önizlemesi"
+    },
+    "bilderHinweis": "Görseller uygulamadan alınmıştır. Tüm adlar ve saatler uydurmadır.",
+    "wegTitel": "Nasıl çalışır",
+    "weg": [
+      [
+        "Girin",
+        "Başlangıç, bitiş ve mola yeterlidir. Aynı olan günleri tek seferde doldurursunuz. Uygulama saatleri toplar, gece vardiyalarında da."
+      ],
+      [
+        "İmzalatın",
+        "Siz ve çalışma yeriniz telefonda parmakla imzalarsınız. Ardından çizelge kilitlenir."
+      ],
+      [
+        "Gönderin",
+        "PDF’yi e-posta veya WhatsApp ile gönderin ya da yazdırın. Sizin nüshanız arşivde kalır."
+      ]
+    ],
+    "kannTitel": "HourNote neler yapabilir",
+    "kann": [
+      [
+        "orte",
+        "Birden çok çalışma yeri",
+        "Bir kez ekleyin, hep yeniden kullanın. Birkaç yerde geçen bir hafta tek ortak çizelgeye ya da ayrı çizelgelere sığar."
+      ],
+      [
+        "felder",
+        "Her sektör için",
+        "Bakım, inşaat, teknik, temizlik, güvenlik ve daha fazlası: Yalnızca ihtiyacınız olan alanları açarsınız, örneğin iş emri, malzeme veya yol süresi."
+      ],
+      [
+        "zwei",
+        "İki nüsha",
+        "Şirket tüm bilgileri alır. Çalışma yeri, çizelgeyi iş yolu, personel numarası, araç plakası, masraflar ve fotoğraflar olmadan alır."
+      ],
+      [
+        "belege",
+        "Masraflar ve fotoğraflar",
+        "Fişi fotoğraflanmış harcamalar ve biten işin görselleri, şirketinize giden PDF’ye ek olarak girer."
+      ],
+      [
+        "team",
+        "Ekip çizelgesi",
+        "Aynı çalışma yerindeki birkaç kişi için tek çizelge, örneğin şantiyede."
+      ],
+      [
+        "ueber",
+        "Fazla mesai ve zamlar",
+        "Sözleşmenizdeki hedef saatleri ve zamları girin. Uygulama fazla mesainizi ve zamlı saatlerinizi sayar."
+      ],
+      [
+        "monat",
+        "Aylık özet",
+        "Saatlerinizi maaş bordronuzla karşılaştırın."
+      ],
+      [
+        "glocke",
+        "Hatırlatma",
+        "İsterseniz telefonunuz, son vardiya bitmeden önce imza hâlâ eksikse size haber verir."
+      ],
+      [
+        "papier",
+        "Kâğıtta da",
+        "Boş çizelgeyi yazdırıp elle doldurun. Hazır bir kâğıt çizelgeyi fotoğraf olarak saklarsınız."
+      ]
+    ],
+    "datenTitel": "Verileriniz telefonunuzda kayıtlıdır",
+    "datenText": "Hesap yok, bize ait sunucu yok, reklam yok, izleme yok. Girdiklerinizi göremeyiz. Yalnızca sizin paylaştığınız, yazdırdığınız veya yedeklediğiniz veriler aktarılır.",
+    "datenLink": "Gizlilik politikasını okuyun",
+    "preisTitel": "Bir kez 9,99 €, abonelik yok",
+    "frei": "Ücretsiz",
+    "freiPunkte": [
+      "İlk çalışma çizelgeniz, imzalar ve PDF ile",
+      "Yazdırmak için bir boş çizelge",
+      "Aylık özet ve yedekleme",
+      "Girdiklerinizi görüntüleme, değiştirme, paylaşma ve silme"
+    ],
+    "voll": "Tam sürüm",
+    "preis": "9,99 €",
+    "einmalig": "bir kez",
+    "vollPunkte": [
+      "İstediğiniz kadar çalışma çizelgesi",
+      "Haftada istediğiniz kadar çalışma yeri",
+      "Yazdırmak için istediğiniz kadar boş çizelge",
+      "Bir kez ödeyin, abonelik yok"
+    ],
+    "preisFuss": "Almanya için planlanan fiyat. Diğer ülkelerde farklı olabilir. Mağaza, satın almadan önce size kesin fiyatı gösterir.",
+    "mehr": "Sık sorulan sorular ve iletişim"
+  },
+  "support": {
+    "titel": "HourNote desteği",
+    "beschreibung": "HourNote için yardım: satın alma, kullanım ve yedekleme hakkında sık sorulan sorular ve iletişim bilgileri.",
+    "h1": "Destek",
+    "lead": "Sık sorulan soruların yanıtlarını burada bulabilirsiniz. Sorunuz burada yoksa bize yazın.",
+    "rolle": "Kurucu · Sanus Consult",
+    "email": "E-posta",
+    "telefon": "Telefon",
+    "land": "Almanya",
+    "hinweis": "Bir hata olduğunda cihaz modeliniz, işletim sisteminin sürümü ve hatanın ne zaman ortaya çıktığına dair kısa bir açıklama bize yardımcı olur. Lütfen bize doldurulmuş çalışma çizelgeleri göndermeyin.",
+    "faqTitel": "Sık sorulan sorular",
+    "faq": [
+      [
+        "Satın alma ve fiyat",
+        [
+          [
+            "HourNote ne kadar?",
+            "HourNote bir kez 9,99 € tutar. Bir kez öder ve sonrasında tam sürümü başka bir ücret ödemeden kullanırsınız. Abonelik yoktur. Önce uygulamayı ücretsiz deneyebilirsiniz. Fiyat Almanya için geçerlidir. Diğer ülkelerde farklı olabilir, mağaza fiyatı satın almadan önce gösterir."
+          ],
+          [
+            "Neler ücretsiz?",
+            "İndirme, ilk çalışma çizelgeniz ve yazdırmak için bir boş çizelge. İlk çalışma çizelgesi, bir çalışma yerinde bir haftayı kapsar, imzalar ve PDF dahildir."
+          ],
+          [
+            "Satın almadan neleri kullanmaya devam edebilirim?",
+            "Girdiğiniz her şeyi her zaman görüntüleyebilir, değiştirebilir, paylaşabilir, yedekleyebilir ve silebilirsiniz. Aylık özet de ücretsiz kalır. Tam sürüm, sonraki her çalışma çizelgesi için, aynı haftadaki ikinci bir çalışma yeri için ve yazdırılacak başka boş çizelgeler için gerekir."
+          ],
+          [
+            "Yeni bir telefonum var. Yeniden satın almam gerekir mi?",
+            "Hayır, aynı mağazada aynı hesabı kullandığınız sürece gerekmez. “{e}” › “{v}” bölümünü açın ve “{k}” seçeneğine dokunun. Satın alma, Apple ile Google arasında aktarılamaz."
+          ],
+          [
+            "Paramı nasıl geri alırım?",
+            "Satın alma işlemini mağaza yürütür. Bu nedenle iadeyi Apple’dan reportaproblem.apple.com adresinde veya Google Play hesabınızda talep edin. Sonuç alamazsanız bize yazın."
+          ]
+        ]
+      ],
+      [
+        "Çalışma çizelgesi ve imza",
+        [
+          [
+            "Çalışma yeri nasıl imzalar?",
+            "Telefonunuzu kısaca verin. Kişi adını yazar ve parmakla imzalar. Orada yalnızca kâğıt üzerinde imzalanıyorsa çizelgeyi yazdırın ve ardından “{p}” ile arşive koyun."
+          ],
+          [
+            "Şirketim telefondaki imzayı kabul eder mi?",
+            "Buna şirketiniz karar verir. En iyisi ilk işten önce sormaktır. Kâğıt üzerinde imza istiyorsa her çizelgeyi yazdırabilirsiniz."
+          ],
+          [
+            "İmzalı bir çizelgeyi değiştirebilir miyim?",
+            "Evet, “{a}” ile. Bu sırada tüm imzalar kaldırılır ve iki tarafın da yeniden imzalaması gerekir. Böylece imza her zaman çizelgedeki saatlerle uyuşur."
+          ],
+          [
+            "Uygulama gece vardiyalarını ve molaları nasıl hesaplar?",
+            "Bitiş başlangıçtan önceyse vardiya gece yarısını aşar. Başladığı güne sayılır. Molaları süre olarak veya saatleriyle girersiniz, toplamdan düşülür."
+          ],
+          [
+            "Uygulama fazla mesaiyi ve zamları hesaplar mı?",
+            "Evet, sözleşmenizden kendiniz girdiğiniz değerlerle. Uygulama oran önermez ve kontrol etmez. Para değil, saat sayar. PDF’de bunlar yer almaz, özet yalnızca sizin içindir."
+          ],
+          [
+            "Kâğıt bir çizelgeyi fotoğraflayabilir miyim?",
+            "Evet. Fotoğrafı ilgili haftaya ve çalışma yerine kaydedersiniz. Uygulama fotoğrafı okumaz. Toplamın ve aylık özetin doğru olması için saatleri kendiniz girin."
+          ],
+          [
+            "Uygulama hangi meslekler için?",
+            "Saatlerini farklı yerlerde onaylatan herkes için. “{e}” bölümünde sektörünüzü seçin, uygun alanlar açılır. Her alan ayrı ayrı değiştirilebilir."
+          ]
+        ]
+      ],
+      [
+        "Veriler ve yedekleme",
+        [
+          [
+            "Verilerim telefonda mı kalır?",
+            "Evet. Girdikleriniz telefonunuza kaydedilir ve bize aktarılmaz. Hesap ve bize ait sunucu yoktur, bu yüzden onları göremeyiz. Yalnızca sizin paylaştığınız, yazdırdığınız veya yedeklediğiniz veriler aktarılır. Telefonunuzda Apple veya Google cihaz yedeklemesi açıksa girdikleriniz bu yedekte yer alabilir."
+          ],
+          [
+            "Uygulamayı kilitleyebilir miyim?",
+            "Evet. “{e}” bölümünde Face ID, Touch ID, parmak izi veya cihaz kodunu açın. Uygulama bunu açılışta ve bir aradan sonra ister."
+          ],
+          [
+            "Çalışma çizelgelerimi nasıl yedeklerim?",
+            "“{e}” bölümünde “{s}” seçeneğine dokunun ve dosyayı güvendiğiniz bir yerde saklayın. Dosya şifreli değildir, imzaları ve fotoğrafları da içerir."
+          ],
+          [
+            "Yeni bir telefona nasıl geçerim?",
+            "Eski cihazda verilerinizi yedekleyin, dosyayı yeni cihaza aktarın ve orada “{e}” bölümünde “{r}” seçeneğine dokunun."
+          ],
+          [
+            "Uygulamayı silersem ne olur?",
+            "Girdikleriniz de cihazdan silinir. Önce bir yedek alın."
+          ]
+        ]
+      ],
+      [
+        "Cihazlar ve diller",
+        [
+          [
+            "HourNote hangi cihazlarda çalışır?",
+            "İşletim sistemi sürümü 16 veya üzeri olan iPhone ve iPad’lerde ve Android 8 veya üzeri Android cihazlarda."
+          ],
+          [
+            "HourNote hangi dillerde var?",
+            "On dilde: Almanca, İngilizce, İspanyolca, Fransızca, Portekizce, Rusça, Çince, Japonca, Hintçe ve Arapça. PDF’nin dilini uygulamanın dilinden ayrı seçersiniz."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "HourNote gizlilik politikası",
+    "beschreibung": "HourNote uygulaması ve bu web sitesi için gizlilik politikası.",
+    "h1": "Gizlilik politikası",
+    "lead": "HourNote uygulaması ve bu web sitesi için geçerlidir."
+  },
+  "impressum": {
+    "titel": "HourNote yasal bilgileri",
+    "beschreibung": "HourNote uygulamasının ve bu web sitesinin yasal bilgileri.",
+    "h1": "Yasal bilgiler",
+    "lead": "HourNote uygulaması ve bu web sitesi için geçerlidir."
+  },
+  "webDatenschutz": {
+    "titel": "Bu web sitesi",
+    "absaetze": [
+      "Web sitesi, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA şirketinin hizmeti olan GitHub Pages üzerinde barındırılır. Bir sayfa açtığınızda GitHub, günlüklerde teknik olarak gerekli verileri işler; bunlar arasında IP adresiniz, zaman, açılan sayfa, tarayıcı ve işletim sistemi bulunur.",
+      "Bu, web sitesini göstermek ve güvenli biçimde işletmek için gereklidir. Hukuki dayanak, bu konudaki meşru menfaatimizdir (GDPR md. 6 f. 1 bent f). Günlüklerin kapsamı ve saklama süresi üzerinde etkimiz yoktur. Bu sırada veriler ABD’ye aktarılabilir. Ayrıntılar GitHub’ın gizlilik bildiriminde yer alır (docs.github.com/site-policy).",
+      "Web sitesi çerez kullanmaz, ziyaretleri ölçmez ve başka sağlayıcılardan yazı tipi, görsel veya betik yüklemez. Ancak başka bir siteye giden bir bağlantıya dokunduğunuzda o sitenin koşulları geçerli olur."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Bağlantılar",
+    "absaetze": [
+      "Bu web sitesi, başka sağlayıcıların sayfalarına bağlantılar içerir. İçeriklerinden bu sağlayıcılar sorumludur. Bağlantıları koyduğumuzda herhangi bir hukuka aykırılık görünmüyordu. Bir ihlal öğrenirsek bağlantıyı kaldırırız."
+    ]
+  },
+  "fehlt": {
+    "titel": "Sayfa bulunamadı",
+    "text": "Bu sayfa yok (veya artık yok).",
+    "link": "Ana sayfaya git"
+  },
+  "storeApple": "HourNote’u App Store’dan indirin",
+  "storeGoogle": "HourNote’u Google Play’den indirin",
+  "nochNicht": "Uygulama henüz Türkçe değil. Şimdilik örneğin İngilizce olarak kullanabilirsiniz.",
+  "bilderEnglisch": "Görseller uygulamanın İngilizce sürümünden alınmıştır. Tüm adlar ve saatler uydurmadır."
+}

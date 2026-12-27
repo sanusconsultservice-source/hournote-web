@@ -1,0 +1,264 @@
+{
+  "name": "Tiếng Việt",
+  "ort": "vi_VN",
+  "untertitel": "Bảng chấm công ký tại chỗ",
+  "zumInhalt": "Đến nội dung",
+  "sprache": "Ngôn ngữ",
+  "menue": "Các trang",
+  "nav": {
+    "start": "Trang chủ",
+    "support": "Hỗ trợ",
+    "datenschutz": "Quyền riêng tư",
+    "impressum": "Nhà cung cấp"
+  },
+  "start": {
+    "titel": "HourNote: điền, ký và gửi bảng chấm công dưới dạng PDF",
+    "beschreibung": "HourNote là ứng dụng bảng chấm công cho những người làm việc ở nhiều nơi khác nhau. Nhập giờ làm, lấy chữ ký tại chỗ và chia sẻ PDF. Trả một lần 9,99 €, không thuê bao.",
+    "h1": "Bảng chấm công của bạn, ký ngay tại chỗ",
+    "lead": "Nhập giờ làm, lấy chữ ký trên điện thoại và gửi bảng đã hoàn tất dưới dạng PDF. Dành cho mọi người làm việc ở nhiều nơi khác nhau.",
+    "kurz": [
+      "Trả một lần 9,99 €, không thuê bao",
+      "Bảng chấm công đầu tiên miễn phí",
+      "Dữ liệu trên điện thoại của bạn, không cần tài khoản"
+    ],
+    "bald": "Sắp có cho iPhone và Android",
+    "baldText": "Hiện chưa có. Khi ra mắt, liên kết đến App Store và Google Play sẽ nằm ở đây.",
+    "bilder": {
+      "start": "Màn hình chính với số giờ trong tuần",
+      "zettel": "Bảng chấm công với các ngày và tổng tuần",
+      "unterschrift": "Ký bằng ngón tay",
+      "vorschau": "Xem trước PDF đã hoàn tất"
+    },
+    "bilderHinweis": "Hình ảnh từ ứng dụng. Mọi tên và giờ đều là hư cấu.",
+    "wegTitel": "Cách hoạt động",
+    "weg": [
+      [
+        "Nhập giờ",
+        "Chỉ cần giờ bắt đầu, kết thúc và giải lao. Những ngày giống nhau có thể điền cùng lúc. Ứng dụng cộng số giờ, kể cả ca đêm."
+      ],
+      [
+        "Lấy chữ ký",
+        "Bạn và nơi làm việc ký bằng ngón tay trên điện thoại. Sau đó bảng sẽ bị khóa."
+      ],
+      [
+        "Gửi đi",
+        "Gửi PDF qua email hoặc WhatsApp, hoặc in ra. Bản của bạn vẫn nằm trong mục lưu trữ."
+      ]
+    ],
+    "kannTitel": "HourNote làm được gì",
+    "kann": [
+      [
+        "orte",
+        "Nhiều nơi làm việc",
+        "Tạo một lần, dùng lại mãi. Một tuần ở nhiều nơi có thể gộp vào một bảng chung hoặc tách thành từng bảng."
+      ],
+      [
+        "felder",
+        "Cho mọi ngành nghề",
+        "Chăm sóc, xây dựng, kỹ thuật, vệ sinh, bảo vệ và nhiều ngành khác: bạn chỉ bật những mục cần thiết, ví dụ đơn hàng, vật tư hoặc thời gian di chuyển."
+      ],
+      [
+        "zwei",
+        "Hai bản",
+        "Công ty nhận mọi thông tin. Nơi làm việc nhận bảng không có quãng đường đi làm, mã nhân viên, biển số xe, chi phí và ảnh."
+      ],
+      [
+        "belege",
+        "Chi phí và ảnh",
+        "Các khoản chi kèm ảnh hóa đơn và hình ảnh kết quả công việc được đính kèm vào PDF cho công ty của bạn."
+      ],
+      [
+        "team",
+        "Bảng của nhóm",
+        "Một bảng cho nhiều người ở cùng nơi làm việc, ví dụ tại công trường."
+      ],
+      [
+        "ueber",
+        "Tăng ca và phụ cấp",
+        "Nhập giờ định mức và phụ cấp theo hợp đồng của bạn. Ứng dụng sẽ tính giờ tăng ca và giờ có phụ cấp."
+      ],
+      [
+        "monat",
+        "Tổng quan tháng",
+        "So sánh số giờ của bạn với phiếu lương."
+      ],
+      [
+        "glocke",
+        "Nhắc nhở",
+        "Nếu bạn muốn, điện thoại sẽ nhắc trước khi ca cuối kết thúc mà vẫn còn thiếu chữ ký."
+      ],
+      [
+        "papier",
+        "Cả trên giấy",
+        "In bảng trống và điền bằng tay. Bảng giấy đã hoàn tất có thể lưu dưới dạng ảnh."
+      ]
+    ],
+    "datenTitel": "Dữ liệu của bạn được lưu trên điện thoại của bạn",
+    "datenText": "Không tài khoản, không máy chủ của chúng tôi, không quảng cáo, không theo dõi. Chúng tôi không thể xem nội dung bạn nhập. Chỉ những gì bạn tự chia sẻ, in hoặc sao lưu mới được chuyển đi.",
+    "datenLink": "Đọc chính sách quyền riêng tư",
+    "preisTitel": "Trả một lần 9,99 €, không thuê bao",
+    "frei": "Miễn phí",
+    "freiPunkte": [
+      "Bảng chấm công đầu tiên của bạn, có chữ ký và PDF",
+      "Một bảng trống để in",
+      "Tổng quan tháng và sao lưu",
+      "Xem, sửa, chia sẻ và xóa những gì bạn đã nhập"
+    ],
+    "voll": "Bản đầy đủ",
+    "preis": "9,99 €",
+    "einmalig": "trả một lần",
+    "vollPunkte": [
+      "Không giới hạn số bảng chấm công",
+      "Không giới hạn số nơi làm việc mỗi tuần",
+      "Không giới hạn số bảng trống để in",
+      "Trả một lần, không thuê bao"
+    ],
+    "preisFuss": "Giá dự kiến tại Đức. Ở các nước khác, giá có thể khác. Trước khi mua, cửa hàng sẽ hiển thị giá chính xác.",
+    "mehr": "Câu hỏi thường gặp và liên hệ"
+  },
+  "support": {
+    "titel": "Hỗ trợ HourNote",
+    "beschreibung": "Trợ giúp về HourNote: câu hỏi thường gặp về mua hàng, cách dùng và sao lưu, cùng thông tin liên hệ.",
+    "h1": "Hỗ trợ",
+    "lead": "Đây là câu trả lời cho các câu hỏi thường gặp. Nếu chưa có câu hỏi của bạn, hãy viết cho chúng tôi.",
+    "rolle": "Người sáng lập · Sanus Consult",
+    "email": "Email",
+    "telefon": "Điện thoại",
+    "land": "Đức",
+    "hinweis": "Khi gặp lỗi, hãy cho chúng tôi biết kiểu thiết bị, phiên bản hệ điều hành và mô tả ngắn lỗi xảy ra khi nào. Vui lòng không gửi cho chúng tôi bảng chấm công đã điền.",
+    "faqTitel": "Câu hỏi thường gặp",
+    "faq": [
+      [
+        "Mua hàng và giá",
+        [
+          [
+            "HourNote giá bao nhiêu?",
+            "HourNote có giá 9,99 €, chỉ trả một lần. Bạn trả một lần rồi dùng bản đầy đủ mà không tốn thêm chi phí nào. Không có thuê bao. Trước đó, bạn có thể dùng thử ứng dụng miễn phí. Giá này áp dụng cho Đức. Ở các nước khác, giá có thể khác và cửa hàng sẽ hiển thị trước khi bạn mua."
+          ],
+          [
+            "Những gì miễn phí?",
+            "Tải ứng dụng, bảng chấm công đầu tiên và một bảng trống để in. Bảng đầu tiên gồm một tuần tại một nơi làm việc, có chữ ký và PDF."
+          ],
+          [
+            "Không mua thì tôi vẫn dùng được những gì?",
+            "Mọi thứ bạn đã nhập luôn có thể xem, sửa, chia sẻ, sao lưu và xóa. Tổng quan tháng cũng vẫn miễn phí. Bạn cần bản đầy đủ cho mỗi bảng chấm công tiếp theo, kể cả cho nơi làm việc thứ hai trong cùng tuần, và cho các bảng trống tiếp theo."
+          ],
+          [
+            "Tôi có điện thoại mới. Có phải mua lại không?",
+            "Không, miễn là bạn dùng cùng tài khoản trong cùng cửa hàng. Mở “{e}” › “{v}” và chạm vào “{k}”. Không thể chuyển giao dịch mua giữa Apple và Google."
+          ],
+          [
+            "Làm sao để được hoàn tiền?",
+            "Cửa hàng xử lý việc mua. Vì vậy, hãy yêu cầu hoàn tiền từ Apple tại reportaproblem.apple.com hoặc trong tài khoản Google Play của bạn. Nếu không được, hãy viết cho chúng tôi."
+          ]
+        ]
+      ],
+      [
+        "Bảng chấm công và chữ ký",
+        [
+          [
+            "Nơi làm việc ký như thế nào?",
+            "Đưa điện thoại cho họ một lát. Người đó nhập tên và ký bằng ngón tay. Nếu ở đó chỉ ký trên giấy, hãy in bảng ra rồi đưa vào mục lưu trữ bằng “{p}”."
+          ],
+          [
+            "Công ty tôi có chấp nhận chữ ký trên điện thoại không?",
+            "Điều đó do công ty của bạn quyết định. Tốt nhất là hỏi trước buổi làm đầu tiên. Nếu cần chữ ký trên giấy, bạn có thể in mọi bảng."
+          ],
+          [
+            "Tôi có thể sửa bảng đã ký không?",
+            "Có, bằng “{a}”. Khi đó mọi chữ ký bị xóa và cả hai bên phải ký lại. Nhờ vậy chữ ký luôn khớp với giờ trên bảng."
+          ],
+          [
+            "Ứng dụng tính ca đêm và giải lao như thế nào?",
+            "Nếu giờ kết thúc sớm hơn giờ bắt đầu, ca làm kéo qua nửa đêm. Ca được tính cho ngày bắt đầu. Bạn nhập giải lao theo thời lượng hoặc theo giờ, và thời gian đó sẽ được trừ."
+          ],
+          [
+            "Ứng dụng có tính tăng ca và phụ cấp không?",
+            "Có, theo các giá trị trong hợp đồng do chính bạn nhập. Ứng dụng không gợi ý hay kiểm tra mức nào. Ứng dụng đếm giờ, không tính tiền. Những điều này không có trong PDF, phần tổng quan chỉ dành cho bạn."
+          ],
+          [
+            "Tôi có thể chụp bảng giấy không?",
+            "Có. Bạn lưu ảnh vào đúng tuần và nơi làm việc. Ứng dụng không đọc nội dung ảnh. Hãy tự nhập số giờ để tổng và tổng quan tháng chính xác."
+          ],
+          [
+            "Ứng dụng dành cho nghề nào?",
+            "Dành cho mọi người cần xác nhận giờ làm ở nhiều nơi khác nhau. Trong “{e}”, chọn ngành nghề của bạn và các mục phù hợp sẽ được bật. Mỗi mục đều có thể thay đổi riêng."
+          ]
+        ]
+      ],
+      [
+        "Dữ liệu và sao lưu",
+        [
+          [
+            "Dữ liệu của tôi có ở lại trên điện thoại không?",
+            "Có. Nội dung bạn nhập được lưu trên điện thoại của bạn và không gửi cho chúng tôi. Không có tài khoản, không có máy chủ của chúng tôi, nên chúng tôi không thể xem. Chỉ những gì bạn tự chia sẻ, in hoặc sao lưu mới được chuyển đi. Nếu điện thoại của bạn bật sao lưu thiết bị của Apple hoặc Google, nội dung có thể nằm trong bản sao lưu đó."
+          ],
+          [
+            "Tôi có thể khóa ứng dụng không?",
+            "Có. Trong “{e}”, hãy bật Face ID, Touch ID, vân tay hoặc mã khóa thiết bị. Ứng dụng sẽ hỏi khi mở và sau một lúc không dùng."
+          ],
+          [
+            "Làm sao để sao lưu bảng chấm công?",
+            "Trong “{e}”, chạm vào “{s}” và giữ tệp ở nơi bạn tin tưởng. Tệp không được mã hóa và có cả chữ ký lẫn ảnh."
+          ],
+          [
+            "Làm sao để chuyển sang điện thoại mới?",
+            "Sao lưu dữ liệu trên thiết bị cũ, chuyển tệp sang thiết bị mới, rồi ở đó chạm vào “{r}” trong “{e}”."
+          ],
+          [
+            "Nếu tôi xóa ứng dụng thì sao?",
+            "Nội dung bạn nhập cũng bị xóa khỏi thiết bị. Hãy sao lưu trước."
+          ]
+        ]
+      ],
+      [
+        "Thiết bị và ngôn ngữ",
+        [
+          [
+            "HourNote chạy trên thiết bị nào?",
+            "Trên iPhone và iPad có hệ điều hành phiên bản 16 trở lên, và trên thiết bị Android từ Android 8 trở lên."
+          ],
+          [
+            "HourNote có những ngôn ngữ nào?",
+            "Mười ngôn ngữ: Đức, Anh, Tây Ban Nha, Pháp, Bồ Đào Nha, Nga, Trung, Nhật, Hindi và Ả Rập. Ngôn ngữ của PDF được chọn riêng với ngôn ngữ của ứng dụng."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "Chính sách quyền riêng tư của HourNote",
+    "beschreibung": "Chính sách quyền riêng tư cho ứng dụng HourNote và trang web này.",
+    "h1": "Chính sách quyền riêng tư",
+    "lead": "Áp dụng cho ứng dụng HourNote và trang web này."
+  },
+  "impressum": {
+    "titel": "Thông tin nhà cung cấp HourNote",
+    "beschreibung": "Thông tin nhà cung cấp ứng dụng HourNote và trang web này.",
+    "h1": "Thông tin nhà cung cấp",
+    "lead": "Áp dụng cho ứng dụng HourNote và trang web này."
+  },
+  "webDatenschutz": {
+    "titel": "Trang web này",
+    "absaetze": [
+      "Trang web được đặt tại GitHub Pages, dịch vụ của GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Khi bạn mở một trang, GitHub xử lý trong nhật ký các dữ liệu cần thiết về mặt kỹ thuật, gồm địa chỉ IP của bạn, thời gian, trang đã mở, trình duyệt và hệ điều hành.",
+      "Điều này cần thiết để hiển thị trang web và vận hành an toàn. Cơ sở pháp lý là lợi ích chính đáng của chúng tôi (Điều 6 khoản 1 điểm f GDPR). Chúng tôi không có ảnh hưởng đến phạm vi nhật ký và thời gian lưu trữ. Dữ liệu có thể được chuyển sang Mỹ. Xem chi tiết trong tuyên bố về quyền riêng tư của GitHub (docs.github.com/site-policy).",
+      "Trang web không dùng cookie, không đo lượt truy cập và không tải phông chữ, hình ảnh hay tập lệnh từ nhà cung cấp khác. Chỉ khi bạn chạm vào liên kết đến trang khác thì điều khoản của trang đó mới áp dụng."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Liên kết",
+    "absaetze": [
+      "Trang web này có liên kết đến trang của các nhà cung cấp khác. Các nhà cung cấp đó chịu trách nhiệm về nội dung của họ. Khi chúng tôi đặt liên kết, không thấy có vi phạm pháp luật nào. Nếu biết về vi phạm, chúng tôi sẽ gỡ liên kết."
+    ]
+  },
+  "fehlt": {
+    "titel": "Không tìm thấy trang",
+    "text": "Trang này không tồn tại (hoặc không còn nữa).",
+    "link": "Về trang chủ"
+  },
+  "storeApple": "Tải HourNote trên App Store",
+  "storeGoogle": "Tải HourNote trên Google Play",
+  "nochNicht": "Ứng dụng chưa có tiếng Việt. Tạm thời bạn có thể dùng ứng dụng bằng tiếng Anh chẳng hạn.",
+  "bilderEnglisch": "Hình ảnh từ phiên bản tiếng Anh của ứng dụng. Mọi tên và giờ đều là hư cấu."
+}
