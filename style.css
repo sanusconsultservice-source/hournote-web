@@ -1,8 +1,12 @@
 /* HourNote - eine Datei für alle Seiten. Farben und Schriften wie in der App. */
 @font-face { font-family: Fraunces; src: url(schriften/fraunces.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: Inter; src: url(schriften/inter.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Inter; src: url(schriften/inter.woff2) format('woff2'); font-weight: 100 900; font-display: swap;
+  unicode-range: U+0-2FF, U+300-36F, U+1E00-1EFF, U+2000-206F, U+20A0-20CF, U+2100-214F, U+2190-22FF, U+FEFF; }
+@font-face { font-family: Inter; src: url(schriften/inter-kyrillisch.woff2) format('woff2'); font-weight: 100 900; font-display: swap;
+  unicode-range: U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
 
 :root {
+  --titel: Fraunces, Georgia, serif; --hoch: 1.15;
   color-scheme: light dark;
   --grund: #f4f8f7; --karte: #fff; --text: #1d2a2e; --leise: #5c6f69; --linie: #d7e3df;
   --akzent: #1f6f63; --empfang: #1f6f63; --empfang-text: #fff;
@@ -22,14 +26,20 @@
   }
 }
 
+/* Fraunces kann nur Latein, sonst steht auch der Titel in der Textschrift. Hindi und Arabisch brauchen höhere Zeilen. */
+:root:is(:lang(ru), :lang(zh), :lang(ja), :lang(hi), :lang(ar)) { --titel: Inter, system-ui, sans-serif; --hoch: 1.3; }
+:root:is(:lang(hi), :lang(ar)) { --hoch: 1.4; }
+:lang(zh) h1 { word-break: keep-all; } /* sonst bricht der Titel mitten im Wort um */
+
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--grund); color: var(--text); font: 17px/1.6 Inter, system-ui, sans-serif; overflow-wrap: break-word; }
 .breite { max-width: 1040px; margin: 0 auto; padding-inline: 20px; }
 .schmal { max-width: 720px; }
 main { padding-block: 48px 80px; }
-h1, h2 { font-family: Fraunces, Georgia, serif; font-weight: 600; line-height: 1.15; text-wrap: balance; margin: 0; }
-h1 { font-size: clamp(32px, 5.4vw, 52px); letter-spacing: -.01em; }
+h1, h2 { font-family: var(--titel); font-weight: 600; line-height: var(--hoch); word-break: auto-phrase; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(32px, 5.4vw, 52px); }
+:is(:lang(de), :lang(en), :lang(es), :lang(fr), :lang(pt)) h1 { letter-spacing: -.01em; }
 .schmal h1 { font-size: clamp(30px, 5vw, 40px); }
 h2 { font-size: clamp(25px, 3.4vw, 32px); }
 h3 { font-size: 18px; line-height: 1.35; margin: 0; }
@@ -40,8 +50,8 @@ ul, ol { margin: 0; padding: 0; }
 .lead { font-size: clamp(18px, 2vw, 20px); color: var(--leise); margin: 18px 0 28px; max-width: 34em; }
 .klein { font-size: 14.5px; color: var(--leise); }
 .karte { background: var(--karte); border-radius: 18px; padding: 22px; box-shadow: var(--schatten); }
-.sprung { position: absolute; left: -9999px; }
-.sprung:focus { left: 12px; top: 12px; z-index: 1; background: var(--karte); padding: 10px 14px; }
+.sprung { position: absolute; inset-inline-start: -9999px; }
+.sprung:focus { inset-inline-start: 12px; top: 12px; z-index: 1; background: var(--karte); padding: 10px 14px; }
 
 /* Kopf und Fuß */
 header { background: var(--karte); border-bottom: 1px solid var(--linie); }
@@ -51,8 +61,17 @@ header { background: var(--karte); border-bottom: 1px solid var(--linie); }
 .marke strong { display: block; font: 600 22px/1.1 Fraunces, Georgia, serif; }
 .marke small { display: block; font-size: 12.5px; line-height: 1.4; color: var(--leise); }
 nav { display: flex; flex-wrap: wrap; gap: 0 22px; margin-inline-start: auto; }
-nav a, .sprachen a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: var(--leise); text-decoration: none; }
+nav a, .sprachen a, .sprachen summary { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: var(--leise); text-decoration: none; }
 nav a:hover, .sprachen a:hover { color: var(--akzent); }
+/* Sprachauswahl: klappt über dem Inhalt auf, ohne Skript */
+.sprachen { position: relative; }
+.sprachen summary { gap: 10px; padding: 0 12px; border: 1px solid var(--linie); border-radius: 12px; font-weight: 500; color: var(--text); }
+.sprachen summary::after { margin: -4px 0 0; }
+.sprachen[open] summary::after { margin: 4px 0 0; }
+.sprachen ul { position: absolute; z-index: 2; inset-inline-end: 0; top: calc(100% + 6px); width: 290px; max-width: calc(100vw - 40px); display: grid; grid-template-columns: 1fr 1fr; padding: 8px; list-style: none; background: var(--karte); border: 1px solid var(--linie); border-radius: 16px; box-shadow: 0 14px 40px rgba(16, 40, 34, .2); }
+.sprachen a { width: 100%; padding: 0 12px; border-radius: 10px; }
+.sprachen a:hover { background: var(--grund); }
+.sprachen a[aria-current] { color: var(--akzent); font-weight: 600; background: var(--grund); }
 nav a[aria-current] { color: var(--text); font-weight: 600; box-shadow: inset 0 -2px var(--akzent); }
 footer { border-top: 1px solid var(--linie); background: var(--karte); }
 .fuss { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; padding-block: 14px; font-size: 14.5px; color: var(--leise); }
@@ -64,8 +83,8 @@ main > section + section { margin-top: 84px; }
 .handy { justify-self: center; width: min(100%, 300px); }
 .handy img, .weg img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--linie); box-shadow: 0 18px 44px rgba(16, 40, 34, .16); }
 .kurz { list-style: none; margin: 0 0 28px; font-weight: 600; }
-.kurz li { position: relative; padding: 4px 0 4px 30px; }
-.kurz li::before { content: ''; position: absolute; left: 6px; top: 9px; width: 7px; height: 13px; border: solid var(--akzent); border-width: 0 2.5px 2.5px 0; transform: rotate(40deg); }
+.kurz li { position: relative; padding-block: 4px; padding-inline-start: 30px; }
+.kurz li::before { content: ''; position: absolute; inset-inline-start: 6px; top: 9px; width: 7px; height: 13px; border: solid var(--akzent); border-width: 0 2.5px 2.5px 0; transform: rotate(40deg); }
 .bald { display: inline-block; margin: 0; padding: 14px 18px; border-radius: 14px; background: var(--karte); box-shadow: var(--schatten); }
 .bald strong { display: block; color: var(--akzent); }
 .bald span { font-size: 15px; color: var(--leise); }
@@ -92,7 +111,7 @@ main > section + section { margin-top: 84px; }
 .preise li { margin-bottom: 6px; }
 .voll { outline: 2px solid var(--akzent); outline-offset: -2px; }
 .preis { margin: 6px 0 0; color: var(--leise); }
-.preis strong { font: 600 34px/1.2 Fraunces, Georgia, serif; color: var(--text); }
+.preis strong { font: 600 34px/1.2 var(--titel); color: var(--text); }
 .mehr { margin: 56px 0 0; font-weight: 600; }
 
 /* Support und Rechtstexte */
@@ -110,8 +129,8 @@ summary::-webkit-details-marker { display: none; }
 summary::after { content: ''; flex: none; width: 8px; height: 8px; margin: 5px 4px 0 0; border: solid var(--akzent); border-width: 0 2px 2px 0; transform: rotate(45deg); }
 details[open] summary::after { margin-top: 10px; transform: rotate(225deg); }
 details p { padding-bottom: 4px; }
-.fehlt section + section { margin-top: 48px; }
-.fehlt p { margin-top: 12px; }
+.fehlt h2 { margin: 28px 0 4px; font-size: 20px; }
+.fehlt p { margin: 0; }
 
 @media (max-width: 820px) {
   .auftakt { grid-template-columns: 1fr; gap: 40px; }
@@ -127,5 +146,6 @@ details p { padding-bottom: 4px; }
   main > section + section { margin-top: 64px; }
   .karten, .preise { grid-template-columns: 1fr; }
   nav { justify-content: space-between; gap: 0 10px; }
+  :lang(ru) nav a { font-size: 13.5px; }
   .kontakt { flex-direction: column; }
 }

@@ -1,0 +1,195 @@
+{
+  "impressum": [
+    {
+      "titel": "Informations selon le § 5 DDG (loi allemande sur les services numériques)",
+      "absaetze": [
+        "{firma}\nPropriétaire : {inhaber}\n{strasse}\n{ort}\nAllemagne"
+      ]
+    },
+    {
+      "titel": "Contact",
+      "absaetze": [
+        "Téléphone : {telefon}\nE-mail : {email}"
+      ]
+    },
+    {
+      "titel": "TVA",
+      "absaetze": [
+        "Numéro d’identification à la TVA selon le § 27 a de la loi allemande sur la TVA : {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable du contenu selon le § 18, al. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Règlement des litiges de consommation",
+      "absaetze": [
+        "Nous ne sommes pas tenus de participer à une procédure de règlement des litiges devant un organisme de médiation de la consommation et n’y participons pas."
+      ]
+    },
+    {
+      "titel": "Responsabilité quant au contenu",
+      "absaetze": [
+        "Le contenu de cette app a été élaboré avec soin. Nous ne pouvons toutefois pas garantir son exactitude, son exhaustivité ni son actualité.",
+        "{app} vous aide à noter et à additionner vos heures de travail. L’app ne remplace pas un conseil juridique ou fiscal. Vérifiez vos indications avant de signer ou de transmettre une feuille d’heures."
+      ]
+    },
+    {
+      "titel": "Droit d’auteur",
+      "absaetze": [
+        "Les textes, images et éléments de programme de cette app sont soumis au droit d’auteur allemand. Leur reproduction, modification et diffusion au-delà des limites du droit d’auteur nécessitent l’accord écrit du fournisseur. Vos propres feuilles d’heures vous appartiennent et vous pouvez les utiliser librement."
+      ]
+    },
+    {
+      "titel": "Dernière mise à jour",
+      "absaetze": [
+        "Décembre 2026. En cas de divergence entre les versions linguistiques, la version allemande prévaut, sauf disposition légale impérative contraire."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "En bref",
+      "absaetze": [
+        "{app} enregistre vos feuilles d’heures sur votre appareil. Il n’y a ni compte ni serveur de notre part. Nous ne pouvons pas voir vos saisies.",
+        "Seul est transmis ce que vous partagez, imprimez ou sauvegardez vous-même. L’app ne contient ni publicité ni service d’analyse."
+      ]
+    },
+    {
+      "titel": "Responsable du traitement",
+      "absaetze": [
+        "{firma}\nPropriétaire : {inhaber}\n{strasse}\n{ort}\nAllemagne\nTéléphone : {telefon}\nE-mail : {email}",
+        "Nous sommes responsables du traitement que nous effectuons nous-mêmes, par exemple lorsque vous nous écrivez un e-mail. Les saisies dans l’app sont uniquement entre vos mains."
+      ]
+    },
+    {
+      "titel": "Quelles données contient l’app",
+      "absaetze": [
+        "L’app n’enregistre que ce que vous saisissez. Toutes les indications sont facultatives. Pour une feuille d’heures, il faut au moins un nom, un lieu de travail et des horaires.",
+        "Profil : nom, métier, entreprise, numéro de téléphone, matricule et immatriculation du véhicule.",
+        "Lieux de travail : nom, adresse, numéro de téléphone, service ou centre de coûts, interlocuteur et son poste, fuseau horaire et distance.",
+        "Feuilles d’heures : date, début, fin et pauses, nom du service, remarques et les champs que vous activez, comme le trajet, le temps de route, l’astreinte, la mission, les travaux effectués et le matériel.",
+        "Frais et photos : date, motif, montant et devise d’une dépense, photos de justificatifs, du travail réalisé et de feuilles papier, ainsi que vos légendes.",
+        "Équipe : noms et horaires des personnes que vous inscrivez sur une feuille d’heures commune.",
+        "Données du contrat : heures prévues, majorations et jours fériés, si vous les saisissez. L’app s’en sert uniquement pour calculer votre propre résumé. Elles ne figurent pas dans le PDF.",
+        "Signatures avec nom, fonction et date.",
+        "Résumé du mois : les heures de votre fiche de paie que vous saisissez.",
+        "Réglages : par exemple la langue, l’apparence, le secteur, les services et l’heure des rappels."
+      ]
+    },
+    {
+      "titel": "Enregistrement sur l’appareil",
+      "absaetze": [
+        "Toutes les saisies se trouvent dans l’espace de stockage protégé de l’app sur votre appareil. L’app ne les transmet ni à nous ni à des tiers. Elle fonctionne sans Internet ; seul l’achat nécessite une connexion.",
+        "L’accès à ce stockage est nécessaire pour que l’app fasse ce que vous attendez d’elle (§ 25, al. 2, n° 2 TDDDG).",
+        "Si vous utilisez la sauvegarde de votre système d’exploitation, comme la sauvegarde iCloud d’Apple ou celle de votre compte Google, les données de l’app peuvent y figurer comme celles d’autres apps. Vous décidez dans les réglages de votre appareil si cette sauvegarde est active. Les conditions d’Apple ou de Google s’appliquent. Nous n’y avons pas accès.",
+        "L’app n’a pas de mot de passe propre. Protégez donc votre appareil par un verrouillage de l’écran."
+      ]
+    },
+    {
+      "titel": "Signatures",
+      "absaetze": [
+        "Les signatures sont enregistrées sous forme de lignes dessinées afin d’apparaître sur la feuille d’heures. L’app n’enregistre ni la pression ni la vitesse d’écriture. Elle ne compare pas les signatures et n’identifie personne grâce à elles.",
+        "Chaque signature appartient à une seule feuille d’heures. L’app ne la propose pour aucune autre."
+      ]
+    },
+    {
+      "titel": "Appareil photo et photos",
+      "absaetze": [
+        "Une photo n’arrive dans l’app que si vous la prenez ou la choisissez vous-même. Pour cela, l’app ouvre l’appareil photo ou le sélecteur d’images de votre appareil. Elle ne parcourt pas vos photos et ne voit que l’image que vous choisissez.",
+        "Avant l’enregistrement, l’app réduit l’image et la recrée. Le lieu de la prise de vue et les autres informations ajoutées par l’appareil photo disparaissent alors. L’app ne lit rien dans l’image, ni horaires ni montants, et ne reconnaît personne.",
+        "Les photos se trouvent dans l’espace de stockage de l’app. Si vous supprimez une photo, une dépense ou la feuille d’heures, l’app supprime aussi l’image correspondante. L’original dans votre photothèque n’est pas concerné."
+      ]
+    },
+    {
+      "titel": "Informations sur d’autres personnes",
+      "absaetze": [
+        "Une feuille d’heures peut contenir des informations sur d’autres personnes, comme le nom, la fonction et la signature de celle qui confirme vos heures. N’indiquez que ce qui est nécessaire à la feuille d’heures. Vous êtes responsable de ces informations ; en cas d’usage professionnel, votre entreprise peut l’être aussi.",
+        "Si vous tenez une feuille d’heures pour une équipe, elle contient les noms et horaires de vos collègues. Vérifiez au préalable auprès de votre entreprise que vous en avez le droit, et ne transmettez la feuille qu’aux personnes à qui elle est destinée.",
+        "Ne photographiez personne sans son accord ni rien de confidentiel, comme des documents de clients ou des zones où les photos sont interdites.",
+        "N’indiquez aucune information sur des patients, des résidents ou des clients qui n’a pas sa place sur une feuille d’heures."
+      ]
+    },
+    {
+      "titel": "Lorsque vous partagez, imprimez ou sauvegardez",
+      "absaetze": [
+        "Lors du partage, l’app remet le PDF terminé à l’app que vous choisissez, par exemple une messagerie ou WhatsApp. À l’impression, il est transmis au service d’impression de votre appareil. À partir de là, les conditions du fournisseur concerné et du destinataire s’appliquent.",
+        "L’exemplaire pour le lieu de travail ne contient ni trajet, ni absence du domicile, ni matricule, ni immatriculation, ni frais, ni photos. L’exemplaire pour l’entreprise les contient. Si une équipe figure sur la feuille, les deux exemplaires contiennent ses noms et horaires.",
+        "« Sauvegarder les données » crée un fichier avec toutes les saisies, signatures et photos. Il n’est pas chiffré. Conservez-le dans un endroit de confiance."
+      ]
+    },
+    {
+      "titel": "Autorisations et notifications",
+      "absaetze": [
+        "L’app ne demande l’autorisation d’envoyer des notifications que lorsque vous activez un rappel. Votre appareil planifie lui-même les rappels, sans serveur. La notification contient le nom du lieu de travail. Selon les réglages de votre appareil, il est visible sur l’écran verrouillé.",
+        "L’app n’utilise l’appareil photo et les photos que lorsque vous ajoutez une photo. Selon l’appareil, l’autorisation d’utiliser l’appareil photo vous sera demandée. L’app n’accède ni à la position, ni au microphone, ni aux contacts.",
+        "Si vous l’activez, l’app ne s’ouvre qu’avec Face ID, Touch ID, une empreinte digitale ou le code de votre appareil. C’est le système d’exploitation qui effectue la vérification. L’app apprend seulement si elle a réussi et ne reçoit aucune donnée de visage ou d’empreinte digitale."
+      ]
+    },
+    {
+      "titel": "Pas de publicité, pas de suivi",
+      "absaetze": [
+        "L’app ne contient ni publicité, ni service d’analyse, ni identifiant permettant de vous reconnaître. Nous n’établissons pas de profils et ne prenons aucune décision automatisée."
+      ]
+    },
+    {
+      "titel": "App Store et Google Play",
+      "absaetze": [
+        "Vous obtenez l’app via l’App Store d’Apple ou Google Play. Lors du téléchargement, du paiement et de la mise à jour, l’exploitant concerné traite des données comme votre compte client, vos données de paiement et l’heure. Il en est lui-même responsable. Les politiques de confidentialité d’Apple (apple.com/legal/privacy) et de Google (policies.google.com/privacy) s’appliquent.",
+        "Les exploitants nous fournissent des rapports de vente et nous pouvons consulter, pour chaque commande, des indications comme le numéro, l’heure, le montant et le pays, par exemple pour un remboursement. Nous ne recevons pas de données de paiement comme des numéros de compte ou de carte. Les bases juridiques sont l’art. 6, par. 1, point b) RGPD (contrat) et point c) RGPD (obligations fiscales).",
+        "Si vous avez autorisé sur votre appareil le partage de données de diagnostic avec les développeurs d’apps, Apple et Google nous fournissent des rapports de plantage. Ils contiennent des informations techniques comme le modèle de l’appareil et la version du système d’exploitation, mais aucune feuille d’heures. La base juridique est notre intérêt légitime à proposer une app sans erreurs (art. 6, par. 1, point f) RGPD). Vous pouvez désactiver ce partage à tout moment dans les réglages de votre appareil."
+      ]
+    },
+    {
+      "titel": "Achat dans l’app",
+      "absaetze": [
+        "La première feuille d’heures dans l’app et une feuille vierge à imprimer sont gratuites. La version complète s’achète via l’App Store ou Google Play. L’app y demande le prix et si vous avez acheté la version complète. Cette demande se fait entre votre appareil et Apple ou Google, sans passer par un serveur de notre part. Vos feuilles d’heures ne sont pas transmises.",
+        "L’app retient sur votre appareil si la version complète a été achetée et si la feuille d’heures gratuite et la feuille vierge gratuite ont été utilisées. Cela est conservé même si vous supprimez toutes les données, afin que votre achat ne soit pas perdu. Cela disparaît lorsque vous désinstallez l’app. Cet accès est nécessaire pour que l’app fasse ce que vous attendez d’elle (§ 25, al. 2, n° 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Lorsque vous nous écrivez",
+      "absaetze": [
+        "Si vous nous envoyez un e-mail, nous traitons votre adresse et le contenu pour vous répondre. La base juridique est l’art. 6, par. 1, point b) RGPD s’il s’agit de votre achat, sinon l’art. 6, par. 1, point f) RGPD. Notre intérêt légitime est de répondre aux demandes et d’améliorer l’app.",
+        "Notre messagerie est hébergée par Google (Gmail). Des données peuvent alors être transférées aux États-Unis. Vous trouverez plus de détails dans la politique de confidentialité de Google (policies.google.com/privacy).",
+        "Nous supprimons les messages dès que nous n’en avons plus besoin et qu’aucune durée légale de conservation ne s’y oppose. Merci de ne pas nous envoyer de feuilles d’heures remplies."
+      ]
+    },
+    {
+      "titel": "Durée de conservation des données",
+      "absaetze": [
+        "Vos saisies restent sur l’appareil jusqu’à ce que vous les supprimiez. Vous pouvez supprimer des feuilles d’heures, lieux de travail et services un par un, ou toutes les données en une fois sous « Réglages ». Si vous désinstallez l’app, ses données sont également supprimées de l’appareil.",
+        "Ne sont pas concernées les copies que vous avez créées auparavant : PDF partagés, fichiers de sauvegarde et sauvegardes de l’appareil."
+      ]
+    },
+    {
+      "titel": "Vos droits",
+      "absaetze": [
+        "Vous avez le droit d’accès (art. 15 RGPD), de rectification (art. 16), d’effacement (art. 17), de limitation du traitement (art. 18) et à la portabilité des données (art. 20).",
+        "Pour les saisies dans l’app, vous exercez ces droits directement vous-même : vous les consultez, modifiez, sauvegardez et supprimez sur votre appareil. Nous ne pouvons pas vous y aider, car nous ne les avons pas. Pour tout le reste, un simple message à {email} suffit."
+      ]
+    },
+    {
+      "titel": "Droit d’opposition",
+      "absaetze": [
+        "Si nous traitons des données sur la base d’un intérêt légitime (art. 6, par. 1, point f) RGPD), vous pouvez vous y opposer à tout moment pour des raisons tenant à votre situation particulière (art. 21 RGPD). Un simple message à {email} suffit."
+      ]
+    },
+    {
+      "titel": "Droit de réclamation",
+      "absaetze": [
+        "Vous pouvez introduire une réclamation auprès d’une autorité de protection des données, par exemple là où vous vivez ou travaillez. L’autorité compétente pour nous est le commissaire à la protection des données et à la liberté d’information du Land de Rhénanie-Palatinat (Allemagne)."
+      ]
+    },
+    {
+      "titel": "Modifications",
+      "absaetze": [
+        "Nous adaptons cette déclaration lorsque l’app ou la législation change. La version actuelle se trouve toujours ici, dans l’app.",
+        "Dernière mise à jour : décembre 2026. En cas de divergence entre les versions linguistiques, la version allemande prévaut, sauf disposition légale impérative contraire."
+      ]
+    }
+  ]
+}

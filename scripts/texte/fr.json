@@ -1,0 +1,262 @@
+{
+  "name": "Français",
+  "ort": "fr_FR",
+  "untertitel": "Feuilles d’heures à signer",
+  "zumInhalt": "Aller au contenu",
+  "sprache": "Langue",
+  "menue": "Pages",
+  "nav": {
+    "start": "Accueil",
+    "support": "Aide",
+    "datenschutz": "Confidentialité",
+    "impressum": "Mentions légales"
+  },
+  "start": {
+    "titel": "HourNote : remplir, signer et envoyer sa feuille d’heures en PDF",
+    "beschreibung": "HourNote est l’app de feuilles d’heures pour toutes les personnes qui travaillent sur des lieux différents. Saisissez vos heures, faites-les signer sur place et partagez le PDF. 9,99 € une seule fois, sans abonnement.",
+    "h1": "Votre feuille d’heures, signée sur place",
+    "lead": "Saisissez vos heures, faites-les signer sur votre téléphone et envoyez la feuille terminée en PDF. Pour toutes les personnes qui travaillent sur des lieux différents.",
+    "kurz": [
+      "9,99 € une seule fois, sans abonnement",
+      "Première feuille d’heures gratuite",
+      "Données sur votre téléphone, sans compte"
+    ],
+    "bald": "En préparation pour iPhone et Android",
+    "baldText": "Pas encore disponible. Dès que ce sera le cas, vous trouverez ici les liens vers l’App Store et Google Play.",
+    "bilder": {
+      "start": "Page d’accueil avec les heures de la semaine",
+      "zettel": "Feuille d’heures avec les jours et le total de la semaine",
+      "unterschrift": "Signature avec le doigt",
+      "vorschau": "Aperçu du PDF terminé"
+    },
+    "bilderHinweis": "Images de l’app. Tous les noms et horaires sont inventés.",
+    "wegTitel": "Comment ça marche",
+    "weg": [
+      [
+        "Saisir",
+        "Le début, la fin et la pause suffisent. Remplissez les jours identiques en une seule fois : l’app additionne les heures, même de nuit."
+      ],
+      [
+        "Faire signer",
+        "Vous et votre lieu de travail signez avec le doigt sur le téléphone. La feuille est ensuite verrouillée."
+      ],
+      [
+        "Transmettre",
+        "Envoyez le PDF par e-mail ou WhatsApp, ou imprimez-le. La feuille reste dans vos archives."
+      ]
+    ],
+    "kannTitel": "Ce que HourNote sait faire",
+    "kann": [
+      [
+        "orte",
+        "Plusieurs lieux de travail",
+        "Créez-les une fois, réutilisez-les toujours. Une semaine sur plusieurs lieux tient sur une feuille commune ou sur des feuilles séparées."
+      ],
+      [
+        "felder",
+        "Pour tous les secteurs",
+        "Soins, bâtiment, technique, nettoyage, sécurité et bien d’autres : vous n’activez que les champs dont vous avez besoin, comme la mission, le matériel ou le temps de route."
+      ],
+      [
+        "zwei",
+        "Deux exemplaires",
+        "L’entreprise reçoit toutes les informations. Le lieu de travail reçoit la feuille sans trajet, matricule, immatriculation, frais ni photos."
+      ],
+      [
+        "belege",
+        "Frais et photos",
+        "Les dépenses avec photo du justificatif et les images du travail terminé sont jointes au PDF destiné à votre entreprise."
+      ],
+      [
+        "team",
+        "Feuille d’équipe",
+        "Une feuille pour plusieurs personnes sur le même lieu de travail, par exemple sur un chantier."
+      ],
+      [
+        "ueber",
+        "Heures supplémentaires et majorations",
+        "Saisissez les heures prévues et les majorations de votre contrat. L’app compte ensuite vos heures supplémentaires et vos heures majorées."
+      ],
+      [
+        "monat",
+        "Résumé du mois",
+        "Comparez vos heures avec votre fiche de paie."
+      ],
+      [
+        "glocke",
+        "Rappel",
+        "Si vous le souhaitez, votre téléphone vous prévient avant la fin du dernier service lorsque la signature manque encore."
+      ],
+      [
+        "papier",
+        "Sur papier aussi",
+        "Imprimez une feuille vierge et remplissez-la à la main. Une feuille papier déjà remplie se classe en photo."
+      ]
+    ],
+    "datenTitel": "Vos données sont stockées sur votre téléphone",
+    "datenText": "Pas de compte, pas de serveur de notre part, pas de publicité, pas de suivi. Nous ne pouvons pas voir vos saisies. Seul est transmis ce que vous partagez, imprimez ou sauvegardez vous-même.",
+    "datenLink": "Lire la politique de confidentialité",
+    "preisTitel": "9,99 € une seule fois, sans abonnement",
+    "frei": "Gratuit",
+    "freiPunkte": [
+      "Votre première feuille d’heures, avec signatures et PDF",
+      "Une feuille vierge à imprimer",
+      "Résumé du mois et sauvegarde",
+      "Voir, modifier, partager et supprimer ce que vous avez saisi"
+    ],
+    "voll": "Version complète",
+    "preis": "9,99 €",
+    "einmalig": "une seule fois",
+    "vollPunkte": [
+      "Feuilles d’heures illimitées",
+      "Lieux de travail illimités par semaine",
+      "Feuilles vierges à imprimer illimitées",
+      "Un seul paiement, sans abonnement"
+    ],
+    "preisFuss": "Prix prévu en Allemagne. Il peut varier dans d’autres pays. Le store vous indique le prix exact avant l’achat.",
+    "mehr": "Questions fréquentes et contact"
+  },
+  "support": {
+    "titel": "Aide pour HourNote",
+    "beschreibung": "Aide pour HourNote : questions fréquentes sur l’achat, l’utilisation et la sauvegarde, et coordonnées de contact.",
+    "h1": "Aide",
+    "lead": "Vous trouverez ici les réponses aux questions fréquentes. Si la vôtre n’y figure pas, écrivez-nous.",
+    "rolle": "Fondateur · Sanus Consult",
+    "email": "E-mail",
+    "telefon": "Téléphone",
+    "land": "Allemagne",
+    "hinweis": "En cas d’erreur, indiquez-nous le modèle de votre appareil, la version du système d’exploitation et, en quelques mots, quand elle se produit. Merci de ne pas nous envoyer de feuilles d’heures remplies.",
+    "faqTitel": "Questions fréquentes",
+    "faq": [
+      [
+        "Achat et prix",
+        [
+          [
+            "Combien coûte HourNote ?",
+            "HourNote coûte 9,99 €, une seule fois. Vous payez une fois et utilisez ensuite la version complète sans autres frais ; il n’y a pas d’abonnement. Vous pouvez d’abord essayer l’app gratuitement. Ce prix vaut pour l’Allemagne. Il peut varier dans d’autres pays, et le store vous l’indique avant l’achat."
+          ],
+          [
+            "Qu’est-ce qui est gratuit ?",
+            "Le téléchargement, votre première feuille d’heures et une feuille vierge à imprimer. La première feuille d’heures couvre une semaine sur un lieu de travail, avec signatures et PDF."
+          ],
+          [
+            "Que puis-je continuer à utiliser sans acheter ?",
+            "Vous pouvez toujours voir, modifier, partager, sauvegarder et supprimer tout ce que vous avez saisi. Le résumé du mois reste gratuit lui aussi. La version complète est nécessaire pour chaque nouvelle feuille d’heures, y compris pour un deuxième lieu de travail la même semaine, et pour d’autres feuilles vierges à imprimer."
+          ],
+          [
+            "J’ai un nouveau téléphone. Dois-je racheter l’app ?",
+            "Non, tant que vous utilisez le même compte sur le même store. Ouvrez « Réglages » › « Version complète » et touchez « Restaurer l’achat ». L’achat ne peut pas être transféré entre Apple et Google."
+          ],
+          [
+            "Comment obtenir un remboursement ?",
+            "C’est le store qui gère l’achat. Demandez donc le remboursement à Apple sur reportaproblem.apple.com ou dans votre compte Google Play. Si cela ne fonctionne pas, écrivez-nous."
+          ]
+        ]
+      ],
+      [
+        "Feuille d’heures et signature",
+        [
+          [
+            "Comment le lieu de travail signe-t-il ?",
+            "Confiez un instant votre téléphone à la personne qui signe. Elle saisit son nom et signe avec le doigt. Si la signature n’est possible que sur papier, imprimez la feuille, puis classez-la dans les archives avec « Signée sur papier »."
+          ],
+          [
+            "Mon entreprise accepte-t-elle une signature sur téléphone ?",
+            "C’est votre entreprise qui en décide. Le mieux est de lui demander avant la première mission. Si elle exige une signature sur papier, vous pouvez imprimer chaque feuille."
+          ],
+          [
+            "Puis-je encore modifier une feuille signée ?",
+            "Oui, avec « Modifier ». Toutes les signatures sont alors supprimées et les deux parties doivent signer à nouveau. Ainsi, la signature correspond toujours aux horaires de la feuille."
+          ],
+          [
+            "Comment l’app compte-t-elle les services de nuit et les pauses ?",
+            "Si la fin précède le début, le service passe minuit. Il compte pour le jour où il a commencé. Vous saisissez les pauses en durée ou avec leurs horaires, et elles sont déduites."
+          ],
+          [
+            "L’app calcule-t-elle les heures supplémentaires et les majorations ?",
+            "Oui, avec les valeurs de votre contrat ou de votre convention collective que vous saisissez vous-même. L’app ne propose aucune valeur et ne vérifie rien. Elle compte des heures, pas de l’argent. Rien de tout cela ne figure dans le PDF ; ce résumé n’est que pour vous."
+          ],
+          [
+            "Puis-je photographier une feuille papier ?",
+            "Oui. Vous classez la photo avec sa semaine et son lieu de travail. L’app ne la lit pas. Saisissez les heures vous-même pour que le total et le résumé du mois soient justes."
+          ],
+          [
+            "À quels métiers l’app s’adresse-t-elle ?",
+            "À toutes les personnes qui font confirmer leurs heures sur des lieux différents. Dans « Réglages », choisissez votre secteur : les champs adaptés sont alors activés. Chaque champ peut être modifié séparément."
+          ]
+        ]
+      ],
+      [
+        "Données et sauvegarde",
+        [
+          [
+            "Mes données restent-elles sur mon téléphone ?",
+            "Oui. Vos saisies sont enregistrées sur votre téléphone et ne nous sont pas transmises. Il n’y a ni compte ni serveur de notre part, nous ne pouvons donc pas les voir. Seul est transmis ce que vous partagez, imprimez ou sauvegardez vous-même. Si la sauvegarde de l’appareil d’Apple ou de Google est active sur votre téléphone, vos saisies peuvent y figurer."
+          ],
+          [
+            "Puis-je verrouiller l’app ?",
+            "Oui. Dans « Réglages », activez Face ID, Touch ID, l’empreinte digitale ou le code de votre appareil. L’app le demande alors à l’ouverture et après une pause."
+          ],
+          [
+            "Comment sauvegarder mes feuilles d’heures ?",
+            "Dans « Réglages », touchez « Sauvegarder les données » et conservez le fichier dans un endroit de confiance. Le fichier n’est pas chiffré et contient aussi les signatures et les photos."
+          ],
+          [
+            "Comment passer à un nouveau téléphone ?",
+            "Sauvegardez vos données sur l’ancien appareil, transférez le fichier sur le nouveau, puis touchez-y « Restaurer une sauvegarde » dans « Réglages »."
+          ],
+          [
+            "Que se passe-t-il si je supprime l’app ?",
+            "Vos saisies sont alors également supprimées de l’appareil. Faites d’abord une sauvegarde."
+          ]
+        ]
+      ],
+      [
+        "Appareils et langues",
+        [
+          [
+            "Sur quels appareils HourNote fonctionne-t-elle ?",
+            "Sur les iPhone et iPad avec la version 16 du système ou une version ultérieure, et sur les appareils Android avec Android 8 ou une version ultérieure."
+          ],
+          [
+            "En quelles langues HourNote est-elle disponible ?",
+            "En dix langues : allemand, anglais, espagnol, français, portugais, russe, chinois, japonais, hindi et arabe. La langue du PDF se choisit indépendamment de celle de l’app."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "Politique de confidentialité de HourNote",
+    "beschreibung": "Politique de confidentialité de l’app HourNote et de ce site web.",
+    "h1": "Politique de confidentialité",
+    "lead": "Elle s’applique à l’app HourNote et à ce site web."
+  },
+  "impressum": {
+    "titel": "Mentions légales de HourNote",
+    "beschreibung": "Mentions légales de l’app HourNote et de ce site web.",
+    "h1": "Mentions légales",
+    "lead": "Elles s’appliquent à l’app HourNote et à ce site web."
+  },
+  "webDatenschutz": {
+    "titel": "Ce site web",
+    "absaetze": [
+      "Le site est hébergé par GitHub Pages, un service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Lorsque vous ouvrez une page, GitHub traite dans des journaux les données techniquement nécessaires, notamment votre adresse IP, l’heure, la page consultée, le navigateur et le système d’exploitation.",
+      "Cela est nécessaire pour afficher le site et l’exploiter en toute sécurité. La base juridique est notre intérêt légitime à cet égard (art. 6, par. 1, point f) RGPD). Nous n’avons aucune influence sur l’étendue des journaux ni sur leur durée de conservation. Des données peuvent alors être transférées aux États-Unis. Vous trouverez plus de détails dans la politique de confidentialité de GitHub (docs.github.com/site-policy).",
+      "Le site ne dépose aucun cookie, ne mesure pas les visites et ne charge ni polices, ni images, ni scripts d’autres fournisseurs. Ce n’est que lorsque vous touchez un lien vers un site tiers que les conditions de celui-ci s’appliquent."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Liens",
+    "absaetze": [
+      "Ce site contient des liens vers des pages d’autres fournisseurs. Ceux-ci sont responsables de leur contenu. Lorsque nous avons placé ces liens, aucune infraction n’était décelable. Si nous avons connaissance d’une infraction, nous supprimons le lien."
+    ]
+  },
+  "fehlt": {
+    "titel": "Page introuvable",
+    "text": "Cette page n’existe pas ou plus.",
+    "link": "Aller à la page d’accueil"
+  },
+  "storeApple": "Télécharger HourNote dans l’App Store",
+  "storeGoogle": "Télécharger HourNote sur Google Play"
+}

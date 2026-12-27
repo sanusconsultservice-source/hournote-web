@@ -1,0 +1,262 @@
+{
+  "name": "English",
+  "ort": "en_GB",
+  "untertitel": "Timesheets, signed on site",
+  "zumInhalt": "Skip to content",
+  "sprache": "Language",
+  "menue": "Pages",
+  "nav": {
+    "start": "Home",
+    "support": "Support",
+    "datenschutz": "Privacy",
+    "impressum": "Legal notice"
+  },
+  "start": {
+    "titel": "HourNote: fill in, sign and send your timesheet as a PDF",
+    "beschreibung": "HourNote is the timesheet app for people who work at changing locations. Enter your hours, get them signed on site and share the PDF. €9.99 once, no subscription.",
+    "h1": "Your timesheet, signed on the spot",
+    "lead": "Enter your hours, have them signed on your phone and send the finished timesheet as a PDF. For everyone who works at changing locations.",
+    "kurz": [
+      "€9.99 once, no subscription",
+      "First timesheet free",
+      "Data on your phone, no account"
+    ],
+    "bald": "Coming to iPhone and Android",
+    "baldText": "Not available yet. Once it is, you will find the App Store and Google Play links here.",
+    "bilder": {
+      "start": "Home screen with this week’s hours",
+      "zettel": "Timesheet with days and weekly total",
+      "unterschrift": "Signing with a finger",
+      "vorschau": "Preview of the finished PDF"
+    },
+    "bilderHinweis": "Screens from the app. All names and hours are made up.",
+    "wegTitel": "How it works",
+    "weg": [
+      [
+        "Enter",
+        "Start, end and break are all it takes. Fill in similar days in one go. The app adds up your hours, night shifts included."
+      ],
+      [
+        "Get it signed",
+        "You and your workplace sign on the phone with a finger. After that, the timesheet is locked."
+      ],
+      [
+        "Pass it on",
+        "Send the PDF by email or WhatsApp, or print it. Your copy stays in the archive."
+      ]
+    ],
+    "kannTitel": "What HourNote can do",
+    "kann": [
+      [
+        "orte",
+        "Several workplaces",
+        "Set each one up once and reuse it. A week at several places fits on one shared timesheet or on separate ones."
+      ],
+      [
+        "felder",
+        "For every industry",
+        "Care, construction, engineering, cleaning, security and more: switch on only the fields you need, such as job, materials or travel time."
+      ],
+      [
+        "zwei",
+        "Two copies",
+        "Your company gets all the details. The workplace gets the timesheet without travel, staff number, vehicle registration, expenses or photos."
+      ],
+      [
+        "belege",
+        "Expenses and photos",
+        "Expenses with a photo of the receipt and pictures of the finished work are attached to the PDF for your company."
+      ],
+      [
+        "team",
+        "Team timesheet",
+        "One timesheet for several people at the same workplace, for example on a building site."
+      ],
+      [
+        "ueber",
+        "Overtime and supplements",
+        "Enter the target hours and supplements from your contract. The app then counts your overtime and supplement hours."
+      ],
+      [
+        "monat",
+        "Monthly overview",
+        "Compare your hours with your payslip."
+      ],
+      [
+        "glocke",
+        "Reminder",
+        "If you like, your phone alerts you before your last shift ends and the signature is still missing."
+      ],
+      [
+        "papier",
+        "On paper too",
+        "Print a blank timesheet and fill it in by hand. File a completed paper timesheet as a photo."
+      ]
+    ],
+    "datenTitel": "Your data is stored on your phone",
+    "datenText": "No account, no server of ours, no ads, no tracking. We cannot see your entries. Only what you share, print or back up yourself is passed on.",
+    "datenLink": "Read the privacy policy",
+    "preisTitel": "€9.99 once, no subscription",
+    "frei": "Free",
+    "freiPunkte": [
+      "Your first timesheet, with signatures and PDF",
+      "One blank timesheet to print",
+      "Monthly overview and backup",
+      "View, change, share and delete what you have entered"
+    ],
+    "voll": "Full version",
+    "preis": "€9.99",
+    "einmalig": "one-off",
+    "vollPunkte": [
+      "As many timesheets as you like",
+      "As many workplaces per week as you like",
+      "As many blank timesheets to print as you like",
+      "Pay once, no subscription"
+    ],
+    "preisFuss": "Planned price in Germany. It may differ in other countries. The store shows you the exact price before you buy.",
+    "mehr": "Common questions and contact"
+  },
+  "support": {
+    "titel": "HourNote support",
+    "beschreibung": "Help with HourNote: common questions about buying, using and backing up, plus contact details.",
+    "h1": "Support",
+    "lead": "Here are answers to common questions. If yours is not among them, write to us.",
+    "rolle": "Founder · Sanus Consult",
+    "email": "Email",
+    "telefon": "Phone",
+    "land": "Germany",
+    "hinweis": "If something goes wrong, it helps to know your device model, the version of its operating system and when the problem occurs. Please do not send us completed timesheets.",
+    "faqTitel": "Common questions",
+    "faq": [
+      [
+        "Buying and price",
+        [
+          [
+            "What does HourNote cost?",
+            "HourNote costs €9.99, once. You pay one time and use the full version from then on at no further cost. There is no subscription. You can try the app for free first. The price is for Germany. It may differ in other countries, and the store shows it before you buy."
+          ],
+          [
+            "What is free?",
+            "The download, your first timesheet and one blank timesheet to print. The first timesheet covers one week at one workplace, with signatures and PDF."
+          ],
+          [
+            "What can I still use without buying?",
+            "You can always view, change, share, back up and delete everything you have entered. The monthly overview stays free too. You need the full version for every further timesheet, including a second workplace in the same week, and for further blank timesheets to print."
+          ],
+          [
+            "I have a new phone. Do I have to buy again?",
+            "No, as long as you use the same account in the same store. Open “Settings” › “Full version” and tap “Restore purchase”. Purchases cannot be moved between Apple and Google."
+          ],
+          [
+            "How do I get a refund?",
+            "The store handles the purchase, so please request a refund from Apple at reportaproblem.apple.com or in your Google Play account. If that does not work, write to us."
+          ]
+        ]
+      ],
+      [
+        "Timesheets and signatures",
+        [
+          [
+            "How does the workplace sign?",
+            "Hand over your phone for a moment. The person enters their name and signs with a finger. If your workplace only signs on paper, print the timesheet and then file it in the archive with “Signed on paper”."
+          ],
+          [
+            "Will my company accept a signature on a phone?",
+            "That is up to your company, so it is best to ask before your first assignment. If it requires a signature on paper, you can print every timesheet."
+          ],
+          [
+            "Can I still change a signed timesheet?",
+            "Yes, with “Make changes”. This removes all signatures and both sides have to sign again. That way the signature always matches the hours on the timesheet."
+          ],
+          [
+            "How does the app handle night shifts and breaks?",
+            "If the end is earlier than the start, the shift runs past midnight. It counts towards the day it started. You enter breaks as a duration or with times, and they are deducted."
+          ],
+          [
+            "Does the app work out overtime and supplements?",
+            "Yes, using the values you enter yourself from your contract or collective agreement. The app does not suggest or check any rates. It counts hours, not money. None of this appears in the PDF; the overview is only for you."
+          ],
+          [
+            "Can I take a photo of a paper timesheet?",
+            "Yes. You file the photo under the right week and workplace. The app does not read it. Enter the hours yourself so that the total and the monthly overview are correct."
+          ],
+          [
+            "Which jobs is the app for?",
+            "For everyone who has their hours confirmed at changing locations. Choose your industry in “Settings” and suitable fields are switched on. You can change every field individually."
+          ]
+        ]
+      ],
+      [
+        "Data and backup",
+        [
+          [
+            "Does my data stay on my phone?",
+            "Yes. Your entries are stored on your phone and are not sent to us. There is no account and no server of ours, so we cannot see them. Only what you share, print or back up yourself is passed on. If your phone uses Apple’s or Google’s device backup, your entries may be included in it."
+          ],
+          [
+            "Can I lock the app?",
+            "Yes. In “Settings”, turn on Face ID, Touch ID, fingerprint or your device passcode. The app then asks for it when you open it and after a break."
+          ],
+          [
+            "How do I back up my timesheets?",
+            "Tap “Back up data” in “Settings” and keep the file somewhere you trust. The file is not encrypted and also contains signatures and photos."
+          ],
+          [
+            "How do I move to a new phone?",
+            "Back up your data on the old device, transfer the file to the new one and tap “Restore backup” in “Settings” there."
+          ],
+          [
+            "What happens if I delete the app?",
+            "Your entries are deleted from the device as well. Make a backup first."
+          ]
+        ]
+      ],
+      [
+        "Devices and languages",
+        [
+          [
+            "Which devices does HourNote run on?",
+            "iPhones and iPads with version 16 of the operating system or later, and Android devices with Android 8 or later."
+          ],
+          [
+            "Which languages does HourNote support?",
+            "Ten: German, English, Spanish, French, Portuguese, Russian, Chinese, Japanese, Hindi and Arabic. You can choose the PDF language separately from the app language."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "HourNote privacy policy",
+    "beschreibung": "Privacy policy for the HourNote app and this website.",
+    "h1": "Privacy policy",
+    "lead": "It applies to the HourNote app and to this website."
+  },
+  "impressum": {
+    "titel": "HourNote legal notice",
+    "beschreibung": "Legal notice for the HourNote app and this website.",
+    "h1": "Legal notice",
+    "lead": "It applies to the HourNote app and to this website."
+  },
+  "webDatenschutz": {
+    "titel": "This website",
+    "absaetze": [
+      "The website is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you open a page, GitHub processes technically necessary data in logs, including your IP address, the time, the page you opened, your browser and your operating system.",
+      "This is necessary to deliver the website and run it securely. The legal basis is our legitimate interest in doing so (Art. 6 (1) (f) GDPR). We have no influence on the extent of the logs or how long they are kept. Data may be transferred to the USA. For details, see GitHub’s privacy statement (docs.github.com/site-policy).",
+      "The website sets no cookies, does not measure visits and loads no fonts, images or scripts from other providers. Only when you tap a link to another site do that site’s terms apply."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "This website contains links to pages of other providers. Those providers are responsible for their content. When we set the links, no legal violations were apparent. If we learn of one, we will remove the link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Page not found",
+    "text": "This page does not exist (any more).",
+    "link": "Go to the home page"
+  },
+  "storeApple": "Download HourNote on the App Store",
+  "storeGoogle": "Get HourNote on Google Play"
+}

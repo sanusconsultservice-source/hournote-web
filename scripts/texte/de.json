@@ -1,0 +1,262 @@
+{
+  "name": "Deutsch",
+  "ort": "de_DE",
+  "untertitel": "Stundenzettel zum Unterschreiben",
+  "zumInhalt": "Zum Inhalt",
+  "sprache": "Sprache",
+  "menue": "Seiten",
+  "nav": {
+    "start": "Start",
+    "support": "Support",
+    "datenschutz": "Datenschutz",
+    "impressum": "Impressum"
+  },
+  "start": {
+    "titel": "HourNote: Stundenzettel ausfüllen, unterschreiben, als PDF verschicken",
+    "beschreibung": "HourNote ist die Stundenzettel-App für alle, die an wechselnden Einsatzorten arbeiten. Arbeitszeit eintragen, vor Ort unterschreiben lassen, als PDF teilen. Einmalig 9,99 €, kein Abo.",
+    "h1": "Dein Stundenzettel, gleich vor Ort unterschrieben",
+    "lead": "Trag deine Zeiten ein, lass sie auf dem Handy unterschreiben und verschicke den fertigen Zettel als PDF. Für alle, die an wechselnden Einsatzorten arbeiten.",
+    "kurz": [
+      "Einmalig 9,99 €, kein Abo",
+      "Erster Stundenzettel kostenlos",
+      "Daten auf deinem Handy, ohne Konto"
+    ],
+    "bald": "In Vorbereitung für iPhone und Android",
+    "baldText": "Noch nicht erhältlich. Sobald es so weit ist, stehen hier die Links zum App Store und zu Google Play.",
+    "bilder": {
+      "start": "Startseite mit den Stunden der Woche",
+      "zettel": "Stundenzettel mit Tagen und Wochensumme",
+      "unterschrift": "Unterschrift mit dem Finger",
+      "vorschau": "Vorschau des fertigen PDFs"
+    },
+    "bilderHinweis": "Bilder aus der App. Alle Namen und Zeiten sind erfunden.",
+    "wegTitel": "So geht’s",
+    "weg": [
+      [
+        "Eintragen",
+        "Beginn, Ende und Pause genügen. Gleiche Tage füllst du auf einmal aus, die Stunden rechnet die App zusammen, auch bei Nachtdiensten."
+      ],
+      [
+        "Unterschreiben lassen",
+        "Du und dein Einsatzort unterschreibt mit dem Finger auf dem Handy. Danach ist der Zettel gesperrt."
+      ],
+      [
+        "Weitergeben",
+        "Schick das PDF per E-Mail oder WhatsApp oder druck es aus. Im Archiv bleibt der Zettel für dich."
+      ]
+    ],
+    "kannTitel": "Was HourNote kann",
+    "kann": [
+      [
+        "orte",
+        "Mehrere Einsatzorte",
+        "Einmal anlegen, immer wieder nutzen. Eine Woche mit mehreren Orten passt auf einen gemeinsamen Zettel oder auf einzelne."
+      ],
+      [
+        "felder",
+        "Für jede Branche",
+        "Pflege, Bau, Technik, Reinigung, Sicherheit und mehr: Du schaltest nur die Felder ein, die du brauchst, etwa Auftrag, Material oder Fahrzeit."
+      ],
+      [
+        "zwei",
+        "Zwei Ausfertigungen",
+        "Die Firma bekommt alle Angaben. Der Einsatzort bekommt den Zettel ohne Arbeitsweg, Personalnummer, Kennzeichen, Spesen und Fotos."
+      ],
+      [
+        "belege",
+        "Spesen und Fotos",
+        "Ausgaben mit fotografiertem Beleg und Bilder vom Arbeitsergebnis kommen als Anlage ins PDF für deine Firma."
+      ],
+      [
+        "team",
+        "Team-Zettel",
+        "Ein Zettel für mehrere Personen am selben Einsatzort, zum Beispiel am Bau."
+      ],
+      [
+        "ueber",
+        "Überstunden und Zuschläge",
+        "Trag Sollstunden und Zuschläge aus deinem Vertrag ein. Die App zählt danach deine Überstunden und Zuschlagsstunden."
+      ],
+      [
+        "monat",
+        "Monatsübersicht",
+        "Vergleiche deine Stunden mit der Lohnabrechnung."
+      ],
+      [
+        "glocke",
+        "Erinnerung",
+        "Auf Wunsch meldet sich dein Handy, bevor der letzte Dienst endet und die Unterschrift noch fehlt."
+      ],
+      [
+        "papier",
+        "Auch auf Papier",
+        "Leeren Zettel ausdrucken und von Hand ausfüllen. Einen fertigen Papierzettel legst du als Foto ab."
+      ]
+    ],
+    "datenTitel": "Deine Daten liegen auf deinem Handy",
+    "datenText": "Kein Konto, kein Server von uns, keine Werbung, kein Tracking. Wir können deine Einträge nicht sehen. Weitergegeben wird nur, was du selbst teilst, druckst oder sicherst.",
+    "datenLink": "Datenschutzerklärung lesen",
+    "preisTitel": "Einmalig 9,99 €, kein Abo",
+    "frei": "Kostenlos",
+    "freiPunkte": [
+      "Dein erster Stundenzettel, mit Unterschriften und PDF",
+      "Ein leerer Zettel zum Ausdrucken",
+      "Monatsübersicht und Sicherung",
+      "Ansehen, ändern, teilen und löschen, was du eingetragen hast"
+    ],
+    "voll": "Vollversion",
+    "preis": "9,99 €",
+    "einmalig": "einmalig",
+    "vollPunkte": [
+      "Beliebig viele Stundenzettel",
+      "Beliebig viele Einsatzorte je Woche",
+      "Beliebig viele leere Zettel zum Ausdrucken",
+      "Einmal bezahlen, kein Abo"
+    ],
+    "preisFuss": "Geplanter Preis in Deutschland. In anderen Ländern kann er abweichen. Vor dem Kauf zeigt dir der Store den genauen Preis.",
+    "mehr": "Häufige Fragen und Kontakt"
+  },
+  "support": {
+    "titel": "Support für HourNote",
+    "beschreibung": "Hilfe zu HourNote: häufige Fragen zu Kauf, Bedienung und Sicherung sowie der Kontakt.",
+    "h1": "Support",
+    "lead": "Hier findest du Antworten auf häufige Fragen. Wenn deine nicht dabei ist, schreib uns.",
+    "rolle": "Gründer · Sanus Consult",
+    "email": "E-Mail",
+    "telefon": "Telefon",
+    "land": "Deutschland",
+    "hinweis": "Bei einem Fehler helfen uns dein Gerätemodell, die Version des Betriebssystems und eine kurze Beschreibung, wann er auftritt. Schick uns bitte keine ausgefüllten Stundenzettel.",
+    "faqTitel": "Häufige Fragen",
+    "faq": [
+      [
+        "Kauf und Preis",
+        [
+          [
+            "Was kostet HourNote?",
+            "HourNote kostet einmalig 9,99 €. Du zahlst ein Mal und nutzt die Vollversion danach ohne weitere Kosten, es gibt kein Abo. Vorher kannst du die App kostenlos ausprobieren. Der Preis gilt für Deutschland. In anderen Ländern kann er abweichen, der Store zeigt ihn dir vor dem Kauf."
+          ],
+          [
+            "Was ist kostenlos?",
+            "Das Herunterladen, dein erster Stundenzettel und ein leerer Zettel zum Ausdrucken. Der erste Stundenzettel umfasst eine Woche an einem Einsatzort, mit Unterschriften und PDF."
+          ],
+          [
+            "Was kann ich ohne Kauf weiter nutzen?",
+            "Alles, was du eingetragen hast, kannst du immer ansehen, ändern, teilen, sichern und löschen. Auch die Monatsübersicht bleibt frei. Die Vollversion brauchst du für jeden weiteren Stundenzettel, auch für einen zweiten Einsatzort in derselben Woche, und für weitere leere Zettel zum Ausdrucken."
+          ],
+          [
+            "Ich habe ein neues Handy. Muss ich noch einmal kaufen?",
+            "Nein, solange du dasselbe Konto im selben Store nutzt. Öffne „Einstellungen“ › „Vollversion“ und tippe auf „Kauf wiederherstellen“. Zwischen Apple und Google lässt sich der Kauf nicht übertragen."
+          ],
+          [
+            "Wie bekomme ich mein Geld zurück?",
+            "Den Kauf wickelt der Store ab. Eine Erstattung beantragst du deshalb bei Apple unter reportaproblem.apple.com oder in deinem Google-Play-Konto. Klappt das nicht, schreib uns."
+          ]
+        ]
+      ],
+      [
+        "Stundenzettel und Unterschrift",
+        [
+          [
+            "Wie unterschreibt der Einsatzort?",
+            "Gib dein Handy kurz weiter. Die Person trägt ihren Namen ein und unterschreibt mit dem Finger. Geht das bei euch nur auf Papier, druck den Zettel aus und lege ihn danach mit „Auf Papier unterschrieben“ im Archiv ab."
+          ],
+          [
+            "Akzeptiert meine Firma eine Unterschrift auf dem Handy?",
+            "Das legt deine Firma fest. Frag am besten vor dem ersten Einsatz nach. Verlangt sie eine Unterschrift auf Papier, kannst du jeden Zettel ausdrucken."
+          ],
+          [
+            "Kann ich einen unterschriebenen Zettel noch ändern?",
+            "Ja, über „Ändern“. Dabei werden alle Unterschriften entfernt, und beide Seiten müssen neu unterschreiben. So passt die Unterschrift immer zu den Zeiten auf dem Zettel."
+          ],
+          [
+            "Wie rechnet die App Nachtdienste und Pausen?",
+            "Liegt das Ende vor dem Beginn, geht der Dienst über Mitternacht. Er zählt zu dem Tag, an dem er begonnen hat. Pausen trägst du als Dauer oder mit Uhrzeit ein, sie werden abgezogen."
+          ],
+          [
+            "Rechnet die App Überstunden und Zuschläge aus?",
+            "Ja, mit den Werten, die du selbst aus deinem Vertrag oder Tarif einträgst. Die App gibt keine Sätze vor und prüft sie nicht. Sie zählt Stunden, kein Geld. Im PDF steht davon nichts, die Übersicht ist nur für dich."
+          ],
+          [
+            "Kann ich einen Papierzettel fotografieren?",
+            "Ja. Du legst das Foto bei der passenden Woche und dem Einsatzort ab. Die App liest es nicht aus. Trag die Stunden selbst ein, damit Summe und Monatsübersicht stimmen."
+          ],
+          [
+            "Für welche Berufe ist die App gedacht?",
+            "Für alle, die ihre Stunden an wechselnden Einsatzorten bestätigen lassen. Unter „Einstellungen“ wählst du deine Branche, dann sind passende Felder eingeschaltet. Jedes Feld lässt sich einzeln ändern."
+          ]
+        ]
+      ],
+      [
+        "Daten und Sicherung",
+        [
+          [
+            "Bleiben meine Daten auf dem Handy?",
+            "Ja. Deine Einträge werden auf deinem Handy gespeichert und nicht an uns übertragen. Es gibt kein Konto und keinen Server von uns, wir können sie nicht sehen. Weitergegeben wird nur, was du selbst teilst, druckst oder sicherst. Läuft auf deinem Handy die Gerätesicherung von Apple oder Google, können die Einträge darin enthalten sein."
+          ],
+          [
+            "Kann ich die App sperren?",
+            "Ja. In den „Einstellungen“ schaltest du Face ID, Touch ID, Fingerabdruck oder den Code deines Geräts ein. Die App fragt dann beim Öffnen und nach einer Pause danach."
+          ],
+          [
+            "Wie sichere ich meine Stundenzettel?",
+            "Tippe unter „Einstellungen“ auf „Daten sichern“ und bewahre die Datei an einem Ort auf, dem du vertraust. Die Datei ist nicht verschlüsselt und enthält auch Unterschriften und Fotos."
+          ],
+          [
+            "Wie ziehe ich auf ein neues Handy um?",
+            "Sichere deine Daten auf dem alten Gerät, übertrage die Datei auf das neue und tippe dort unter „Einstellungen“ auf „Sicherung einspielen“."
+          ],
+          [
+            "Was passiert, wenn ich die App lösche?",
+            "Dann werden auch deine Einträge vom Gerät gelöscht. Leg vorher eine Sicherung an."
+          ]
+        ]
+      ],
+      [
+        "Geräte und Sprachen",
+        [
+          [
+            "Auf welchen Geräten läuft HourNote?",
+            "Auf iPhones und iPads ab Version 16 des Betriebssystems und auf Android-Geräten ab Android 8."
+          ],
+          [
+            "In welchen Sprachen gibt es HourNote?",
+            "In zehn Sprachen: Deutsch, Englisch, Spanisch, Französisch, Portugiesisch, Russisch, Chinesisch, Japanisch, Hindi und Arabisch. Die Sprache des PDFs wählst du getrennt von der Sprache der App."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "Datenschutzerklärung von HourNote",
+    "beschreibung": "Datenschutzerklärung für die App HourNote und diese Website.",
+    "h1": "Datenschutzerklärung",
+    "lead": "Sie gilt für die App HourNote und für diese Website."
+  },
+  "impressum": {
+    "titel": "Impressum von HourNote",
+    "beschreibung": "Impressum der App HourNote und dieser Website.",
+    "h1": "Impressum",
+    "lead": "Es gilt für die App HourNote und für diese Website."
+  },
+  "webDatenschutz": {
+    "titel": "Diese Website",
+    "absaetze": [
+      "Die Website liegt bei GitHub Pages, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Wenn du eine Seite öffnest, verarbeitet GitHub technisch nötige Daten in Protokollen, darunter deine IP-Adresse, Zeitpunkt, aufgerufene Seite, Browser und Betriebssystem.",
+      "Das ist nötig, um die Website auszuliefern und sicher zu betreiben. Rechtsgrundlage ist unser berechtigtes Interesse daran (Art. 6 Abs. 1 lit. f DSGVO). Auf Umfang und Speicherdauer der Protokolle haben wir keinen Einfluss. Dabei können Daten in die USA übermittelt werden. Näheres steht in der Datenschutzerklärung von GitHub (docs.github.com/site-policy).",
+      "Die Website setzt keine Cookies, misst keine Besuche und lädt keine Schriften, Bilder oder Skripte von anderen Anbietern. Erst wenn du einen Link zu einer fremden Seite antippst, gelten deren Bestimmungen."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "Diese Website enthält Links zu Seiten anderer Anbieter. Für deren Inhalte sind diese Anbieter verantwortlich. Als wir die Links gesetzt haben, waren keine Rechtsverstöße erkennbar. Erfahren wir von einem, entfernen wir den Link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Seite nicht gefunden",
+    "text": "Diese Seite gibt es nicht (mehr).",
+    "link": "Zur Startseite"
+  },
+  "storeApple": "HourNote im App Store laden",
+  "storeGoogle": "HourNote bei Google Play laden"
+}

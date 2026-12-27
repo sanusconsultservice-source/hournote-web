@@ -1,0 +1,262 @@
+{
+  "name": "Español",
+  "ort": "es_ES",
+  "untertitel": "Hojas de horas para firmar",
+  "zumInhalt": "Ir al contenido",
+  "sprache": "Idioma",
+  "menue": "Páginas",
+  "nav": {
+    "start": "Inicio",
+    "support": "Soporte",
+    "datenschutz": "Privacidad",
+    "impressum": "Aviso legal"
+  },
+  "start": {
+    "titel": "HourNote: rellena, firma y envía tu hoja de horas en PDF",
+    "beschreibung": "HourNote es la app de hojas de horas para quienes trabajan en lugares distintos. Anota tus horas, haz que las firmen en el lugar y comparte el PDF. 9,99 € una sola vez, sin suscripción.",
+    "h1": "Tu hoja de horas, firmada en el momento",
+    "lead": "Anota tus horas, haz que las firmen en tu móvil y envía la hoja terminada en PDF. Para todas las personas que trabajan en lugares distintos.",
+    "kurz": [
+      "9,99 € una sola vez, sin suscripción",
+      "Primera hoja de horas gratis",
+      "Datos en tu móvil, sin cuenta"
+    ],
+    "bald": "En preparación para iPhone y Android",
+    "baldText": "Aún no está disponible. Cuando lo esté, aquí encontrarás los enlaces al App Store y a Google Play.",
+    "bilder": {
+      "start": "Página de inicio con las horas de la semana",
+      "zettel": "Hoja de horas con los días y el total semanal",
+      "unterschrift": "Firma con el dedo",
+      "vorschau": "Vista previa del PDF terminado"
+    },
+    "bilderHinweis": "Imágenes de la app. Todos los nombres y horarios son inventados.",
+    "wegTitel": "Así funciona",
+    "weg": [
+      [
+        "Anotar",
+        "Bastan el inicio, el fin y la pausa. Los días iguales los rellenas de una vez y la app suma las horas, también en turnos de noche."
+      ],
+      [
+        "Pedir la firma",
+        "Tú y tu lugar de trabajo firmáis con el dedo en el móvil. Después, la hoja queda bloqueada."
+      ],
+      [
+        "Entregar",
+        "Envía el PDF por correo electrónico o WhatsApp, o imprímelo. La hoja se queda en tu archivo."
+      ]
+    ],
+    "kannTitel": "Qué puede hacer HourNote",
+    "kann": [
+      [
+        "orte",
+        "Varios lugares de trabajo",
+        "Los creas una vez y los reutilizas siempre. Una semana en varios lugares cabe en una hoja conjunta o en hojas separadas."
+      ],
+      [
+        "felder",
+        "Para todos los sectores",
+        "Enfermería, construcción, técnica, limpieza, seguridad y más: activas solo los campos que necesitas, como encargo, material o tiempo de viaje."
+      ],
+      [
+        "zwei",
+        "Dos copias",
+        "La empresa recibe todos los datos. El lugar de trabajo recibe la hoja sin desplazamiento, número de personal, matrícula, gastos ni fotos."
+      ],
+      [
+        "belege",
+        "Gastos y fotos",
+        "Los gastos con foto del recibo y las imágenes del trabajo terminado van como anexo en el PDF para tu empresa."
+      ],
+      [
+        "team",
+        "Hoja de equipo",
+        "Una hoja para varias personas en el mismo lugar de trabajo, por ejemplo en la obra."
+      ],
+      [
+        "ueber",
+        "Horas extra y suplementos",
+        "Introduce las horas previstas y los suplementos de tu contrato. A partir de ahí, la app cuenta tus horas extra y tus horas con suplemento."
+      ],
+      [
+        "monat",
+        "Resumen mensual",
+        "Compara tus horas con la nómina."
+      ],
+      [
+        "glocke",
+        "Recordatorio",
+        "Si quieres, tu móvil te avisa antes de que acabe el último turno si todavía falta la firma."
+      ],
+      [
+        "papier",
+        "También en papel",
+        "Imprime una hoja en blanco y rellénala a mano. Si ya tienes una hoja en papel rellenada, guárdala como foto."
+      ]
+    ],
+    "datenTitel": "Tus datos se guardan en tu móvil",
+    "datenText": "Sin cuenta, sin servidor nuestro, sin publicidad y sin seguimiento. No podemos ver lo que anotas. Solo se transmite lo que tú compartes, imprimes o guardas como copia de seguridad.",
+    "datenLink": "Leer la política de privacidad",
+    "preisTitel": "9,99 € una sola vez, sin suscripción",
+    "frei": "Gratis",
+    "freiPunkte": [
+      "Tu primera hoja de horas, con firmas y PDF",
+      "Una hoja en blanco para imprimir",
+      "Resumen mensual y copia de seguridad",
+      "Ver, modificar, compartir y eliminar lo que has anotado"
+    ],
+    "voll": "Versión completa",
+    "preis": "9,99 €",
+    "einmalig": "pago único",
+    "vollPunkte": [
+      "Todas las hojas de horas que quieras",
+      "Todos los lugares de trabajo por semana que quieras",
+      "Todas las hojas en blanco para imprimir que quieras",
+      "Pagas una vez, sin suscripción"
+    ],
+    "preisFuss": "Precio previsto en Alemania. En otros países puede variar. Antes de comprar, la tienda te muestra el precio exacto.",
+    "mehr": "Preguntas frecuentes y contacto"
+  },
+  "support": {
+    "titel": "Soporte de HourNote",
+    "beschreibung": "Ayuda con HourNote: preguntas frecuentes sobre la compra, el uso y la copia de seguridad, y datos de contacto.",
+    "h1": "Soporte",
+    "lead": "Aquí encontrarás respuestas a las preguntas frecuentes. Si la tuya no está, escríbenos.",
+    "rolle": "Fundador · Sanus Consult",
+    "email": "Correo electrónico",
+    "telefon": "Teléfono",
+    "land": "Alemania",
+    "hinweis": "Si algo falla, nos ayuda saber el modelo de tu dispositivo, la versión del sistema operativo y una breve descripción de cuándo ocurre. No nos envíes hojas de horas rellenadas.",
+    "faqTitel": "Preguntas frecuentes",
+    "faq": [
+      [
+        "Compra y precio",
+        [
+          [
+            "¿Cuánto cuesta HourNote?",
+            "HourNote cuesta 9,99 € una sola vez. Pagas una vez y después usas la versión completa sin más gastos; no hay suscripción. Antes puedes probar la app gratis. El precio es el de Alemania. En otros países puede variar, y la tienda te lo muestra antes de comprar."
+          ],
+          [
+            "¿Qué es gratis?",
+            "La descarga, tu primera hoja de horas y una hoja en blanco para imprimir. La primera hoja de horas abarca una semana en un lugar de trabajo, con firmas y PDF."
+          ],
+          [
+            "¿Qué puedo seguir usando sin comprar?",
+            "Todo lo que has anotado puedes verlo, modificarlo, compartirlo, guardarlo como copia de seguridad y eliminarlo siempre. El resumen mensual también sigue siendo gratis. Necesitas la versión completa para cada hoja de horas adicional, también para un segundo lugar de trabajo en la misma semana, y para más hojas en blanco para imprimir."
+          ],
+          [
+            "Tengo un móvil nuevo. ¿Tengo que volver a comprar?",
+            "No, siempre que uses la misma cuenta en la misma tienda. Abre «Ajustes» › «Versión completa» y toca «Restaurar compra». La compra no se puede transferir entre Apple y Google."
+          ],
+          [
+            "¿Cómo recupero mi dinero?",
+            "La tienda gestiona la compra. Por eso, el reembolso se solicita a Apple en reportaproblem.apple.com o en tu cuenta de Google Play. Si no funciona, escríbenos."
+          ]
+        ]
+      ],
+      [
+        "Hoja de horas y firma",
+        [
+          [
+            "¿Cómo firma el lugar de trabajo?",
+            "Deja tu móvil un momento a la persona que firma. Esta escribe su nombre y firma con el dedo. Si allí solo se firma en papel, imprime la hoja y guárdala después en el archivo con «Firmada en papel»."
+          ],
+          [
+            "¿Acepta mi empresa una firma en el móvil?",
+            "Eso lo decide tu empresa. Lo mejor es que preguntes antes del primer trabajo. Si exige una firma en papel, puedes imprimir cualquier hoja."
+          ],
+          [
+            "¿Puedo modificar una hoja ya firmada?",
+            "Sí, con «Modificar». Al hacerlo se eliminan todas las firmas y ambas partes tienen que firmar de nuevo. Así la firma siempre corresponde a las horas de la hoja."
+          ],
+          [
+            "¿Cómo calcula la app los turnos de noche y las pausas?",
+            "Si el fin es anterior al inicio, el turno pasa de medianoche. Cuenta para el día en que empezó. Las pausas las introduces como duración o con hora, y se descuentan."
+          ],
+          [
+            "¿Calcula la app las horas extra y los suplementos?",
+            "Sí, con los valores que tú introduces de tu contrato o convenio. La app no propone valores ni los comprueba. Cuenta horas, no dinero. Nada de esto aparece en el PDF; el resumen es solo para ti."
+          ],
+          [
+            "¿Puedo fotografiar una hoja en papel?",
+            "Sí. Guardas la foto con su semana y su lugar de trabajo. La app no la lee. Introduce tú las horas para que el total y el resumen mensual sean correctos."
+          ],
+          [
+            "¿Para qué profesiones está pensada la app?",
+            "Para todas las personas que necesitan que les confirmen sus horas en lugares distintos. En «Ajustes» eliges tu sector y se activan los campos adecuados. Puedes cambiar cada campo por separado."
+          ]
+        ]
+      ],
+      [
+        "Datos y copia de seguridad",
+        [
+          [
+            "¿Se quedan mis datos en el móvil?",
+            "Sí. Lo que anotas se guarda en tu móvil y no se nos transmite. No hay cuenta ni servidor nuestro, así que no podemos verlo. Solo se transmite lo que tú compartes, imprimes o guardas como copia de seguridad. Si en tu móvil está activa la copia de seguridad del dispositivo de Apple o Google, puede incluir lo que has anotado."
+          ],
+          [
+            "¿Puedo bloquear la app?",
+            "Sí. En «Ajustes» activas Face ID, Touch ID, la huella dactilar o el código de tu dispositivo. La app lo pide entonces al abrirla y después de una pausa."
+          ],
+          [
+            "¿Cómo hago una copia de seguridad de mis hojas de horas?",
+            "En «Ajustes», toca «Hacer copia de seguridad» y guarda el archivo en un lugar de confianza. El archivo no está cifrado y contiene también firmas y fotos."
+          ],
+          [
+            "¿Cómo paso mis datos a un móvil nuevo?",
+            "Haz una copia de seguridad en el dispositivo antiguo, pasa el archivo al nuevo y allí toca «Restaurar copia» en «Ajustes»."
+          ],
+          [
+            "¿Qué pasa si elimino la app?",
+            "Se elimina también del dispositivo todo lo que has anotado. Haz antes una copia de seguridad."
+          ]
+        ]
+      ],
+      [
+        "Dispositivos e idiomas",
+        [
+          [
+            "¿En qué dispositivos funciona HourNote?",
+            "En iPhone y iPad con la versión 16 del sistema operativo o posterior y en dispositivos Android con Android 8 o posterior."
+          ],
+          [
+            "¿En qué idiomas está disponible HourNote?",
+            "En diez idiomas: alemán, inglés, español, francés, portugués, ruso, chino, japonés, hindi y árabe. El idioma del PDF se elige por separado del idioma de la app."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "Política de privacidad de HourNote",
+    "beschreibung": "Política de privacidad de la app HourNote y de este sitio web.",
+    "h1": "Política de privacidad",
+    "lead": "Se aplica a la app HourNote y a este sitio web."
+  },
+  "impressum": {
+    "titel": "Aviso legal de HourNote",
+    "beschreibung": "Aviso legal de la app HourNote y de este sitio web.",
+    "h1": "Aviso legal",
+    "lead": "Se aplica a la app HourNote y a este sitio web."
+  },
+  "webDatenschutz": {
+    "titel": "Este sitio web",
+    "absaetze": [
+      "El sitio web está alojado en GitHub Pages, un servicio de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EE. UU. Cuando abres una página, GitHub trata en registros los datos técnicamente necesarios, entre ellos tu dirección IP, la hora, la página consultada, el navegador y el sistema operativo.",
+      "Esto es necesario para mostrar el sitio web y mantenerlo en funcionamiento de forma segura. La base jurídica es nuestro interés legítimo en ello (art. 6, apdo. 1, letra f) RGPD). No podemos influir en el alcance de los registros ni en el tiempo que se conservan. En ese proceso, los datos pueden transferirse a EE. UU. Encontrarás más información en la política de privacidad de GitHub (docs.github.com/site-policy).",
+      "El sitio web no usa cookies, no mide las visitas y no carga fuentes, imágenes ni scripts de otros proveedores. Solo cuando tocas un enlace a un sitio ajeno se aplican las condiciones de ese sitio."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Enlaces",
+    "absaetze": [
+      "Este sitio web contiene enlaces a páginas de otros proveedores. Esos proveedores son responsables de su contenido. Cuando pusimos los enlaces, no se apreciaba ninguna infracción. Si tenemos conocimiento de alguna, eliminaremos el enlace."
+    ]
+  },
+  "fehlt": {
+    "titel": "Página no encontrada",
+    "text": "Esta página no existe o ya no existe.",
+    "link": "Ir a la página de inicio"
+  },
+  "storeApple": "Descargar HourNote en el App Store",
+  "storeGoogle": "Descargar HourNote en Google Play"
+}

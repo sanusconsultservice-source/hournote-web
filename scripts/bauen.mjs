@@ -1,20 +1,34 @@
-/** Erzeugt alle Seiten aus texte.mjs, angaben.mjs und recht/*.json: `node scripts/bauen.mjs`. Braucht keine Pakete. */
+/** Erzeugt alle Seiten aus texte/*.json, angaben.mjs und recht/*.json (Kopien aus der App): `node scripts/bauen.mjs`. Braucht keine Pakete. */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { ADRESSE, ANBIETER, APP_NAME, STORES } from './angaben.mjs';
-import { TEXTE } from './texte.mjs';
 
-const SPRACHEN = Object.keys(TEXTE);
+/** Reihenfolge in der Sprachauswahl. Neue Sprache: texte/<kürzel>.json, recht/<kürzel>.json und die Bilder dazulegen, hier eintragen. */
+const SPRACHEN = ['de', 'en', 'es', 'fr', 'pt', 'ru', 'zh', 'ja', 'hi', 'ar'];
+/** Kennung im HTML, wo sie vom Kürzel abweicht. */
+const KENNUNG = { pt: 'pt-BR', zh: 'zh-Hans' };
+const RECHTS_NACH_LINKS = ['ar'];
+/** Fraunces kann nur Latein. Dort stehen auch Überschriften in der Textschrift (siehe style.css). */
+const OHNE_FRAUNCES = ['ru', 'zh', 'ja', 'hi', 'ar'];
+const DATEI = { start: 'index.html', support: 'support.html', datenschutz: 'privacy.html', impressum: 'legal-notice.html' };
+const DATEI_DE = { ...DATEI, datenschutz: 'datenschutz.html', impressum: 'impressum.html' };
+
+const lies = (pfad) => JSON.parse(readFileSync(pfad, 'utf8'));
+const TEXTE = Object.fromEntries(SPRACHEN.map((s) => [s, {
+  ...lies(`scripts/texte/${s}.json`),
+  kennung: KENNUNG[s] ?? s,
+  seiten: s === 'de' ? DATEI_DE : Object.fromEntries(Object.entries(DATEI).map(([k, v]) => [k, `${s}/${v}`])),
+}]));
 const SEITEN = ['start', 'support', 'datenschutz', 'impressum'];
 const h = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const oeffentlich = (pfad) => ADRESSE + pfad.replace(/(^|\/)index\.html$/, '$1');
 
-/** Adressen im Text antippbar machen. */
+/** Macht Adressen im Text antippbar. rtl: Zeilen ohne arabische Schrift behalten ihre Richtung, sonst stünde die Postleitzahl hinter dem Ort. */
 const LINKS = ['apple.com/legal/privacy', 'policies.google.com/privacy', 'docs.github.com/site-policy', 'reportaproblem.apple.com'];
-const verlinkt = (s) => {
-  let t = h(s).replaceAll(ANBIETER.email, `<a href="mailto:${ANBIETER.email}">${ANBIETER.email}</a>`);
-  t = t.replaceAll(ANBIETER.telefon, `<a href="tel:${ANBIETER.telefon.replace(/ /g, '')}">${ANBIETER.telefon}</a>`);
-  for (const l of LINKS) t = t.replaceAll(l, `<a href="https://${l}" rel="noopener">${l}</a>`);
-  return t.replace(/\n/g, '<br>');
+const verlinkt = (s, rtl = false) => {
+  let t = h(s).replaceAll(ANBIETER.email, `<a dir="ltr" href="mailto:${ANBIETER.email}">${ANBIETER.email}</a>`);
+  t = t.replaceAll(ANBIETER.telefon, `<a dir="ltr" href="tel:${ANBIETER.telefon.replace(/ /g, '')}">${ANBIETER.telefon}</a>`);
+  for (const l of LINKS) t = t.replaceAll(l, `<a dir="ltr" href="https://${l}" rel="noopener">${l}</a>`);
+  return t.split('\n').map((z) => (rtl && !/\p{Script=Arabic}/u.test(z) ? `<bdi dir="ltr">${z}</bdi>` : z)).join('<br>');
 };
 
 const SYMBOLE = {
@@ -37,16 +51,15 @@ const rahmen = (sprache, seite, inhalt) => {
   const link = (s, ziel = sprache) => w + TEXTE[ziel].seiten[s];
   const { titel, beschreibung } = t[seite];
   const adresse = oeffentlich(t.seiten[seite]);
-  const andere = SPRACHEN.filter((s) => s !== sprache);
   return `<!DOCTYPE html>
-<html lang="${sprache}">
+<html lang="${t.kennung}"${RECHTS_NACH_LINKS.includes(sprache) ? ' dir="rtl"' : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${h(titel)}</title>
 <meta name="description" content="${h(beschreibung)}">
 <link rel="canonical" href="${adresse}">
-${SPRACHEN.map((s) => `<link rel="alternate" hreflang="${s}" href="${oeffentlich(TEXTE[s].seiten[seite])}">`).join('\n')}
+${SPRACHEN.map((s) => `<link rel="alternate" hreflang="${TEXTE[s].kennung}" href="${oeffentlich(TEXTE[s].seiten[seite])}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${oeffentlich(TEXTE.en.seiten[seite])}">
 <link rel="icon" href="${w}favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="${w}img/icon-32.png">
@@ -62,8 +75,7 @@ ${SPRACHEN.map((s) => `<link rel="alternate" hreflang="${s}" href="${oeffentlich
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="${t.ort}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="${w}schriften/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${w}style.css">
+${OHNE_FRAUNCES.includes(sprache) ? '' : `<link rel="preload" href="${w}schriften/fraunces.woff2" as="font" type="font/woff2" crossorigin>\n`}<link rel="stylesheet" href="${w}style.css">
 </head>
 <body>
 <a class="sprung" href="#inhalt">${t.zumInhalt}</a>
@@ -73,7 +85,12 @@ ${SPRACHEN.map((s) => `<link rel="alternate" hreflang="${s}" href="${oeffentlich
     <nav aria-label="${t.menue}">
       ${SEITEN.map((s) => `<a href="${link(s)}"${s === seite ? ' aria-current="page"' : ''}>${t.nav[s]}</a>`).join('\n      ')}
     </nav>
-    <div class="sprachen">${andere.map((s) => `<a href="${link(seite, s)}" lang="${s}" hreflang="${s}">${TEXTE[s].name}</a>`).join('')}</div>
+    <details class="sprachen">
+      <summary aria-label="${t.sprache}: ${t.name}">${t.name}</summary>
+      <ul>
+        ${SPRACHEN.map((s) => `<li><a href="${link(seite, s)}" lang="${TEXTE[s].kennung}" hreflang="${TEXTE[s].kennung}"${s === sprache ? ' aria-current="true"' : ''}><bdi>${TEXTE[s].name}</bdi></a></li>`).join('\n        ')}
+      </ul>
+    </details>
   </div>
 </header>
 <main id="inhalt" class="breite${seite === 'start' ? '' : ' schmal'}">
@@ -157,7 +174,7 @@ const support = (t, w) => {
     <p class="name">${ANBIETER.inhaber}</p>
     <p class="klein">${s.rolle}</p>
     <p>${s.email}: ${verlinkt(ANBIETER.email)}<br>${s.telefon}: ${verlinkt(ANBIETER.telefon)}</p>
-    <address>${ANBIETER.strasse}, ${ANBIETER.ort}, ${s.land}</address>
+    <address><bdi dir="ltr">${ANBIETER.strasse}, ${ANBIETER.ort}</bdi><br>${s.land}</address>
   </div>
 </div>
 <p class="klein">${s.hinweis}</p>
@@ -169,18 +186,20 @@ const einsetzen = (s) => s.replace(/\{(\w+)\}/g, (ganz, k) => ({ app: APP_NAME, 
 
 /** Rechtstext aus der App, dazu der Abschnitt über die Website vor dem letzten Abschnitt (Stand). */
 const recht = (id, zusatz) => (t, w, link, sprache) => {
-  const abschnitte = JSON.parse(readFileSync(`recht/${sprache}.json`, 'utf8'))[id];
+  const abschnitte = lies(`recht/${sprache}.json`)[id];
   const alle = [...abschnitte.slice(0, -1), t[zusatz], abschnitte.at(-1)];
   return `
 <h1>${t[id].h1}</h1>
 <p class="lead">${t[id].lead}</p>
-${alle.map(({ titel, absaetze }) => `<h2>${h(einsetzen(titel))}</h2>\n${absaetze.map((a) => `<p>${verlinkt(einsetzen(a))}</p>`).join('\n')}`).join('\n')}`;
+${alle.map(({ titel, absaetze }) => `<h2>${h(einsetzen(titel))}</h2>\n${absaetze.map((a) => `<p>${verlinkt(einsetzen(a), RECHTS_NACH_LINKS.includes(sprache))}</p>`).join('\n')}`).join('\n')}`;
 };
 
 const INHALT = { start, support, datenschutz: recht('datenschutz', 'webDatenschutz'), impressum: recht('impressum', 'webImpressum') };
 
-mkdirSync('en', { recursive: true });
-for (const sprache of SPRACHEN) for (const seite of SEITEN) writeFileSync(TEXTE[sprache].seiten[seite], rahmen(sprache, seite, INHALT[seite]));
+for (const sprache of SPRACHEN) {
+  if (sprache !== 'de') mkdirSync(sprache, { recursive: true });
+  for (const seite of SEITEN) writeFileSync(TEXTE[sprache].seiten[seite], rahmen(sprache, seite, INHALT[seite]));
+}
 
 // GitHub zeigt 404.html auch für tiefere Pfade, deshalb hier volle Adressen.
 writeFileSync('404.html', `<!DOCTYPE html>
@@ -194,7 +213,8 @@ writeFileSync('404.html', `<!DOCTYPE html>
 </head>
 <body>
 <main class="breite schmal fehlt">
-${SPRACHEN.map((s) => `<section lang="${s}"><h1>${TEXTE[s].fehlt.titel}</h1><p>${TEXTE[s].fehlt.text}</p><p><a href="${oeffentlich(TEXTE[s].seiten.start)}">${TEXTE[s].fehlt.link}</a></p></section>`).join('\n')}
+<h1>404</h1>
+${SPRACHEN.map((s) => `<section lang="${TEXTE[s].kennung}"${RECHTS_NACH_LINKS.includes(s) ? ' dir="rtl"' : ''}><h2>${TEXTE[s].fehlt.titel}</h2><p>${TEXTE[s].fehlt.text} <a href="${oeffentlich(TEXTE[s].seiten.start)}">${TEXTE[s].fehlt.link}</a></p></section>`).join('\n')}
 </main>
 </body>
 </html>

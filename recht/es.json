@@ -1,0 +1,195 @@
+{
+  "impressum": [
+    {
+      "titel": "Información según el § 5 DDG (Ley alemana de servicios digitales)",
+      "absaetze": [
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemania"
+      ]
+    },
+    {
+      "titel": "Contacto",
+      "absaetze": [
+        "Teléfono: {telefon}\nCorreo electrónico: {email}"
+      ]
+    },
+    {
+      "titel": "IVA",
+      "absaetze": [
+        "Número de identificación a efectos del IVA según el § 27 a de la Ley alemana del IVA: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable del contenido según el § 18, apdo. 2, MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Resolución de litigios de consumo",
+      "absaetze": [
+        "No estamos obligados a participar en procedimientos de resolución de litigios ante una entidad de arbitraje de consumo y tampoco participamos en ellos."
+      ]
+    },
+    {
+      "titel": "Responsabilidad por el contenido",
+      "absaetze": [
+        "El contenido de esta app se ha elaborado con cuidado. No obstante, no podemos garantizar que sea correcto, completo ni actual.",
+        "{app} te ayuda a registrar y sumar horas de trabajo. La app no sustituye el asesoramiento jurídico o fiscal. Comprueba tus datos antes de firmar o entregar una hoja de horas."
+      ]
+    },
+    {
+      "titel": "Derechos de autor",
+      "absaetze": [
+        "Los textos, imágenes y partes del programa de esta app están sujetos al derecho de autor alemán. Su reproducción, modificación y difusión más allá de los límites del derecho de autor requieren el consentimiento por escrito del proveedor. Tus propias hojas de horas te pertenecen y puedes usarlas como quieras."
+      ]
+    },
+    {
+      "titel": "Última actualización",
+      "absaetze": [
+        "Diciembre de 2026. Si las versiones en distintos idiomas difieren, se aplica la versión alemana, salvo que la ley imperativa disponga otra cosa."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "En pocas palabras",
+      "absaetze": [
+        "{app} guarda tus hojas de horas en tu dispositivo. No hay cuenta ni ningún servidor nuestro. No podemos ver tus datos.",
+        "Solo se transmite lo que tú mismo compartes, imprimes o guardas como copia. La app no contiene publicidad ni servicios de análisis."
+      ]
+    },
+    {
+      "titel": "Responsable del tratamiento",
+      "absaetze": [
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemania\nTeléfono: {telefon}\nCorreo electrónico: {email}",
+        "Somos responsables del tratamiento que realizamos nosotros mismos, por ejemplo cuando nos escribes un correo. Los datos de la app están únicamente en tus manos."
+      ]
+    },
+    {
+      "titel": "Qué datos contiene la app",
+      "absaetze": [
+        "La app solo guarda lo que tú introduces. Todos los datos son voluntarios. Para una hoja de horas necesitas como mínimo un nombre, un lugar de trabajo y un horario.",
+        "Perfil: nombre, ocupación, empresa, número de teléfono, número de personal y matrícula del vehículo.",
+        "Lugares de trabajo: nombre, dirección, número de teléfono, departamento o centro de coste, persona de contacto con su puesto, zona horaria y distancia.",
+        "Hojas de horas: fecha, inicio, fin y pausas, nombre del turno, observaciones y los campos que actives, como desplazamiento, tiempo de viaje, guardia, encargo, trabajos realizados y material.",
+        "Gastos y fotos: fecha, concepto, importe y moneda de un gasto, fotos de recibos, del trabajo realizado y de hojas en papel, además de tus textos para las fotos.",
+        "Equipo: nombres y horarios de las personas que incluyes en una hoja de horas conjunta.",
+        "Datos del contrato: horas previstas, suplementos y festivos, si los introduces. La app solo los usa para calcular tu propio resumen. No aparecen en el PDF.",
+        "Firmas con nombre, cargo y fecha.",
+        "Resumen mensual: las horas que introduces de tu nómina.",
+        "Ajustes: por ejemplo idioma, apariencia, sector, turnos y la hora de los recordatorios."
+      ]
+    },
+    {
+      "titel": "Almacenamiento en el dispositivo",
+      "absaetze": [
+        "Todos los datos están en la zona de almacenamiento protegida de la app en tu dispositivo. La app no los transmite ni a nosotros ni a terceros. Funciona sin internet; solo la compra necesita conexión.",
+        "El acceso a este almacenamiento es necesario para que la app haga lo que le pides (§ 25, apdo. 2, n.º 2 TDDDG).",
+        "Si usas la copia de seguridad del sistema operativo, como la de iCloud de Apple o la de tu cuenta de Google, los datos de la app pueden estar incluidos en ella, igual que los de otras apps. Tú decides en los ajustes del dispositivo si esa copia está activa. Se aplican las condiciones de Apple o Google. Nosotros no tenemos acceso a ella.",
+        "La app no tiene contraseña propia. Protege por ello tu dispositivo con un bloqueo de pantalla."
+      ]
+    },
+    {
+      "titel": "Firmas",
+      "absaetze": [
+        "Las firmas se guardan como líneas dibujadas para que aparezcan en la hoja de horas. La app no registra la presión ni la velocidad al escribir. No compara firmas ni identifica a nadie por ellas.",
+        "Cada firma pertenece a una única hoja de horas. La app no la ofrece para ninguna otra."
+      ]
+    },
+    {
+      "titel": "Cámara y fotos",
+      "absaetze": [
+        "Una foto solo llega a la app si tú mismo la haces o la eliges. Para ello, la app abre la cámara o el selector de imágenes de tu dispositivo. No examina tus fotos y solo ve la imagen que eliges.",
+        "Antes de guardarla, la app reduce la imagen y la crea de nuevo. Con ello se eliminan el lugar de la toma y otros datos adicionales de la cámara. La app no lee nada de la imagen, tampoco horas ni importes, y no reconoce a personas.",
+        "Las fotos están en la zona de almacenamiento de la app. Si eliminas una foto, un gasto o la hoja de horas, la app elimina también la imagen correspondiente. El original de tu colección de fotos no se ve afectado."
+      ]
+    },
+    {
+      "titel": "Datos sobre otras personas",
+      "absaetze": [
+        "En una hoja de horas puede haber datos de otras personas, como el nombre, el cargo y la firma de quien confirma tus horas. Introduce solo lo necesario para la hoja de horas. Eres responsable de estos datos y, en caso de uso profesional, puede serlo también tu empresa.",
+        "Si llevas una hoja de horas para un equipo, contiene los nombres y horarios de tus compañeros. Aclara antes con tu empresa si puedes hacerlo y entrega la hoja solo a quien esté destinada.",
+        "No fotografíes a nadie sin su consentimiento ni nada confidencial, como documentos de clientes o zonas en las que esté prohibido hacer fotos.",
+        "No introduzcas datos sobre pacientes, residentes o clientes que no correspondan a una hoja de horas."
+      ]
+    },
+    {
+      "titel": "Cuando compartes, imprimes o guardas una copia",
+      "absaetze": [
+        "Al compartir, la app entrega el PDF terminado a la app que elijas, por ejemplo un programa de correo o WhatsApp. Al imprimir, va al servicio de impresión de tu dispositivo. A partir de ese momento se aplican las condiciones de ese proveedor y del destinatario.",
+        "La copia para el lugar de trabajo no contiene desplazamiento, tiempo fuera de casa, número de personal, matrícula, gastos ni fotos. La copia para la empresa sí los contiene. Si en la hoja figura un equipo, ambas copias contienen sus nombres y horarios.",
+        "Con «Hacer copia de seguridad» creas un archivo con todos los datos, firmas y fotos. No está cifrado. Guárdalo en un lugar de confianza."
+      ]
+    },
+    {
+      "titel": "Permisos y notificaciones",
+      "absaetze": [
+        "La app solo pide permiso para enviar notificaciones cuando activas un recordatorio. Tu propio dispositivo programa los recordatorios, sin servidor. En la notificación aparece el nombre del lugar de trabajo. Según los ajustes de tu dispositivo, se ve en la pantalla de bloqueo.",
+        "La app solo usa la cámara y las fotos cuando añades una foto. Según el dispositivo, se te pedirá permiso para usar la cámara. La app no accede a la ubicación, al micrófono ni a los contactos.",
+        "Si lo activas, la app solo se abre con Face ID, Touch ID, huella dactilar o el código de tu dispositivo. La comprobación la realiza el sistema operativo. La app solo sabe si se ha superado y no recibe datos faciales ni de huellas dactilares."
+      ]
+    },
+    {
+      "titel": "Sin publicidad ni seguimiento",
+      "absaetze": [
+        "La app no contiene publicidad, servicios de análisis ni identificadores con los que se te pueda reconocer. No creamos perfiles ni tomamos decisiones automatizadas."
+      ]
+    },
+    {
+      "titel": "App Store y Google Play",
+      "absaetze": [
+        "Obtienes la app en el App Store de Apple o en Google Play. Al descargar, pagar y actualizar, el operador correspondiente trata datos como tu cuenta de cliente, los datos de pago y la hora. Él es el responsable de ello. Se aplican las políticas de privacidad de Apple (apple.com/legal/privacy) y Google (policies.google.com/privacy).",
+        "Los operadores nos envían informes de ventas y podemos ver datos de pedidos concretos, como número de pedido, hora, importe y país, por ejemplo para un reembolso. No recibimos datos de pago como números de cuenta o de tarjeta. Las bases jurídicas son el art. 6, apdo. 1, letra b) RGPD (contrato) y la letra c) RGPD (obligaciones fiscales).",
+        "Si has permitido en tu dispositivo compartir datos de diagnóstico con los desarrolladores de apps, Apple y Google nos facilitan informes de fallos. Contienen datos técnicos como el modelo del dispositivo y la versión del sistema operativo, pero no hojas de horas. La base jurídica es nuestro interés legítimo en una app sin errores (art. 6, apdo. 1, letra f) RGPD). Puedes desactivarlo en cualquier momento en los ajustes de tu dispositivo."
+      ]
+    },
+    {
+      "titel": "Compra en la app",
+      "absaetze": [
+        "La primera hoja de horas en la app y una hoja en blanco para imprimir son gratis. La versión completa se compra a través del App Store o Google Play. La app consulta allí el precio y si has comprado la versión completa. Esta consulta se realiza entre tu dispositivo y Apple o Google, no a través de un servidor nuestro. Tus hojas de horas no se transmiten.",
+        "La app recuerda en tu dispositivo si se ha comprado la versión completa y si ya se han usado la hoja de horas gratuita y la hoja en blanco gratuita. Esto se conserva aunque elimines todos los datos, para que no pierdas tu compra. Desaparece cuando desinstalas la app. El acceso a esta información es necesario para que la app haga lo que le pides (§ 25, apdo. 2, n.º 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Cuando nos escribes",
+      "absaetze": [
+        "Si nos escribes un correo electrónico, tratamos tu dirección y el contenido para responderte. La base jurídica es el art. 6, apdo. 1, letra b) RGPD si se trata de tu compra; en los demás casos, el art. 6, apdo. 1, letra f) RGPD. Nuestro interés legítimo es responder a las consultas y mejorar la app.",
+        "Nuestro buzón está alojado en Google (Gmail). En ese proceso, los datos pueden transferirse a EE. UU. Encontrarás más información en la política de privacidad de Google (policies.google.com/privacy).",
+        "Eliminamos los mensajes en cuanto dejamos de necesitarlos y ningún plazo legal de conservación lo impide. No nos envíes hojas de horas rellenadas."
+      ]
+    },
+    {
+      "titel": "Cuánto tiempo se conservan los datos",
+      "absaetze": [
+        "Tus datos permanecen en el dispositivo hasta que los eliminas. Puedes eliminar hojas de horas, lugares de trabajo y turnos sueltos, o todos los datos a la vez en «Ajustes». Si desinstalas la app, sus datos también se eliminan del dispositivo.",
+        "Esto no afecta a las copias que hayas creado antes: PDF compartidos, archivos de copia de seguridad y copias del dispositivo."
+      ]
+    },
+    {
+      "titel": "Tus derechos",
+      "absaetze": [
+        "Tienes derecho de acceso (art. 15 RGPD), rectificación (art. 16), supresión (art. 17), limitación del tratamiento (art. 18) y portabilidad de los datos (art. 20).",
+        "Para los datos de la app, ejerces estos derechos directamente tú mismo: los ves, modificas, guardas y eliminas en tu dispositivo. Nosotros no podemos ayudarte en eso porque no los tenemos. Para todo lo demás basta con un mensaje informal a {email}."
+      ]
+    },
+    {
+      "titel": "Derecho de oposición",
+      "absaetze": [
+        "Si tratamos datos sobre la base de un interés legítimo (art. 6, apdo. 1, letra f) RGPD), puedes oponerte en cualquier momento por motivos relacionados con tu situación particular (art. 21 RGPD). Basta con un mensaje informal a {email}."
+      ]
+    },
+    {
+      "titel": "Derecho a reclamar",
+      "absaetze": [
+        "Puedes presentar una reclamación ante una autoridad de protección de datos, por ejemplo donde vives o trabajas. La autoridad competente para nosotros es el Comisionado de Protección de Datos y Libertad de Información del estado de Renania-Palatinado (Alemania)."
+      ]
+    },
+    {
+      "titel": "Cambios",
+      "absaetze": [
+        "Adaptamos esta política cuando cambian la app o la legislación. La versión actual está siempre aquí, en la app.",
+        "Última actualización: diciembre de 2026. Si las versiones en distintos idiomas difieren, se aplica la versión alemana, salvo que la ley imperativa disponga otra cosa."
+      ]
+    }
+  ]
+}

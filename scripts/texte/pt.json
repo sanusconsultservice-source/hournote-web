@@ -1,0 +1,262 @@
+{
+  "name": "Português",
+  "ort": "pt_BR",
+  "untertitel": "Folhas de ponto para assinar",
+  "zumInhalt": "Ir para o conteúdo",
+  "sprache": "Idioma",
+  "menue": "Páginas",
+  "nav": {
+    "start": "Início",
+    "support": "Suporte",
+    "datenschutz": "Privacidade",
+    "impressum": "Aviso legal"
+  },
+  "start": {
+    "titel": "HourNote: preencha, assine e envie sua folha de ponto em PDF",
+    "beschreibung": "O HourNote é o app de folha de ponto para quem trabalha em locais diferentes. Registre suas horas, colha a assinatura no local e compartilhe o PDF. 9,99 € uma única vez, sem mensalidade.",
+    "h1": "Sua folha de ponto, assinada na hora",
+    "lead": "Registre suas horas, colha a assinatura no celular e envie a folha pronta em PDF. Para todos que trabalham em locais diferentes.",
+    "kurz": [
+      "9,99 € uma única vez, sem mensalidade",
+      "Primeira folha de ponto grátis",
+      "Dados no seu celular, sem conta"
+    ],
+    "bald": "Em preparação para iPhone e Android",
+    "baldText": "Ainda não disponível. Assim que estiver, os links para a App Store e o Google Play aparecerão aqui.",
+    "bilder": {
+      "start": "Página inicial com as horas da semana",
+      "zettel": "Folha de ponto com os dias e o total da semana",
+      "unterschrift": "Assinatura com o dedo",
+      "vorschau": "Prévia do PDF pronto"
+    },
+    "bilderHinweis": "Imagens do app. Todos os nomes e horários são fictícios.",
+    "wegTitel": "Como funciona",
+    "weg": [
+      [
+        "Registrar",
+        "Bastam o início, o fim e o intervalo. Dias iguais você preenche de uma vez, e o app soma as horas, inclusive em turnos da noite."
+      ],
+      [
+        "Colher a assinatura",
+        "Você e o local de trabalho assinam com o dedo no celular. Depois disso, a folha fica bloqueada."
+      ],
+      [
+        "Entregar",
+        "Envie o PDF por e-mail ou WhatsApp, ou imprima. A folha continua guardada no seu arquivo."
+      ]
+    ],
+    "kannTitel": "O que o HourNote faz",
+    "kann": [
+      [
+        "orte",
+        "Vários locais de trabalho",
+        "Cadastre uma vez e use sempre. Uma semana em vários locais cabe em uma folha conjunta ou em folhas separadas."
+      ],
+      [
+        "felder",
+        "Para todos os setores",
+        "Enfermagem, construção, área técnica, limpeza, segurança e mais: você ativa só os campos de que precisa, como serviço, material ou tempo de viagem."
+      ],
+      [
+        "zwei",
+        "Duas vias",
+        "A empresa recebe todas as informações. O local de trabalho recebe a folha sem deslocamento, matrícula, placa do veículo, despesas e fotos."
+      ],
+      [
+        "belege",
+        "Despesas e fotos",
+        "Gastos com foto do comprovante e imagens do trabalho pronto vão como anexo no PDF para a sua empresa."
+      ],
+      [
+        "team",
+        "Folha de equipe",
+        "Uma folha para várias pessoas no mesmo local de trabalho, por exemplo na obra."
+      ],
+      [
+        "ueber",
+        "Horas extras e adicionais",
+        "Informe as horas previstas e os adicionais do seu contrato. Com isso, o app conta suas horas extras e suas horas com adicional."
+      ],
+      [
+        "monat",
+        "Resumo do mês",
+        "Compare suas horas com o holerite."
+      ],
+      [
+        "glocke",
+        "Lembrete",
+        "Se você quiser, o celular avisa antes do fim do último turno quando ainda falta a assinatura."
+      ],
+      [
+        "papier",
+        "Também em papel",
+        "Imprima uma folha em branco e preencha à mão. Uma folha em papel já preenchida pode ser guardada como foto."
+      ]
+    ],
+    "datenTitel": "Seus dados ficam no seu celular",
+    "datenText": "Sem conta, sem servidor nosso, sem publicidade, sem rastreamento. Não podemos ver o que você registra. Só é repassado o que você mesmo compartilha, imprime ou salva em backup.",
+    "datenLink": "Ler a política de privacidade",
+    "preisTitel": "9,99 € uma única vez, sem mensalidade",
+    "frei": "Grátis",
+    "freiPunkte": [
+      "Sua primeira folha de ponto, com assinaturas e PDF",
+      "Uma folha em branco para imprimir",
+      "Resumo do mês e backup",
+      "Ver, alterar, compartilhar e excluir o que você registrou"
+    ],
+    "voll": "Versão completa",
+    "preis": "9,99 €",
+    "einmalig": "pagamento único",
+    "vollPunkte": [
+      "Quantas folhas de ponto quiser",
+      "Quantos locais de trabalho por semana quiser",
+      "Quantas folhas em branco para imprimir quiser",
+      "Pague uma vez, sem mensalidade"
+    ],
+    "preisFuss": "Preço previsto na Alemanha. Em outros países ele pode variar. Antes da compra, a loja mostra o preço exato.",
+    "mehr": "Perguntas frequentes e contato"
+  },
+  "support": {
+    "titel": "Suporte do HourNote",
+    "beschreibung": "Ajuda com o HourNote: perguntas frequentes sobre compra, uso e backup, além do contato.",
+    "h1": "Suporte",
+    "lead": "Aqui você encontra respostas para as perguntas frequentes. Se a sua não estiver aqui, escreva para nós.",
+    "rolle": "Fundador · Sanus Consult",
+    "email": "E-mail",
+    "telefon": "Telefone",
+    "land": "Alemanha",
+    "hinweis": "Em caso de erro, ajuda saber o modelo do seu aparelho, a versão do sistema operacional e uma breve descrição de quando ele acontece. Por favor, não nos envie folhas de ponto preenchidas.",
+    "faqTitel": "Perguntas frequentes",
+    "faq": [
+      [
+        "Compra e preço",
+        [
+          [
+            "Quanto custa o HourNote?",
+            "O HourNote custa 9,99 €, uma única vez. Você paga uma vez e depois usa a versão completa sem outros custos; não há mensalidade. Antes disso, você pode experimentar o app de graça. O preço vale para a Alemanha. Em outros países ele pode variar, e a loja mostra o valor antes da compra."
+          ],
+          [
+            "O que é grátis?",
+            "O download, sua primeira folha de ponto e uma folha em branco para imprimir. A primeira folha de ponto abrange uma semana em um local de trabalho, com assinaturas e PDF."
+          ],
+          [
+            "O que posso continuar usando sem comprar?",
+            "Tudo o que você registrou pode ser sempre visto, alterado, compartilhado, salvo em backup e excluído. O resumo do mês também continua grátis. Você precisa da versão completa para cada nova folha de ponto, inclusive para um segundo local de trabalho na mesma semana, e para mais folhas em branco para imprimir."
+          ],
+          [
+            "Tenho um celular novo. Preciso comprar de novo?",
+            "Não, desde que você use a mesma conta na mesma loja. Abra “Ajustes” › “Versão completa” e toque em “Restaurar compra”. Não é possível transferir a compra entre a Apple e o Google."
+          ],
+          [
+            "Como recebo meu dinheiro de volta?",
+            "Quem processa a compra é a loja. Por isso, peça o reembolso à Apple em reportaproblem.apple.com ou na sua conta do Google Play. Se não der certo, escreva para nós."
+          ]
+        ]
+      ],
+      [
+        "Folha de ponto e assinatura",
+        [
+          [
+            "Como o local de trabalho assina?",
+            "Entregue o celular por um momento à pessoa que vai assinar. Ela digita o nome e assina com o dedo. Se aí só for possível em papel, imprima a folha e depois guarde-a no arquivo com “Assinada em papel”."
+          ],
+          [
+            "Minha empresa aceita uma assinatura no celular?",
+            "Quem decide é a sua empresa. O melhor é perguntar antes do primeiro trabalho. Se ela exigir assinatura em papel, você pode imprimir qualquer folha."
+          ],
+          [
+            "Ainda posso alterar uma folha assinada?",
+            "Sim, em “Alterar”. Com isso, todas as assinaturas são removidas e as duas partes precisam assinar de novo. Assim, a assinatura sempre corresponde aos horários da folha."
+          ],
+          [
+            "Como o app calcula turnos da noite e intervalos?",
+            "Se o fim for antes do início, o turno passa da meia-noite. Ele conta para o dia em que começou. Você informa os intervalos como duração ou com horário, e eles são descontados."
+          ],
+          [
+            "O app calcula horas extras e adicionais?",
+            "Sim, com os valores do seu contrato ou acordo coletivo que você mesmo informa. O app não sugere valores nem os verifica. Ele conta horas, não dinheiro. Nada disso aparece no PDF; o resumo é só para você."
+          ],
+          [
+            "Posso fotografar uma folha em papel?",
+            "Sim. Você guarda a foto com a semana e o local de trabalho correspondentes. O app não lê a foto. Digite você mesmo as horas para que o total e o resumo do mês fiquem certos."
+          ],
+          [
+            "Para quais profissões o app foi pensado?",
+            "Para todos que precisam ter suas horas confirmadas em locais diferentes. Em “Ajustes”, você escolhe o seu setor e os campos adequados são ativados. Cada campo pode ser alterado separadamente."
+          ]
+        ]
+      ],
+      [
+        "Dados e backup",
+        [
+          [
+            "Meus dados ficam no celular?",
+            "Sim. O que você registra é salvo no seu celular e não é transmitido para nós. Não há conta nem servidor nosso, por isso não podemos ver seus dados. Só é repassado o que você mesmo compartilha, imprime ou salva em backup. Se o backup do aparelho da Apple ou do Google estiver ativo no seu celular, ele pode incluir os seus registros."
+          ],
+          [
+            "Posso bloquear o app?",
+            "Sim. Em “Ajustes”, você ativa Face ID, Touch ID, impressão digital ou a senha do seu aparelho. O app passa a pedir isso ao abrir e depois de uma pausa."
+          ],
+          [
+            "Como faço backup das minhas folhas de ponto?",
+            "Em “Ajustes”, toque em “Fazer backup” e guarde o arquivo em um lugar de sua confiança. O arquivo não é criptografado e contém também assinaturas e fotos."
+          ],
+          [
+            "Como mudo para um celular novo?",
+            "Faça um backup no aparelho antigo, transfira o arquivo para o novo e, nele, toque em “Restaurar backup” em “Ajustes”."
+          ],
+          [
+            "O que acontece se eu excluir o app?",
+            "Seus registros também são excluídos do aparelho. Faça um backup antes."
+          ]
+        ]
+      ],
+      [
+        "Aparelhos e idiomas",
+        [
+          [
+            "Em quais aparelhos o HourNote funciona?",
+            "Em iPhones e iPads com a versão 16 do sistema operacional ou posterior e em aparelhos Android com Android 8 ou posterior."
+          ],
+          [
+            "Em quais idiomas o HourNote está disponível?",
+            "Em dez idiomas: alemão, inglês, espanhol, francês, português, russo, chinês, japonês, hindi e árabe. O idioma do PDF é escolhido separadamente do idioma do app."
+          ]
+        ]
+      ]
+    ]
+  },
+  "datenschutz": {
+    "titel": "Política de privacidade do HourNote",
+    "beschreibung": "Política de privacidade do app HourNote e deste site.",
+    "h1": "Política de privacidade",
+    "lead": "Ela vale para o app HourNote e para este site."
+  },
+  "impressum": {
+    "titel": "Aviso legal do HourNote",
+    "beschreibung": "Aviso legal do app HourNote e deste site.",
+    "h1": "Aviso legal",
+    "lead": "Ele vale para o app HourNote e para este site."
+  },
+  "webDatenschutz": {
+    "titel": "Este site",
+    "absaetze": [
+      "O site está hospedado no GitHub Pages, um serviço da GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EUA. Quando você abre uma página, o GitHub trata em registros (logs) os dados tecnicamente necessários, entre eles o seu endereço IP, o horário, a página acessada, o navegador e o sistema operacional.",
+      "Isso é necessário para exibir o site e operá-lo com segurança. A base legal é o nosso interesse legítimo nisso (art. 6, par. 1, alínea f, do RGPD). Não temos influência sobre a abrangência dos registros nem sobre o tempo de armazenamento. Com isso, dados podem ser transferidos para os EUA. Mais detalhes estão na política de privacidade do GitHub (docs.github.com/site-policy).",
+      "O site não usa cookies, não mede visitas e não carrega fontes, imagens nem scripts de outros fornecedores. Somente quando você toca em um link para um site de terceiros passam a valer as condições dele."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "Este site contém links para páginas de outros fornecedores. Eles são responsáveis pelo conteúdo delas. Quando colocamos os links, não havia nenhuma infração aparente. Se tomarmos conhecimento de alguma, removeremos o link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Página não encontrada",
+    "text": "Esta página não existe ou não existe mais.",
+    "link": "Ir para a página inicial"
+  },
+  "storeApple": "Baixar o HourNote na App Store",
+  "storeGoogle": "Baixar o HourNote no Google Play"
+}
