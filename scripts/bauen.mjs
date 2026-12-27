@@ -1,0 +1,202 @@
+/** Erzeugt alle Seiten aus texte.mjs, angaben.mjs und recht/*.json: `node scripts/bauen.mjs`. Braucht keine Pakete. */
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { ADRESSE, ANBIETER, APP_NAME, STORES } from './angaben.mjs';
+import { TEXTE } from './texte.mjs';
+
+const SPRACHEN = Object.keys(TEXTE);
+const SEITEN = ['start', 'support', 'datenschutz', 'impressum'];
+const h = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const oeffentlich = (pfad) => ADRESSE + pfad.replace(/(^|\/)index\.html$/, '$1');
+
+/** Adressen im Text antippbar machen. */
+const LINKS = ['apple.com/legal/privacy', 'policies.google.com/privacy', 'docs.github.com/site-policy', 'reportaproblem.apple.com'];
+const verlinkt = (s) => {
+  let t = h(s).replaceAll(ANBIETER.email, `<a href="mailto:${ANBIETER.email}">${ANBIETER.email}</a>`);
+  t = t.replaceAll(ANBIETER.telefon, `<a href="tel:${ANBIETER.telefon.replace(/ /g, '')}">${ANBIETER.telefon}</a>`);
+  for (const l of LINKS) t = t.replaceAll(l, `<a href="https://${l}" rel="noopener">${l}</a>`);
+  return t.replace(/\n/g, '<br>');
+};
+
+const SYMBOLE = {
+  orte: '<path d="M12 21s-6.5-5.4-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.6 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/>',
+  felder: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
+  zwei: '<rect x="8" y="3.5" width="11.5" height="14" rx="2"/><path d="M16 20.5H7a2.5 2.5 0 0 1-2.5-2.5V7M11.5 8.5h4.5M11.5 12.5h4.5"/>',
+  monat: '<path d="M5 20V11M12 20V5M19 20v-6"/>',
+  glocke: '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4"/>',
+  papier: '<path d="M7 9V4h10v5M7 17H5a1.5 1.5 0 0 1-1.5-1.5V11A2 2 0 0 1 5.5 9h13a2 2 0 0 1 2 2v4.5A1.5 1.5 0 0 1 19 17h-2"/><path d="M7 14h10v6.5H7z"/>',
+};
+const TOENE = { orte: 'terrakotta', felder: 'schiefer', zwei: 'petrol', monat: 'violett', glocke: 'gold', papier: 'blau' };
+const symbol = (id) => `<span class="symbol ton-${TOENE[id]}"><svg viewBox="0 0 24 24" aria-hidden="true">${SYMBOLE[id]}</svg></span>`;
+
+const rahmen = (sprache, seite, inhalt) => {
+  const t = TEXTE[sprache];
+  const w = sprache === 'de' ? '' : '../';
+  const link = (s, ziel = sprache) => w + TEXTE[ziel].seiten[s];
+  const { titel, beschreibung } = t[seite];
+  const adresse = oeffentlich(t.seiten[seite]);
+  const andere = SPRACHEN.filter((s) => s !== sprache);
+  return `<!DOCTYPE html>
+<html lang="${sprache}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${h(titel)}</title>
+<meta name="description" content="${h(beschreibung)}">
+<link rel="canonical" href="${adresse}">
+${SPRACHEN.map((s) => `<link rel="alternate" hreflang="${s}" href="${oeffentlich(TEXTE[s].seiten[seite])}">`).join('\n')}
+<link rel="alternate" hreflang="x-default" href="${oeffentlich(TEXTE.en.seiten[seite])}">
+<link rel="icon" href="${w}favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="${w}img/icon-32.png">
+<link rel="apple-touch-icon" href="${w}img/apple-touch-icon.png">
+<meta name="theme-color" content="#1f6f63">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${APP_NAME}">
+<meta property="og:title" content="${h(titel)}">
+<meta property="og:description" content="${h(beschreibung)}">
+<meta property="og:url" content="${adresse}">
+<meta property="og:image" content="${ADRESSE}img/vorschau-${sprache}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="${t.ort}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="${w}schriften/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${w}style.css">
+</head>
+<body>
+<a class="sprung" href="#inhalt">${t.zumInhalt}</a>
+<header>
+  <div class="breite kopf">
+    <a class="marke" href="${link('start')}"><img src="${w}img/icon-192.png" alt="" width="44" height="44"><span><strong>${APP_NAME}</strong><small>${t.untertitel}</small></span></a>
+    <nav aria-label="${t.menue}">
+      ${SEITEN.map((s) => `<a href="${link(s)}"${s === seite ? ' aria-current="page"' : ''}>${t.nav[s]}</a>`).join('\n      ')}
+    </nav>
+    <div class="sprachen">${andere.map((s) => `<a href="${link(seite, s)}" lang="${s}" hreflang="${s}">${TEXTE[s].name}</a>`).join('')}</div>
+  </div>
+</header>
+<main id="inhalt" class="breite${seite === 'start' ? '' : ' schmal'}">
+${inhalt(t, w, link, sprache)}
+</main>
+<footer>
+  <div class="breite fuss">
+    <span>© ${new Date().getFullYear()} ${ANBIETER.firma}</span>
+    ${SEITEN.slice(1).map((s) => `<a href="${link(s)}">${t.nav[s]}</a>`).join('\n    ')}
+  </div>
+</footer>
+</body>
+</html>
+`;
+};
+
+const stores = (t, w, sprache) => {
+  const apple = STORES.apple && `<a href="${STORES.apple}" rel="noopener"><img src="${w}img/badges/appstore-${sprache}.svg" alt="${t.storeApple}" height="48"></a>`;
+  const google = STORES.google && `<a href="${STORES.google}" rel="noopener"><img src="${w}img/badges/googleplay-${sprache}.svg" alt="${t.storeGoogle}" height="48"></a>`;
+  if (apple || google) return `<p class="stores">${apple}${google}</p>`;
+  return `<p class="bald"><strong>${t.start.bald}</strong><span>${t.start.baldText}</span></p>`;
+};
+
+const bild = (t, w, sprache, id, art = 'loading="lazy"') =>
+  `<img src="${w}img/screens/${sprache}-${id}.jpg" alt="${h(t.start.bilder[id])}" width="585" height="1266" decoding="async" ${art}>`;
+
+const start = (t, w, link, sprache) => {
+  const s = t.start;
+  return `
+<section class="auftakt">
+  <div>
+    <h1>${s.h1}</h1>
+    <p class="lead">${s.lead}</p>
+    ${stores(t, w, sprache)}
+  </div>
+  <div class="handy">${bild(t, w, sprache, 'start', 'fetchpriority="high"')}</div>
+</section>
+
+<section aria-labelledby="weg">
+  <h2 id="weg">${s.wegTitel}</h2>
+  <ol class="weg">
+    ${s.weg.map(([titel, text], i) => `<li>${bild(t, w, sprache, ['zettel', 'unterschrift', 'vorschau'][i])}<h3>${titel}</h3><p>${text}</p></li>`).join('\n    ')}
+  </ol>
+  <p class="klein">${s.bilderHinweis}</p>
+</section>
+
+<section aria-labelledby="kann">
+  <h2 id="kann">${s.kannTitel}</h2>
+  <div class="karten">
+    ${s.kann.map(([id, titel, text]) => `<div class="karte">${symbol(id)}<h3>${titel}</h3><p>${text}</p></div>`).join('\n    ')}
+  </div>
+</section>
+
+<section class="daten" aria-labelledby="daten">
+  <h2 id="daten">${s.datenTitel}</h2>
+  <p>${s.datenText}</p>
+  <p><a href="${link('datenschutz')}">${s.datenLink}</a></p>
+</section>
+
+<section aria-labelledby="preis">
+  <h2 id="preis">${s.preisTitel}</h2>
+  <div class="preise">
+    <div class="karte"><h3>${s.frei}</h3><ul>${s.freiPunkte.map((p) => `<li>${p}</li>`).join('')}</ul></div>
+    <div class="karte voll"><h3>${s.voll}</h3><p class="preis"><strong>${s.preis}</strong> ${s.einmalig}</p><ul>${s.vollPunkte.map((p) => `<li>${p}</li>`).join('')}</ul></div>
+  </div>
+  <p class="klein">${s.preisFuss}</p>
+</section>
+
+<p class="mehr"><a href="${link('support')}">${s.mehr}</a></p>`;
+};
+
+const support = (t, w) => {
+  const s = t.support;
+  return `
+<h1>${s.h1}</h1>
+<p class="lead">${s.lead}</p>
+<div class="karte kontakt">
+  <img src="${w}img/jan-lukas-maushagen.jpg" alt="${ANBIETER.inhaber}" width="112" height="140">
+  <div>
+    <p class="name">${ANBIETER.inhaber}</p>
+    <p class="klein">${s.rolle}</p>
+    <p>${s.email}: ${verlinkt(ANBIETER.email)}<br>${s.telefon}: ${verlinkt(ANBIETER.telefon)}</p>
+    <address>${ANBIETER.strasse}, ${ANBIETER.ort}, ${s.land}</address>
+  </div>
+</div>
+<p class="klein">${s.hinweis}</p>
+<h2>${s.faqTitel}</h2>
+${s.faq.map(([gruppe, fragen]) => `<h3>${gruppe}</h3>\n<div class="fragen">${fragen.map(([f, a]) => `<details><summary>${f}</summary><p>${verlinkt(a)}</p></details>`).join('\n')}</div>`).join('\n')}`;
+};
+
+const einsetzen = (s) => s.replace(/\{(\w+)\}/g, (ganz, k) => ({ app: APP_NAME, ...ANBIETER })[k] ?? ganz);
+
+/** Rechtstext aus der App, dazu der Abschnitt über die Website vor dem letzten Abschnitt (Stand). */
+const recht = (id, zusatz) => (t, w, link, sprache) => {
+  const abschnitte = JSON.parse(readFileSync(`recht/${sprache}.json`, 'utf8'))[id];
+  const alle = [...abschnitte.slice(0, -1), t[zusatz], abschnitte.at(-1)];
+  return `
+<h1>${t[id].h1}</h1>
+<p class="lead">${t[id].lead}</p>
+${alle.map(({ titel, absaetze }) => `<h2>${h(einsetzen(titel))}</h2>\n${absaetze.map((a) => `<p>${verlinkt(einsetzen(a))}</p>`).join('\n')}`).join('\n')}`;
+};
+
+const INHALT = { start, support, datenschutz: recht('datenschutz', 'webDatenschutz'), impressum: recht('impressum', 'webImpressum') };
+
+mkdirSync('en', { recursive: true });
+for (const sprache of SPRACHEN) for (const seite of SEITEN) writeFileSync(TEXTE[sprache].seiten[seite], rahmen(sprache, seite, INHALT[seite]));
+
+// GitHub zeigt 404.html auch für tiefere Pfade, deshalb hier volle Adressen.
+writeFileSync('404.html', `<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>${TEXTE.de.fehlt.titel}</title>
+<link rel="stylesheet" href="${ADRESSE}style.css">
+</head>
+<body>
+<main class="breite schmal fehlt">
+${SPRACHEN.map((s) => `<section lang="${s}"><h1>${TEXTE[s].fehlt.titel}</h1><p>${TEXTE[s].fehlt.text}</p><p><a href="${oeffentlich(TEXTE[s].seiten.start)}">${TEXTE[s].fehlt.link}</a></p></section>`).join('\n')}
+</main>
+</body>
+</html>
+`);
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${SPRACHEN.flatMap((s) => SEITEN.map((x) => `<url><loc>${oeffentlich(TEXTE[s].seiten[x])}</loc></url>`)).join('\n')}
+</urlset>
+`);

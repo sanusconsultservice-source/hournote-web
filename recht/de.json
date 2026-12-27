@@ -1,0 +1,181 @@
+{
+  "impressum": [
+    {
+      "titel": "Angaben gemäß § 5 DDG",
+      "absaetze": [
+        "{firma}\nInhaber: {inhaber}\n{strasse}\n{ort}\nDeutschland"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-Mail: {email}"
+      ]
+    },
+    {
+      "titel": "Umsatzsteuer",
+      "absaetze": [
+        "Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz: {ustId}"
+      ]
+    },
+    {
+      "titel": "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Verbraucherstreitbeilegung",
+      "absaetze": [
+        "Zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle sind wir nicht verpflichtet und nehmen daran auch nicht teil."
+      ]
+    },
+    {
+      "titel": "Haftung für Inhalte",
+      "absaetze": [
+        "Die Inhalte dieser App wurden mit Sorgfalt erstellt. Für ihre Richtigkeit, Vollständigkeit und Aktualität kann jedoch keine Gewähr übernommen werden.",
+        "{app} hilft dir, Arbeitszeiten festzuhalten und zusammenzuzählen. Die App ersetzt keine Rechts- oder Steuerberatung. Prüfe deine Angaben, bevor du einen Stundenzettel unterschreibst oder weitergibst."
+      ]
+    },
+    {
+      "titel": "Urheberrecht",
+      "absaetze": [
+        "Die Texte, Bilder und Programmteile dieser App unterliegen dem deutschen Urheberrecht. Vervielfältigung, Bearbeitung und Verbreitung außerhalb der Grenzen des Urheberrechts bedürfen der schriftlichen Zustimmung des Anbieters. Deine eigenen Stundenzettel gehören dir und dürfen beliebig verwendet werden."
+      ]
+    },
+    {
+      "titel": "Stand",
+      "absaetze": [
+        "Dezember 2026"
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Kurz gesagt",
+      "absaetze": [
+        "{app} speichert deine Stundenzettel auf deinem Gerät. Es gibt kein Konto und keinen Server von uns. Wir können deine Einträge nicht sehen.",
+        "Weitergegeben wird nur, was du selbst teilst, druckst oder sicherst. Die App enthält keine Werbung und keine Analysedienste."
+      ]
+    },
+    {
+      "titel": "Verantwortlicher",
+      "absaetze": [
+        "{firma}\nInhaber: {inhaber}\n{strasse}\n{ort}\nDeutschland\nTelefon: {telefon}\nE-Mail: {email}",
+        "Verantwortlich sind wir für die Verarbeitung, die wir selbst vornehmen, zum Beispiel wenn du uns eine E-Mail schreibst. Die Einträge in der App liegen allein bei dir."
+      ]
+    },
+    {
+      "titel": "Welche Daten in der App stehen",
+      "absaetze": [
+        "Die App speichert nur, was du selbst einträgst. Alle Angaben sind freiwillig. Für einen Stundenzettel brauchst du mindestens einen Namen, einen Einsatzort und eine Arbeitszeit.",
+        "Profil: Name, Tätigkeit, Firma, Telefonnummer, Personalnummer und Kfz-Kennzeichen.",
+        "Einsatzorte: Name, Anschrift, Telefonnummer, Abteilung oder Kostenstelle, Ansprechperson mit Position, Zeitzone und Entfernung.",
+        "Stundenzettel: Datum, Beginn, Ende und Pausen, Name des Dienstes, Bemerkungen und die Felder, die du dazuschaltest, etwa Arbeitsweg, Fahrzeit, Bereitschaft, Auftrag, ausgeführte Arbeiten und Material.",
+        "Unterschriften mit Name, Funktion und Datum.",
+        "Monatsübersicht: die Stunden, die du aus deiner Lohnabrechnung einträgst.",
+        "Einstellungen: zum Beispiel Sprache, Darstellung, Branche, Dienste und die Uhrzeit für Erinnerungen."
+      ]
+    },
+    {
+      "titel": "Speicherung auf dem Gerät",
+      "absaetze": [
+        "Alle Einträge liegen im geschützten Speicherbereich der App auf deinem Gerät. Die App überträgt sie weder an uns noch an Dritte. Sie funktioniert ohne Internet, nur für den Kauf braucht sie eine Verbindung.",
+        "Der Zugriff auf diesen Speicher ist nötig, damit die App das tut, was du von ihr möchtest (§ 25 Abs. 2 Nr. 2 TDDDG).",
+        "Nutzt du die Gerätesicherung deines Betriebssystems, etwa die iCloud-Sicherung von Apple oder die Sicherung in deinem Google-Konto, können die Daten der App wie die anderer Apps darin enthalten sein. Ob diese Sicherung läuft, legst du in den Einstellungen deines Geräts fest. Es gelten die Bedingungen von Apple oder Google. Wir haben darauf keinen Zugriff.",
+        "Die App hat kein eigenes Passwort. Schütze dein Gerät deshalb mit einer Bildschirmsperre."
+      ]
+    },
+    {
+      "titel": "Unterschriften",
+      "absaetze": [
+        "Unterschriften werden als gezeichnete Linien gespeichert, damit sie auf dem Stundenzettel erscheinen. Druck und Geschwindigkeit beim Schreiben zeichnet die App nicht auf. Sie vergleicht Unterschriften nicht und erkennt niemanden daran.",
+        "Jede Unterschrift gehört zu genau einem Stundenzettel. Die App bietet sie für keinen anderen an."
+      ]
+    },
+    {
+      "titel": "Angaben über andere Personen",
+      "absaetze": [
+        "Auf einem Stundenzettel können Angaben zu anderen stehen, etwa Name, Funktion und Unterschrift der Person, die deine Zeiten bestätigt. Trage nur ein, was für den Stundenzettel nötig ist. Für diese Angaben bist du verantwortlich, bei beruflicher Nutzung gegebenenfalls auch deine Firma.",
+        "Trage keine Angaben über Patientinnen und Patienten, Bewohner oder Kundschaft ein, die nicht auf einen Stundenzettel gehören."
+      ]
+    },
+    {
+      "titel": "Wenn du etwas teilst, druckst oder sicherst",
+      "absaetze": [
+        "Beim Teilen übergibt die App das fertige PDF an die App, die du auswählst, zum Beispiel ein E-Mail-Programm oder WhatsApp. Beim Drucken geht es an den Druckdienst deines Geräts. Ab dann gelten die Bestimmungen des jeweiligen Anbieters und des Empfängers.",
+        "Die Ausfertigung für den Einsatzort enthält weder Arbeitsweg, Abwesenheit, Personalnummer noch Kfz-Kennzeichen.",
+        "Mit „Daten sichern“ erstellst du eine Datei mit allen Einträgen und Unterschriften. Sie ist nicht verschlüsselt. Bewahre sie an einem Ort auf, dem du vertraust."
+      ]
+    },
+    {
+      "titel": "Berechtigungen und Mitteilungen",
+      "absaetze": [
+        "Die App fragt nur nach der Erlaubnis für Mitteilungen, und erst dann, wenn du eine Erinnerung einschaltest. Die Erinnerungen plant dein Gerät selbst, ohne Server. In der Mitteilung steht der Name des Einsatzorts. Je nach Einstellung deines Geräts ist er auf dem Sperrbildschirm zu sehen.",
+        "Auf Standort, Kamera, Mikrofon, Fotos und Kontakte greift die App nicht zu."
+      ]
+    },
+    {
+      "titel": "Keine Werbung, kein Tracking",
+      "absaetze": [
+        "Die App enthält keine Werbung, keine Analysedienste und keine Kennungen, mit denen man dich wiedererkennen könnte. Wir bilden keine Profile und treffen keine automatisierten Entscheidungen."
+      ]
+    },
+    {
+      "titel": "App Store und Google Play",
+      "absaetze": [
+        "Du bekommst die App über den App Store von Apple oder über Google Play. Beim Herunterladen, Bezahlen und Aktualisieren verarbeitet der jeweilige Betreiber Daten, etwa dein Kundenkonto, Zahlungsdaten und Zeitpunkt. Dafür ist er selbst verantwortlich. Es gelten die Datenschutzbestimmungen von Apple (apple.com/legal/privacy) und Google (policies.google.com/privacy).",
+        "Wir erhalten von den Betreibern Verkaufsberichte und können zu einzelnen Bestellungen Angaben wie Bestellnummer, Zeitpunkt, Betrag und Land einsehen, etwa für eine Erstattung. Zahlungsdaten wie Konto- oder Kartennummern erhalten wir nicht. Rechtsgrundlagen sind Art. 6 Abs. 1 lit. b DSGVO (Vertrag) und lit. c DSGVO (steuerliche Pflichten).",
+        "Hast du auf deinem Gerät erlaubt, Diagnosedaten mit App-Entwicklern zu teilen, stellen Apple und Google uns Absturzberichte bereit. Sie enthalten technische Angaben wie Gerätemodell und Version des Betriebssystems, aber keine Stundenzettel. Rechtsgrundlage ist unser berechtigtes Interesse an einer fehlerfreien App (Art. 6 Abs. 1 lit. f DSGVO). Du kannst das jederzeit in den Einstellungen deines Geräts abschalten."
+      ]
+    },
+    {
+      "titel": "Kauf in der App",
+      "absaetze": [
+        "Der erste Stundenzettel ist kostenlos. Die Vollversion kaufst du über den App Store oder Google Play. Die App fragt dort nach dem Preis und ob du die Vollversion gekauft hast. Diese Abfrage läuft zwischen deinem Gerät und Apple oder Google, nicht über einen Server von uns. Deine Stundenzettel werden dabei nicht übertragen.",
+        "Auf deinem Gerät merkt sich die App, ob die Vollversion gekauft und der kostenlose Stundenzettel verbraucht ist. Das bleibt auch bestehen, wenn du alle Daten löschst, damit dein Kauf nicht verloren geht. Es verschwindet, wenn du die App entfernst. Der Zugriff darauf ist nötig, damit die App das tut, was du von ihr möchtest (§ 25 Abs. 2 Nr. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Wenn du uns schreibst",
+      "absaetze": [
+        "Schreibst du uns eine E-Mail, verarbeiten wir deine Adresse und den Inhalt, um dir zu antworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um deinen Kauf geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist es, Anfragen zu beantworten und die App zu verbessern.",
+        "Unser Postfach liegt bei Google (Gmail). Dabei können Daten in die USA übermittelt werden. Näheres steht in der Datenschutzerklärung von Google (policies.google.com/privacy).",
+        "Wir löschen Nachrichten, sobald wir sie nicht mehr brauchen und keine gesetzliche Aufbewahrungsfrist entgegensteht. Schicke uns bitte keine ausgefüllten Stundenzettel."
+      ]
+    },
+    {
+      "titel": "Wie lange die Daten bleiben",
+      "absaetze": [
+        "Deine Einträge bleiben auf dem Gerät, bis du sie löschst. Du kannst einzelne Stundenzettel, Einsatzorte und Dienste löschen oder unter „Einstellungen“ alle Daten auf einmal. Auch wenn du die App entfernst, werden die Daten der App vom Gerät gelöscht.",
+        "Nicht betroffen sind Kopien, die du vorher angelegt hast: geteilte PDFs, Sicherungsdateien und Gerätesicherungen."
+      ]
+    },
+    {
+      "titel": "Deine Rechte",
+      "absaetze": [
+        "Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20).",
+        "Für die Einträge in der App übst du diese Rechte direkt selbst aus: Du siehst, änderst, sicherst und löschst sie auf deinem Gerät. Wir können dabei nicht helfen, weil wir sie nicht haben. Für alles andere genügt eine formlose Nachricht an {email}."
+      ]
+    },
+    {
+      "titel": "Widerspruchsrecht",
+      "absaetze": [
+        "Verarbeiten wir Daten aufgrund eines berechtigten Interesses (Art. 6 Abs. 1 lit. f DSGVO), kannst du dem jederzeit aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben (Art. 21 DSGVO). Eine formlose Nachricht an {email} genügt."
+      ]
+    },
+    {
+      "titel": "Beschwerderecht",
+      "absaetze": [
+        "Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel dort, wo du wohnst oder arbeitest. Für uns zuständig ist der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz."
+      ]
+    },
+    {
+      "titel": "Änderungen",
+      "absaetze": [
+        "Wir passen diese Erklärung an, wenn sich die App oder die Rechtslage ändert. Die aktuelle Fassung findest du immer hier in der App.",
+        "Stand: Dezember 2026"
+      ]
+    }
+  ]
+}

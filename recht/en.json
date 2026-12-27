@@ -1,0 +1,181 @@
+{
+  "impressum": [
+    {
+      "titel": "Information according to § 5 DDG (German Digital Services Act)",
+      "absaetze": [
+        "{firma}\nOwner: {inhaber}\n{strasse}\n{ort}\nGermany"
+      ]
+    },
+    {
+      "titel": "Contact",
+      "absaetze": [
+        "Phone: {telefon}\nEmail: {email}"
+      ]
+    },
+    {
+      "titel": "VAT",
+      "absaetze": [
+        "VAT identification number according to § 27 a of the German VAT Act: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsible for the content according to § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Consumer dispute resolution",
+      "absaetze": [
+        "We are neither obliged nor willing to take part in dispute resolution proceedings before a consumer arbitration board."
+      ]
+    },
+    {
+      "titel": "Liability for content",
+      "absaetze": [
+        "The content of this app was created with care. However, we cannot guarantee that it is correct, complete or up to date.",
+        "{app} helps you record and add up working hours. The app does not replace legal or tax advice. Check your entries before you sign a timesheet or pass it on."
+      ]
+    },
+    {
+      "titel": "Copyright",
+      "absaetze": [
+        "The texts, images and program code of this app are protected by German copyright law. Copying, editing and distributing them beyond the limits of copyright law requires the written consent of the provider. Your own timesheets belong to you and you may use them as you like."
+      ]
+    },
+    {
+      "titel": "Last updated",
+      "absaetze": [
+        "December 2026. If the language versions differ, the German version applies unless mandatory law says otherwise."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "In short",
+      "absaetze": [
+        "{app} stores your timesheets on your device. There is no account and we run no server for the app. We cannot see your entries.",
+        "Only what you share, print or back up yourself is passed on. The app contains no advertising and no analytics."
+      ]
+    },
+    {
+      "titel": "Controller",
+      "absaetze": [
+        "{firma}\nOwner: {inhaber}\n{strasse}\n{ort}\nGermany\nPhone: {telefon}\nEmail: {email}",
+        "We are responsible for the processing we carry out ourselves, for example when you send us an email. The entries in the app are in your hands alone."
+      ]
+    },
+    {
+      "titel": "What data the app holds",
+      "absaetze": [
+        "The app only stores what you enter. All details are voluntary. For a timesheet you need at least a name, a workplace and working hours.",
+        "Profile: name, job title, company, phone number, staff number and vehicle registration.",
+        "Workplaces: name, address, phone number, department or cost centre, contact person and position, time zone and distance.",
+        "Timesheets: date, start, end and breaks, name of the shift, notes and the fields you switch on, such as travel distance, travel time, on-call time, job, work done and materials.",
+        "Signatures with name, role and date.",
+        "Monthly overview: the hours you enter from your payslip.",
+        "Settings: for example language, appearance, industry, shifts and the time for reminders."
+      ]
+    },
+    {
+      "titel": "Storage on your device",
+      "absaetze": [
+        "All entries are kept in the app's protected storage on your device. The app sends them neither to us nor to third parties. It works without the internet; only buying needs a connection.",
+        "Access to this storage is necessary for the app to do what you ask of it (§ 25 (2) no. 2 TDDDG).",
+        "If you use your operating system's device backup, such as Apple's iCloud backup or the backup in your Google account, the app's data may be included like that of other apps. You decide in your device settings whether this backup runs. The terms of Apple or Google apply. We have no access to it.",
+        "The app has no password of its own. Please protect your device with a screen lock."
+      ]
+    },
+    {
+      "titel": "Signatures",
+      "absaetze": [
+        "Signatures are stored as drawn lines so that they appear on the timesheet. The app does not record pressure or speed. It does not compare signatures or identify anyone by them.",
+        "Each signature belongs to exactly one timesheet. The app does not offer it for any other."
+      ]
+    },
+    {
+      "titel": "Details about other people",
+      "absaetze": [
+        "A timesheet may contain details about others, such as the name, role and signature of the person who confirms your hours. Only enter what the timesheet needs. You are responsible for these details, and for professional use possibly your company as well.",
+        "Do not enter details about patients, residents or customers that do not belong on a timesheet."
+      ]
+    },
+    {
+      "titel": "When you share, print or back up",
+      "absaetze": [
+        "When you share, the app hands the finished PDF to the app you choose, for example an email app or WhatsApp. When you print, it goes to your device's print service. From then on the terms of that provider and of the recipient apply.",
+        "The copy for the workplace contains no travel distance, time away, staff number or vehicle registration.",
+        "“Back up data” creates a file with all entries and signatures. It is not encrypted. Keep it in a place you trust."
+      ]
+    },
+    {
+      "titel": "Permissions and notifications",
+      "absaetze": [
+        "The app only asks for permission to send notifications, and only when you switch on a reminder. Your device schedules the reminders itself, without a server. The notification shows the name of the workplace. Depending on your device settings it is visible on the lock screen.",
+        "The app does not access your location, camera, microphone, photos or contacts."
+      ]
+    },
+    {
+      "titel": "No advertising, no tracking",
+      "absaetze": [
+        "The app contains no advertising, no analytics and no identifiers that could be used to recognise you. We create no profiles and make no automated decisions."
+      ]
+    },
+    {
+      "titel": "App Store and Google Play",
+      "absaetze": [
+        "You get the app from Apple's App Store or from Google Play. When you download, pay and update, the store operator processes data such as your customer account, payment details and time. The operator is responsible for this. The privacy policies of Apple (apple.com/legal/privacy) and Google (policies.google.com/privacy) apply.",
+        "The operators give us sales reports, and we can see details of individual orders such as order number, time, amount and country, for example to handle a refund. We do not receive payment details such as account or card numbers. The legal bases are Art. 6 (1) (b) GDPR (contract) and (c) GDPR (tax obligations).",
+        "If you have allowed your device to share diagnostic data with app developers, Apple and Google provide us with crash reports. They contain technical details such as device model and operating system version, but no timesheets. The legal basis is our legitimate interest in an app that works properly (Art. 6 (1) (f) GDPR). You can switch this off in your device settings at any time."
+      ]
+    },
+    {
+      "titel": "Buying in the app",
+      "absaetze": [
+        "The first timesheet is free. You buy the full version through the App Store or Google Play. The app asks there for the price and whether you have bought the full version. This request runs between your device and Apple or Google, not through a server of ours. Your timesheets are not transmitted.",
+        "On your device, the app remembers whether the full version has been bought and the free timesheet has been used. This is kept even if you delete all data, so that your purchase is not lost. It disappears when you remove the app. This access is necessary for the app to do what you want it to do (Section 25 (2) no. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "When you write to us",
+      "absaetze": [
+        "If you send us an email, we process your address and the content in order to reply. The legal basis is Art. 6 (1) (b) GDPR if it concerns your purchase, otherwise Art. 6 (1) (f) GDPR. Our legitimate interest is to answer enquiries and improve the app.",
+        "Our mailbox is hosted by Google (Gmail). Data may be transferred to the USA. Details are in Google's privacy policy (policies.google.com/privacy).",
+        "We delete messages as soon as we no longer need them and no statutory retention period applies. Please do not send us completed timesheets."
+      ]
+    },
+    {
+      "titel": "How long the data is kept",
+      "absaetze": [
+        "Your entries stay on the device until you delete them. You can delete individual timesheets, workplaces and shifts, or all data at once under “Settings”. If you remove the app, its data is deleted from the device as well.",
+        "This does not affect copies you made earlier: shared PDFs, backup files and device backups."
+      ]
+    },
+    {
+      "titel": "Your rights",
+      "absaetze": [
+        "You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20).",
+        "You exercise these rights for the entries in the app directly yourself: you view, change, back up and delete them on your device. We cannot help with this because we do not have them. For everything else, an informal message to {email} is enough."
+      ]
+    },
+    {
+      "titel": "Right to object",
+      "absaetze": [
+        "If we process data on the basis of a legitimate interest (Art. 6 (1) (f) GDPR), you can object at any time on grounds relating to your particular situation (Art. 21 GDPR). An informal message to {email} is enough."
+      ]
+    },
+    {
+      "titel": "Right to complain",
+      "absaetze": [
+        "You can complain to a data protection authority, for example where you live or work. The authority responsible for us is the State Commissioner for Data Protection and Freedom of Information of Rhineland-Palatinate, Germany."
+      ]
+    },
+    {
+      "titel": "Changes",
+      "absaetze": [
+        "We update this policy when the app or the law changes. You always find the current version here in the app.",
+        "Last updated: December 2026. If the language versions differ, the German version applies unless mandatory law says otherwise."
+      ]
+    }
+  ]
+}
