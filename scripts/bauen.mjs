@@ -104,6 +104,7 @@ const start = (t, w, link, sprache) => {
   <div>
     <h1>${s.h1}</h1>
     <p class="lead">${s.lead}</p>
+    <ul class="kurz">${s.kurz.map((p) => `<li>${p}</li>`).join('')}</ul>
     ${stores(t, w, sprache)}
   </div>
   <div class="handy">${bild(t, w, sprache, 'start', 'fetchpriority="high"')}</div>
@@ -158,7 +159,7 @@ const support = (t, w) => {
 </div>
 <p class="klein">${s.hinweis}</p>
 <h2>${s.faqTitel}</h2>
-${s.faq.map(([gruppe, fragen]) => `<h3>${gruppe}</h3>\n<div class="fragen">${fragen.map(([f, a]) => `<details><summary>${f}</summary><p>${verlinkt(a)}</p></details>`).join('\n')}</div>`).join('\n')}`;
+${s.faq.map(([gruppe, fragen], g) => `<h3>${gruppe}</h3>\n<div class="fragen">${fragen.map(([f, a], i) => `<details${g + i === 0 ? ' open' : ''}><summary>${f}</summary><p>${verlinkt(a)}</p></details>`).join('\n')}</div>`).join('\n')}`;
 };
 
 const einsetzen = (s) => s.replace(/\{(\w+)\}/g, (ganz, k) => ({ app: APP_NAME, ...ANBIETER })[k] ?? ganz);

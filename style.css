@@ -63,6 +63,9 @@ main > section + section { margin-top: 84px; }
 .auftakt { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; }
 .handy { justify-self: center; width: min(100%, 300px); }
 .handy img, .weg img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--linie); box-shadow: 0 18px 44px rgba(16, 40, 34, .16); }
+.kurz { list-style: none; margin: 0 0 28px; font-weight: 600; }
+.kurz li { position: relative; padding: 4px 0 4px 30px; }
+.kurz li::before { content: ''; position: absolute; left: 6px; top: 9px; width: 7px; height: 13px; border: solid var(--akzent); border-width: 0 2.5px 2.5px 0; transform: rotate(40deg); }
 .bald { display: inline-block; margin: 0; padding: 14px 18px; border-radius: 14px; background: var(--karte); box-shadow: var(--schatten); }
 .bald strong { display: block; color: var(--akzent); }
 .bald span { font-size: 15px; color: var(--leise); }
