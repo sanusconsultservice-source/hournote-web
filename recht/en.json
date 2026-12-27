@@ -125,7 +125,8 @@
       "titel": "Permissions and notifications",
       "absaetze": [
         "The app asks for permission to send notifications only when you switch on a reminder. Your device schedules the reminders itself, without a server. The notification shows the name of the workplace. Depending on your device settings it is visible on the lock screen.",
-        "The app uses the camera and photos only when you add a photo. Depending on your device, you will be asked for permission to use the camera. The app does not access your location, microphone or contacts."
+        "The app uses the camera and photos only when you add a photo. Depending on your device, you will be asked for permission to use the camera. The app does not access your location, microphone or contacts.",
+        "If you turn this on, the app only opens with Face ID, Touch ID, a fingerprint or your device passcode. The operating system carries out the check. The app only learns whether it was passed and does not receive any face or fingerprint data."
       ]
     },
     {

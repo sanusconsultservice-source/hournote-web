@@ -69,6 +69,7 @@ export const TEXTE = {
         ]],
         ['Daten und Sicherung', [
           ['Bleiben meine Daten auf dem Handy?', 'Ja. Deine Einträge werden auf deinem Handy gespeichert und nicht an uns übertragen. Es gibt kein Konto und keinen Server von uns, wir können sie nicht sehen. Weitergegeben wird nur, was du selbst teilst, druckst oder sicherst. Läuft auf deinem Handy die Gerätesicherung von Apple oder Google, können die Einträge darin enthalten sein.'],
+          ['Kann ich die App sperren?', 'Ja. In den „Einstellungen“ schaltest du Face ID, Touch ID, Fingerabdruck oder den Code deines Geräts ein. Die App fragt dann beim Öffnen und nach einer Pause danach.'],
           ['Wie sichere ich meine Stundenzettel?', 'Tippe unter „Einstellungen“ auf „Daten sichern“ und bewahre die Datei an einem Ort auf, dem du vertraust. Die Datei ist nicht verschlüsselt und enthält auch Unterschriften und Fotos.'],
           ['Wie ziehe ich auf ein neues Handy um?', 'Sichere deine Daten auf dem alten Gerät, übertrage die Datei auf das neue und tippe dort unter „Einstellungen“ auf „Sicherung einspielen“.'],
           ['Was passiert, wenn ich die App lösche?', 'Dann werden auch deine Einträge vom Gerät gelöscht. Leg vorher eine Sicherung an.'],
@@ -158,6 +159,7 @@ export const TEXTE = {
         ]],
         ['Data and backup', [
           ['Does my data stay on my phone?', 'Yes. Your entries are stored on your phone and are not sent to us. There is no account and no server of ours, so we cannot see them. Only what you share, print or back up yourself is passed on. If your phone uses Apple’s or Google’s device backup, your entries may be included in it.'],
+          ['Can I lock the app?', 'Yes. In “Settings”, turn on Face ID, Touch ID, fingerprint or your device passcode. The app then asks for it when you open it and after a break.'],
           ['How do I back up my timesheets?', 'Tap “Back up data” in “Settings” and keep the file somewhere you trust. The file is not encrypted and also contains signatures and photos.'],
           ['How do I move to a new phone?', 'Back up your data on the old device, transfer the file to the new one and tap “Restore backup” in “Settings” there.'],
           ['What happens if I delete the app?', 'Your entries are deleted from the device as well. Make a backup first.'],
