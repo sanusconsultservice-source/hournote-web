@@ -181,6 +181,7 @@ const support = (t, w, link, sprache) => {
   <div>
     <p class="name">${ANBIETER.inhaber}</p>
     <p class="klein">${s.rolle}</p>
+    <blockquote>${s.motivation}</blockquote>
     <p>${s.email}: ${verlinkt(ANBIETER.email)}<br>${s.telefon}: ${verlinkt(ANBIETER.telefon)}</p>
     <address><bdi dir="ltr">${ANBIETER.strasse}, ${ANBIETER.ort}</bdi><br>${s.land}</address>
   </div>

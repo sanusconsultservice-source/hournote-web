@@ -134,6 +134,7 @@ main > section + section { margin-top: 84px; }
 .kontakt { display: flex; gap: 20px; margin-bottom: 16px; }
 .kontakt img { flex: none; border-radius: 14px; object-fit: cover; object-position: top; }
 .kontakt p { margin-bottom: 8px; }
+.kontakt blockquote { margin: 0 0 14px; }
 .name { font: 600 20px/1.3 Fraunces, Georgia, serif; }
 address { font-style: normal; font-size: 15px; color: var(--leise); }
 .fragen { background: var(--karte); border-radius: 18px; box-shadow: var(--schatten); padding: 2px 20px; }
