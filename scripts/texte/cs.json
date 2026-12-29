@@ -9,7 +9,8 @@
     "start": "Úvod",
     "support": "Podpora",
     "datenschutz": "Soukromí",
-    "impressum": "Provozovatel"
+    "impressum": "Provozovatel",
+    "agb": "Obchodní podmínky"
   },
   "start": {
     "titel": "HourNote: vyplňte výkaz práce, nechte ho podepsat a pošlete jako PDF",
@@ -78,18 +79,51 @@
       ],
       [
         "monat",
-        "Přehled měsíce",
-        "Porovnejte své hodiny s výplatní páskou."
+        "Měsíc a rok",
+        "Norma hodin, přesčasy, noční, nedělní a sváteční hodiny s grafy. Snadno je porovnáte s výplatní páskou."
       ],
       [
         "glocke",
         "Připomenutí",
-        "Když chcete, telefon vás upozorní před koncem poslední směny, pokud ještě chybí podpis."
+        "Když chcete, telefon vám připomene příští směnu, chybějící časy a podpisy i termíny odevzdání."
       ],
       [
         "papier",
         "I na papíře",
         "Vytiskněte prázdný výkaz a vyplňte ho rukou. Hotový papírový výkaz si uložíte jako fotku."
+      ]
+    ],
+    "planTitel": "Plánování směn, záznam času, přehledy",
+    "plan": [
+      [
+        "zeit",
+        "Měření času",
+        "Začátek, přestávka a konec jedním klepnutím. Probíhající záznam zůstane zachován, i když aplikaci zavřete."
+      ],
+      [
+        "plan",
+        "Plán směn",
+        "Vlastní směny s barvou a zkratkou. Dny i celé týdny kopírujete s náhledem a plán předvyplní nové výkazy práce."
+      ],
+      [
+        "urlaub",
+        "Dovolená a volno",
+        "Nárok, převod z minulého roku a zbývající dny na jeden pohled. K tomu náhradní volno a vlastní druhy nepřítomnosti."
+      ],
+      [
+        "kalender",
+        "V kalendáři",
+        "Když chcete, jsou vaše směny i v kalendáři telefonu. Změníte-li směnu, změní se i událost."
+      ],
+      [
+        "widget",
+        "Na ploše telefonu",
+        "Widget ukazuje příští směnu, hodiny za tento týden a kolik chybí do normy."
+      ],
+      [
+        "versand",
+        "Rychlé odeslání",
+        "Příjemce, předmět i text jsou uložené. PDF a příjemce ještě jednou uvidíte a každé odeslání potvrdíte."
       ]
     ],
     "datenTitel": "Vaše data jsou uložená ve vašem telefonu",
@@ -100,7 +134,7 @@
     "freiPunkte": [
       "Váš první výkaz práce, s podpisy a PDF",
       "Jeden prázdný výkaz k tisku",
-      "Přehled měsíce a záloha",
+      "Plán směn, přehledy a záloha",
       "Prohlížení, úpravy, sdílení a mazání vašich záznamů"
     ],
     "voll": "Plná verze",
@@ -141,11 +175,11 @@
           ],
           [
             "Co mohu používat dál bez nákupu?",
-            "Vše, co jste zapsali, si můžete vždy prohlížet, upravovat, sdílet, zálohovat a mazat. Zdarma zůstává i přehled měsíce. Plnou verzi potřebujete pro každý další výkaz práce, i pro druhé pracoviště ve stejném týdnu, a pro další prázdné výkazy k tisku."
+            "Vše, co jste zapsali, si můžete vždy prohlížet, upravovat, sdílet, zálohovat a mazat. Zdarma zůstává i plán směn, dovolená, statistika, připomenutí, kalendář a widget. Plnou verzi potřebujete pro každý další výkaz práce, i pro druhé pracoviště ve stejném týdnu, a pro další prázdné výkazy k tisku."
           ],
           [
             "Mám nový telefon. Musím kupovat znovu?",
-            "Ne, pokud používáte stejný účet ve stejném obchodě. Otevřete „{e}“ › „{v}“ a klepněte na „{k}“. Mezi Applem a Googlem nákup přenést nelze."
+            "Ne, pokud používáte stejný účet ve stejném obchodě. Otevřete „Nastavení“ › „Plná verze“ a klepněte na „Obnovit nákup“. Mezi Applem a Googlem nákup přenést nelze."
           ],
           [
             "Jak dostanu peníze zpět?",
@@ -158,7 +192,7 @@
         [
           [
             "Jak se podepíše pracoviště?",
-            "Na chvíli předejte telefon. Daná osoba zapíše své jméno a podepíše se prstem. Pokud se u vás podepisuje jen na papíře, výkaz vytiskněte a potom ho uložte do archivu přes „{p}“."
+            "Na chvíli předejte telefon. Daná osoba zapíše své jméno a podepíše se prstem. Pokud se u vás podepisuje jen na papíře, výkaz vytiskněte a potom ho uložte do archivu přes „Podepsaný na papíře“."
           ],
           [
             "Uzná moje firma podpis na telefonu?",
@@ -166,7 +200,7 @@
           ],
           [
             "Mohu podepsaný výkaz ještě změnit?",
-            "Ano, přes „{a}“. Všechny podpisy se přitom odstraní a obě strany se musí podepsat znovu. Podpis tak vždy odpovídá časům ve výkazu."
+            "Ano, přes „Upravit“. Podepsaná verze zůstane uložená. Začnete novou, kterou musí obě strany znovu podepsat. Podpis tak vždy odpovídá časům ve výkazu."
           ],
           [
             "Jak aplikace počítá noční směny a přestávky?",
@@ -181,8 +215,49 @@
             "Ano. Fotku uložíte k příslušnému týdnu a pracovišti. Aplikace z ní nic nečte. Hodiny zapište sami, aby součet a přehled měsíce souhlasily."
           ],
           [
+            "Jak pošlu výkazy práce e-mailem?",
+            "V „Týden“ › „Poslat e-mailem“. Vyberete výkazy práce a příjemce a před odesláním vidíte, co komu půjde. Pak se otevře váš e-mailový program, odeslat to musíte sami. Příjemce uložíte v „Nastavení“ › „Kontakty a oblíbené“."
+          ],
+          [
+            "Musím každý týden zapisovat všechno znovu?",
+            "Ne. Aplikace navrhuje pracoviště, směny a přestávky, které používáte často. Nic se nezapíše, dokud na návrh neklepnete. Co potřebujete často, označte hvězdičkou v části „Kontakty a oblíbené“ a bude v každém výběru první."
+          ],
+          [
             "Pro jaká povolání je aplikace určená?",
-            "Pro všechny, kdo si nechávají potvrzovat hodiny na různých místech. V „{e}“ vyberte svůj obor a zapnou se vhodná pole. Každé pole lze změnit zvlášť."
+            "Pro všechny, kdo si nechávají potvrzovat hodiny na různých místech. V „Nastavení“ vyberte svůj obor a zapnou se vhodná pole. Každé pole lze změnit zvlášť."
+          ]
+        ]
+      ],
+      [
+        "Plán směn a záznam času",
+        [
+          [
+            "Jak funguje plán směn?",
+            "Na úvodní stránce otevřete „Plán směn“ a zapište své směny. Přes „Kopírovat dny“ přenesete dny, týdny nebo celý rytmus, i vícekrát. Aplikace podle plánu předvyplní nové výkazy práce. Pokud den proběhl jinak, prostě ho změňte."
+          ],
+          [
+            "Mohu si pracovní dobu nechat měřit průběžně?",
+            "Ano, přes „Měření času“ na úvodní stránce. Klepnete na začátku, při přestávce a na konci. Čas běží dál, i když aplikaci zavřete nebo telefon restartujete. Nakonec vše zkontrolujete a zapíšete do výkazu práce."
+          ],
+          [
+            "Jak si udržím přehled o dovolené?",
+            "V „Plán směn“ otevřete „Dovolená a volno“ a zadejte svůj nárok. Aplikace spočítá, kolik ještě zbývá. Nárok najdete ve své smlouvě, aplikace žádný nenavrhuje."
+          ],
+          [
+            "Kdo uvidí, když zapíšu dny nemoci?",
+            "Jen vy. Údaj je dobrovolný a není v PDF, ve widgetu ani v kalendáři."
+          ],
+          [
+            "Jak se moje směny dostanou do kalendáře telefonu?",
+            "V „Nastavení“ › „Kalendář telefonu“ to zapnete a vyberete kalendář. Když v aplikaci změníte směnu, změní se i událost. Změny v kalendáři se do aplikace nevracejí. Pokud se váš kalendář synchronizuje přes účet, například u Applu nebo Googlu, budou směny i tam."
+          ],
+          [
+            "Existuje widget?",
+            "Ano, pro iPhone i Android. Podržte prst na ploše a mezi widgety vyberte HourNote. Ukazuje vaši další směnu a hodiny za týden. Uvidí to i každý, kdo se podívá na vaši plochu. Pracoviště widget ukáže, jen když to zapnete."
+          ],
+          [
+            "Mohu své hodiny získat jako tabulku?",
+            "Ano. Otevřete „Statistika“ a klepněte na „Sdílet jako tabulku“. Tabulku otevřete v Excelu nebo Numbers a obsahuje každou směnu."
           ]
         ]
       ],
@@ -195,15 +270,15 @@
           ],
           [
             "Mohu aplikaci zamknout?",
-            "Ano. V „{e}“ zapnete Face ID, Touch ID, otisk prstu nebo kód zařízení. Aplikace o něj požádá při otevření a po pauze."
+            "Ano. V „Nastavení“ zapnete Face ID, Touch ID, otisk prstu nebo kód zařízení. Aplikace o něj požádá při otevření a po pauze."
           ],
           [
             "Jak si výkazy práce zálohuji?",
-            "V „{e}“ klepněte na „{s}“ a soubor uložte na místo, kterému důvěřujete. Soubor není šifrovaný a obsahuje i podpisy a fotky."
+            "V „Nastavení“ klepněte na „Zálohovat data“ a soubor uložte na místo, kterému důvěřujete. Soubor není šifrovaný a obsahuje i podpisy a fotky. Chráněný je jen tehdy, když při zálohování zadáte heslo."
           ],
           [
             "Jak přejdu na nový telefon?",
-            "Na starém zařízení vytvořte zálohu, přeneste soubor na nové a tam v „{e}“ klepněte na „{r}“."
+            "Na starém zařízení vytvořte zálohu, přeneste soubor na nové a tam v „Nastavení“ klepněte na „Obnovit zálohu“."
           ],
           [
             "Co se stane, když aplikaci smažu?",
@@ -219,12 +294,29 @@
             "Na iPhonech a iPadech s verzí systému 16 nebo novější a na zařízeních Android s Androidem 8 nebo novějším."
           ],
           [
+            "Mohu zvětšit písmo?",
+            "Ano, v nastavení zařízení v části displej nebo usnadnění. Aplikace tuto velikost převezme."
+          ],
+          [
+            "Nechodí mi připomenutí. Proč?",
+            "Zapněte je v „Nastavení“ › „Připomenutí“ a v nastavení zařízení povolte aplikaci oznámení. Úsporný režim je může zdržet."
+          ],
+          [
             "V jakých jazycích HourNote je?",
-            "V deseti: němčině, angličtině, španělštině, francouzštině, portugalštině, ruštině, čínštině, japonštině, hindštině a arabštině. Jazyk PDF volíte nezávisle na jazyku aplikace."
+            "Ve 25 jazycích, stejných jako tento web. Jazyk PDF volíte nezávisle na jazyku aplikace."
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Pro jaká povolání je aplikace určená?",
+      "Pro všechny, kdo si nechávají potvrzovat hodiny na různých místech. V „Nastavení“ vyberte svůj obor a zapnou se vhodná pole. Každé pole lze změnit zvlášť."
+    ],
+    "krank": [
+      "Kdo uvidí, když zapíšu dny nemoci?",
+      "Jen vy. Údaj je dobrovolný a není v PDF, ve widgetu ani v kalendáři."
+    ],
+    "widgetOrt": "Pracoviště widget ukáže, jen když to zapnete."
   },
   "datenschutz": {
     "titel": "Zásady ochrany osobních údajů HourNote",
@@ -237,6 +329,11 @@
     "beschreibung": "Údaje o provozovateli aplikace HourNote a tohoto webu.",
     "h1": "Údaje o provozovateli",
     "lead": "Platí pro aplikaci HourNote a pro tento web."
+  },
+  "agb": {
+    "titel": "HourNote: Obchodní podmínky",
+    "beschreibung": "HourNote: Zdarma a plná verze, Nákup a platba, Poučení o odstoupení, Vzorový formulář pro odstoupení od smlouvy.",
+    "h1": "Obchodní podmínky"
   },
   "webDatenschutz": {
     "titel": "Tento web",
@@ -258,7 +355,5 @@
     "link": "Na úvodní stránku"
   },
   "storeApple": "Stáhnout HourNote v App Storu",
-  "storeGoogle": "Stáhnout HourNote na Google Play",
-  "nochNicht": "Aplikace zatím není v češtině. Prozatím ji můžete používat například v angličtině.",
-  "bilderEnglisch": "Obrázky z anglické verze aplikace. Všechna jména a časy jsou smyšlené."
+  "storeGoogle": "Stáhnout HourNote na Google Play"
 }

@@ -9,7 +9,8 @@
     "start": "Acasă",
     "support": "Asistență",
     "datenschutz": "Confidențialitate",
-    "impressum": "Furnizor"
+    "impressum": "Furnizor",
+    "agb": "Termeni și condiții"
   },
   "start": {
     "titel": "HourNote: completezi fișa de pontaj, o semnezi și o trimiți ca PDF",
@@ -78,18 +79,51 @@
       ],
       [
         "monat",
-        "Rezumat lunar",
-        "Compară-ți orele cu fluturașul de salariu."
+        "Lună și an",
+        "Norma de ore, ore suplimentare, ore de noapte, de duminică și de sărbătoare, cu grafice. Le compari ușor cu fluturașul de salariu."
       ],
       [
         "glocke",
-        "Memento",
-        "Dacă vrei, telefonul te anunță înainte să se termine ultima tură, dacă semnătura încă lipsește."
+        "Mementouri",
+        "Dacă vrei, telefonul îți amintește de tura următoare, de orele și semnăturile care lipsesc și de termenele de predare."
       ],
       [
         "papier",
         "Și pe hârtie",
         "Tipărește o fișă goală și completeaz-o de mână. O fișă pe hârtie deja completată o păstrezi ca fotografie."
+      ]
+    ],
+    "planTitel": "Planifici ture, înregistrezi timpul, vezi totalurile",
+    "plan": [
+      [
+        "zeit",
+        "Înregistrează timpul",
+        "Început, pauză și sfârșit dintr-o atingere. O înregistrare în curs se păstrează chiar dacă închizi aplicația."
+      ],
+      [
+        "plan",
+        "Plan de ture",
+        "Turele tale, cu culoare și prescurtare. Copiezi zile și săptămâni întregi cu previzualizare, iar planul completează noile fișe de pontaj."
+      ],
+      [
+        "urlaub",
+        "Concediu și liber",
+        "Zile cuvenite, zile reportate și zile rămase dintr-o privire. În plus, recuperări și propriile tipuri de absență."
+      ],
+      [
+        "kalender",
+        "În calendar",
+        "Dacă vrei, turele apar și în calendarul telefonului. Când modifici o tură, se modifică și evenimentul."
+      ],
+      [
+        "widget",
+        "Pe ecranul de pornire",
+        "Widgetul arată tura următoare, orele din săptămâna aceasta și cât mai lipsește până la normă."
+      ],
+      [
+        "versand",
+        "Trimitere rapidă",
+        "Destinatarul, subiectul și textul sunt salvate. Mai vezi o dată PDF-ul și destinatarul și confirmi tu fiecare trimitere."
       ]
     ],
     "datenTitel": "Datele tale sunt salvate pe telefonul tău",
@@ -100,7 +134,7 @@
     "freiPunkte": [
       "Prima ta fișă de pontaj, cu semnături și PDF",
       "O fișă goală de tipărit",
-      "Rezumat lunar și copie de siguranță",
+      "Plan de ture, totaluri și copie de siguranță",
       "Vizualizare, modificare, distribuire și ștergere a datelor introduse"
     ],
     "voll": "Versiunea completă",
@@ -141,11 +175,11 @@
           ],
           [
             "Ce pot folosi în continuare fără să cumpăr?",
-            "Tot ce ai introdus poți oricând să vezi, să modifici, să distribui, să salvezi într-o copie și să ștergi. Și rezumatul lunar rămâne gratuit. Ai nevoie de versiunea completă pentru fiecare fișă de pontaj următoare, inclusiv pentru un al doilea loc de muncă în aceeași săptămână, și pentru alte fișe goale de tipărit."
+            "Tot ce ai introdus poți oricând să vezi, să modifici, să distribui, să salvezi într-o copie și să ștergi. Și planul de ture, concediul, statisticile, mementourile, calendarul și widgetul rămân gratuite. Ai nevoie de versiunea completă pentru fiecare fișă de pontaj următoare, inclusiv pentru un al doilea loc de muncă în aceeași săptămână, și pentru alte fișe goale de tipărit."
           ],
           [
             "Am un telefon nou. Trebuie să cumpăr din nou?",
-            "Nu, atât timp cât folosești același cont în același magazin. Deschide „{e}” › „{v}” și atinge „{k}”. Achiziția nu poate fi transferată între Apple și Google."
+            "Nu, atât timp cât folosești același cont în același magazin. Deschide „Setări” › „Versiunea completă” și atinge „Restaurează achiziția”. Achiziția nu poate fi transferată între Apple și Google."
           ],
           [
             "Cum îmi recuperez banii?",
@@ -158,7 +192,7 @@
         [
           [
             "Cum semnează locul de muncă?",
-            "Dă telefonul pentru o clipă. Persoana își scrie numele și semnează cu degetul. Dacă la voi se semnează doar pe hârtie, tipărește fișa și apoi pune-o în arhivă cu „{p}”."
+            "Dă telefonul pentru o clipă. Persoana își scrie numele și semnează cu degetul. Dacă la voi se semnează doar pe hârtie, tipărește fișa și apoi pune-o în arhivă cu „Semnată pe hârtie”."
           ],
           [
             "Firma mea acceptă o semnătură pe telefon?",
@@ -166,7 +200,7 @@
           ],
           [
             "Mai pot modifica o fișă semnată?",
-            "Da, cu „{a}”. Toate semnăturile sunt eliminate și ambele părți trebuie să semneze din nou. Astfel, semnătura corespunde mereu orelor din fișă."
+            "Da, cu „Modifică”. Versiunea semnată se păstrează. Începi una nouă, pe care ambele părți trebuie să o semneze din nou. Astfel, semnătura corespunde mereu orelor din fișă."
           ],
           [
             "Cum calculează aplicația turele de noapte și pauzele?",
@@ -181,8 +215,49 @@
             "Da. Păstrezi fotografia la săptămâna și locul de muncă potrivite. Aplicația nu îi citește conținutul. Introdu tu orele, ca totalul și rezumatul lunar să fie corecte."
           ],
           [
+            "Cum trimit fișe de pontaj prin e-mail?",
+            "În „Săptămână” › „Trimite prin e-mail”. Alegi fișele de pontaj și destinatarul și vezi înainte de trimitere ce ajunge la cine. Apoi se deschide programul tău de e-mail, iar mesajul îl trimiți tu. Destinatarii îi salvezi în „Setări” › „Contacte și favorite”."
+          ],
+          [
+            "Trebuie să introduc totul din nou în fiecare săptămână?",
+            "Nu. Aplicația îți sugerează locurile de muncă, turele și pauzele folosite des. Nu se introduce nimic până nu atingi sugestia. Ce folosești des marchezi cu steaua în „Contacte și favorite” și apare primul în fiecare listă."
+          ],
+          [
             "Pentru ce meserii este aplicația?",
-            "Pentru toți cei cărora li se confirmă orele în locuri diferite. În „{e}” îți alegi domeniul și se activează câmpurile potrivite. Fiecare câmp poate fi schimbat separat."
+            "Pentru toți cei cărora li se confirmă orele în locuri diferite. În „Setări” îți alegi domeniul și se activează câmpurile potrivite. Fiecare câmp poate fi schimbat separat."
+          ]
+        ]
+      ],
+      [
+        "Plan de ture și înregistrarea timpului",
+        [
+          [
+            "Cum funcționează planul de ture?",
+            "Pe pagina de start deschide „Plan de ture” și introdu turele tale. Cu „Copiază zile” copiezi zile, săptămâni sau un ritm întreg, chiar de mai multe ori. Aplicația completează din ele noile fișe de pontaj. Dacă o zi a fost diferită, o modifici pur și simplu."
+          ],
+          [
+            "Poate aplicația să cronometreze timpul cât lucrez?",
+            "Da, cu „Înregistrează timpul” pe pagina de start. Atingi la început, la pauză și la sfârșit. Timpul curge mai departe, chiar dacă închizi aplicația sau repornești telefonul. La final verifici totul și treci orele în fișa de pontaj."
+          ],
+          [
+            "Cum îmi țin evidența concediului?",
+            "În „Plan de ture” deschizi „Concediu și liber” și introduci zilele care ți se cuvin. Aplicația calculează câte au mai rămas. Numărul lor îl găsești în contractul tău, aplicația nu propune niciunul."
+          ],
+          [
+            "Cine vede dacă introduc zile de boală?",
+            "Doar tu. Este opțional, iar ele nu apar nici în PDF, nici în widget, nici în calendar."
+          ],
+          [
+            "Cum ajung turele mele în calendarul telefonului?",
+            "În „Setări” › „Calendarul telefonului” activezi opțiunea și alegi un calendar. Dacă modifici o tură în aplicație, se modifică și evenimentul. Modificările din calendar nu se întorc în aplicație. Dacă un cont, de exemplu Apple sau Google, îți sincronizează calendarul, turele apar și acolo."
+          ],
+          [
+            "Există un widget?",
+            "Da, pentru iPhone și Android. Ține apăsat pe ecranul principal și alege HourNote dintre widgeturi. Arată următoarea ta tură și orele săptămânii. Cine se uită la ecranul tău principal vede și el asta. Locul de muncă apare doar dacă activezi asta."
+          ],
+          [
+            "Pot primi orele mele ca tabel?",
+            "Da. Deschide „Statistici” și atinge „Trimite ca tabel”. Tabelul se deschide cu Excel sau Numbers și conține fiecare tură."
           ]
         ]
       ],
@@ -195,15 +270,15 @@
           ],
           [
             "Pot bloca aplicația?",
-            "Da. În „{e}” activezi Face ID, Touch ID, amprenta sau codul dispozitivului. Aplicația le cere la deschidere și după o pauză."
+            "Da. În „Setări” activezi Face ID, Touch ID, amprenta sau codul dispozitivului. Aplicația le cere la deschidere și după o pauză."
           ],
           [
             "Cum fac o copie de siguranță a fișelor de pontaj?",
-            "În „{e}” atinge „{s}” și păstrează fișierul într-un loc în care ai încredere. Fișierul nu este criptat și conține și semnături și fotografii."
+            "În „Setări” atinge „Creează copie de siguranță” și păstrează fișierul într-un loc în care ai încredere. Fișierul nu este criptat și conține și semnături și fotografii. Este protejat doar dacă setezi o parolă la crearea copiei."
           ],
           [
             "Cum trec la un telefon nou?",
-            "Fă o copie de siguranță pe dispozitivul vechi, transferă fișierul pe cel nou și atinge acolo, în „{e}”, „{r}”."
+            "Fă o copie de siguranță pe dispozitivul vechi, transferă fișierul pe cel nou și atinge acolo, în „Setări”, „Restaurează copia de siguranță”."
           ],
           [
             "Ce se întâmplă dacă șterg aplicația?",
@@ -219,12 +294,29 @@
             "Pe iPhone și iPad cu versiunea 16 a sistemului de operare sau mai nouă și pe dispozitive Android cu Android 8 sau mai nou."
           ],
           [
+            "Pot mări textul?",
+            "Da, în setările dispozitivului, la afișaj sau accesibilitate. Aplicația preia acea mărime."
+          ],
+          [
+            "Nu primesc mementouri. De ce?",
+            "Activează-le în „Setări” › „Mementouri” și permite notificările aplicației în setările dispozitivului. Modul de economisire a bateriei le poate întârzia."
+          ],
+          [
             "În ce limbi este disponibil HourNote?",
-            "În zece limbi: germană, engleză, spaniolă, franceză, portugheză, rusă, chineză, japoneză, hindi și arabă. Limba PDF-ului se alege separat de limba aplicației."
+            "În 25 de limbi, aceleași ca pe acest site. Limba PDF-ului se alege separat de limba aplicației."
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Pentru ce meserii este aplicația?",
+      "Pentru toți cei cărora li se confirmă orele în locuri diferite. În „Setări” îți alegi domeniul și se activează câmpurile potrivite. Fiecare câmp poate fi schimbat separat."
+    ],
+    "krank": [
+      "Cine vede dacă introduc zile de boală?",
+      "Doar tu. Este opțional, iar ele nu apar nici în PDF, nici în widget, nici în calendar."
+    ],
+    "widgetOrt": "Locul de muncă apare doar dacă activezi asta."
   },
   "datenschutz": {
     "titel": "Politica de confidențialitate HourNote",
@@ -237,6 +329,11 @@
     "beschreibung": "Date despre furnizorul aplicației HourNote și al acestui site.",
     "h1": "Date despre furnizor",
     "lead": "Sunt valabile pentru aplicația HourNote și pentru acest site."
+  },
+  "agb": {
+    "titel": "HourNote: Termeni și condiții",
+    "beschreibung": "HourNote: Gratuit și versiunea completă, Cumpărare și plată, Informații privind retragerea, Model de formular de retragere.",
+    "h1": "Termeni și condiții"
   },
   "webDatenschutz": {
     "titel": "Acest site",
@@ -258,7 +355,5 @@
     "link": "La pagina de pornire"
   },
   "storeApple": "Descarcă HourNote din App Store",
-  "storeGoogle": "Descarcă HourNote de pe Google Play",
-  "nochNicht": "Aplicația nu este încă disponibilă în română. Deocamdată o poți folosi, de exemplu, în engleză.",
-  "bilderEnglisch": "Imagini din versiunea în engleză a aplicației. Toate numele și orele sunt inventate."
+  "storeGoogle": "Descarcă HourNote de pe Google Play"
 }

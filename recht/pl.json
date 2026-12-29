@@ -201,5 +201,107 @@
         "Stan: grudzień 2026. Jeśli wersje językowe się różnią, obowiązuje wersja niemiecka, chyba że bezwzględnie obowiązujące przepisy stanowią inaczej."
       ]
     }
+  ],
+  "agb": [
+    {
+      "titel": "Zakres i dostawca",
+      "absaetze": [
+        "Ten regulamin dotyczy aplikacji {app} i zakupu pełnej wersji. Dostawcą jest:",
+        "{firma}\nWłaściciel: {inhaber}\n{strasse}\n{ort}\nNiemcy\nTelefon: {telefon}\nE-mail: {email}",
+        "Aplikację pobierasz z App Store firmy Apple lub z Google Play. Obowiązują przy tym także warunki sklepu, a w App Store również standardowa umowa licencyjna Apple dla aplikacji. Twoje ustawowe prawa konsumenta pozostają w każdym przypadku nienaruszone."
+      ]
+    },
+    {
+      "titel": "Co robi aplikacja",
+      "absaetze": [
+        "W {app} zapisujesz godziny pracy, dajesz je do potwierdzenia i przekazujesz jako PDF. Aplikacja liczy na podstawie tego, co wpiszesz. Sprawdź dane, zanim podpiszesz lub przekażesz kartę pracy.",
+        "Twoja firma i miejsce pracy same decydują, czy przyjmują podpis na telefonie. Aplikacja nie zastępuje porady prawnej ani podatkowej."
+      ]
+    },
+    {
+      "titel": "Bezpłatnie i pełna wersja",
+      "absaetze": [
+        "Bezpłatna jest jedna karta pracy, czyli jeden tydzień w jednym miejscu pracy, oraz jedna pusta karta do wydruku. To, co wpiszesz, możesz zawsze przeglądać, zmieniać, udostępniać, zapisywać w kopii i usuwać.",
+        "Pełna wersja to jednorazowy zakup, nie abonament. Pozwala tworzyć dowolnie wiele kart pracy i drukować dowolnie wiele pustych kart. Obowiązuje dla konta w sklepie, z którego dokonano zakupu. Nie można jej przenieść między Apple a Google."
+      ]
+    },
+    {
+      "titel": "Zakup i płatność",
+      "absaetze": [
+        "Przed zakupem sklep pokazuje cenę wraz z podatkami. Umowa zostaje zawarta, gdy potwierdzisz zakup w sklepie, a sklep go przyjmie. Płacisz przez swoje konto w sklepie i stamtąd otrzymujesz też rachunek.",
+        "W App Store pośrednikiem zakupu jest Apple. Jeśli kupujesz w Google Play w Europejskim Obszarze Gospodarczym, według warunków Google zawierasz umowę sprzedaży z Google Commerce Limited.",
+        "Pełna wersja jest odblokowana od razu po zakupie."
+      ]
+    },
+    {
+      "titel": "Pouczenie o odstąpieniu od umowy",
+      "absaetze": [
+        "Prawo odstąpienia od umowy",
+        "Mają Państwo prawo odstąpić od niniejszej umowy w terminie 14 dni bez podania jakiejkolwiek przyczyny. Termin do odstąpienia od umowy wygasa po upływie 14 dni od dnia zawarcia umowy.",
+        "Aby skorzystać z prawa odstąpienia od umowy, muszą Państwo poinformować nas ({firma}, {inhaber}, {strasse}, {ort}, Niemcy, telefon: {telefon}, e-mail: {email}) o swojej decyzji o odstąpieniu od niniejszej umowy w drodze jednoznacznego oświadczenia (na przykład pismo wysłane pocztą lub pocztą elektroniczną). Mogą Państwo skorzystać z wzoru formularza odstąpienia od umowy, jednak nie jest to obowiązkowe.",
+        "Z prawa odstąpienia mogą Państwo skorzystać również online w aplikacji w „{einstellungen}” › „{widerruf}”. Jeżeli skorzystają Państwo z tej funkcji, prześlemy Państwu niezwłocznie na trwałym nośniku (na przykład pocztą elektroniczną) potwierdzenie otrzymania z treścią oświadczenia o odstąpieniu oraz datą i godziną jego wpływu.",
+        "Aby zachować termin do odstąpienia od umowy, wystarczy, aby wysłali Państwo informację dotyczącą wykonania przysługującego Państwu prawa odstąpienia od umowy przed upływem terminu do odstąpienia od umowy.",
+        "Skutki odstąpienia od umowy",
+        "W przypadku odstąpienia od niniejszej umowy zwracamy Państwu wszystkie otrzymane od Państwa płatności niezwłocznie, a w każdym przypadku nie później niż 14 dni od dnia, w którym zostaliśmy poinformowani o Państwa decyzji o wykonaniu prawa odstąpienia od niniejszej umowy. Zwrotu płatności dokonamy przy użyciu takich samych sposobów płatności, jakie zostały przez Państwa użyte w pierwotnej transakcji, chyba że wyraźnie zgodziliście się Państwo na inne rozwiązanie; w każdym przypadku nie poniosą Państwo żadnych opłat w związku z tym zwrotem."
+      ]
+    },
+    {
+      "titel": "Odstąpienie w Apple i Google",
+      "absaetze": [
+        "Płatność odbyła się przez sklep, dlatego zwrot także przechodzi przez sklep. Najszybciej jest poprosić o zwrot także tam: w Apple na reportaproblem.apple.com, w Google na koncie Google Play. Jeśli to się nie uda, napisz do nas, a zajmiemy się tym."
+      ]
+    },
+    {
+      "titel": "Wzór formularza odstąpienia od umowy",
+      "absaetze": [
+        "Formularz ten należy wypełnić i odesłać tylko w przypadku chęci odstąpienia od umowy.",
+        "Adresat: {firma}, {inhaber}, {strasse}, {ort}, Niemcy, e-mail: {email}\nJa/My (*) niniejszym informuję/informujemy (*) o moim/naszym (*) odstąpieniu od umowy sprzedaży następujących rzeczy (*)/o świadczenie następującej usługi (*)\nData zamówienia (*)/odbioru (*)\nImię i nazwisko konsumenta(-ów)\nAdres konsumenta(-ów)\nPodpis konsumenta(-ów) (tylko jeżeli formularz jest przesyłany w wersji papierowej)\nData",
+        "(*) Niepotrzebne skreślić."
+      ]
+    },
+    {
+      "titel": "Prawo do korzystania",
+      "absaetze": [
+        "Możesz używać aplikacji na swoich urządzeniach prywatnie i w pracy. Kopiować, zmieniać lub odsprzedawać wolno ją tylko w zakresie, na jaki pozwala prawo. Twoje karty pracy należą do ciebie."
+      ]
+    },
+    {
+      "titel": "Aktualizacje i wady",
+      "absaetze": [
+        "Udostępniamy aktualizacje potrzebne, aby aplikacja działała zgodnie z umową i była bezpieczna. Zainstaluj je, gdy tylko pojawią się w sklepie. Jeśli aplikacja ma wadę, przysługują ci prawa ustawowe. Napisz wtedy do nas na {email}."
+      ]
+    },
+    {
+      "titel": "Twoje dane",
+      "absaetze": [
+        "Twoje wpisy są na twoim urządzeniu, nie u nas. Dlatego nie możemy ich odtworzyć. Zapisuj je regularnie przez „{sichern}” i przechowuj karty pracy tak długo, jak ich potrzebujesz."
+      ]
+    },
+    {
+      "titel": "Odpowiedzialność",
+      "absaetze": [
+        "Odpowiadamy bez ograniczeń za winę umyślną i rażące niedbalstwo, za szkody na życiu, ciele lub zdrowiu, na podstawie niemieckiej ustawy o odpowiedzialności za produkt oraz w zakresie, w jakim udzieliliśmy gwarancji.",
+        "Przy zwykłym niedbalstwie odpowiadamy tylko wtedy, gdy naruszymy obowiązek, bez którego umowy nie da się wykonać i na którym możesz polegać. Odpowiedzialność jest wtedy ograniczona do szkody typowej i przewidywalnej dla umów tego rodzaju. Poza tym za zwykłe niedbalstwo nie odpowiadamy."
+      ]
+    },
+    {
+      "titel": "Zmiany",
+      "absaetze": [
+        "Jeśli zmienimy ten regulamin, nowa wersja dotyczy późniejszych zakupów. Dla zakupu już dokonanego nadal obowiązują ówczesne warunki."
+      ]
+    },
+    {
+      "titel": "Prawo i spory",
+      "absaetze": [
+        "Obowiązuje prawo niemieckie z wyłączeniem Konwencji ONZ o umowach międzynarodowej sprzedaży towarów. Jeśli mieszkasz w innym kraju, zachowujesz ochronę, jaką dają ci bezwzględnie obowiązujące przepisy tego kraju.",
+        "Nie jesteśmy zobowiązani do udziału w postępowaniu przed organem polubownego rozwiązywania sporów konsumenckich i nie bierzemy w nim udziału."
+      ]
+    },
+    {
+      "titel": "Stan",
+      "absaetze": [
+        "Grudzień 2026. Jeśli wersje językowe się różnią, obowiązuje wersja niemiecka, chyba że bezwzględnie obowiązujące przepisy stanowią inaczej."
+      ]
+    }
   ]
 }

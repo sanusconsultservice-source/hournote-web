@@ -9,7 +9,8 @@
     "start": "Ana sayfa",
     "support": "Destek",
     "datenschutz": "Gizlilik",
-    "impressum": "Yasal bilgiler"
+    "impressum": "Yasal bilgiler",
+    "agb": "Kullanım koşulları"
   },
   "start": {
     "titel": "HourNote: çalışma çizelgesini doldurun, imzalatın, PDF olarak gönderin",
@@ -78,18 +79,51 @@
       ],
       [
         "monat",
-        "Aylık özet",
-        "Saatlerinizi maaş bordronuzla karşılaştırın."
+        "Ay ve yıl",
+        "Hedef saatler, fazla mesai, gece, pazar ve resmî tatil saatleri grafiklerle. Maaş bordronuzla kolayca karşılaştırırsınız."
       ],
       [
         "glocke",
-        "Hatırlatma",
-        "İsterseniz telefonunuz, son vardiya bitmeden önce imza hâlâ eksikse size haber verir."
+        "Hatırlatmalar",
+        "İsterseniz telefonunuz sonraki vardiyayı, eksik saatleri ve imzaları ve teslim tarihlerini hatırlatır."
       ],
       [
         "papier",
         "Kâğıtta da",
         "Boş çizelgeyi yazdırıp elle doldurun. Hazır bir kâğıt çizelgeyi fotoğraf olarak saklarsınız."
+      ]
+    ],
+    "planTitel": "Vardiya planlama, süre kaydı, özetler",
+    "plan": [
+      [
+        "zeit",
+        "Süre kaydet",
+        "Başlangıç, mola ve bitiş tek dokunuşla. Süren kayıt, uygulamayı kapatsanız da korunur."
+      ],
+      [
+        "plan",
+        "Vardiya planı",
+        "Renkli ve kısaltmalı kendi vardiyalarınız. Günleri ve tüm haftaları önizlemeyle kopyalarsınız, plan yeni çalışma çizelgelerini önceden doldurur."
+      ],
+      [
+        "urlaub",
+        "İzinler",
+        "İzin hakkı, devreden günler ve kalan izin bir bakışta. Ayrıca fazla mesai karşılığı izin ve kendi devamsızlık türleriniz."
+      ],
+      [
+        "kalender",
+        "Takvimde",
+        "İsterseniz vardiyalarınız telefonunuzun takviminde de yer alır. Bir vardiyayı değiştirdiğinizde kayıt da değişir."
+      ],
+      [
+        "widget",
+        "Ana ekranda",
+        "Widget sonraki vardiyanızı, bu haftaki saatlerinizi ve hedefe ne kadar kaldığını gösterir."
+      ],
+      [
+        "versand",
+        "Hızlı gönderim",
+        "Alıcı, konu ve metin kayıtlıdır. PDF’yi ve alıcıyı bir kez daha görür, her gönderimi kendiniz onaylarsınız."
       ]
     ],
     "datenTitel": "Verileriniz telefonunuzda kayıtlıdır",
@@ -100,7 +134,7 @@
     "freiPunkte": [
       "İlk çalışma çizelgeniz, imzalar ve PDF ile",
       "Yazdırmak için bir boş çizelge",
-      "Aylık özet ve yedekleme",
+      "Vardiya planı, özetler ve yedekleme",
       "Girdiklerinizi görüntüleme, değiştirme, paylaşma ve silme"
     ],
     "voll": "Tam sürüm",
@@ -140,12 +174,12 @@
             "İndirme, ilk çalışma çizelgeniz ve yazdırmak için bir boş çizelge. İlk çalışma çizelgesi, bir çalışma yerinde bir haftayı kapsar, imzalar ve PDF dahildir."
           ],
           [
-            "Satın almadan neleri kullanmaya devam edebilirim?",
-            "Girdiğiniz her şeyi her zaman görüntüleyebilir, değiştirebilir, paylaşabilir, yedekleyebilir ve silebilirsiniz. Aylık özet de ücretsiz kalır. Tam sürüm, sonraki her çalışma çizelgesi için, aynı haftadaki ikinci bir çalışma yeri için ve yazdırılacak başka boş çizelgeler için gerekir."
+            "Satın almadan neleri kullanabilirim?",
+            "Girdiğiniz her şeyi her zaman görebilir, değiştirebilir, paylaşabilir, yedekleyebilir ve silebilirsiniz. Vardiya planı, izinler, istatistik, hatırlatmalar, takvim ve widget da ücretsiz kalır. Aynı haftadaki ikinci bir çalışma yeri dahil her yeni çalışma çizelgesi ve yazdırılacak diğer boş çizelgeler için tam sürüm gerekir."
           ],
           [
             "Yeni bir telefonum var. Yeniden satın almam gerekir mi?",
-            "Hayır, aynı mağazada aynı hesabı kullandığınız sürece gerekmez. “{e}” › “{v}” bölümünü açın ve “{k}” seçeneğine dokunun. Satın alma, Apple ile Google arasında aktarılamaz."
+            "Hayır, aynı mağazada aynı hesabı kullandığınız sürece gerekmez. “Ayarlar” › “Tam sürüm” bölümünü açın ve “Satın almayı geri yükle” seçeneğine dokunun. Satın alma, Apple ile Google arasında aktarılamaz."
           ],
           [
             "Paramı nasıl geri alırım?",
@@ -158,7 +192,7 @@
         [
           [
             "Çalışma yeri nasıl imzalar?",
-            "Telefonunuzu kısaca verin. Kişi adını yazar ve parmakla imzalar. Orada yalnızca kâğıt üzerinde imzalanıyorsa çizelgeyi yazdırın ve ardından “{p}” ile arşive koyun."
+            "Telefonunuzu kısaca verin. Kişi adını yazar ve parmakla imzalar. Orada yalnızca kâğıt üzerinde imzalanıyorsa çizelgeyi yazdırın ve ardından “Kâğıt üzerinde imzalandı” ile arşive koyun."
           ],
           [
             "Şirketim telefondaki imzayı kabul eder mi?",
@@ -166,7 +200,7 @@
           ],
           [
             "İmzalı bir çizelgeyi değiştirebilir miyim?",
-            "Evet, “{a}” ile. Bu sırada tüm imzalar kaldırılır ve iki tarafın da yeniden imzalaması gerekir. Böylece imza her zaman çizelgedeki saatlerle uyuşur."
+            "Evet, “Değiştir” ile. İmzalı sürüm saklanır. İki tarafın da yeniden imzalaması gereken yeni bir sürüm başlatırsınız. Böylece imza her zaman çizelgedeki saatlerle uyuşur."
           ],
           [
             "Uygulama gece vardiyalarını ve molaları nasıl hesaplar?",
@@ -181,8 +215,49 @@
             "Evet. Fotoğrafı ilgili haftaya ve çalışma yerine kaydedersiniz. Uygulama fotoğrafı okumaz. Toplamın ve aylık özetin doğru olması için saatleri kendiniz girin."
           ],
           [
+            "Çalışma çizelgelerini e-postayla nasıl gönderirim?",
+            "“Hafta” › “E-postayla gönder” bölümünden. Çizelgeleri ve alıcıyı seçersiniz, göndermeden önce kime ne gideceğini görürsünüz. Ardından e-posta programınız açılır, göndermeyi kendiniz yaparsınız. Alıcıları “Ayarlar” › “Kişiler ve favoriler” bölümünde kaydedersiniz."
+          ],
+          [
+            "Her hafta her şeyi yeniden girmem gerekiyor mu?",
+            "Hayır. Uygulama sık kullandığınız çalışma yerlerini, vardiyaları ve molaları önerir. Siz dokunmadan hiçbir şey girilmez. Sık kullandıklarınızı “Kişiler ve favoriler” bölümünde yıldızla işaretleyin, böylece her seçimde en başta yer alır."
+          ],
+          [
             "Uygulama hangi meslekler için?",
-            "Saatlerini farklı yerlerde onaylatan herkes için. “{e}” bölümünde sektörünüzü seçin, uygun alanlar açılır. Her alan ayrı ayrı değiştirilebilir."
+            "Saatlerini farklı yerlerde onaylatan herkes için. “Ayarlar” bölümünde sektörünüzü seçin, uygun alanlar açılır. Her alan ayrı ayrı değiştirilebilir."
+          ]
+        ]
+      ],
+      [
+        "Vardiya planı ve süre kaydı",
+        [
+          [
+            "Vardiya planı nasıl çalışır?",
+            "Ana sayfada “Vardiya planı” bölümünü açın ve vardiyalarınızı girin. “Günleri kopyala” ile günleri, haftaları veya tüm bir düzeni birden çok kez de aktarabilirsiniz. Uygulama yeni çalışma çizelgelerini bu plandan önceden doldurur. Farklı geçen bir gün varsa onu değiştirmeniz yeterlidir."
+          ],
+          [
+            "Çalışırken sürem kaydedilebilir mi?",
+            "Evet, ana sayfadaki “Süre kaydet” ile. Başlangıçta, molada ve bitişte dokunursunuz. Uygulamayı kapatsanız veya telefonu yeniden başlatsanız da süre işlemeye devam eder. Sonunda her şeyi kontrol edip çalışma çizelgesine girersiniz."
+          ],
+          [
+            "İzinlerimi nasıl takip ederim?",
+            "“Vardiya planı” içinde “İzinler” bölümünü açın ve izin hakkınızı girin. Uygulama ne kadar kaldığını hesaplar. İzin hakkınızı sözleşmenizde bulursunuz, uygulama bir değer önermez."
+          ],
+          [
+            "Hastalık günleri girersem bunu kim görür?",
+            "Yalnızca siz. Girmek isteğe bağlıdır; PDF’de, widget’ta ve takvimde yer almaz."
+          ],
+          [
+            "Vardiyalarım telefonun takvimine nasıl gelir?",
+            "“Ayarlar” › “Telefonunuzun takvimi” bölümünde bunu açın ve bir takvim seçin. Uygulamada bir vardiyayı değiştirirseniz takvimdeki etkinlik de değişir. Takvimde yapılan değişiklikler uygulamaya geri gelmez. Takviminiz bir hesapla eşitleniyorsa, örneğin Apple veya Google ile, vardiyalar orada da görünür."
+          ],
+          [
+            "Widget var mı?",
+            "Evet, iPhone ve Android için. Ana ekrana basılı tutun ve widget’lardan HourNote uygulamasını seçin. Sonraki vardiyanızı ve haftanın saatlerini gösterir. Ana ekranınıza bakan herkes bunu da görür. Çalışma yeri yalnızca siz açarsanız görünür."
+          ],
+          [
+            "Saatlerimi tablo olarak alabilir miyim?",
+            "Evet. “İstatistik” sayfasını açın ve “Tablo olarak paylaş” düğmesine dokunun. Tablo Excel veya Numbers ile açılır ve her vardiyayı içerir."
           ]
         ]
       ],
@@ -195,15 +270,15 @@
           ],
           [
             "Uygulamayı kilitleyebilir miyim?",
-            "Evet. “{e}” bölümünde Face ID, Touch ID, parmak izi veya cihaz kodunu açın. Uygulama bunu açılışta ve bir aradan sonra ister."
+            "Evet. “Ayarlar” bölümünde Face ID, Touch ID, parmak izi veya cihaz kodunu açın. Uygulama bunu açılışta ve bir aradan sonra ister."
           ],
           [
             "Çalışma çizelgelerimi nasıl yedeklerim?",
-            "“{e}” bölümünde “{s}” seçeneğine dokunun ve dosyayı güvendiğiniz bir yerde saklayın. Dosya şifreli değildir, imzaları ve fotoğrafları da içerir."
+            "“Ayarlar” bölümünde “Verileri yedekle” seçeneğine dokunun ve dosyayı güvendiğiniz bir yerde saklayın. Dosya şifreli değildir, imzaları ve fotoğrafları da içerir. Yalnızca yedekleme sırasında bir parola belirlerseniz korunur."
           ],
           [
             "Yeni bir telefona nasıl geçerim?",
-            "Eski cihazda verilerinizi yedekleyin, dosyayı yeni cihaza aktarın ve orada “{e}” bölümünde “{r}” seçeneğine dokunun."
+            "Eski cihazda verilerinizi yedekleyin, dosyayı yeni cihaza aktarın ve orada “Ayarlar” bölümünde “Yedeği geri yükle” seçeneğine dokunun."
           ],
           [
             "Uygulamayı silersem ne olur?",
@@ -219,12 +294,29 @@
             "İşletim sistemi sürümü 16 veya üzeri olan iPhone ve iPad’lerde ve Android 8 veya üzeri Android cihazlarda."
           ],
           [
+            "Yazıyı büyütebilir miyim?",
+            "Evet, cihazınızın ayarlarında ekran veya erişilebilirlik bölümünden. Uygulama bu boyutu kullanır."
+          ],
+          [
+            "Hatırlatma almıyorum. Neden?",
+            "“Ayarlar” › “Hatırlatmalar” bölümünde açın ve cihaz ayarlarında uygulamanın bildirimlerine izin verin. Güç tasarrufu modu geciktirebilir."
+          ],
+          [
             "HourNote hangi dillerde var?",
-            "On dilde: Almanca, İngilizce, İspanyolca, Fransızca, Portekizce, Rusça, Çince, Japonca, Hintçe ve Arapça. PDF’nin dilini uygulamanın dilinden ayrı seçersiniz."
+            "25 dilde, bu web sitesiyle aynı dillerde. PDF’nin dilini uygulamanın dilinden ayrı seçersiniz."
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Uygulama hangi meslekler için?",
+      "Saatlerini farklı yerlerde onaylatan herkes için. “Ayarlar” bölümünde sektörünüzü seçin, uygun alanlar açılır. Her alan ayrı ayrı değiştirilebilir."
+    ],
+    "krank": [
+      "Hastalık günleri girersem bunu kim görür?",
+      "Yalnızca siz. Girmek isteğe bağlıdır; PDF’de, widget’ta ve takvimde yer almaz."
+    ],
+    "widgetOrt": "Çalışma yeri yalnızca siz açarsanız görünür."
   },
   "datenschutz": {
     "titel": "HourNote gizlilik politikası",
@@ -237,6 +329,11 @@
     "beschreibung": "HourNote uygulamasının ve bu web sitesinin yasal bilgileri.",
     "h1": "Yasal bilgiler",
     "lead": "HourNote uygulaması ve bu web sitesi için geçerlidir."
+  },
+  "agb": {
+    "titel": "HourNote: Kullanım koşulları",
+    "beschreibung": "HourNote: Ücretsiz kullanım ve tam sürüm, Satın alma ve ödeme, Cayma hakkında bilgi, Örnek cayma formu.",
+    "h1": "Kullanım koşulları"
   },
   "webDatenschutz": {
     "titel": "Bu web sitesi",
@@ -258,7 +355,5 @@
     "link": "Ana sayfaya git"
   },
   "storeApple": "HourNote’u App Store’dan indirin",
-  "storeGoogle": "HourNote’u Google Play’den indirin",
-  "nochNicht": "Uygulama henüz Türkçe değil. Şimdilik örneğin İngilizce olarak kullanabilirsiniz.",
-  "bilderEnglisch": "Görseller uygulamanın İngilizce sürümünden alınmıştır. Tüm adlar ve saatler uydurmadır."
+  "storeGoogle": "HourNote’u Google Play’den indirin"
 }

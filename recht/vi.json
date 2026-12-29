@@ -201,5 +201,107 @@
         "Cập nhật lần cuối: tháng 12 năm 2026. Nếu các bản ngôn ngữ khác nhau, bản tiếng Đức được áp dụng, trừ khi luật bắt buộc quy định khác."
       ]
     }
+  ],
+  "agb": [
+    {
+      "titel": "Phạm vi và nhà cung cấp",
+      "absaetze": [
+        "Các điều khoản này áp dụng cho ứng dụng {app} và việc mua bản đầy đủ. Nhà cung cấp là:",
+        "{firma}\nChủ sở hữu: {inhaber}\n{strasse}\n{ort}\nĐức\nĐiện thoại: {telefon}\nEmail: {email}",
+        "Bạn tải ứng dụng từ App Store của Apple hoặc từ Google Play. Điều khoản của cửa hàng cũng được áp dụng, với App Store còn có thỏa thuận cấp phép tiêu chuẩn của Apple cho ứng dụng. Các quyền theo luật của bạn với tư cách người tiêu dùng luôn được giữ nguyên."
+      ]
+    },
+    {
+      "titel": "Ứng dụng làm gì",
+      "absaetze": [
+        "Với {app}, bạn ghi lại giờ làm, nhờ xác nhận và chuyển đi dưới dạng PDF. Ứng dụng tính theo những gì bạn nhập. Hãy kiểm tra thông tin trước khi ký hoặc chuyển bảng chấm công.",
+        "Công ty và nơi làm việc của bạn tự quyết định có chấp nhận chữ ký trên điện thoại hay không. Ứng dụng không thay thế tư vấn pháp lý hoặc thuế."
+      ]
+    },
+    {
+      "titel": "Miễn phí và bản đầy đủ",
+      "absaetze": [
+        "Miễn phí gồm một bảng chấm công, tức là một tuần tại một nơi làm việc, và một bảng trống để in. Những gì đã nhập, bạn luôn có thể xem, sửa, chia sẻ, sao lưu và xóa.",
+        "Bản đầy đủ là mua một lần, không phải gói thuê bao. Nhờ đó bạn tạo và in bao nhiêu bảng tùy ý. Bản này gắn với tài khoản cửa hàng mà bạn dùng để mua. Không thể chuyển giữa Apple và Google."
+      ]
+    },
+    {
+      "titel": "Mua và thanh toán",
+      "absaetze": [
+        "Cửa hàng hiển thị giá gồm thuế trước khi bạn mua. Hợp đồng được ký kết khi bạn xác nhận việc mua trong cửa hàng và cửa hàng chấp nhận. Bạn trả tiền qua tài khoản cửa hàng và cũng nhận biên nhận từ đó.",
+        "Ở App Store, Apple làm trung gian cho việc mua. Nếu bạn mua trên Google Play trong Khu vực Kinh tế Châu Âu, theo điều khoản của Google, bạn ký hợp đồng mua với Google Commerce Limited.",
+        "Bản đầy đủ được mở ngay sau khi mua."
+      ]
+    },
+    {
+      "titel": "Hướng dẫn về quyền rút khỏi hợp đồng",
+      "absaetze": [
+        "Quyền rút khỏi hợp đồng",
+        "Bạn có quyền rút khỏi hợp đồng này trong vòng mười bốn ngày mà không cần nêu lý do. Thời hạn rút là mười bốn ngày kể từ ngày ký kết hợp đồng.",
+        "Để thực hiện quyền rút, bạn phải thông báo cho chúng tôi ({firma}, {inhaber}, {strasse}, {ort}, Đức, điện thoại: {telefon}, email: {email}) về quyết định rút khỏi hợp đồng này bằng một tuyên bố rõ ràng (ví dụ thư gửi bưu điện hoặc email). Bạn có thể dùng mẫu đơn rút kèm theo, nhưng không bắt buộc.",
+        "Bạn cũng có thể thực hiện quyền rút trực tuyến trong ứng dụng tại “{einstellungen}” › “{widerruf}”. Nếu bạn dùng chức năng trực tuyến này, chúng tôi sẽ gửi ngay cho bạn trên phương tiện lưu giữ lâu dài (ví dụ qua email) một xác nhận đã nhận, gồm nội dung tuyên bố rút cùng ngày giờ nhận.",
+        "Để kịp thời hạn, bạn chỉ cần gửi thông báo thực hiện quyền rút trước khi thời hạn kết thúc.",
+        "Hệ quả của việc rút",
+        "Nếu bạn rút khỏi hợp đồng này, chúng tôi hoàn lại mọi khoản thanh toán đã nhận từ bạn không chậm trễ và muộn nhất trong mười bốn ngày kể từ ngày chúng tôi nhận được thông báo rút của bạn. Chúng tôi hoàn tiền bằng chính phương thức bạn đã dùng trong giao dịch ban đầu, trừ khi có thỏa thuận rõ ràng khác với bạn; trong mọi trường hợp, bạn không phải chịu phí cho việc hoàn tiền này."
+      ]
+    },
+    {
+      "titel": "Rút khỏi hợp đồng ở Apple và Google",
+      "absaetze": [
+        "Bạn đã trả tiền qua cửa hàng, vì vậy việc hoàn tiền cũng đi qua cửa hàng. Nhanh nhất là bạn cũng yêu cầu hoàn tiền tại đó: với Apple tại reportaproblem.apple.com, với Google trong tài khoản Google Play của bạn. Nếu không được, hãy viết cho chúng tôi, chúng tôi sẽ xử lý."
+      ]
+    },
+    {
+      "titel": "Mẫu đơn rút khỏi hợp đồng",
+      "absaetze": [
+        "Nếu bạn muốn rút khỏi hợp đồng, hãy điền mẫu này và gửi lại.",
+        "Gửi {firma}, {inhaber}, {strasse}, {ort}, Đức, email: {email}\nTôi/Chúng tôi (*) xin rút khỏi hợp đồng do tôi/chúng tôi (*) ký kết về việc mua hàng hóa sau (*)/cung cấp dịch vụ sau (*)\nĐặt ngày (*)/nhận ngày (*)\nTên người tiêu dùng\nĐịa chỉ người tiêu dùng\nChữ ký người tiêu dùng (chỉ khi thông báo bằng giấy)\nNgày",
+        "(*) Gạch bỏ phần không phù hợp."
+      ]
+    },
+    {
+      "titel": "Quyền sử dụng",
+      "absaetze": [
+        "Bạn được dùng ứng dụng trên thiết bị của mình cho mục đích riêng và công việc. Chỉ được sao chép, sửa đổi hoặc bán lại trong phạm vi luật cho phép. Bảng chấm công của bạn thuộc về bạn."
+      ]
+    },
+    {
+      "titel": "Cập nhật và lỗi",
+      "absaetze": [
+        "Chúng tôi cung cấp các bản cập nhật cần thiết để ứng dụng hoạt động như đã thỏa thuận và luôn an toàn. Hãy cài đặt ngay khi có trên cửa hàng. Nếu ứng dụng có lỗi, các quyền theo luật của bạn được áp dụng. Khi đó hãy viết cho chúng tôi tại {email}."
+      ]
+    },
+    {
+      "titel": "Dữ liệu của bạn",
+      "absaetze": [
+        "Những gì bạn nhập nằm trên thiết bị của bạn, không phải ở chỗ chúng tôi. Vì vậy chúng tôi không thể khôi phục. Hãy sao lưu thường xuyên bằng “{sichern}” và giữ bảng chấm công chừng nào bạn còn cần."
+      ]
+    },
+    {
+      "titel": "Trách nhiệm",
+      "absaetze": [
+        "Chúng tôi chịu trách nhiệm không giới hạn khi cố ý và sơ suất nghiêm trọng, khi gây tổn hại tính mạng, thân thể hoặc sức khỏe, theo Luật Trách nhiệm sản phẩm của Đức và trong phạm vi chúng tôi đã bảo đảm.",
+        "Với sơ suất nhẹ, chúng tôi chỉ chịu trách nhiệm nếu vi phạm một nghĩa vụ mà thiếu nó hợp đồng không thể thực hiện và bạn có quyền tin cậy. Khi đó trách nhiệm giới hạn ở thiệt hại điển hình và có thể lường trước với loại hợp đồng này. Ngoài ra, chúng tôi không chịu trách nhiệm về sơ suất nhẹ."
+      ]
+    },
+    {
+      "titel": "Thay đổi",
+      "absaetze": [
+        "Nếu chúng tôi thay đổi các điều khoản này, bản mới áp dụng cho các lần mua sau. Với lần mua bạn đã thực hiện, các điều khoản khi đó vẫn có hiệu lực."
+      ]
+    },
+    {
+      "titel": "Luật áp dụng và tranh chấp",
+      "absaetze": [
+        "Áp dụng luật Đức, không áp dụng Công ước Liên Hợp Quốc về mua bán hàng hóa quốc tế. Nếu bạn sống ở nước khác, bạn vẫn được bảo vệ theo các quy định bắt buộc của nước đó.",
+        "Chúng tôi không có nghĩa vụ tham gia thủ tục giải quyết tranh chấp trước cơ quan hòa giải người tiêu dùng và không tham gia."
+      ]
+    },
+    {
+      "titel": "Cập nhật lần cuối",
+      "absaetze": [
+        "Tháng 12 năm 2026. Nếu các bản ngôn ngữ khác nhau, bản tiếng Đức được áp dụng, trừ khi luật bắt buộc quy định khác."
+      ]
+    }
   ]
 }

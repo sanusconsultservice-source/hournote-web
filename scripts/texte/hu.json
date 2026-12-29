@@ -9,7 +9,8 @@
     "start": "Kezdőlap",
     "support": "Segítség",
     "datenschutz": "Adatvédelem",
-    "impressum": "Impresszum"
+    "impressum": "Impresszum",
+    "agb": "Általános szerződési feltételek"
   },
   "start": {
     "titel": "HourNote: munkaidőlap kitöltése, aláíratása és küldése PDF-ben",
@@ -78,18 +79,51 @@
       ],
       [
         "monat",
-        "Havi áttekintés",
-        "Vesse össze az óráit a bérjegyzékkel."
+        "Hónap és év",
+        "Előírt órák, túlóra, éjszakai, vasárnapi és ünnepnapi órák diagramokkal. Így könnyen összevetheti a bérjegyzékkel."
       ],
       [
         "glocke",
-        "Emlékeztető",
-        "Ha szeretné, a telefonja szól az utolsó műszak vége előtt, ha még hiányzik az aláírás."
+        "Emlékeztetők",
+        "Ha szeretné, a telefonja emlékezteti a következő műszakra, a hiányzó időkre és aláírásokra, valamint a leadási határidőkre."
       ],
       [
         "papier",
         "Papíron is",
         "Nyomtasson üres lapot, és töltse ki kézzel. A kész papírlapot fotóként őrizheti meg."
+      ]
+    ],
+    "planTitel": "Műszakok tervezése, időmérés, összesítések",
+    "plan": [
+      [
+        "zeit",
+        "Időmérés",
+        "Kezdés, szünet és befejezés egy koppintással. A futó mérés megmarad, akkor is, ha bezárja az alkalmazást."
+      ],
+      [
+        "plan",
+        "Műszakbeosztás",
+        "Saját műszakok színnel és rövidítéssel. Napokat és egész heteket másolhat előnézettel, a beosztás pedig előre kitölti az új munkaidőlapokat."
+      ],
+      [
+        "urlaub",
+        "Szabadság, csúsztatás",
+        "Éves keret, áthozott napok és maradék egy pillantásra. Emellett csúszó szabadnap és saját távolléttípusok."
+      ],
+      [
+        "kalender",
+        "A naptárban",
+        "Ha szeretné, a műszakjai a telefon naptárában is megjelennek. Ha módosít egy műszakot, a bejegyzés is változik."
+      ],
+      [
+        "widget",
+        "A kezdőképernyőn",
+        "A widget mutatja a következő műszakot, a heti óráit és azt, mennyi hiányzik az előírt órákhoz."
+      ],
+      [
+        "versand",
+        "Gyors küldés",
+        "A címzett, a tárgy és a szöveg el van mentve. Még egyszer látja a PDF-et és a címzettet, és minden küldést Ön hagy jóvá."
       ]
     ],
     "datenTitel": "Az adatai a telefonján vannak tárolva",
@@ -100,7 +134,7 @@
     "freiPunkte": [
       "Az első munkaidőlapja, aláírásokkal és PDF-fel",
       "Egy üres lap nyomtatáshoz",
-      "Havi áttekintés és biztonsági mentés",
+      "Műszakbeosztás, összesítések és biztonsági mentés",
       "A beírt adatok megtekintése, módosítása, megosztása és törlése"
     ],
     "voll": "Teljes verzió",
@@ -141,11 +175,11 @@
           ],
           [
             "Mit használhatok tovább vásárlás nélkül?",
-            "Mindent, amit beírt, bármikor megtekinthet, módosíthat, megoszthat, elmenthet és törölhet. A havi áttekintés is ingyenes marad. A teljes verzió minden további munkaidőlaphoz kell, ugyanazon a héten egy második munkahelyhez is, valamint a további üres lapokhoz."
+            "Mindent, amit beírt, bármikor megtekinthet, módosíthat, megoszthat, elmenthet és törölhet. A műszakbeosztás, a szabadság, a statisztika, az emlékeztetők, a naptár és a widget is ingyenes marad. A teljes verzió minden további munkaidőlaphoz kell, ugyanazon a héten egy második munkahelyhez is, valamint a további nyomtatható üres lapokhoz."
           ],
           [
             "Új telefonom van. Újra meg kell vennem?",
-            "Nem, ha ugyanazt a fiókot használja ugyanabban az áruházban. Nyissa meg: „{e}” › „{v}”, és koppintson erre: „{k}”. A vásárlás nem vihető át az Apple és a Google között."
+            "Nem, ha ugyanazt a fiókot használja ugyanabban az áruházban. Nyissa meg: „Beállítások” › „Teljes verzió”, és koppintson erre: „Vásárlás visszaállítása”. A vásárlás nem vihető át az Apple és a Google között."
           ],
           [
             "Hogyan kapom vissza a pénzemet?",
@@ -158,7 +192,7 @@
         [
           [
             "Hogyan ír alá a munkahely?",
-            "Adja át egy pillanatra a telefonját. Az illető beírja a nevét, és ujjal aláír. Ha Önöknél csak papíron lehet, nyomtassa ki a lapot, majd tegye az archívumba ezzel: „{p}”."
+            "Adja át egy pillanatra a telefonját. Az illető beírja a nevét, és ujjal aláír. Ha Önöknél csak papíron lehet, nyomtassa ki a lapot, majd tegye az archívumba ezzel: „Papíron aláírva”."
           ],
           [
             "Elfogadja a cégem a telefonos aláírást?",
@@ -166,7 +200,7 @@
           ],
           [
             "Módosíthatok még egy aláírt lapot?",
-            "Igen, ezzel: „{a}”. Ekkor minden aláírás törlődik, és mindkét félnek újra alá kell írnia. Így az aláírás mindig megfelel a lapon szereplő időknek."
+            "Igen, ezzel: „Módosítás”. Az aláírt változat megmarad. Új változatot kezd, amelyet mindkét félnek újra alá kell írnia. Így az aláírás mindig megfelel a lapon szereplő időknek."
           ],
           [
             "Hogyan számolja az alkalmazás az éjszakai műszakot és a szünetet?",
@@ -181,8 +215,49 @@
             "Igen. A fotót a megfelelő héthez és munkahelyhez mentheti. Az alkalmazás nem olvassa ki. Írja be az órákat Ön, hogy az összeg és a havi áttekintés pontos legyen."
           ],
           [
+            "Hogyan küldök munkaidőlapot e-mailben?",
+            "Itt: „Hét” › „Küldés e-mailben”. Kiválasztja a munkaidőlapokat és a címzettet, és küldés előtt látja, mi kihez kerül. Ezután megnyílik a levelezőprogramja, elküldeni Önnek kell. Címzetteket itt menthet: „Beállítások” › „Kapcsolatok, kedvencek”."
+          ],
+          [
+            "Minden héten mindent újra be kell írnom?",
+            "Nem. Az app javasolja a gyakran használt munkahelyeket, műszakokat és szüneteket. Semmi nem kerül be, amíg rá nem koppint. Amire gyakran van szüksége, azt a „Kapcsolatok, kedvencek” alatt csillaggal jelölheti meg, így minden választásnál elöl áll."
+          ],
+          [
             "Milyen foglalkozásoknak készült az alkalmazás?",
-            "Mindenkinek, aki változó helyeken igazoltatja az óráit. A „{e}” alatt válassza ki az ágazatát, és bekapcsolnak a megfelelő mezők. Minden mező külön is módosítható."
+            "Mindenkinek, aki változó helyeken igazoltatja az óráit. A „Beállítások” alatt válassza ki az ágazatát, és bekapcsolnak a megfelelő mezők. Minden mező külön is módosítható."
+          ]
+        ]
+      ],
+      [
+        "Műszakbeosztás és időmérés",
+        [
+          [
+            "Hogyan működik a műszakbeosztás?",
+            "A kezdőlapon nyissa meg a „Műszakbeosztás” oldalt, és írja be a műszakjait. Ezzel napokat, heteket vagy egy teljes ritmust vihet át, akár többször is: „Napok másolása”. Az alkalmazás ebből előre kitölti az új munkaidőlapokat. Ha egy nap másként alakult, egyszerűen módosítsa."
+          ],
+          [
+            "Mérheti az alkalmazás folyamatosan a munkaidőmet?",
+            "Igen, a kezdőlapon ezzel: „Időmérés”. Kezdéskor, szünetnél és befejezéskor koppintson. Az idő akkor is tovább fut, ha bezárja az alkalmazást vagy újraindítja a telefont. A végén mindent ellenőriz, és beírja a munkaidőlapra."
+          ],
+          [
+            "Hogyan követhetem a szabadságomat?",
+            "Nyissa meg itt: „Műszakbeosztás” › „Szabadság, csúsztatás”, és írja be, hány nap jár Önnek. Az alkalmazás kiszámolja, mennyi maradt még. A járó napok számát a szerződésében találja, az alkalmazás nem ad meg ilyet."
+          ],
+          [
+            "Ki látja, ha betegnapokat írok be?",
+            "Csak Ön. A megadása önkéntes, és nem jelenik meg sem a PDF-ben, sem a widgeten, sem a naptárban."
+          ],
+          [
+            "Hogyan kerülnek a műszakjaim a telefon naptárába?",
+            "Itt kapcsolja be, és válasszon egy naptárat: „Beállítások” › „A telefon naptára”. Ha módosít egy műszakot az alkalmazásban, az esemény is módosul. A naptárban végzett módosítások nem kerülnek vissza az alkalmazásba. Ha a naptára egy fiókkal szinkronizál, például az Apple-nél vagy a Google-nál, a műszakok ott is megjelennek."
+          ],
+          [
+            "Van widget?",
+            "Igen, iPhone-ra és Androidra is. Tartsa nyomva a kezdőképernyőt, és a widgetek között válassza ki: HourNote. A következő műszakját és a heti óráit mutatja. Ezt az is látja, aki a kezdőképernyőjére néz. A munkahely csak akkor látszik, ha bekapcsolja."
+          ],
+          [
+            "Megkaphatom az óráimat táblázatként?",
+            "Igen. Nyissa meg: „Statisztika”, majd koppintson erre: „Megosztás táblázatként”. A táblázat Excelben vagy Numbersben nyitható meg, és minden műszakot tartalmaz."
           ]
         ]
       ],
@@ -195,15 +270,15 @@
           ],
           [
             "Zárolhatom az alkalmazást?",
-            "Igen. A „{e}” alatt kapcsolja be a Face ID-t, a Touch ID-t, az ujjlenyomatot vagy a készülék kódját. Az alkalmazás megnyitáskor és szünet után kéri."
+            "Igen. A „Beállítások” alatt kapcsolja be a Face ID-t, a Touch ID-t, az ujjlenyomatot vagy a készülék kódját. Az alkalmazás megnyitáskor és szünet után kéri."
           ],
           [
             "Hogyan készítek mentést a munkaidőlapjaimról?",
-            "A „{e}” alatt koppintson erre: „{s}”, és a fájlt megbízható helyen őrizze. A fájl nincs titkosítva, és aláírásokat és fotókat is tartalmaz."
+            "A „Beállítások” alatt koppintson erre: „Biztonsági mentés”, és a fájlt megbízható helyen őrizze. A fájl nincs titkosítva, és aláírásokat és fotókat is tartalmaz. Csak akkor védett, ha mentéskor jelszót ad meg."
           ],
           [
             "Hogyan váltok új telefonra?",
-            "Készítsen mentést a régi készüléken, vigye át a fájlt az újra, és ott a „{e}” alatt koppintson erre: „{r}”."
+            "Készítsen mentést a régi készüléken, vigye át a fájlt az újra, és ott a „Beállítások” alatt koppintson erre: „Mentés visszaállítása”."
           ],
           [
             "Mi történik, ha törlöm az alkalmazást?",
@@ -219,12 +294,29 @@
             "A rendszer 16-os vagy újabb verzióját futtató iPhone-okon és iPadeken, valamint Android 8-as vagy újabb Android-készülékeken."
           ],
           [
+            "Nagyobbra állíthatom a betűket?",
+            "Igen, a készülék beállításaiban a kijelzőnél vagy a kisegítő lehetőségeknél. Az alkalmazás ezt a méretet használja."
+          ],
+          [
+            "Nem kapok emlékeztetőt. Miért?",
+            "Kapcsolja be itt: „Beállítások” › „Emlékeztetők”, és engedélyezze az alkalmazás értesítéseit a készülék beállításaiban. Az energiatakarékos mód késleltetheti."
+          ],
+          [
             "Milyen nyelveken érhető el a HourNote?",
-            "Tíz nyelven: német, angol, spanyol, francia, portugál, orosz, kínai, japán, hindi és arab. A PDF nyelve az alkalmazás nyelvétől külön választható."
+            "25 nyelven, ugyanazokon, mint ez a weboldal. A PDF nyelve az alkalmazás nyelvétől külön választható."
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Milyen foglalkozásoknak készült az alkalmazás?",
+      "Mindenkinek, aki változó helyeken igazoltatja az óráit. A „Beállítások” alatt válassza ki az ágazatát, és bekapcsolnak a megfelelő mezők. Minden mező külön is módosítható."
+    ],
+    "krank": [
+      "Ki látja, ha betegnapokat írok be?",
+      "Csak Ön. A megadása önkéntes, és nem jelenik meg sem a PDF-ben, sem a widgeten, sem a naptárban."
+    ],
+    "widgetOrt": "A munkahely csak akkor látszik, ha bekapcsolja."
   },
   "datenschutz": {
     "titel": "A HourNote adatvédelmi nyilatkozata",
@@ -237,6 +329,11 @@
     "beschreibung": "A HourNote alkalmazás és e webhely impresszuma.",
     "h1": "Impresszum",
     "lead": "A HourNote alkalmazásra és erre a webhelyre érvényes."
+  },
+  "agb": {
+    "titel": "HourNote: Általános szerződési feltételek",
+    "beschreibung": "HourNote: Ingyenes használat és teljes verzió, Vásárlás és fizetés, Tájékoztató az elállásról, Elállási nyilatkozatminta.",
+    "h1": "Általános szerződési feltételek"
   },
   "webDatenschutz": {
     "titel": "Ez a webhely",
@@ -258,7 +355,5 @@
     "link": "A kezdőlapra"
   },
   "storeApple": "A HourNote letöltése az App Store-ból",
-  "storeGoogle": "A HourNote letöltése a Google Playről",
-  "nochNicht": "Az alkalmazás magyarul még nem érhető el. Egyelőre például angolul használhatja.",
-  "bilderEnglisch": "Képek az alkalmazás angol változatából. Minden név és időpont kitalált."
+  "storeGoogle": "A HourNote letöltése a Google Playről"
 }

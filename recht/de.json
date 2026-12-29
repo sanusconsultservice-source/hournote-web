@@ -201,5 +201,107 @@
         "Stand: Dezember 2026"
       ]
     }
+  ],
+  "agb": [
+    {
+      "titel": "Geltung und Anbieter",
+      "absaetze": [
+        "Diese Bedingungen gelten für die App {app} und den Kauf der Vollversion. Anbieter ist:",
+        "{firma}\nInhaber: {inhaber}\n{strasse}\n{ort}\nDeutschland\nTelefon: {telefon}\nE-Mail: {email}",
+        "Du lädst die App im App Store von Apple oder bei Google Play. Dafür gelten zusätzlich die Bedingungen des Stores, beim App Store auch die Standard-Lizenzvereinbarung von Apple für Apps. Deine gesetzlichen Rechte als Verbraucherin oder Verbraucher bleiben in jedem Fall bestehen."
+      ]
+    },
+    {
+      "titel": "Was die App macht",
+      "absaetze": [
+        "Mit {app} hältst du Arbeitszeiten fest, lässt sie bestätigen und gibst sie als PDF weiter. Die App rechnet mit dem, was du einträgst. Prüfe deine Angaben, bevor du einen Stundenzettel unterschreibst oder weitergibst.",
+        "Ob deine Firma oder dein Einsatzort eine Unterschrift auf dem Handy annimmt, entscheiden sie selbst. Die App ersetzt keine Rechts- oder Steuerberatung."
+      ]
+    },
+    {
+      "titel": "Kostenlos und Vollversion",
+      "absaetze": [
+        "Kostenlos sind ein Stundenzettel, also eine Woche an einem Einsatzort, und ein leerer Zettel zum Ausdrucken. Was du eingetragen hast, kannst du immer ansehen, ändern, teilen, sichern und löschen.",
+        "Die Vollversion ist ein einmaliger Kauf, kein Abo. Damit legst du beliebig viele Stundenzettel an und druckst beliebig viele leere Zettel. Sie gilt für das Store-Konto, mit dem du gekauft hast. Zwischen Apple und Google lässt sie sich nicht übertragen."
+      ]
+    },
+    {
+      "titel": "Kauf und Bezahlung",
+      "absaetze": [
+        "Den Preis samt Steuern zeigt dir der Store, bevor du kaufst. Der Vertrag kommt zustande, wenn du den Kauf im Store bestätigst und der Store ihn annimmt. Du bezahlst über dein Konto im Store und bekommst von dort auch die Rechnung.",
+        "Beim App Store vermittelt Apple den Kauf. Kaufst du bei Google Play im Europäischen Wirtschaftsraum, schließt du den Kaufvertrag nach den Bedingungen von Google mit Google Commerce Limited.",
+        "Die Vollversion ist gleich nach dem Kauf freigeschaltet."
+      ]
+    },
+    {
+      "titel": "Widerrufsbelehrung",
+      "absaetze": [
+        "Widerrufsrecht",
+        "Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.",
+        "Um Ihr Widerrufsrecht auszuüben, müssen Sie uns ({firma}, {inhaber}, {strasse}, {ort}, Deutschland, Telefon: {telefon}, E-Mail: {email}) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.",
+        "Sie können Ihr Widerrufsrecht auch online in der App unter „{einstellungen}“ › „{widerruf}“ ausüben. Wenn Sie diese Online-Funktion nutzen, übermitteln wir Ihnen auf einem dauerhaften Datenträger (z. B. per E-Mail) unverzüglich eine Eingangsbestätigung mit Informationen zum Inhalt der Widerrufserklärung sowie dem Datum und der Uhrzeit ihres Eingangs.",
+        "Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.",
+        "Folgen des Widerrufs",
+        "Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet."
+      ]
+    },
+    {
+      "titel": "Widerruf bei Apple und Google",
+      "absaetze": [
+        "Bezahlt hast du über den Store, deshalb läuft auch die Rückzahlung über ihn. Am schnellsten geht es, wenn du die Erstattung zusätzlich dort beantragst: bei Apple unter reportaproblem.apple.com, bei Google in deinem Google-Play-Konto. Klappt das nicht, schreib uns, dann kümmern wir uns darum."
+      ]
+    },
+    {
+      "titel": "Muster-Widerrufsformular",
+      "absaetze": [
+        "Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.",
+        "An {firma}, {inhaber}, {strasse}, {ort}, Deutschland, E-Mail: {email}\nHiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)\nBestellt am (*)/erhalten am (*)\nName des/der Verbraucher(s)\nAnschrift des/der Verbraucher(s)\nUnterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)\nDatum",
+        "(*) Unzutreffendes streichen."
+      ]
+    },
+    {
+      "titel": "Nutzungsrecht",
+      "absaetze": [
+        "Du darfst die App auf deinen Geräten privat und beruflich nutzen. Kopieren, verändern oder weiterverkaufen darfst du sie nur, soweit das Gesetz es erlaubt. Deine Stundenzettel gehören dir."
+      ]
+    },
+    {
+      "titel": "Updates und Mängel",
+      "absaetze": [
+        "Wir stellen die Updates bereit, die nötig sind, damit die App wie vereinbart funktioniert und sicher bleibt. Installiere sie, sobald sie im Store stehen. Hat die App einen Mangel, gelten deine gesetzlichen Rechte. Schreib uns dann bitte an {email}."
+      ]
+    },
+    {
+      "titel": "Deine Daten",
+      "absaetze": [
+        "Deine Einträge liegen auf deinem Gerät, nicht bei uns. Wir können sie deshalb nicht wiederherstellen. Sichere sie regelmäßig mit „{sichern}“ und bewahre deine Stundenzettel so lange auf, wie du sie brauchst."
+      ]
+    },
+    {
+      "titel": "Haftung",
+      "absaetze": [
+        "Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit, bei Verletzung von Leben, Körper oder Gesundheit, nach dem Produkthaftungsgesetz und soweit wir eine Garantie übernommen haben.",
+        "Bei einfacher Fahrlässigkeit haften wir nur, wenn wir eine Pflicht verletzen, ohne die der Vertrag nicht erfüllt werden kann und auf die du dich verlassen darfst. Die Haftung ist dann auf den Schaden begrenzt, der bei Verträgen dieser Art typisch und vorhersehbar ist. Im Übrigen haften wir bei einfacher Fahrlässigkeit nicht."
+      ]
+    },
+    {
+      "titel": "Änderungen",
+      "absaetze": [
+        "Ändern wir diese Bedingungen, gilt die neue Fassung für spätere Käufe. Für einen Kauf, den du schon gemacht hast, gelten die damaligen Bedingungen weiter."
+      ]
+    },
+    {
+      "titel": "Recht und Streitfälle",
+      "absaetze": [
+        "Es gilt deutsches Recht ohne das UN-Kaufrecht. Lebst du in einem anderen Land, behältst du den Schutz, den dir die zwingenden Vorschriften dieses Landes geben.",
+        "Zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle sind wir nicht verpflichtet und nehmen daran auch nicht teil."
+      ]
+    },
+    {
+      "titel": "Stand",
+      "absaetze": [
+        "Dezember 2026"
+      ]
+    }
   ]
 }

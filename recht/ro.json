@@ -201,5 +201,107 @@
         "Actualizare: decembrie 2026. Dacă versiunile lingvistice diferă, se aplică versiunea germană, cu excepția cazului în care norme imperative prevăd altfel."
       ]
     }
+  ],
+  "agb": [
+    {
+      "titel": "Domeniu și furnizor",
+      "absaetze": [
+        "Acești termeni se aplică aplicației {app} și cumpărării versiunii complete. Furnizorul este:",
+        "{firma}\nProprietar: {inhaber}\n{strasse}\n{ort}\nGermania\nTelefon: {telefon}\nE-mail: {email}",
+        "Descarci aplicația din App Store de la Apple sau din Google Play. Se aplică și termenii magazinului, iar în App Store și acordul de licență standard Apple pentru aplicații. Drepturile tale legale de consumator rămân neatinse în orice caz."
+      ]
+    },
+    {
+      "titel": "Ce face aplicația",
+      "absaetze": [
+        "Cu {app} îți notezi orele de lucru, le dai la confirmat și le trimiți ca PDF. Aplicația calculează cu ceea ce introduci tu. Verifică datele înainte să semnezi sau să trimiți o fișă de pontaj.",
+        "Firma ta și locul de muncă hotărăsc singure dacă acceptă o semnătură pe telefon. Aplicația nu înlocuiește consultanța juridică sau fiscală."
+      ]
+    },
+    {
+      "titel": "Gratuit și versiunea completă",
+      "absaetze": [
+        "Gratuite sunt o fișă de pontaj, adică o săptămână la un loc de muncă, și o fișă goală pentru tipărit. Ce ai introdus poți oricând să vezi, să modifici, să trimiți, să salvezi și să ștergi.",
+        "Versiunea completă este o cumpărare unică, nu un abonament. Cu ea creezi oricâte fișe de pontaj și tipărești oricâte fișe goale. Este valabilă pentru contul de magazin cu care ai cumpărat. Nu poate fi transferată între Apple și Google."
+      ]
+    },
+    {
+      "titel": "Cumpărare și plată",
+      "absaetze": [
+        "Magazinul îți arată prețul cu taxe înainte să cumperi. Contractul se încheie când confirmi cumpărarea în magazin și magazinul o acceptă. Plătești prin contul tău din magazin și tot de acolo primești chitanța.",
+        "În App Store, Apple intermediază cumpărarea. Dacă cumperi din Google Play în Spațiul Economic European, potrivit termenilor Google închei contractul cu Google Commerce Limited.",
+        "Versiunea completă este deblocată imediat după cumpărare."
+      ]
+    },
+    {
+      "titel": "Informații privind retragerea",
+      "absaetze": [
+        "Dreptul de retragere",
+        "Aveți dreptul de a vă retrage din prezentul contract, fără a preciza motivele, în termen de 14 zile. Termenul de retragere expiră după 14 zile de la ziua încheierii contractului.",
+        "Pentru a vă exercita dreptul de retragere, trebuie să ne informați ({firma}, {inhaber}, {strasse}, {ort}, Germania, telefon: {telefon}, e-mail: {email}) cu privire la decizia dumneavoastră de a vă retrage din prezentul contract, utilizând o declarație neechivocă (de exemplu, o scrisoare trimisă prin poștă sau e-mail). Puteți folosi modelul de formular de retragere alăturat, însă acest lucru nu este obligatoriu.",
+        "Vă puteți exercita dreptul de retragere și online în aplicație, în „{einstellungen}” › „{widerruf}”. Dacă utilizați această funcție online, vă vom trimite fără întârziere, pe un suport durabil (de exemplu, prin e-mail), o confirmare de primire cu conținutul declarației de retragere și cu data și ora primirii acesteia.",
+        "Pentru a respecta termenul limită de retragere, este suficient să trimiteți comunicarea privind exercitarea dreptului de retragere înainte de expirarea perioadei de retragere.",
+        "Consecințele retragerii",
+        "Dacă vă retrageți, vă vom rambursa orice sumă pe care am primit-o de la dumneavoastră, fără întârzieri nejustificate și, în orice caz, nu mai târziu de 14 zile de la data la care suntem informați cu privire la decizia dumneavoastră de a vă retrage din prezentul contract. Vom efectua această rambursare folosind aceeași modalitate de plată ca și cea folosită pentru tranzacția inițială, cu excepția cazului în care v-ați exprimat acordul expres pentru o altă modalitate; în orice caz, nu vi se vor percepe comisioane ca urmare a unei astfel de rambursări."
+      ]
+    },
+    {
+      "titel": "Retragerea la Apple și Google",
+      "absaetze": [
+        "Ai plătit prin magazin, de aceea și rambursarea trece prin el. Cel mai repede este să ceri rambursarea și acolo: la Apple pe reportaproblem.apple.com, la Google în contul tău Google Play. Dacă nu merge, scrie-ne și ne ocupăm noi."
+      ]
+    },
+    {
+      "titel": "Model de formular de retragere",
+      "absaetze": [
+        "Completați și returnați prezentul formular numai dacă doriți să vă retrageți din contract.",
+        "Către {firma}, {inhaber}, {strasse}, {ort}, Germania, e-mail: {email}\nVă informez/Vă informăm (*) prin prezenta cu privire la retragerea mea/noastră (*) din contractul referitor la vânzarea următoarelor bunuri (*)/la prestarea următorului serviciu (*)\nComandate la data (*)/primite la data (*)\nNumele consumatorului (consumatorilor)\nAdresa consumatorului (consumatorilor)\nSemnătura consumatorului (consumatorilor) (doar în cazul în care acest formular este notificat pe hârtie)\nData",
+        "(*) A se elimina mențiunea necorespunzătoare."
+      ]
+    },
+    {
+      "titel": "Dreptul de utilizare",
+      "absaetze": [
+        "Poți folosi aplicația pe dispozitivele tale în scop personal și la muncă. O poți copia, modifica sau revinde numai în măsura în care legea permite. Fișele tale de pontaj îți aparțin."
+      ]
+    },
+    {
+      "titel": "Actualizări și defecte",
+      "absaetze": [
+        "Oferim actualizările necesare pentru ca aplicația să funcționeze așa cum s-a convenit și să rămână sigură. Instalează-le imediat ce apar în magazin. Dacă aplicația are un defect, se aplică drepturile tale legale. Scrie-ne atunci la {email}."
+      ]
+    },
+    {
+      "titel": "Datele tale",
+      "absaetze": [
+        "Ce ai introdus se află pe dispozitivul tău, nu la noi. De aceea nu putem restaura aceste date. Salvează-le regulat cu „{sichern}” și păstrează fișele de pontaj cât timp ai nevoie de ele."
+      ]
+    },
+    {
+      "titel": "Răspundere",
+      "absaetze": [
+        "Răspundem nelimitat în caz de intenție și neglijență gravă, pentru vătămarea vieții, a corpului sau a sănătății, conform legii germane privind răspunderea pentru produse și în măsura în care am acordat o garanție.",
+        "În caz de neglijență simplă răspundem numai dacă încălcăm o obligație fără de care contractul nu poate fi îndeplinit și pe care te poți baza. Răspunderea este atunci limitată la prejudiciul tipic și previzibil pentru astfel de contracte. În rest, nu răspundem pentru neglijență simplă."
+      ]
+    },
+    {
+      "titel": "Modificări",
+      "absaetze": [
+        "Dacă modificăm acești termeni, versiunea nouă se aplică cumpărărilor ulterioare. Pentru o cumpărare deja făcută rămân valabili termenii de atunci."
+      ]
+    },
+    {
+      "titel": "Lege și litigii",
+      "absaetze": [
+        "Se aplică dreptul german, cu excluderea Convenției ONU privind vânzarea internațională de mărfuri. Dacă locuiești în altă țară, păstrezi protecția oferită de normele obligatorii ale acelei țări.",
+        "Nu suntem obligați să participăm la proceduri de soluționare a litigiilor în fața unui organism de conciliere pentru consumatori și nu participăm la acestea."
+      ]
+    },
+    {
+      "titel": "Actualizare",
+      "absaetze": [
+        "Decembrie 2026. Dacă versiunile lingvistice diferă, se aplică versiunea germană, cu excepția cazului în care norme imperative prevăd altfel."
+      ]
+    }
   ]
 }

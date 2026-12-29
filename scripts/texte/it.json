@@ -9,7 +9,8 @@
     "start": "Home",
     "support": "Assistenza",
     "datenschutz": "Privacy",
-    "impressum": "Note legali"
+    "impressum": "Note legali",
+    "agb": "Condizioni generali"
   },
   "start": {
     "titel": "HourNote: compila, fai firmare e invia il foglio ore in PDF",
@@ -78,18 +79,51 @@
       ],
       [
         "monat",
-        "Riepilogo mensile",
-        "Confronta le tue ore con la busta paga."
+        "Mese e anno",
+        "Ore previste, straordinari, ore notturne, domenicali e festive con grafici. Così il confronto con la busta paga è facile."
       ],
       [
         "glocke",
         "Promemoria",
-        "Se vuoi, il telefono ti avvisa prima della fine dell’ultimo turno quando manca ancora la firma."
+        "Se vuoi, il telefono ti ricorda il prossimo turno, le ore e le firme mancanti e le scadenze di consegna."
       ],
       [
         "papier",
         "Anche su carta",
         "Stampa un foglio in bianco e compilalo a mano. Un foglio cartaceo già pronto lo archivi come foto."
+      ]
+    ],
+    "planTitel": "Pianificare i turni, registrare il tempo, vedere i totali",
+    "plan": [
+      [
+        "zeit",
+        "Registra il tempo",
+        "Inizio, pausa e fine con un tocco. Una registrazione in corso resta attiva anche se chiudi l’app."
+      ],
+      [
+        "plan",
+        "Piano turni",
+        "I tuoi turni con colore e sigla. Copi giorni e settimane intere con anteprima, e il piano precompila i nuovi fogli ore."
+      ],
+      [
+        "urlaub",
+        "Ferie e riposi",
+        "Giorni spettanti, residuo dell’anno prima e ferie rimaste a colpo d’occhio. In più i recuperi e i tuoi tipi di assenza."
+      ],
+      [
+        "kalender",
+        "Nel calendario",
+        "Se vuoi, i tuoi turni compaiono anche nel calendario del telefono. Se modifichi un turno, cambia anche l’evento."
+      ],
+      [
+        "widget",
+        "Nella schermata Home",
+        "Il widget mostra il prossimo turno, le ore della settimana e quanto manca alle ore previste."
+      ],
+      [
+        "versand",
+        "Invio rapido",
+        "Destinatario, oggetto e testo restano salvati. Rivedi il PDF e il destinatario e confermi tu ogni invio."
       ]
     ],
     "datenTitel": "I tuoi dati sono salvati sul tuo telefono",
@@ -100,7 +134,7 @@
     "freiPunkte": [
       "Il tuo primo foglio ore, con firme e PDF",
       "Un foglio in bianco da stampare",
-      "Riepilogo mensile e backup",
+      "Piano turni, riepiloghi e backup",
       "Vedere, modificare, condividere ed eliminare ciò che hai inserito"
     ],
     "voll": "Versione completa",
@@ -141,11 +175,11 @@
           ],
           [
             "Che cosa posso continuare a usare senza acquistare?",
-            "Tutto ciò che hai inserito puoi sempre vederlo, modificarlo, condividerlo, salvarlo in un backup ed eliminarlo. Anche il riepilogo mensile resta gratuito. La versione completa serve per ogni altro foglio ore, anche per un secondo luogo di lavoro nella stessa settimana, e per altri fogli in bianco da stampare."
+            "Tutto ciò che hai inserito puoi sempre vederlo, modificarlo, condividerlo, salvarlo in un backup ed eliminarlo. Anche piano turni, ferie, statistiche, promemoria, calendario e widget restano gratuiti. La versione completa serve per ogni altro foglio ore, anche per un secondo luogo di lavoro nella stessa settimana, e per altri fogli in bianco da stampare."
           ],
           [
             "Ho un telefono nuovo. Devo acquistare di nuovo?",
-            "No, se usi lo stesso account nello stesso store. Apri “{e}” › “{v}” e tocca “{k}”. L’acquisto non si può trasferire tra Apple e Google."
+            "No, se usi lo stesso account nello stesso store. Apri “Impostazioni” › “Versione completa” e tocca “Ripristina acquisto”. L’acquisto non si può trasferire tra Apple e Google."
           ],
           [
             "Come ottengo un rimborso?",
@@ -158,7 +192,7 @@
         [
           [
             "Come firma il luogo di lavoro?",
-            "Passa un attimo il telefono. La persona inserisce il proprio nome e firma con il dito. Se lì si firma solo su carta, stampa il foglio e poi mettilo in archivio con “{p}”."
+            "Passa un attimo il telefono. La persona inserisce il proprio nome e firma con il dito. Se lì si firma solo su carta, stampa il foglio e poi mettilo in archivio con “Firmato su carta”."
           ],
           [
             "La mia azienda accetta una firma sul telefono?",
@@ -166,7 +200,7 @@
           ],
           [
             "Posso ancora modificare un foglio firmato?",
-            "Sì, con “{a}”. Tutte le firme vengono rimosse ed entrambe le parti devono firmare di nuovo. Così la firma corrisponde sempre agli orari del foglio."
+            "Sì, con “Modifica”. La versione firmata viene conservata. Ne inizi una nuova, che entrambe le parti dovranno firmare di nuovo. Così la firma corrisponde sempre agli orari del foglio."
           ],
           [
             "Come calcola l’app i turni di notte e le pause?",
@@ -181,8 +215,49 @@
             "Sì. Archivi la foto nella settimana e nel luogo di lavoro corrispondenti. L’app non ne legge il contenuto. Inserisci tu le ore, così il totale e il riepilogo mensile sono corretti."
           ],
           [
+            "Come invio i fogli ore per e-mail?",
+            "In “Settimana” › “Invia per e-mail”. Scegli i fogli ore e il destinatario e prima dell’invio vedi che cosa va a chi. Poi si apre il tuo programma di posta e l’invio lo fai tu. I destinatari li salvi in “Impostazioni” › “Contatti e preferiti”."
+          ],
+          [
+            "Devo inserire tutto da capo ogni settimana?",
+            "No. L’app ti suggerisce luoghi di lavoro, turni e pause che usi spesso. Non viene inserito nulla finché non tocchi. Ciò che ti serve spesso lo segni con la stella in “Contatti e preferiti”, così compare per primo in ogni scelta."
+          ],
+          [
             "Per quali professioni è pensata l’app?",
-            "Per tutte le persone che si fanno confermare le ore in luoghi sempre diversi. In “{e}” scegli il tuo settore e si attivano i campi adatti. Ogni campo si può cambiare singolarmente."
+            "Per tutte le persone che si fanno confermare le ore in luoghi sempre diversi. In “Impostazioni” scegli il tuo settore e si attivano i campi adatti. Ogni campo si può cambiare singolarmente."
+          ]
+        ]
+      ],
+      [
+        "Piano turni e registrazione del tempo",
+        [
+          [
+            "Come funziona il piano turni?",
+            "Nella pagina iniziale apri “Piano turni” e inserisci i tuoi turni. Con “Copia giorni” riporti giorni, settimane o un ritmo intero, anche più volte. L’app li usa per precompilare i nuovi fogli ore. Se un giorno è andato diversamente, basta modificarlo."
+          ],
+          [
+            "L’app può contare il tempo mentre lavoro?",
+            "Sì, con “Registra il tempo” nella pagina iniziale. Tocchi all’inizio, per la pausa e alla fine. Il tempo continua a scorrere anche se chiudi l’app o riavvii il telefono. Alla fine controlli tutto e lo inserisci nel foglio ore."
+          ],
+          [
+            "Come tengo d’occhio le mie ferie?",
+            "In “Piano turni” apri “Ferie e riposi” e inserisci i giorni che ti spettano. L’app calcola quanti ne restano. I giorni spettanti li trovi nel tuo contratto, l’app non ne propone."
+          ],
+          [
+            "Chi vede se inserisco giorni di malattia?",
+            "Solo tu. È facoltativo, e non compaiono né nel PDF né nel widget né nel calendario."
+          ],
+          [
+            "Come porto i miei turni nel calendario del telefono?",
+            "In “Impostazioni” › “Calendario del telefono” attivi la funzione e scegli un calendario. Se modifichi un turno nell’app, cambia anche l’evento. Le modifiche nel calendario non tornano nell’app. Se il calendario si sincronizza con un account, per esempio di Apple o Google, i turni compaiono anche lì."
+          ],
+          [
+            "C’è un widget?",
+            "Sì, per iPhone e Android. Tieni premuta la schermata Home e scegli HourNote tra i widget. Mostra il tuo prossimo turno e le ore della settimana. Lo vede anche chi guarda la tua schermata Home. Il luogo di lavoro compare solo se lo attivi."
+          ],
+          [
+            "Posso avere le mie ore in una tabella?",
+            "Sì. Apri “Statistiche” e tocca “Condividi come tabella”. La tabella si apre con Excel o Numbers e contiene ogni turno."
           ]
         ]
       ],
@@ -195,15 +270,15 @@
           ],
           [
             "Posso bloccare l’app?",
-            "Sì. In “{e}” attivi Face ID, Touch ID, l’impronta digitale o il codice del dispositivo. L’app lo chiede all’apertura e dopo una pausa."
+            "Sì. In “Impostazioni” attivi Face ID, Touch ID, l’impronta digitale o il codice del dispositivo. L’app lo chiede all’apertura e dopo una pausa."
           ],
           [
             "Come faccio il backup dei miei fogli ore?",
-            "In “{e}” tocca “{s}” e conserva il file in un luogo di cui ti fidi. Il file non è cifrato e contiene anche firme e foto."
+            "In “Impostazioni” tocca “Esegui backup” e conserva il file in un luogo di cui ti fidi. Il file non è cifrato e contiene anche firme e foto. È protetto solo se imposti una password durante il backup."
           ],
           [
             "Come passo a un telefono nuovo?",
-            "Fai il backup sul vecchio dispositivo, trasferisci il file su quello nuovo e lì, in “{e}”, tocca “{r}”."
+            "Fai il backup sul vecchio dispositivo, trasferisci il file su quello nuovo e lì, in “Impostazioni”, tocca “Ripristina backup”."
           ],
           [
             "Che cosa succede se elimino l’app?",
@@ -219,12 +294,29 @@
             "Su iPhone e iPad con la versione 16 del sistema operativo o successiva e su dispositivi Android con Android 8 o successivo."
           ],
           [
+            "Posso ingrandire il testo?",
+            "Sì, nelle impostazioni del dispositivo, alla voce schermo o accessibilità. L’app usa quella dimensione."
+          ],
+          [
+            "Non ricevo promemoria. Perché?",
+            "Attivali in «Impostazioni» › «Promemoria» e consenti le notifiche dell’app nelle impostazioni del dispositivo. Il risparmio energetico può ritardarli."
+          ],
+          [
             "In quali lingue è disponibile HourNote?",
-            "In dieci lingue: tedesco, inglese, spagnolo, francese, portoghese, russo, cinese, giapponese, hindi e arabo. La lingua del PDF si sceglie separatamente da quella dell’app."
+            "In 25 lingue, le stesse di questo sito. La lingua del PDF si sceglie separatamente da quella dell’app."
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Per quali professioni è pensata l’app?",
+      "Per tutte le persone che si fanno confermare le ore in luoghi sempre diversi. In “Impostazioni” scegli il tuo settore e si attivano i campi adatti. Ogni campo si può cambiare singolarmente."
+    ],
+    "krank": [
+      "Chi vede se inserisco giorni di malattia?",
+      "Solo tu. È facoltativo, e non compaiono né nel PDF né nel widget né nel calendario."
+    ],
+    "widgetOrt": "Il luogo di lavoro compare solo se lo attivi."
   },
   "datenschutz": {
     "titel": "Informativa sulla privacy di HourNote",
@@ -237,6 +329,11 @@
     "beschreibung": "Dati del fornitore dell’app HourNote e di questo sito web.",
     "h1": "Dati del fornitore",
     "lead": "Valgono per l’app HourNote e per questo sito web."
+  },
+  "agb": {
+    "titel": "HourNote: Condizioni generali",
+    "beschreibung": "HourNote: Uso gratuito e versione completa, Acquisto e pagamento, Informazioni sul recesso, Modulo tipo di recesso.",
+    "h1": "Condizioni generali"
   },
   "webDatenschutz": {
     "titel": "Questo sito web",
@@ -258,7 +355,5 @@
     "link": "Alla pagina iniziale"
   },
   "storeApple": "Scarica HourNote dall’App Store",
-  "storeGoogle": "Scarica HourNote da Google Play",
-  "nochNicht": "L’app non è ancora disponibile in italiano. Per ora puoi usarla per esempio in inglese.",
-  "bilderEnglisch": "Immagini dalla versione inglese dell’app. Tutti i nomi e gli orari sono inventati."
+  "storeGoogle": "Scarica HourNote da Google Play"
 }

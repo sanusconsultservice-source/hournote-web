@@ -1,6 +1,6 @@
 /** Erzeugt alle Seiten aus texte/*.json, angaben.mjs und recht/*.json (Kopien aus der App): `node scripts/bauen.mjs`. Braucht keine Pakete. */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { ADRESSE, ANBIETER, APP_NAME, APP_SPRACHEN, STORES } from './angaben.mjs';
+import { ADRESSE, ANBIETER, APP_NAME, STORES } from './angaben.mjs';
 
 /** Reihenfolge in der Sprachauswahl. Neue Sprache: texte/<kürzel>.json, recht/<kürzel>.json und die Bilder dazulegen, hier eintragen. */
 const SPRACHEN = [
@@ -11,8 +11,8 @@ const KENNUNG = { pt: 'pt-BR', zh: 'zh-Hans' };
 const RECHTS_NACH_LINKS = ['ar', 'fa', 'ur'];
 /** Fraunces kann nur Latein. Dort stehen auch Überschriften in der Textschrift (siehe style.css). */
 const OHNE_FRAUNCES = ['ru', 'uk', 'ar', 'fa', 'ur', 'hi', 'bn', 'th', 'zh', 'ja', 'ko'];
-const DATEI = { start: 'index.html', support: 'support.html', datenschutz: 'privacy.html', impressum: 'legal-notice.html' };
-const DATEI_DE = { ...DATEI, datenschutz: 'datenschutz.html', impressum: 'impressum.html' };
+const DATEI = { start: 'index.html', support: 'support.html', datenschutz: 'privacy.html', impressum: 'legal-notice.html', agb: 'terms.html' };
+const DATEI_DE = { ...DATEI, datenschutz: 'datenschutz.html', impressum: 'impressum.html', agb: 'agb.html' };
 
 const lies = (pfad) => JSON.parse(readFileSync(pfad, 'utf8'));
 const TEXTE = Object.fromEntries(SPRACHEN.map((s) => [s, {
@@ -20,11 +20,10 @@ const TEXTE = Object.fromEntries(SPRACHEN.map((s) => [s, {
   kennung: KENNUNG[s] ?? s,
   seiten: s === 'de' ? DATEI_DE : Object.fromEntries(Object.entries(DATEI).map(([k, v]) => [k, `${s}/${v}`])),
 }]));
-/** Was die App noch nicht kann, zeigt die Website auf Englisch: Bilder und Namen der Knöpfe. */
-const inApp = (sprache) => APP_SPRACHEN.includes(sprache);
+/** Namen der Knöpfe in der App, auf die die AGB verweisen. */
 const KNOEPFE = lies('scripts/knoepfe.json');
-const mitKnoepfen = (s, sprache) => s.replace(/\{(\w)\}/g, (_, k) => (inApp(sprache) ? KNOEPFE[sprache][k] : `<bdi lang="en">${KNOEPFE.en[k]}</bdi>`));
-const SEITEN = ['start', 'support', 'datenschutz', 'impressum'];
+/** Oben im Menü stehen die ersten vier, die AGB nur im Fuß. */
+const SEITEN = ['start', 'support', 'datenschutz', 'impressum', 'agb'];
 const h = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const oeffentlich = (pfad) => ADRESSE + pfad.replace(/(^|\/)index\.html$/, '$1');
 
@@ -47,8 +46,11 @@ const SYMBOLE = {
   monat: '<path d="M5 20V11M12 20V5M19 20v-6"/>',
   glocke: '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4"/>',
   papier: '<path d="M7 9V4h10v5M7 17H5a1.5 1.5 0 0 1-1.5-1.5V11A2 2 0 0 1 5.5 9h13a2 2 0 0 1 2 2v4.5A1.5 1.5 0 0 1 19 17h-2"/><path d="M7 14h10v6.5H7z"/>',
+  kalender: '<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/>',
+  widget: '<rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="14" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="14" width="6.5" height="6.5" rx="2"/>',
+  versand: '<path d="M20.5 3.5L3.5 10.5l6.5 3 3 6.5zM10 13.5l4.5-4.5"/>',
 };
-const TOENE = { orte: 'terrakotta', felder: 'schiefer', zwei: 'petrol', belege: 'gold', team: 'petrol', ueber: 'blau', monat: 'violett', glocke: 'terrakotta', papier: 'schiefer' };
+const TOENE = { orte: 'terrakotta', felder: 'schiefer', zwei: 'petrol', belege: 'gold', team: 'petrol', ueber: 'blau', monat: 'violett', glocke: 'terrakotta', papier: 'schiefer', kalender: 'blau', widget: 'schiefer', versand: 'terrakotta' };
 const symbol = (id) => `<span class="symbol ton-${TOENE[id]}"><svg viewBox="0 0 24 24" aria-hidden="true">${SYMBOLE[id]}</svg></span>`;
 
 const rahmen = (sprache, seite, inhalt) => {
@@ -89,7 +91,7 @@ ${OHNE_FRAUNCES.includes(sprache) ? '' : `<link rel="preload" href="${w}schrifte
   <div class="breite kopf">
     <a class="marke" href="${link('start')}"><img src="${w}img/icon-192.png" alt="" width="44" height="44"><span><strong>${APP_NAME}</strong><small>${t.untertitel}</small></span></a>
     <nav aria-label="${t.menue}">
-      ${SEITEN.map((s) => `<a href="${link(s)}"${s === seite ? ' aria-current="page"' : ''}>${t.nav[s]}</a>`).join('\n      ')}
+      ${SEITEN.slice(0, 4).map((s) => `<a href="${link(s)}"${s === seite ? ' aria-current="page"' : ''}>${t.nav[s]}</a>`).join('\n      ')}
     </nav>
     <details class="sprachen">
       <summary aria-label="${t.sprache}: ${t.name}">${t.name}</summary>
@@ -119,8 +121,12 @@ const stores = (t, w, sprache) => {
   return `<p class="stores">${apple}${google}</p>${STORES.apple ? '' : `\n    <p class="klein unter-stores">${t.start.appleFehlt}</p>`}`;
 };
 
-const bild = (t, w, sprache, id, art = 'loading="lazy"') =>
-  `<img src="${w}img/screens/${inApp(sprache) ? sprache : 'en'}-${id}.jpg" alt="${h(t.start.bilder[id])}" width="585" height="1266" decoding="async" ${art}>`;
+const bild = (t, w, sprache, id, alt = t.start.bilder[id], art = 'loading="lazy"') =>
+  `<img src="${w}img/screens/${sprache}-${id}.jpg" alt="${h(alt)}" width="585" height="1266" decoding="async" ${art}>`;
+
+const karten = (liste) => `<div class="karten">
+    ${liste.map(([id, titel, text]) => `<div class="karte">${symbol(id)}<h3>${titel}</h3><p>${text}</p></div>`).join('\n    ')}
+  </div>`;
 
 const start = (t, w, link, sprache) => {
   const s = t.start;
@@ -130,9 +136,9 @@ const start = (t, w, link, sprache) => {
     <h1>${s.h1}</h1>
     <p class="lead">${s.lead}</p>
     <ul class="kurz">${s.kurz.map((p) => `<li>${p}</li>`).join('')}</ul>
-    ${stores(t, w, sprache)}${inApp(sprache) ? '' : `\n    <p class="klein unter-stores">${t.nochNicht}</p>`}
+    ${stores(t, w, sprache)}
   </div>
-  <div class="handy">${bild(t, w, sprache, 'start', 'fetchpriority="high"')}</div>
+  <div class="handy">${bild(t, w, sprache, 'start', undefined, 'fetchpriority="high"')}</div>
 </section>
 
 <section aria-labelledby="weg">
@@ -140,14 +146,20 @@ const start = (t, w, link, sprache) => {
   <ol class="weg">
     ${s.weg.map(([titel, text], i) => `<li>${bild(t, w, sprache, ['zettel', 'unterschrift', 'vorschau'][i])}<h3>${titel}</h3><p>${text}</p></li>`).join('\n    ')}
   </ol>
-  <p class="klein">${inApp(sprache) ? s.bilderHinweis : t.bilderEnglisch}</p>
+  <p class="klein">${s.bilderHinweis}</p>
 </section>
 
 <section aria-labelledby="kann">
   <h2 id="kann">${s.kannTitel}</h2>
-  <div class="karten">
-    ${s.kann.map(([id, titel, text]) => `<div class="karte">${symbol(id)}<h3>${titel}</h3><p>${text}</p></div>`).join('\n    ')}
-  </div>
+  ${karten(s.kann)}
+</section>
+
+<section aria-labelledby="plan">
+  <h2 id="plan">${s.planTitel}</h2>
+  <ul class="weg">
+    ${s.plan.slice(0, 3).map(([, titel, text], i) => `<li>${bild(t, w, sprache, ['erfassen', 'dienstplan', 'urlaub'][i], `${APP_NAME}: ${titel}`)}<h3>${titel}</h3><p>${text}</p></li>`).join('\n    ')}
+  </ul>
+  ${karten(s.plan.slice(3))}
 </section>
 
 <section class="daten" aria-labelledby="daten">
@@ -168,10 +180,8 @@ const start = (t, w, link, sprache) => {
 <p class="mehr"><a href="${link('support')}">${s.mehr}</a></p>`;
 };
 
-const support = (t, w, link, sprache) => {
+const support = (t, w) => {
   const s = t.support;
-  const zuSprachen = s.faq.at(-1)[1].at(-1)[0];
-  const antwort = (f, a) => mitKnoepfen(verlinkt(a), sprache) + (f === zuSprachen && !inApp(sprache) ? ` ${t.nochNicht}` : '');
   return `
 <h1>${s.h1}</h1>
 <p class="lead">${s.lead}</p>
@@ -187,22 +197,24 @@ const support = (t, w, link, sprache) => {
 </div>
 <p class="klein">${s.hinweis}</p>
 <h2>${s.faqTitel}</h2>
-${s.faq.map(([gruppe, fragen], g) => `<h3>${gruppe}</h3>\n<div class="fragen">${fragen.map(([f, a], i) => `<details${g + i === 0 ? ' open' : ''}><summary>${f}</summary><p>${antwort(f, a)}</p></details>`).join('\n')}</div>`).join('\n')}`;
+${s.faq.map(([gruppe, fragen], g) => `<h3>${gruppe}</h3>\n<div class="fragen">${fragen.map(([f, a], i) => `<details${g + i === 0 ? ' open' : ''}><summary>${f}</summary><p>${verlinkt(a)}</p></details>`).join('\n')}</div>`).join('\n')}`;
 };
 
-const einsetzen = (s) => s.replace(/\{(\w+)\}/g, (ganz, k) => ({ app: APP_NAME, ...ANBIETER })[k] ?? ganz);
+const einsetzen = (s, sprache) => s.replace(/\{(\w+)\}/g, (ganz, k) => ({ app: APP_NAME, ...ANBIETER, ...KNOEPFE[sprache] })[k] ?? ganz);
+/** Die beiden Zwischentitel im Abschnitt „Widerrufsbelehrung“ der AGB: Abschnitt und Absätze */
+const istZwischentitel = (id, abschnitt, absatz) => id === 'agb' && abschnitt === 4 && (absatz === 0 || absatz === 5);
 
-/** Rechtstext aus der App, dazu der Abschnitt über die Website vor dem letzten Abschnitt (Stand). */
+/** Rechtstext aus der App. Mit zusatz steht der Abschnitt über die Website vor dem letzten Abschnitt (Stand). */
 const recht = (id, zusatz) => (t, w, link, sprache) => {
   const abschnitte = lies(`recht/${sprache}.json`)[id];
-  const alle = [...abschnitte.slice(0, -1), t[zusatz], abschnitte.at(-1)];
+  const alle = zusatz ? [...abschnitte.slice(0, -1), t[zusatz], abschnitte.at(-1)] : abschnitte;
+  const absatz = (a, i, j) => (istZwischentitel(id, i, j) ? `<h3>${h(a)}</h3>` : `<p>${verlinkt(einsetzen(a, sprache), RECHTS_NACH_LINKS.includes(sprache))}</p>`);
   return `
-<h1>${t[id].h1}</h1>
-<p class="lead">${t[id].lead}</p>
-${alle.map(({ titel, absaetze }) => `<h2>${h(einsetzen(titel))}</h2>\n${absaetze.map((a) => `<p>${verlinkt(einsetzen(a), RECHTS_NACH_LINKS.includes(sprache))}</p>`).join('\n')}`).join('\n')}`;
+<h1>${t[id].h1}</h1>${t[id].lead ? `\n<p class="lead">${t[id].lead}</p>` : ''}
+${alle.map(({ titel, absaetze }, i) => `<h2>${h(einsetzen(titel, sprache))}</h2>\n${absaetze.map((a, j) => absatz(a, i, j)).join('\n')}`).join('\n')}`;
 };
 
-const INHALT = { start, support, datenschutz: recht('datenschutz', 'webDatenschutz'), impressum: recht('impressum', 'webImpressum') };
+const INHALT = { start, support, datenschutz: recht('datenschutz', 'webDatenschutz'), impressum: recht('impressum', 'webImpressum'), agb: recht('agb') };
 
 for (const sprache of SPRACHEN) {
   if (sprache !== 'de') mkdirSync(sprache, { recursive: true });

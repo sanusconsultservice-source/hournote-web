@@ -9,7 +9,8 @@
     "start": "Início",
     "support": "Suporte",
     "datenschutz": "Privacidade",
-    "impressum": "Aviso legal"
+    "impressum": "Aviso legal",
+    "agb": "Termos e condições"
   },
   "start": {
     "titel": "HourNote: preencha, assine e envie sua folha de ponto em PDF",
@@ -78,18 +79,51 @@
       ],
       [
         "monat",
-        "Resumo do mês",
-        "Compare suas horas com o holerite."
+        "Mês e ano",
+        "Horas previstas, horas extras e horas noturnas, de domingo e de feriado com gráficos. Assim fica fácil comparar com o holerite."
       ],
       [
         "glocke",
-        "Lembrete",
-        "Se você quiser, o celular avisa antes do fim do último turno quando ainda falta a assinatura."
+        "Lembretes",
+        "Se você quiser, o celular lembra do próximo turno, de horas e assinaturas que faltam e dos prazos de entrega."
       ],
       [
         "papier",
         "Também em papel",
         "Imprima uma folha em branco e preencha à mão. Uma folha em papel já preenchida pode ser guardada como foto."
+      ]
+    ],
+    "planTitel": "Planejar turnos, registrar o tempo, ver os totais",
+    "plan": [
+      [
+        "zeit",
+        "Registrar tempo",
+        "Início, pausa e fim com um toque. Um registro em andamento é mantido mesmo que você feche o app."
+      ],
+      [
+        "plan",
+        "Escala",
+        "Seus próprios turnos com cor e sigla. Você copia dias e semanas inteiras com prévia, e a escala preenche as novas folhas de ponto."
+      ],
+      [
+        "urlaub",
+        "Férias e folgas",
+        "Direito, saldo do ano anterior e dias restantes de relance. E também folga compensatória e seus próprios tipos de ausência."
+      ],
+      [
+        "kalender",
+        "No calendário",
+        "Se você quiser, seus turnos aparecem também no calendário do celular. Ao alterar um turno, o evento muda junto."
+      ],
+      [
+        "widget",
+        "Na tela inicial",
+        "O widget mostra seu próximo turno, suas horas da semana e o que falta para as horas previstas."
+      ],
+      [
+        "versand",
+        "Envio rápido",
+        "Destinatário, assunto e texto ficam salvos. Você vê o PDF e o destinatário mais uma vez e confirma cada envio."
       ]
     ],
     "datenTitel": "Seus dados ficam no seu celular",
@@ -100,7 +134,7 @@
     "freiPunkte": [
       "Sua primeira folha de ponto, com assinaturas e PDF",
       "Uma folha em branco para imprimir",
-      "Resumo do mês e backup",
+      "Escala, totais e backup",
       "Ver, alterar, compartilhar e excluir o que você registrou"
     ],
     "voll": "Versão completa",
@@ -141,7 +175,7 @@
           ],
           [
             "O que posso continuar usando sem comprar?",
-            "Tudo o que você registrou pode ser sempre visto, alterado, compartilhado, salvo em backup e excluído. O resumo do mês também continua grátis. Você precisa da versão completa para cada nova folha de ponto, inclusive para um segundo local de trabalho na mesma semana, e para mais folhas em branco para imprimir."
+            "Tudo o que você registrou pode ser sempre visto, alterado, compartilhado, salvo em backup e excluído. Escala, férias, estatísticas, lembretes, calendário e widget também continuam grátis. Você precisa da versão completa para cada nova folha de ponto, inclusive para um segundo local de trabalho na mesma semana, e para mais folhas em branco para imprimir."
           ],
           [
             "Tenho um celular novo. Preciso comprar de novo?",
@@ -166,7 +200,7 @@
           ],
           [
             "Ainda posso alterar uma folha assinada?",
-            "Sim, em “Alterar”. Com isso, todas as assinaturas são removidas e as duas partes precisam assinar de novo. Assim, a assinatura sempre corresponde aos horários da folha."
+            "Sim, em “Alterar”. A versão assinada é guardada. Você inicia uma nova, que as duas partes precisam assinar de novo. Assim, a assinatura sempre corresponde aos horários da folha."
           ],
           [
             "Como o app calcula turnos da noite e intervalos?",
@@ -181,8 +215,49 @@
             "Sim. Você guarda a foto com a semana e o local de trabalho correspondentes. O app não lê a foto. Digite você mesmo as horas para que o total e o resumo do mês fiquem certos."
           ],
           [
+            "Como envio folhas de ponto por e-mail?",
+            "Em “Semana” › “Enviar por e-mail”. Você escolhe as folhas de ponto e o destinatário e, antes de enviar, vê o que vai para quem. Depois, o seu programa de e-mail é aberto e você mesmo faz o envio. Os destinatários são salvos em “Ajustes” › “Contatos e favoritos”."
+          ],
+          [
+            "Preciso registrar tudo de novo a cada semana?",
+            "Não. O app sugere locais de trabalho, turnos e pausas que você usa com frequência. Nada é registrado até você tocar. Marque com a estrela em “Contatos e favoritos” o que você usa muito, e isso aparece primeiro em cada seleção."
+          ],
+          [
             "Para quais profissões o app foi pensado?",
             "Para todos que precisam ter suas horas confirmadas em locais diferentes. Em “Ajustes”, você escolhe o seu setor e os campos adequados são ativados. Cada campo pode ser alterado separadamente."
+          ]
+        ]
+      ],
+      [
+        "Escala e registro do tempo",
+        [
+          [
+            "Como funciona a escala?",
+            "Na página inicial, abra “Escala” e registre seus turnos. Com “Copiar dias”, você copia dias, semanas ou um ritmo inteiro, também várias vezes. O app preenche as novas folhas de ponto com eles. Se um dia foi diferente, é só alterar."
+          ],
+          [
+            "O app pode contar o tempo enquanto eu trabalho?",
+            "Sim, com “Registrar tempo” na página inicial. Você toca no início, no intervalo e no fim. O tempo continua correndo mesmo se você fechar o app ou reiniciar o celular. No final, você confere tudo e passa para a folha de ponto."
+          ],
+          [
+            "Como acompanho as minhas férias?",
+            "Em “Escala”, abra “Férias e folgas” e informe a quantos dias você tem direito. O app calcula quantos ainda restam. Você encontra esse número no seu contrato; o app não sugere nenhum."
+          ],
+          [
+            "Quem vê se eu registrar dias de doença?",
+            "Só você. É opcional, e eles não aparecem no PDF, no widget nem no calendário."
+          ],
+          [
+            "Como coloco meus turnos no calendário do celular?",
+            "Em “Ajustes” › “Calendário do celular”, você ativa essa opção e escolhe um calendário. Se você alterar um turno no app, o evento também muda. Alterações no calendário não voltam para o app. Se o seu calendário sincroniza com uma conta, por exemplo da Apple ou do Google, os turnos também aparecem lá."
+          ],
+          [
+            "Existe um widget?",
+            "Sim, para iPhone e Android. Mantenha o dedo na tela de início e escolha HourNote entre os widgets. Ele mostra o seu próximo turno e as horas da semana. Quem olhar para a sua tela de início também vê isso. O local de trabalho só aparece se você ativar."
+          ],
+          [
+            "Posso obter minhas horas em uma tabela?",
+            "Sim. Abra “Estatísticas” e toque em “Compartilhar como tabela”. A tabela abre no Excel ou no Numbers e contém todos os turnos."
           ]
         ]
       ],
@@ -199,7 +274,7 @@
           ],
           [
             "Como faço backup das minhas folhas de ponto?",
-            "Em “Ajustes”, toque em “Fazer backup” e guarde o arquivo em um lugar de sua confiança. O arquivo não é criptografado e contém também assinaturas e fotos."
+            "Em “Ajustes”, toque em “Fazer backup” e guarde o arquivo em um lugar de sua confiança. O arquivo não é criptografado e contém também assinaturas e fotos. Ele só fica protegido se você definir uma senha ao fazer o backup."
           ],
           [
             "Como mudo para um celular novo?",
@@ -219,12 +294,29 @@
             "Em iPhones e iPads com a versão 16 do sistema operacional ou posterior e em aparelhos Android com Android 8 ou posterior."
           ],
           [
+            "Posso aumentar o tamanho da letra?",
+            "Sim, nos ajustes do seu aparelho, em tela ou acessibilidade. O app usa esse tamanho."
+          ],
+          [
+            "Não recebo lembretes. Por quê?",
+            "Ative-os em “Ajustes” › “Lembretes” e permita as notificações do app nos ajustes do seu aparelho. O modo de economia de bateria pode atrasá-los."
+          ],
+          [
             "Em quais idiomas o HourNote está disponível?",
-            "Em dez idiomas: alemão, inglês, espanhol, francês, português, russo, chinês, japonês, hindi e árabe. O idioma do PDF é escolhido separadamente do idioma do app."
+            "Em 25 idiomas, os mesmos deste site. O idioma do PDF é escolhido separadamente do idioma do app."
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Para quais profissões o app foi pensado?",
+      "Para todos que precisam ter suas horas confirmadas em locais diferentes. Em “Ajustes”, você escolhe o seu setor e os campos adequados são ativados. Cada campo pode ser alterado separadamente."
+    ],
+    "krank": [
+      "Quem vê se eu registrar dias de doença?",
+      "Só você. É opcional, e eles não aparecem no PDF, no widget nem no calendário."
+    ],
+    "widgetOrt": "O local de trabalho só aparece se você ativar."
   },
   "datenschutz": {
     "titel": "Política de privacidade do HourNote",
@@ -237,6 +329,11 @@
     "beschreibung": "Aviso legal do app HourNote e deste site.",
     "h1": "Aviso legal",
     "lead": "Ele vale para o app HourNote e para este site."
+  },
+  "agb": {
+    "titel": "HourNote: Termos e condições",
+    "beschreibung": "HourNote: Uso gratuito e versão completa, Compra e pagamento, Informações sobre a desistência, Modelo de formulário de desistência.",
+    "h1": "Termos e condições"
   },
   "webDatenschutz": {
     "titel": "Este site",

@@ -9,7 +9,8 @@
     "start": "Beranda",
     "support": "Bantuan",
     "datenschutz": "Privasi",
-    "impressum": "Info penyedia"
+    "impressum": "Info penyedia",
+    "agb": "Syarat dan ketentuan"
   },
   "start": {
     "titel": "HourNote: isi, tanda tangani, dan kirim lembar jam kerja sebagai PDF",
@@ -78,18 +79,51 @@
       ],
       [
         "monat",
-        "Ringkasan bulanan",
-        "Bandingkan jam Anda dengan slip gaji."
+        "Bulan dan tahun",
+        "Target jam, lembur, serta jam malam, Minggu, dan hari libur nasional dengan grafik. Mudah dibandingkan dengan slip gaji."
       ],
       [
         "glocke",
         "Pengingat",
-        "Jika Anda mau, ponsel mengingatkan sebelum shift terakhir selesai bila tanda tangan masih belum ada."
+        "Jika Anda mau, ponsel mengingatkan shift berikutnya, jam dan tanda tangan yang belum ada, serta batas waktu penyerahan."
       ],
       [
         "papier",
         "Bisa juga di kertas",
         "Cetak lembar kosong dan isi dengan tangan. Lembar kertas yang sudah jadi bisa disimpan sebagai foto."
+      ]
+    ],
+    "planTitel": "Atur shift, catat waktu, lihat ringkasan",
+    "plan": [
+      [
+        "zeit",
+        "Catat waktu",
+        "Mulai, istirahat, dan selesai dengan satu ketukan. Pencatatan yang berjalan tetap tersimpan meski aplikasi ditutup."
+      ],
+      [
+        "plan",
+        "Jadwal shift",
+        "Shift Anda sendiri dengan warna dan singkatan. Salin hari dan minggu penuh dengan pratinjau, dan jadwal mengisi lembar jam kerja baru."
+      ],
+      [
+        "urlaub",
+        "Cuti dan libur pengganti",
+        "Jatah, sisa tahun lalu, dan sisa cuti dalam sekali lihat. Ditambah libur pengganti dan jenis ketidakhadiran Anda sendiri."
+      ],
+      [
+        "kalender",
+        "Di kalender",
+        "Jika Anda mau, shift juga muncul di kalender ponsel. Saat shift diubah, acaranya ikut berubah."
+      ],
+      [
+        "widget",
+        "Di layar utama",
+        "Widget menampilkan shift berikutnya, jam minggu ini, dan sisa menuju target jam."
+      ],
+      [
+        "versand",
+        "Kirim dengan cepat",
+        "Penerima, subjek, dan teks tersimpan. Anda melihat PDF dan penerimanya sekali lagi dan mengonfirmasi sendiri setiap pengiriman."
       ]
     ],
     "datenTitel": "Data Anda tersimpan di ponsel Anda",
@@ -100,7 +134,7 @@
     "freiPunkte": [
       "Lembar jam kerja pertama Anda, dengan tanda tangan dan PDF",
       "Satu lembar kosong untuk dicetak",
-      "Ringkasan bulanan dan cadangan",
+      "Jadwal shift, ringkasan, dan cadangan",
       "Melihat, mengubah, membagikan, dan menghapus yang sudah Anda isi"
     ],
     "voll": "Versi lengkap",
@@ -141,11 +175,11 @@
           ],
           [
             "Apa yang tetap bisa dipakai tanpa membeli?",
-            "Semua yang sudah Anda isi selalu bisa dilihat, diubah, dibagikan, dicadangkan, dan dihapus. Ringkasan bulanan juga tetap gratis. Versi lengkap diperlukan untuk setiap lembar jam kerja berikutnya, termasuk untuk lokasi kerja kedua di minggu yang sama, dan untuk lembar kosong berikutnya."
+            "Semua yang sudah Anda isi selalu bisa dilihat, diubah, dibagikan, dicadangkan, dan dihapus. Jadwal shift, cuti, statistik, pengingat, kalender, dan widget juga tetap gratis. Versi lengkap diperlukan untuk setiap lembar jam kerja berikutnya, termasuk untuk lokasi kerja kedua di minggu yang sama, dan untuk lembar kosong berikutnya yang akan dicetak."
           ],
           [
             "Saya punya ponsel baru. Apakah harus membeli lagi?",
-            "Tidak, selama Anda memakai akun yang sama di toko yang sama. Buka “{e}” › “{v}” lalu ketuk “{k}”. Pembelian tidak bisa dipindahkan antara Apple dan Google."
+            "Tidak, selama Anda memakai akun yang sama di toko yang sama. Buka “Setelan” › “Versi lengkap” lalu ketuk “Pulihkan pembelian”. Pembelian tidak bisa dipindahkan antara Apple dan Google."
           ],
           [
             "Bagaimana cara mendapat uang kembali?",
@@ -158,7 +192,7 @@
         [
           [
             "Bagaimana pihak lokasi kerja menandatangani?",
-            "Serahkan ponsel Anda sebentar. Orang tersebut mengisi namanya dan menandatangani dengan jari. Jika di tempat Anda hanya bisa di kertas, cetak lembarnya lalu simpan di arsip dengan “{p}”."
+            "Serahkan ponsel Anda sebentar. Orang tersebut mengisi namanya dan menandatangani dengan jari. Jika di tempat Anda hanya bisa di kertas, cetak lembarnya lalu simpan di arsip dengan “Ditandatangani di kertas”."
           ],
           [
             "Apakah perusahaan saya menerima tanda tangan di ponsel?",
@@ -166,7 +200,7 @@
           ],
           [
             "Apakah lembar yang sudah ditandatangani masih bisa diubah?",
-            "Ya, lewat “{a}”. Semua tanda tangan akan dihapus dan kedua pihak harus menandatangani lagi. Dengan begitu tanda tangan selalu sesuai dengan jam di lembar."
+            "Ya, lewat “Ubah”. Versi yang ditandatangani tetap disimpan. Anda memulai versi baru yang harus ditandatangani lagi oleh kedua pihak. Dengan begitu tanda tangan selalu sesuai dengan jam di lembar."
           ],
           [
             "Bagaimana aplikasi menghitung shift malam dan istirahat?",
@@ -181,8 +215,49 @@
             "Ya. Foto disimpan di minggu dan lokasi kerja yang sesuai. Aplikasi tidak membaca isinya. Isi sendiri jamnya agar total dan ringkasan bulanan benar."
           ],
           [
+            "Bagaimana cara mengirim lembar jam kerja lewat email?",
+            "Di “Minggu” › “Kirim lewat email”. Anda memilih lembar jam kerja dan penerima, dan sebelum mengirim terlihat apa yang dikirim kepada siapa. Lalu aplikasi email Anda terbuka, dan Anda harus mengirimnya sendiri. Penerima disimpan di “Setelan” › “Kontak dan favorit”."
+          ],
+          [
+            "Apakah saya harus mengisi semuanya lagi setiap minggu?",
+            "Tidak. Aplikasi menyarankan lokasi kerja, shift, dan istirahat yang sering Anda gunakan. Tidak ada yang diisi sebelum Anda mengetuknya. Tandai yang sering diperlukan dengan bintang di “Kontak dan favorit”, lalu itu muncul paling depan di setiap pilihan."
+          ],
+          [
             "Untuk pekerjaan apa aplikasi ini?",
-            "Untuk semua yang jam kerjanya dikonfirmasi di lokasi berbeda-beda. Di “{e}”, pilih bidang Anda dan kolom yang sesuai akan aktif. Setiap kolom bisa diubah sendiri-sendiri."
+            "Untuk semua yang jam kerjanya dikonfirmasi di lokasi berbeda-beda. Di “Setelan”, pilih bidang Anda dan kolom yang sesuai akan aktif. Setiap kolom bisa diubah sendiri-sendiri."
+          ]
+        ]
+      ],
+      [
+        "Jadwal shift dan pencatatan waktu",
+        [
+          [
+            "Bagaimana cara kerja jadwal shift?",
+            "Di beranda, buka “Jadwal shift” lalu isi shift Anda. Dengan “Salin hari” Anda menyalin hari, minggu, atau seluruh pola shift, juga beberapa kali. Aplikasi memakainya untuk mengisi lembar jam kerja baru. Jika suatu hari berbeda, cukup ubah saja."
+          ],
+          [
+            "Bisakah aplikasi mencatat waktu selama saya bekerja?",
+            "Ya, dengan “Catat waktu” di beranda. Anda mengetuk saat mulai, istirahat, dan selesai. Waktu tetap berjalan meskipun Anda menutup aplikasi atau memulai ulang ponsel. Di akhir, Anda memeriksa semuanya lalu mengisinya ke lembar jam kerja."
+          ],
+          [
+            "Bagaimana cara memantau cuti saya?",
+            "Di “Jadwal shift”, buka “Cuti dan libur pengganti” lalu isi jatah cuti Anda. Aplikasi menghitung sisanya. Jatahnya dapat Anda lihat di kontrak, aplikasi tidak menentukannya."
+          ],
+          [
+            "Siapa yang melihat jika saya mengisi hari sakit?",
+            "Hanya Anda. Mengisinya opsional, dan hari itu tidak muncul di PDF, widget, maupun kalender."
+          ],
+          [
+            "Bagaimana agar shift saya masuk ke kalender ponsel?",
+            "Aktifkan di “Setelan” › “Kalender ponsel” lalu pilih kalender. Jika Anda mengubah shift di aplikasi, acaranya ikut berubah. Perubahan di kalender tidak kembali ke aplikasi. Jika kalender Anda disinkronkan lewat akun, misalnya Apple atau Google, shift juga tampil di sana."
+          ],
+          [
+            "Apakah ada widget?",
+            "Ya, untuk iPhone dan Android. Tekan lama layar utama, lalu pilih HourNote di daftar widget. Widget menampilkan shift Anda berikutnya dan jam kerja minggu ini. Siapa pun yang melihat layar utama Anda juga akan melihatnya. Lokasi kerja hanya terlihat jika Anda mengaktifkannya."
+          ],
+          [
+            "Bisakah saya mendapatkan jam kerja saya sebagai tabel?",
+            "Bisa. Buka “Statistik” dan ketuk “Bagikan sebagai tabel”. Tabelnya dapat dibuka dengan Excel atau Numbers dan memuat setiap shift."
           ]
         ]
       ],
@@ -195,15 +270,15 @@
           ],
           [
             "Bisakah aplikasi dikunci?",
-            "Ya. Di “{e}”, aktifkan Face ID, Touch ID, sidik jari, atau kode perangkat Anda. Aplikasi akan memintanya saat dibuka dan setelah jeda."
+            "Ya. Di “Setelan”, aktifkan Face ID, Touch ID, sidik jari, atau kode perangkat Anda. Aplikasi akan memintanya saat dibuka dan setelah jeda."
           ],
           [
             "Bagaimana cara mencadangkan lembar jam kerja?",
-            "Di “{e}”, ketuk “{s}” dan simpan berkasnya di tempat yang Anda percaya. Berkas ini tidak dienkripsi dan juga berisi tanda tangan serta foto."
+            "Di “Setelan”, ketuk “Cadangkan data” dan simpan berkasnya di tempat yang Anda percaya. Berkas ini tidak dienkripsi dan juga berisi tanda tangan serta foto. Berkas hanya terlindungi jika Anda menetapkan kata sandi saat mencadangkan."
           ],
           [
             "Bagaimana cara pindah ke ponsel baru?",
-            "Cadangkan data di perangkat lama, pindahkan berkasnya ke perangkat baru, lalu di sana ketuk “{r}” di “{e}”."
+            "Cadangkan data di perangkat lama, pindahkan berkasnya ke perangkat baru, lalu di sana ketuk “Pulihkan cadangan” di “Setelan”."
           ],
           [
             "Apa yang terjadi jika aplikasi dihapus?",
@@ -219,12 +294,29 @@
             "Di iPhone dan iPad dengan sistem versi 16 atau lebih baru, dan di perangkat Android dengan Android 8 atau lebih baru."
           ],
           [
+            "Bisakah saya memperbesar tulisan?",
+            "Ya, di setelan perangkat Anda pada bagian tampilan atau aksesibilitas. Aplikasi mengikuti ukuran itu."
+          ],
+          [
+            "Saya tidak menerima pengingat. Mengapa?",
+            "Aktifkan di “Setelan” › “Pengingat” dan izinkan notifikasi aplikasi di setelan perangkat Anda. Mode hemat daya dapat menundanya."
+          ],
+          [
             "HourNote tersedia dalam bahasa apa saja?",
-            "Dalam sepuluh bahasa: Jerman, Inggris, Spanyol, Prancis, Portugis, Rusia, Tionghoa, Jepang, Hindi, dan Arab. Bahasa PDF dipilih terpisah dari bahasa aplikasi."
+            "Dalam 25 bahasa, sama seperti situs web ini. Bahasa PDF dipilih terpisah dari bahasa aplikasi."
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Untuk pekerjaan apa aplikasi ini?",
+      "Untuk semua yang jam kerjanya dikonfirmasi di lokasi berbeda-beda. Di “Setelan”, pilih bidang Anda dan kolom yang sesuai akan aktif. Setiap kolom bisa diubah sendiri-sendiri."
+    ],
+    "krank": [
+      "Siapa yang melihat jika saya mengisi hari sakit?",
+      "Hanya Anda. Mengisinya opsional, dan hari itu tidak muncul di PDF, widget, maupun kalender."
+    ],
+    "widgetOrt": "Lokasi kerja hanya terlihat jika Anda mengaktifkannya."
   },
   "datenschutz": {
     "titel": "Kebijakan privasi HourNote",
@@ -237,6 +329,11 @@
     "beschreibung": "Informasi penyedia aplikasi HourNote dan situs web ini.",
     "h1": "Informasi penyedia",
     "lead": "Berlaku untuk aplikasi HourNote dan situs web ini."
+  },
+  "agb": {
+    "titel": "HourNote: Syarat dan ketentuan",
+    "beschreibung": "HourNote: Gratis dan versi lengkap, Pembelian dan pembayaran, Informasi pembatalan, Contoh formulir pembatalan.",
+    "h1": "Syarat dan ketentuan"
   },
   "webDatenschutz": {
     "titel": "Situs web ini",
@@ -258,7 +355,5 @@
     "link": "Ke beranda"
   },
   "storeApple": "Unduh HourNote di App Store",
-  "storeGoogle": "Dapatkan HourNote di Google Play",
-  "nochNicht": "Aplikasi belum tersedia dalam bahasa Indonesia. Untuk sementara Anda bisa memakainya dalam bahasa Inggris, misalnya.",
-  "bilderEnglisch": "Gambar dari versi bahasa Inggris aplikasi. Semua nama dan jam adalah rekaan."
+  "storeGoogle": "Dapatkan HourNote di Google Play"
 }

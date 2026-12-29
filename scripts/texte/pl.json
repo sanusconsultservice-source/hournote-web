@@ -9,7 +9,8 @@
     "start": "Start",
     "support": "Pomoc",
     "datenschutz": "Prywatność",
-    "impressum": "Dane wydawcy"
+    "impressum": "Dane wydawcy",
+    "agb": "Regulamin"
   },
   "start": {
     "titel": "HourNote: wypełnij kartę pracy, zbierz podpis i wyślij PDF",
@@ -78,18 +79,51 @@
       ],
       [
         "monat",
-        "Podsumowanie miesiąca",
-        "Porównaj swoje godziny z paskiem wypłaty."
+        "Miesiąc i rok",
+        "Norma godzin, nadgodziny, godziny nocne, niedzielne i świąteczne z wykresami. Łatwo porównasz je z paskiem wypłaty."
       ],
       [
         "glocke",
-        "Przypomnienie",
-        "Jeśli chcesz, telefon da Ci znać przed końcem ostatniej zmiany, gdy wciąż brakuje podpisu."
+        "Przypomnienia",
+        "Jeśli chcesz, telefon przypomni o następnej zmianie, brakujących godzinach i podpisach oraz terminach oddania kart."
       ],
       [
         "papier",
         "Także na papierze",
         "Wydrukuj pustą kartę i wypełnij ją ręcznie. Gotową papierową kartę zachowasz jako zdjęcie."
+      ]
+    ],
+    "planTitel": "Planowanie zmian, rejestracja czasu, podsumowania",
+    "plan": [
+      [
+        "zeit",
+        "Pomiar czasu",
+        "Początek, przerwa i koniec jednym dotknięciem. Trwająca rejestracja zostaje zachowana, nawet gdy zamkniesz aplikację."
+      ],
+      [
+        "plan",
+        "Grafik",
+        "Własne zmiany z kolorem i skrótem. Dni i całe tygodnie kopiujesz z podglądem, a grafik wypełnia nowe karty pracy."
+      ],
+      [
+        "urlaub",
+        "Urlop i odbiór godzin",
+        "Przysługujące dni, urlop z poprzedniego roku i pozostałe dni w jednym miejscu. Do tego odbiór nadgodzin i własne rodzaje nieobecności."
+      ],
+      [
+        "kalender",
+        "W kalendarzu",
+        "Jeśli chcesz, Twoje zmiany są też w kalendarzu telefonu. Gdy przesuniesz zmianę, wpis też się zaktualizuje."
+      ],
+      [
+        "widget",
+        "Na ekranie głównym",
+        "Widżet pokazuje następną zmianę, godziny z tego tygodnia i ile brakuje do normy."
+      ],
+      [
+        "versand",
+        "Szybka wysyłka",
+        "Odbiorca, temat i treść są zapisane. Jeszcze raz widzisz PDF i odbiorcę i potwierdzasz każdą wysyłkę."
       ]
     ],
     "datenTitel": "Twoje dane są zapisane na Twoim telefonie",
@@ -100,7 +134,7 @@
     "freiPunkte": [
       "Twoja pierwsza karta pracy, z podpisami i PDF",
       "Jedna pusta karta do wydruku",
-      "Podsumowanie miesiąca i kopia zapasowa",
+      "Grafik, podsumowania i kopia zapasowa",
       "Przeglądanie, edycja, udostępnianie i usuwanie wpisów"
     ],
     "voll": "Pełna wersja",
@@ -141,11 +175,11 @@
           ],
           [
             "Z czego mogę korzystać bez zakupu?",
-            "Wszystko, co wpiszesz, możesz zawsze przeglądać, edytować, udostępniać, zapisywać w kopii i usuwać. Podsumowanie miesiąca też pozostaje bezpłatne. Pełnej wersji potrzebujesz do każdej kolejnej karty pracy, także dla drugiego miejsca pracy w tym samym tygodniu, oraz do kolejnych pustych kart do wydruku."
+            "Wszystko, co wpiszesz, możesz zawsze przeglądać, edytować, udostępniać, zapisywać w kopii i usuwać. Grafik, urlop, statystyka, przypomnienia, kalendarz i widżet też pozostają bezpłatne. Pełnej wersji potrzebujesz do każdej kolejnej karty pracy, także dla drugiego miejsca pracy w tym samym tygodniu, oraz do kolejnych pustych kart do wydruku."
           ],
           [
             "Mam nowy telefon. Czy muszę kupić jeszcze raz?",
-            "Nie, jeśli używasz tego samego konta w tym samym sklepie. Otwórz „{e}” › „{v}” i dotknij „{k}”. Zakupu nie da się przenieść między Apple a Google."
+            "Nie, jeśli używasz tego samego konta w tym samym sklepie. Otwórz „Ustawienia” › „Pełna wersja” i dotknij „Przywróć zakup”. Zakupu nie da się przenieść między Apple a Google."
           ],
           [
             "Jak odzyskać pieniądze?",
@@ -158,7 +192,7 @@
         [
           [
             "Jak podpisuje się miejsce pracy?",
-            "Podaj na chwilę telefon. Dana osoba wpisuje swoje imię i nazwisko i podpisuje się palcem. Jeśli u Was podpisuje się tylko na papierze, wydrukuj kartę, a potem umieść ją w archiwum przez „{p}”."
+            "Podaj na chwilę telefon. Dana osoba wpisuje swoje imię i nazwisko i podpisuje się palcem. Jeśli u Was podpisuje się tylko na papierze, wydrukuj kartę, a potem umieść ją w archiwum przez „Podpisana na papierze”."
           ],
           [
             "Czy moja firma uzna podpis na telefonie?",
@@ -166,7 +200,7 @@
           ],
           [
             "Czy mogę jeszcze zmienić podpisaną kartę?",
-            "Tak, przez „{a}”. Wszystkie podpisy zostaną wtedy usunięte i obie strony muszą podpisać się ponownie. Dzięki temu podpis zawsze zgadza się z godzinami na karcie."
+            "Tak, przez „Edytuj”. Podpisana wersja zostaje zachowana. Zaczynasz nową, którą obie strony muszą podpisać od nowa. Dzięki temu podpis zawsze zgadza się z godzinami na karcie."
           ],
           [
             "Jak aplikacja liczy nocne zmiany i przerwy?",
@@ -181,8 +215,49 @@
             "Tak. Zdjęcie zapisujesz przy odpowiednim tygodniu i miejscu pracy. Aplikacja go nie odczytuje. Wpisz godziny samodzielnie, aby suma i podsumowanie miesiąca się zgadzały."
           ],
           [
+            "Jak wysłać karty pracy e-mailem?",
+            "W „Tydzień” › „Wyślij e-mailem”. Wybierasz karty pracy i odbiorcę, a przed wysłaniem widzisz, co do kogo trafi. Potem otwiera się Twój program pocztowy, wiadomość musisz wysłać samodzielnie. Odbiorców zapiszesz w „Ustawienia” › „Kontakty i ulubione”."
+          ],
+          [
+            "Czy co tydzień muszę wpisywać wszystko od nowa?",
+            "Nie. Aplikacja podpowiada często używane miejsca pracy, zmiany i przerwy. Nic nie zostanie wpisane, dopóki tego nie dotkniesz. To, czego często potrzebujesz, oznacz gwiazdką w „Kontakty i ulubione”, a będzie na początku każdej listy."
+          ],
+          [
             "Dla jakich zawodów jest ta aplikacja?",
-            "Dla wszystkich, którym potwierdza się godziny w różnych miejscach. W „{e}” wybierz branżę, a odpowiednie pola się włączą. Każde pole możesz zmienić osobno."
+            "Dla wszystkich, którym potwierdza się godziny w różnych miejscach. W „Ustawienia” wybierz branżę, a odpowiednie pola się włączą. Każde pole możesz zmienić osobno."
+          ]
+        ]
+      ],
+      [
+        "Grafik i rejestracja czasu",
+        [
+          [
+            "Jak działa grafik?",
+            "Na stronie startowej otwórz „Grafik” i wpisz swoje zmiany. Przez „Kopiuj dni” przeniesiesz dni, tygodnie lub cały rytm, także wielokrotnie. Aplikacja wypełnia nimi nowe karty pracy. Jeśli dzień wyglądał inaczej, po prostu go zmień."
+          ],
+          [
+            "Czy aplikacja może mierzyć mój czas pracy na bieżąco?",
+            "Tak, przez „Pomiar czasu” na stronie startowej. Dotykasz na początku, przy przerwie i na końcu. Czas biegnie dalej, nawet gdy zamkniesz aplikację lub ponownie uruchomisz telefon. Na koniec wszystko sprawdzasz i wpisujesz do karty pracy."
+          ],
+          [
+            "Jak kontrolować swój urlop?",
+            "W „Grafik” otwórz „Urlop i odbiór godzin” i wpisz, ile dni Ci przysługuje. Aplikacja obliczy, ile jeszcze zostało. Liczbę dni znajdziesz w umowie, aplikacja niczego nie podpowiada."
+          ],
+          [
+            "Kto widzi, że wpisuję dni choroby?",
+            "Tylko Ty. Wpis jest dobrowolny i nie pojawia się w pliku PDF, widżecie ani kalendarzu."
+          ],
+          [
+            "Jak przenieść moje zmiany do kalendarza telefonu?",
+            "Włącz to w „Ustawienia” › „Kalendarz telefonu” i wybierz kalendarz. Gdy zmodyfikujesz zmianę w aplikacji, zaktualizuje się też wydarzenie. To, co zmienisz w kalendarzu, nie wraca do aplikacji. Jeśli Twój kalendarz synchronizuje się z kontem, na przykład Apple lub Google, zmiany z grafiku będą widoczne także tam."
+          ],
+          [
+            "Czy jest widżet?",
+            "Tak, na iPhone’a i Androida. Przytrzymaj ekran główny i wybierz HourNote wśród widżetów. Widżet pokazuje Twoją następną zmianę i godziny tygodnia. Zobaczy to też każdy, kto spojrzy na Twój ekran główny. Miejsce pracy widać tylko wtedy, gdy to włączysz."
+          ],
+          [
+            "Czy mogę dostać swoje godziny w arkuszu?",
+            "Tak. Otwórz „Statystyka” i dotknij „Udostępnij jako arkusz”. Arkusz otworzysz w Excelu lub Numbers, zawiera każdą zmianę."
           ]
         ]
       ],
@@ -195,15 +270,15 @@
           ],
           [
             "Czy mogę zablokować aplikację?",
-            "Tak. W „{e}” włączysz Face ID, Touch ID, odcisk palca lub kod urządzenia. Aplikacja poprosi o to przy otwarciu i po przerwie."
+            "Tak. W „Ustawienia” włączysz Face ID, Touch ID, odcisk palca lub kod urządzenia. Aplikacja poprosi o to przy otwarciu i po przerwie."
           ],
           [
             "Jak zrobić kopię zapasową kart pracy?",
-            "W „{e}” dotknij „{s}” i przechowuj plik w miejscu, któremu ufasz. Plik nie jest zaszyfrowany i zawiera też podpisy i zdjęcia."
+            "W „Ustawienia” dotknij „Utwórz kopię zapasową” i przechowuj plik w miejscu, któremu ufasz. Plik nie jest zaszyfrowany i zawiera też podpisy i zdjęcia. Jest chroniony tylko wtedy, gdy przy tworzeniu kopii ustawisz hasło."
           ],
           [
             "Jak przejść na nowy telefon?",
-            "Utwórz kopię na starym urządzeniu, przenieś plik na nowe i tam w „{e}” dotknij „{r}”."
+            "Utwórz kopię na starym urządzeniu, przenieś plik na nowe i tam w „Ustawienia” dotknij „Przywróć kopię zapasową”."
           ],
           [
             "Co się stanie, gdy usunę aplikację?",
@@ -219,12 +294,29 @@
             "Na iPhone’ach i iPadach z systemem w wersji 16 lub nowszej oraz na urządzeniach z Androidem 8 lub nowszym."
           ],
           [
+            "Czy mogę powiększyć tekst?",
+            "Tak, w ustawieniach urządzenia, w sekcji ekranu lub ułatwień dostępu. Aplikacja przejmuje ten rozmiar."
+          ],
+          [
+            "Nie dostaję przypomnień. Dlaczego?",
+            "Włącz je w „Ustawienia” › „Przypomnienia” i zezwól aplikacji na powiadomienia w ustawieniach urządzenia. Tryb oszczędzania energii może je opóźnić."
+          ],
+          [
             "W jakich językach jest HourNote?",
-            "W dziesięciu: niemieckim, angielskim, hiszpańskim, francuskim, portugalskim, rosyjskim, chińskim, japońskim, hindi i arabskim. Język pliku PDF wybierasz niezależnie od języka aplikacji."
+            "W 25 językach, tych samych co ta strona. Język pliku PDF wybierasz niezależnie od języka aplikacji."
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Dla jakich zawodów jest ta aplikacja?",
+      "Dla wszystkich, którym potwierdza się godziny w różnych miejscach. W „Ustawienia” wybierz branżę, a odpowiednie pola się włączą. Każde pole możesz zmienić osobno."
+    ],
+    "krank": [
+      "Kto widzi, że wpisuję dni choroby?",
+      "Tylko Ty. Wpis jest dobrowolny i nie pojawia się w pliku PDF, widżecie ani kalendarzu."
+    ],
+    "widgetOrt": "Miejsce pracy widać tylko wtedy, gdy to włączysz."
   },
   "datenschutz": {
     "titel": "Polityka prywatności HourNote",
@@ -237,6 +329,11 @@
     "beschreibung": "Dane wydawcy aplikacji HourNote i tej strony internetowej.",
     "h1": "Dane wydawcy",
     "lead": "Dotyczą aplikacji HourNote i tej strony internetowej."
+  },
+  "agb": {
+    "titel": "HourNote: Regulamin",
+    "beschreibung": "HourNote: Bezpłatnie i pełna wersja, Zakup i płatność, Pouczenie o odstąpieniu od umowy, Wzór formularza odstąpienia od umowy.",
+    "h1": "Regulamin"
   },
   "webDatenschutz": {
     "titel": "Ta strona internetowa",
@@ -258,7 +355,5 @@
     "link": "Do strony startowej"
   },
   "storeApple": "Pobierz HourNote z App Store",
-  "storeGoogle": "Pobierz HourNote z Google Play",
-  "nochNicht": "Aplikacja nie jest jeszcze dostępna po polsku. Na razie możesz korzystać z niej na przykład po angielsku.",
-  "bilderEnglisch": "Obrazy z angielskiej wersji aplikacji. Wszystkie nazwiska i godziny są zmyślone."
+  "storeGoogle": "Pobierz HourNote z Google Play"
 }

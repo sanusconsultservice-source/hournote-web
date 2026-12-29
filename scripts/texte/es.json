@@ -9,7 +9,8 @@
     "start": "Inicio",
     "support": "Soporte",
     "datenschutz": "Privacidad",
-    "impressum": "Aviso legal"
+    "impressum": "Aviso legal",
+    "agb": "Condiciones generales"
   },
   "start": {
     "titel": "HourNote: rellena, firma y envía tu hoja de horas en PDF",
@@ -78,18 +79,51 @@
       ],
       [
         "monat",
-        "Resumen mensual",
-        "Compara tus horas con la nómina."
+        "Mes y año",
+        "Horas previstas, horas extra y horas nocturnas, de domingo y de festivo con gráficos. Así comparas fácilmente con la nómina."
       ],
       [
         "glocke",
-        "Recordatorio",
-        "Si quieres, tu móvil te avisa antes de que acabe el último turno si todavía falta la firma."
+        "Recordatorios",
+        "Si quieres, tu móvil te recuerda el próximo turno, las horas y firmas que faltan y los plazos de entrega."
       ],
       [
         "papier",
         "También en papel",
         "Imprime una hoja en blanco y rellénala a mano. Si ya tienes una hoja en papel rellenada, guárdala como foto."
+      ]
+    ],
+    "planTitel": "Planificar turnos, registrar el tiempo, ver los totales",
+    "plan": [
+      [
+        "zeit",
+        "Registrar tiempo",
+        "Inicio, pausa y fin con un toque. El registro en curso se conserva aunque cierres la app."
+      ],
+      [
+        "plan",
+        "Plan de turnos",
+        "Tus propios turnos con color y abreviatura. Copias días y semanas enteras con vista previa, y el plan rellena las nuevas hojas de horas."
+      ],
+      [
+        "urlaub",
+        "Vacaciones y descansos",
+        "Días que te corresponden, traspaso del año anterior y días restantes de un vistazo. También tiempo compensado y tus propios tipos de ausencia."
+      ],
+      [
+        "kalender",
+        "En el calendario",
+        "Si quieres, tus turnos aparecen también en el calendario de tu móvil. Si cambias un turno, la entrada cambia con él."
+      ],
+      [
+        "widget",
+        "En la pantalla de inicio",
+        "El widget muestra tu próximo turno, tus horas de la semana y lo que falta para las horas previstas."
+      ],
+      [
+        "versand",
+        "Envío rápido",
+        "Destinatario, asunto y texto quedan guardados. Vuelves a ver el PDF y el destinatario y confirmas tú cada envío."
       ]
     ],
     "datenTitel": "Tus datos se guardan en tu móvil",
@@ -100,7 +134,7 @@
     "freiPunkte": [
       "Tu primera hoja de horas, con firmas y PDF",
       "Una hoja en blanco para imprimir",
-      "Resumen mensual y copia de seguridad",
+      "Plan de turnos, totales y copia de seguridad",
       "Ver, modificar, compartir y eliminar lo que has anotado"
     ],
     "voll": "Versión completa",
@@ -141,7 +175,7 @@
           ],
           [
             "¿Qué puedo seguir usando sin comprar?",
-            "Todo lo que has anotado puedes verlo, modificarlo, compartirlo, guardarlo como copia de seguridad y eliminarlo siempre. El resumen mensual también sigue siendo gratis. Necesitas la versión completa para cada hoja de horas adicional, también para un segundo lugar de trabajo en la misma semana, y para más hojas en blanco para imprimir."
+            "Todo lo que has anotado puedes verlo, modificarlo, compartirlo, guardarlo como copia de seguridad y eliminarlo siempre. El plan de turnos, las vacaciones, las estadísticas, los recordatorios, el calendario y el widget también siguen siendo gratis. Necesitas la versión completa para cada hoja de horas adicional, también para un segundo lugar de trabajo en la misma semana, y para más hojas en blanco para imprimir."
           ],
           [
             "Tengo un móvil nuevo. ¿Tengo que volver a comprar?",
@@ -166,7 +200,7 @@
           ],
           [
             "¿Puedo modificar una hoja ya firmada?",
-            "Sí, con «Modificar». Al hacerlo se eliminan todas las firmas y ambas partes tienen que firmar de nuevo. Así la firma siempre corresponde a las horas de la hoja."
+            "Sí, con «Modificar». La versión firmada se conserva. Empiezas una nueva, que ambas partes tendrán que firmar de nuevo. Así la firma siempre corresponde a las horas de la hoja."
           ],
           [
             "¿Cómo calcula la app los turnos de noche y las pausas?",
@@ -181,8 +215,49 @@
             "Sí. Guardas la foto con su semana y su lugar de trabajo. La app no la lee. Introduce tú las horas para que el total y el resumen mensual sean correctos."
           ],
           [
+            "¿Cómo envío hojas de horas por correo electrónico?",
+            "En «Semana» › «Enviar por correo». Eliges las hojas de horas y el destinatario, y antes de enviar ves qué recibe cada uno. Después se abre tu programa de correo; el envío lo haces tú. Los destinatarios los guardas en «Ajustes» › «Contactos y favoritos»."
+          ],
+          [
+            "¿Tengo que anotarlo todo de nuevo cada semana?",
+            "No. La app te sugiere lugares de trabajo, turnos y pausas que usas a menudo. No se anota nada hasta que lo tocas. Lo que necesitas con frecuencia lo marcas con la estrella en «Contactos y favoritos» y así aparece primero en cada selección."
+          ],
+          [
             "¿Para qué profesiones está pensada la app?",
             "Para todas las personas que necesitan que les confirmen sus horas en lugares distintos. En «Ajustes» eliges tu sector y se activan los campos adecuados. Puedes cambiar cada campo por separado."
+          ]
+        ]
+      ],
+      [
+        "Plan de turnos y registro del tiempo",
+        [
+          [
+            "¿Cómo funciona el plan de turnos?",
+            "En la página de inicio, abre «Plan de turnos» y anota tus turnos. Con «Copiar días» copias días, semanas o un ritmo completo, también varias veces. La app rellena con ellos las nuevas hojas de horas. Si un día fue distinto, solo tienes que cambiarlo."
+          ],
+          [
+            "¿Puede la app contar el tiempo mientras trabajo?",
+            "Sí, con «Registrar tiempo» en la página de inicio. Tocas al empezar, en la pausa y al terminar. El tiempo sigue corriendo aunque cierres la app o reinicies el teléfono. Al final lo revisas todo y lo pasas a la hoja de horas."
+          ],
+          [
+            "¿Cómo controlo mis vacaciones?",
+            "En «Plan de turnos», abre «Vacaciones y descansos» e introduce los días que te corresponden. La app calcula los que te quedan. Los días que te corresponden figuran en tu contrato; la app no propone ninguno."
+          ],
+          [
+            "¿Quién ve si anoto días de enfermedad?",
+            "Solo tú. Es voluntario, y no aparecen ni en el PDF ni en el widget ni en el calendario."
+          ],
+          [
+            "¿Cómo paso mis turnos al calendario del teléfono?",
+            "En «Ajustes» › «Calendario de tu teléfono» lo activas y eliges un calendario. Si cambias un turno en la app, también cambia el evento. Los cambios en el calendario no vuelven a la app. Si tu calendario se sincroniza con una cuenta, por ejemplo de Apple o Google, los turnos aparecen también allí."
+          ],
+          [
+            "¿Hay un widget?",
+            "Sí, para iPhone y Android. Mantén pulsada la pantalla de inicio y elige HourNote entre los widgets. Muestra tu próximo turno y las horas de la semana. Quien mire tu pantalla de inicio también lo verá. El lugar de trabajo solo se muestra si lo activas."
+          ],
+          [
+            "¿Puedo obtener mis horas en una tabla?",
+            "Sí. Abre «Estadísticas» y toca «Compartir como tabla». La tabla se abre con Excel o Numbers y contiene todos los turnos."
           ]
         ]
       ],
@@ -199,7 +274,7 @@
           ],
           [
             "¿Cómo hago una copia de seguridad de mis hojas de horas?",
-            "En «Ajustes», toca «Hacer copia de seguridad» y guarda el archivo en un lugar de confianza. El archivo no está cifrado y contiene también firmas y fotos."
+            "En «Ajustes», toca «Hacer copia de seguridad» y guarda el archivo en un lugar de confianza. El archivo no está cifrado y contiene también firmas y fotos. Solo está protegido si estableces una contraseña al hacer la copia."
           ],
           [
             "¿Cómo paso mis datos a un móvil nuevo?",
@@ -219,12 +294,29 @@
             "En iPhone y iPad con la versión 16 del sistema operativo o posterior y en dispositivos Android con Android 8 o posterior."
           ],
           [
+            "¿Puedo aumentar el tamaño del texto?",
+            "Sí, en los ajustes de tu dispositivo, en pantalla o accesibilidad. La app usa ese tamaño."
+          ],
+          [
+            "No recibo recordatorios. ¿Por qué?",
+            "Actívalos en «Ajustes» › «Recordatorios» y permite las notificaciones de la app en los ajustes de tu dispositivo. El modo de ahorro de energía puede retrasarlos."
+          ],
+          [
             "¿En qué idiomas está disponible HourNote?",
-            "En diez idiomas: alemán, inglés, español, francés, portugués, ruso, chino, japonés, hindi y árabe. El idioma del PDF se elige por separado del idioma de la app."
+            "En 25 idiomas, los mismos que esta web. El idioma del PDF se elige por separado del idioma de la app."
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "¿Para qué profesiones está pensada la app?",
+      "Para todas las personas que necesitan que les confirmen sus horas en lugares distintos. En «Ajustes» eliges tu sector y se activan los campos adecuados. Puedes cambiar cada campo por separado."
+    ],
+    "krank": [
+      "¿Quién ve si anoto días de enfermedad?",
+      "Solo tú. Es voluntario, y no aparecen ni en el PDF ni en el widget ni en el calendario."
+    ],
+    "widgetOrt": "El lugar de trabajo solo se muestra si lo activas."
   },
   "datenschutz": {
     "titel": "Política de privacidad de HourNote",
@@ -237,6 +329,11 @@
     "beschreibung": "Aviso legal de la app HourNote y de este sitio web.",
     "h1": "Aviso legal",
     "lead": "Se aplica a la app HourNote y a este sitio web."
+  },
+  "agb": {
+    "titel": "HourNote: Condiciones generales",
+    "beschreibung": "HourNote: Uso gratuito y versión completa, Compra y pago, Información sobre el desistimiento, Modelo de formulario de desistimiento.",
+    "h1": "Condiciones generales"
   },
   "webDatenschutz": {
     "titel": "Este sitio web",

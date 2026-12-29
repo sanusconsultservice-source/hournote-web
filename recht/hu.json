@@ -201,5 +201,107 @@
         "Állapot: 2026. december. Ha a nyelvi változatok eltérnek egymástól, a német változat az irányadó, kivéve, ha kötelező jogszabály másként rendelkezik."
       ]
     }
+  ],
+  "agb": [
+    {
+      "titel": "Hatály és szolgáltató",
+      "absaetze": [
+        "Ezek a feltételek a(z) {app} alkalmazásra és a teljes verzió megvásárlására érvényesek. A szolgáltató:",
+        "{firma}\nTulajdonos: {inhaber}\n{strasse}\n{ort}\nNémetország\nTelefon: {telefon}\nE-mail: {email}",
+        "Az alkalmazást az Apple App Store áruházából vagy a Google Playről tölti le. Erre az áruház feltételei is érvényesek, az App Store esetében az Apple alkalmazásokra vonatkozó szabványos licencszerződése is. Törvényes fogyasztói jogai minden esetben megmaradnak."
+      ]
+    },
+    {
+      "titel": "Mit tud az alkalmazás",
+      "absaetze": [
+        "A(z) {app} segítségével rögzíti a munkaidejét, igazoltatja, és PDF-ként továbbadja. Az alkalmazás azzal számol, amit Ön beír. Ellenőrizze az adatait, mielőtt aláír vagy továbbad egy munkaidőlapot.",
+        "Azt, hogy elfogadnak-e telefonon készült aláírást, a cége és a munkahelye maga dönti el. Az alkalmazás nem helyettesíti a jogi vagy adótanácsadást."
+      ]
+    },
+    {
+      "titel": "Ingyenes használat és teljes verzió",
+      "absaetze": [
+        "Ingyenes egy munkaidőlap, vagyis egy hét egy munkahelyen, és egy üres lap nyomtatáshoz. Amit beírt, azt mindig megnézheti, módosíthatja, megoszthatja, mentheti és törölheti.",
+        "A teljes verzió egyszeri vásárlás, nem előfizetés. Ezzel tetszőleges számú munkaidőlapot hozhat létre, és tetszőleges számú üres lapot nyomtathat. Arra az áruházi fiókra érvényes, amellyel vásárolt. Az Apple és a Google között nem vihető át."
+      ]
+    },
+    {
+      "titel": "Vásárlás és fizetés",
+      "absaetze": [
+        "Az áruház a vásárlás előtt megmutatja az adókkal együtt számított árat. A szerződés akkor jön létre, amikor az áruházban megerősíti a vásárlást, és az áruház elfogadja. Az áruházi fiókján keresztül fizet, és onnan kapja a nyugtát is.",
+        "Az App Store-ban az Apple közvetíti a vásárlást. Ha az Európai Gazdasági Térségben a Google Playen vásárol, a Google feltételei szerint a Google Commerce Limited céggel köt szerződést.",
+        "A teljes verzió a vásárlás után azonnal elérhető."
+      ]
+    },
+    {
+      "titel": "Tájékoztató az elállásról",
+      "absaetze": [
+        "Elállási jog",
+        "Ön 14 napon belül jogosult indokolás nélkül elállni ettől a szerződéstől. Az elállási határidő a szerződés megkötésének napjától számított 14 nap elteltével jár le.",
+        "Ha Ön élni kíván elállási jogával, elállási szándékát tartalmazó egyértelmű nyilatkozatát (például postán vagy elektronikus úton küldött levél útján) köteles eljuttatni részünkre ({firma}, {inhaber}, {strasse}, {ort}, Németország, telefon: {telefon}, e-mail: {email}). Ebből a célból felhasználhatja a mellékelt elállási nyilatkozatmintát is, de ez nem kötelező.",
+        "Elállási jogát online is gyakorolhatja az alkalmazásban itt: „{einstellungen}” › „{widerruf}”. Ha ezt az online funkciót használja, haladéktalanul, tartós adathordozón (például e-mailben) visszaigazolást küldünk az elállási nyilatkozat tartalmáról, valamint beérkezésének napjáról és időpontjáról.",
+        "Ön határidőben gyakorolja elállási jogát, ha az elállási határidő lejárta előtt elküldi elállási nyilatkozatát.",
+        "Az elállás joghatásai",
+        "Ha Ön eláll ettől a szerződéstől, haladéktalanul, de legkésőbb az Ön elállási nyilatkozatának kézhezvételétől számított 14 napon belül visszatérítjük valamennyi, Ön által teljesített ellenszolgáltatást. A visszatérítés során az eredeti ügylet során alkalmazott fizetési móddal egyező fizetési módot alkalmazunk, kivéve, ha Ön más fizetési mód igénybevételéhez kifejezetten a hozzájárulását adja; e visszatérítési mód alkalmazásából kifolyólag Önt semmilyen többletköltség nem terheli."
+      ]
+    },
+    {
+      "titel": "Elállás az Apple-nél és a Google-nél",
+      "absaetze": [
+        "Az áruházon keresztül fizetett, ezért a visszatérítés is ott történik. A leggyorsabb, ha ott is kéri: az Apple-nél a reportaproblem.apple.com oldalon, a Google-nél a Google Play-fiókjában. Ha ez nem sikerül, írjon nekünk, és intézzük."
+      ]
+    },
+    {
+      "titel": "Elállási nyilatkozatminta",
+      "absaetze": [
+        "Csak a szerződéstől való elállási szándék esetén töltse ki és juttassa vissza.",
+        "Címzett: {firma}, {inhaber}, {strasse}, {ort}, Németország, e-mail: {email}\nAlulírott/ak (*) kijelentem/kijelentjük (*), hogy gyakorlom/gyakoroljuk (*) elállási jogomat/jogunkat (*) az alábbi termék/ek adásvételére (*) vagy az alábbi szolgáltatás nyújtására (*) irányuló szerződés tekintetében\nSzerződéskötés időpontja (*)/átvétel időpontja (*)\nA fogyasztó(k) neve\nA fogyasztó(k) címe\nA fogyasztó(k) aláírása (kizárólag papíron tett nyilatkozat esetén)\nKelt",
+        "(*) A nem kívánt rész törlendő."
+      ]
+    },
+    {
+      "titel": "Használati jog",
+      "absaetze": [
+        "Az alkalmazást saját készülékein magáncélra és munkához is használhatja. Másolni, módosítani vagy továbbadni pénzért csak annyiban szabad, amennyiben a törvény megengedi. A munkaidőlapjai az Önéi."
+      ]
+    },
+    {
+      "titel": "Frissítések és hibák",
+      "absaetze": [
+        "Biztosítjuk azokat a frissítéseket, amelyek ahhoz kellenek, hogy az alkalmazás a megállapodás szerint működjön és biztonságos maradjon. Telepítse őket, amint az áruházban megjelennek. Ha az alkalmazás hibás, a törvényes jogai érvényesek. Ilyenkor írjon nekünk: {email}."
+      ]
+    },
+    {
+      "titel": "Az adatai",
+      "absaetze": [
+        "A bejegyzései az Ön készülékén vannak, nem nálunk. Ezért nem tudjuk helyreállítani őket. Mentse őket rendszeresen a „{sichern}” gombbal, és őrizze meg a munkaidőlapjait, amíg szüksége van rájuk."
+      ]
+    },
+    {
+      "titel": "Felelősség",
+      "absaetze": [
+        "Korlátlanul felelünk szándékosság és súlyos gondatlanság esetén, az élet, a testi épség vagy az egészség megsértéséért, a német termékfelelősségi törvény szerint, valamint annyiban, amennyiben garanciát vállaltunk.",
+        "Egyszerű gondatlanság esetén csak akkor felelünk, ha olyan kötelezettséget sértünk meg, amely nélkül a szerződés nem teljesíthető, és amelyre Ön joggal számít. A felelősség ilyenkor az ilyen szerződéseknél jellemző és előre látható kárra korlátozódik. Egyebekben egyszerű gondatlanságért nem felelünk."
+      ]
+    },
+    {
+      "titel": "Módosítások",
+      "absaetze": [
+        "Ha módosítjuk ezeket a feltételeket, az új változat a későbbi vásárlásokra érvényes. A már megtett vásárlásra továbbra is az akkori feltételek vonatkoznak."
+      ]
+    },
+    {
+      "titel": "Jog és viták",
+      "absaetze": [
+        "A német jog érvényes az ENSZ adásvételi egyezményének kizárásával. Ha más országban él, megmarad az a védelem, amelyet annak az országnak a kötelező szabályai adnak.",
+        "Nem vagyunk kötelesek fogyasztói békéltető testület előtti eljárásban részt venni, és nem is veszünk részt benne."
+      ]
+    },
+    {
+      "titel": "Állapot",
+      "absaetze": [
+        "2026. december. Ha a nyelvi változatok eltérnek egymástól, a német változat az irányadó, kivéve, ha kötelező jogszabály másként rendelkezik."
+      ]
+    }
   ]
 }

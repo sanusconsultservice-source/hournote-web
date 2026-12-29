@@ -9,7 +9,8 @@
     "start": "Start",
     "support": "Hulp",
     "datenschutz": "Privacy",
-    "impressum": "Colofon"
+    "impressum": "Colofon",
+    "agb": "Algemene voorwaarden"
   },
   "start": {
     "titel": "HourNote: urenbriefje invullen, laten tekenen en als pdf versturen",
@@ -78,18 +79,51 @@
       ],
       [
         "monat",
-        "Maandoverzicht",
-        "Vergelijk je uren met je loonstrook."
+        "Maand en jaar",
+        "Contracturen, overuren, nacht-, zondags- en feestdaguren met grafieken. Zo vergelijk je makkelijk met je loonstrook."
       ],
       [
         "glocke",
-        "Herinnering",
-        "Als je wilt, waarschuwt je telefoon je voordat de laatste dienst eindigt en de handtekening nog ontbreekt."
+        "Herinneringen",
+        "Als je wilt, herinnert je telefoon je aan je volgende dienst, ontbrekende tijden en handtekeningen en inleverdata."
       ],
       [
         "papier",
         "Ook op papier",
         "Druk een leeg briefje af en vul het met de hand in. Een ingevuld papieren briefje bewaar je als foto."
+      ]
+    ],
+    "planTitel": "Diensten plannen, tijd bijhouden, overzicht houden",
+    "plan": [
+      [
+        "zeit",
+        "Tijd registreren",
+        "Begin, pauze en einde met één tik. Een lopende registratie blijft bewaard, ook als je de app sluit."
+      ],
+      [
+        "plan",
+        "Rooster",
+        "Eigen diensten met kleur en afkorting. Dagen en hele weken kopieer je met een voorbeeld, en het rooster vult nieuwe urenbriefjes vooraf in."
+      ],
+      [
+        "urlaub",
+        "Vakantie en tijd voor tijd",
+        "Tegoed, overdracht en resterende dagen in één oogopslag. Plus tijd-voor-tijd en je eigen soorten afwezigheid."
+      ],
+      [
+        "kalender",
+        "In je agenda",
+        "Als je wilt, staan je diensten ook in de agenda van je telefoon. Wijzig je een dienst, dan wijzigt de afspraak mee."
+      ],
+      [
+        "widget",
+        "Op je beginscherm",
+        "De widget toont je volgende dienst, je uren van deze week en wat er nog ontbreekt tot je contracturen."
+      ],
+      [
+        "versand",
+        "Snel verstuurd",
+        "Ontvanger, onderwerp en tekst zijn opgeslagen. Je ziet de pdf en de ontvanger nog een keer en bevestigt elke verzending zelf."
       ]
     ],
     "datenTitel": "Je gegevens staan op je telefoon",
@@ -100,7 +134,7 @@
     "freiPunkte": [
       "Je eerste urenbriefje, met handtekeningen en pdf",
       "Eén leeg briefje om af te drukken",
-      "Maandoverzicht en reservekopie",
+      "Rooster, overzichten en reservekopie",
       "Bekijken, wijzigen, delen en verwijderen wat je hebt ingevuld"
     ],
     "voll": "Volledige versie",
@@ -141,11 +175,11 @@
           ],
           [
             "Wat kan ik zonder aankoop blijven gebruiken?",
-            "Alles wat je hebt ingevuld, kun je altijd bekijken, wijzigen, delen, als reservekopie bewaren en verwijderen. Ook het maandoverzicht blijft gratis. De volledige versie heb je nodig voor elk volgend urenbriefje, ook voor een tweede werklocatie in dezelfde week, en voor meer lege briefjes om af te drukken."
+            "Alles wat je hebt ingevuld, kun je altijd bekijken, wijzigen, delen, als reservekopie bewaren en verwijderen. Ook rooster, vakantie, statistiek, herinneringen, agenda en widget blijven gratis. De volledige versie heb je nodig voor elk volgend urenbriefje, ook voor een tweede werklocatie in dezelfde week, en voor meer lege briefjes om af te drukken."
           ],
           [
             "Ik heb een nieuwe telefoon. Moet ik opnieuw kopen?",
-            "Nee, zolang je hetzelfde account in dezelfde store gebruikt. Open ‘{e}’ › ‘{v}’ en tik op ‘{k}’. Tussen Apple en Google kun je de aankoop niet overzetten."
+            "Nee, zolang je hetzelfde account in dezelfde store gebruikt. Open ‘Instellingen’ › ‘Volledige versie’ en tik op ‘Aankoop herstellen’. Tussen Apple en Google kun je de aankoop niet overzetten."
           ],
           [
             "Hoe krijg ik mijn geld terug?",
@@ -158,7 +192,7 @@
         [
           [
             "Hoe ondertekent de werklocatie?",
-            "Geef je telefoon even door. De persoon vult de eigen naam in en tekent met de vinger. Kan het bij jullie alleen op papier, druk het briefje dan af en zet het daarna met ‘{p}’ in het archief."
+            "Geef je telefoon even door. De persoon vult de eigen naam in en tekent met de vinger. Kan het bij jullie alleen op papier, druk het briefje dan af en zet het daarna met ‘Op papier ondertekend’ in het archief."
           ],
           [
             "Accepteert mijn bedrijf een handtekening op de telefoon?",
@@ -166,7 +200,7 @@
           ],
           [
             "Kan ik een ondertekend briefje nog wijzigen?",
-            "Ja, via ‘{a}’. Daarbij worden alle handtekeningen verwijderd en moeten beide partijen opnieuw tekenen. Zo klopt de handtekening altijd met de tijden op het briefje."
+            "Ja, via ‘Wijzigen’. De ondertekende versie blijft bewaard. Je begint een nieuwe, die beide partijen opnieuw moeten ondertekenen. Zo klopt de handtekening altijd met de tijden op het briefje."
           ],
           [
             "Hoe rekent de app nachtdiensten en pauzes?",
@@ -181,8 +215,49 @@
             "Ja. Je bewaart de foto bij de juiste week en werklocatie. De app leest de foto niet uit. Vul de uren zelf in, dan kloppen het totaal en het maandoverzicht."
           ],
           [
+            "Hoe verstuur ik urenbriefjes per e-mail?",
+            "Via ‘Week’ › ‘Per e-mail versturen’. Je kiest urenbriefjes en ontvanger en ziet voor het versturen wat naar wie gaat. Daarna gaat je mailprogramma open, versturen moet je zelf doen. Ontvangers sla je op via ‘Instellingen’ › ‘Contacten en favorieten’."
+          ],
+          [
+            "Moet ik elke week alles opnieuw invullen?",
+            "Nee. De app stelt werklocaties, diensten en pauzes voor die je vaak gebruikt. Er wordt niets ingevuld tot je erop tikt. Wat je vaak nodig hebt, markeer je onder ‘Contacten en favorieten’ met de ster. Dan staat het in elke keuzelijst vooraan."
+          ],
+          [
             "Voor welke beroepen is de app bedoeld?",
-            "Voor iedereen die zijn uren op wisselende locaties laat bevestigen. Onder ‘{e}’ kies je je branche, dan staan de passende velden aan. Elk veld kun je apart wijzigen."
+            "Voor iedereen die zijn uren op wisselende locaties laat bevestigen. Onder ‘Instellingen’ kies je je branche, dan staan de passende velden aan. Elk veld kun je apart wijzigen."
+          ]
+        ]
+      ],
+      [
+        "Rooster en tijdregistratie",
+        [
+          [
+            "Hoe werkt het rooster?",
+            "Open op de startpagina ‘Rooster’ en vul je diensten in. Met ‘Dagen kopiëren’ zet je dagen, weken of een heel ritme over, ook meerdere keren. De app vult nieuwe urenbriefjes daarmee vooraf in. Liep een dag anders, dan pas je die gewoon aan."
+          ],
+          [
+            "Kan ik mijn werktijd laten meelopen?",
+            "Ja, met ‘Tijd registreren’ op de startpagina. Je tikt bij begin, pauze en einde. De tijd loopt door, ook als je de app sluit of je telefoon opnieuw opstart. Aan het eind controleer je alles en zet je het in het urenbriefje."
+          ],
+          [
+            "Hoe houd ik mijn vakantie in de gaten?",
+            "Open in ‘Rooster’ de pagina ‘Vakantie en tijd voor tijd’ en vul in op hoeveel dagen je recht hebt. De app berekent wat er nog over is. Het aantal vind je in je contract, de app stelt niets voor."
+          ],
+          [
+            "Wie ziet het als ik ziektedagen invul?",
+            "Alleen jij. Het is vrijwillig, en ze staan niet in de pdf, niet in de widget en niet in de agenda."
+          ],
+          [
+            "Hoe komen mijn diensten in de agenda van mijn telefoon?",
+            "Via ‘Instellingen’ › ‘Agenda van je telefoon’ zet je dat aan en kies je een agenda. Wijzig je een dienst in de app, dan verandert ook de afspraak. Wijzigingen in de agenda komen niet terug in de app. Synchroniseert je agenda via een account, bijvoorbeeld bij Apple of Google, dan staan de diensten ook daar."
+          ],
+          [
+            "Is er een widget?",
+            "Ja, voor iPhone en Android. Houd het beginscherm ingedrukt en kies HourNote bij de widgets. Die toont je volgende dienst en de uren van de week. Wie op je beginscherm kijkt, ziet dat ook. De werklocatie zie je alleen als je dat aanzet."
+          ],
+          [
+            "Kan ik mijn uren als spreadsheet krijgen?",
+            "Ja. Open ‘Statistiek’ en tik op ‘Als spreadsheet delen’. De spreadsheet opent in Excel of Numbers en bevat elke dienst."
           ]
         ]
       ],
@@ -195,15 +270,15 @@
           ],
           [
             "Kan ik de app vergrendelen?",
-            "Ja. Onder ‘{e}’ zet je Face ID, Touch ID, vingerafdruk of de code van je apparaat aan. De app vraagt er dan om bij het openen en na een pauze."
+            "Ja. Onder ‘Instellingen’ zet je Face ID, Touch ID, vingerafdruk of de code van je apparaat aan. De app vraagt er dan om bij het openen en na een pauze."
           ],
           [
             "Hoe maak ik een reservekopie van mijn urenbriefjes?",
-            "Tik onder ‘{e}’ op ‘{s}’ en bewaar het bestand op een plek die je vertrouwt. Het bestand is niet versleuteld en bevat ook handtekeningen en foto’s."
+            "Tik onder ‘Instellingen’ op ‘Reservekopie maken’ en bewaar het bestand op een plek die je vertrouwt. Het bestand is niet versleuteld en bevat ook handtekeningen en foto’s. Het is alleen beveiligd als je bij het maken van de kopie een wachtwoord instelt."
           ],
           [
             "Hoe stap ik over op een nieuwe telefoon?",
-            "Maak een reservekopie op het oude apparaat, zet het bestand over naar het nieuwe en tik daar onder ‘{e}’ op ‘{r}’."
+            "Maak een reservekopie op het oude apparaat, zet het bestand over naar het nieuwe en tik daar onder ‘Instellingen’ op ‘Reservekopie terugzetten’."
           ],
           [
             "Wat gebeurt er als ik de app verwijder?",
@@ -219,12 +294,29 @@
             "Op iPhones en iPads vanaf versie 16 van het besturingssysteem en op Android-apparaten vanaf Android 8."
           ],
           [
+            "Kan ik de letters groter maken?",
+            "Ja, in de instellingen van je toestel bij weergave of toegankelijkheid. De app neemt die grootte over."
+          ],
+          [
+            "Ik krijg geen herinnering. Hoe komt dat?",
+            "Zet ze aan via ‘Instellingen’ › ‘Herinneringen’ en sta meldingen van de app toe in de instellingen van je toestel. Een energiebesparende modus kan ze vertragen."
+          ],
+          [
             "In welke talen is HourNote er?",
-            "In tien talen: Duits, Engels, Spaans, Frans, Portugees, Russisch, Chinees, Japans, Hindi en Arabisch. De taal van de pdf kies je los van de taal van de app."
+            "In 25 talen, dezelfde als deze website. De taal van de pdf kies je los van de taal van de app."
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Voor welke beroepen is de app bedoeld?",
+      "Voor iedereen die zijn uren op wisselende locaties laat bevestigen. Onder ‘Instellingen’ kies je je branche, dan staan de passende velden aan. Elk veld kun je apart wijzigen."
+    ],
+    "krank": [
+      "Wie ziet het als ik ziektedagen invul?",
+      "Alleen jij. Het is vrijwillig, en ze staan niet in de pdf, niet in de widget en niet in de agenda."
+    ],
+    "widgetOrt": "De werklocatie zie je alleen als je dat aanzet."
   },
   "datenschutz": {
     "titel": "Privacyverklaring van HourNote",
@@ -237,6 +329,11 @@
     "beschreibung": "Colofon van de app HourNote en deze website.",
     "h1": "Colofon",
     "lead": "Dit geldt voor de app HourNote en voor deze website."
+  },
+  "agb": {
+    "titel": "HourNote: Algemene voorwaarden",
+    "beschreibung": "HourNote: Gratis en volledige versie, Aankoop en betaling, Informatie over herroeping, Modelformulier voor herroeping.",
+    "h1": "Algemene voorwaarden"
   },
   "webDatenschutz": {
     "titel": "Deze website",
@@ -258,7 +355,5 @@
     "link": "Naar de startpagina"
   },
   "storeApple": "HourNote downloaden in de App Store",
-  "storeGoogle": "HourNote downloaden via Google Play",
-  "nochNicht": "De app is er nog niet in het Nederlands. Voorlopig kun je hem bijvoorbeeld in het Engels gebruiken.",
-  "bilderEnglisch": "Beelden uit de Engelse versie van de app. Alle namen en tijden zijn verzonnen."
+  "storeGoogle": "HourNote downloaden via Google Play"
 }

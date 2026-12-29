@@ -201,5 +201,107 @@
         "Aggiornamento: dicembre 2026. Se le versioni linguistiche differiscono, vale quella tedesca, salvo che norme inderogabili prevedano altro."
       ]
     }
+  ],
+  "agb": [
+    {
+      "titel": "Ambito e fornitore",
+      "absaetze": [
+        "Queste condizioni valgono per l’app {app} e per l’acquisto della versione completa. Il fornitore è:",
+        "{firma}\nTitolare: {inhaber}\n{strasse}\n{ort}\nGermania\nTelefono: {telefon}\nE-mail: {email}",
+        "Scarichi l’app dall’App Store di Apple o da Google Play. Valgono anche le condizioni dello store e, per l’App Store, il contratto di licenza standard di Apple per le app. I tuoi diritti di legge come consumatore restano in ogni caso invariati."
+      ]
+    },
+    {
+      "titel": "Che cosa fa l’app",
+      "absaetze": [
+        "Con {app} registri le ore di lavoro, le fai confermare e le consegni in PDF. L’app calcola con ciò che inserisci. Controlla i tuoi dati prima di firmare o consegnare un foglio ore.",
+        "La tua azienda e il luogo di lavoro decidono da sé se accettare una firma sul telefono. L’app non sostituisce una consulenza legale o fiscale."
+      ]
+    },
+    {
+      "titel": "Uso gratuito e versione completa",
+      "absaetze": [
+        "Sono gratuiti un foglio ore, cioè una settimana in un luogo di lavoro, e un foglio in bianco da stampare. Puoi sempre vedere, modificare, condividere, salvare ed eliminare ciò che hai inserito.",
+        "La versione completa è un acquisto unico, non un abbonamento. Ti permette di creare tutti i fogli ore che vuoi e di stampare tutti i fogli in bianco che vuoi. Vale per l’account dello store con cui hai acquistato. Non può essere trasferita tra Apple e Google."
+      ]
+    },
+    {
+      "titel": "Acquisto e pagamento",
+      "absaetze": [
+        "Lo store ti mostra il prezzo, tasse incluse, prima dell’acquisto. Il contratto si conclude quando confermi l’acquisto nello store e questo lo accetta. Paghi con il tuo account dello store, da cui ricevi anche la ricevuta.",
+        "Nell’App Store, Apple fa da intermediario per l’acquisto. Se acquisti su Google Play nello Spazio economico europeo, secondo le condizioni di Google concludi il contratto con Google Commerce Limited.",
+        "La versione completa è sbloccata subito dopo l’acquisto."
+      ]
+    },
+    {
+      "titel": "Informazioni sul recesso",
+      "absaetze": [
+        "Diritto di recesso",
+        "Lei ha il diritto di recedere dal contratto, senza indicarne le ragioni, entro 14 giorni. Il periodo di recesso scade dopo 14 giorni dal giorno della conclusione del contratto.",
+        "Per esercitare il diritto di recesso, Lei è tenuto a informarci ({firma}, {inhaber}, {strasse}, {ort}, Germania, telefono: {telefon}, e-mail: {email}) della Sua decisione di recedere dal presente contratto tramite una dichiarazione esplicita (ad esempio lettera inviata per posta o posta elettronica). A tal fine può utilizzare il modulo tipo di recesso allegato, ma non è obbligatorio.",
+        "Può esercitare il diritto di recesso anche online nell’app, in «{einstellungen}» › «{widerruf}». Se utilizza questa funzione online, Le invieremo senza indugio, su un supporto durevole (ad esempio per posta elettronica), una conferma di ricevimento con il contenuto della dichiarazione di recesso nonché la data e l’ora del suo ricevimento.",
+        "Per rispettare il termine di recesso, è sufficiente che Lei invii la comunicazione relativa all’esercizio del diritto di recesso prima della scadenza del periodo di recesso.",
+        "Effetti del recesso",
+        "Se Lei recede dal presente contratto, Le saranno rimborsati tutti i pagamenti che ha effettuato a nostro favore, senza indebito ritardo e in ogni caso non oltre 14 giorni dal giorno in cui siamo informati della Sua decisione di recedere dal presente contratto. Detti rimborsi saranno effettuati utilizzando lo stesso mezzo di pagamento da Lei usato per la transazione iniziale, salvo che Lei non abbia espressamente convenuto altrimenti; in ogni caso, non dovrà sostenere alcun costo quale conseguenza di tale rimborso."
+      ]
+    },
+    {
+      "titel": "Recesso con Apple e Google",
+      "absaetze": [
+        "Hai pagato tramite lo store, quindi anche il rimborso passa da lì. La via più rapida è chiederlo anche lì: ad Apple su reportaproblem.apple.com, a Google nel tuo account Google Play. Se non funziona, scrivici e ce ne occupiamo noi."
+      ]
+    },
+    {
+      "titel": "Modulo tipo di recesso",
+      "absaetze": [
+        "Compilare e restituire il presente modulo solo se si desidera recedere dal contratto.",
+        "Destinatario: {firma}, {inhaber}, {strasse}, {ort}, Germania, e-mail: {email}\nCon la presente io/noi (*) notifichiamo il recesso dal mio/nostro (*) contratto di vendita dei seguenti beni (*)/servizi (*)\nOrdinato il (*)/ricevuto il (*)\nNome del/dei consumatore(i)\nIndirizzo del/dei consumatore(i)\nFirma del/dei consumatore(i) (solo se il presente modulo è notificato in versione cartacea)\nData",
+        "(*) Cancellare la dicitura inutile."
+      ]
+    },
+    {
+      "titel": "Diritto d’uso",
+      "absaetze": [
+        "Puoi usare l’app sui tuoi dispositivi per scopi privati e di lavoro. Puoi copiarla, modificarla o rivenderla solo nei limiti consentiti dalla legge. I tuoi fogli ore appartengono a te."
+      ]
+    },
+    {
+      "titel": "Aggiornamenti e difetti",
+      "absaetze": [
+        "Forniamo gli aggiornamenti necessari perché l’app funzioni come concordato e resti sicura. Installali appena sono nello store. Se l’app ha un difetto, valgono i tuoi diritti di legge. In tal caso scrivici a {email}."
+      ]
+    },
+    {
+      "titel": "I tuoi dati",
+      "absaetze": [
+        "Ciò che inserisci si trova sul tuo dispositivo, non da noi. Per questo non possiamo ripristinarlo. Salvalo regolarmente con «{sichern}» e conserva i fogli ore finché ti servono."
+      ]
+    },
+    {
+      "titel": "Responsabilità",
+      "absaetze": [
+        "Rispondiamo senza limiti in caso di dolo e colpa grave, di danni alla vita, al corpo o alla salute, secondo la legge tedesca sulla responsabilità per danno da prodotti e nella misura in cui abbiamo prestato una garanzia.",
+        "In caso di colpa lieve rispondiamo solo se violiamo un obbligo senza il quale il contratto non può essere adempiuto e sul quale puoi fare affidamento. La responsabilità è allora limitata al danno tipico e prevedibile per questo tipo di contratto. Per il resto non rispondiamo per colpa lieve."
+      ]
+    },
+    {
+      "titel": "Modifiche",
+      "absaetze": [
+        "Se modifichiamo queste condizioni, la nuova versione vale per gli acquisti successivi. Per un acquisto già fatto continuano a valere le condizioni di allora."
+      ]
+    },
+    {
+      "titel": "Diritto applicabile e controversie",
+      "absaetze": [
+        "Si applica il diritto tedesco, esclusa la Convenzione ONU sulla vendita. Se vivi in un altro Paese, conservi la tutela che ti danno le norme inderogabili di quel Paese.",
+        "Non siamo obbligati a partecipare a procedure di risoluzione delle controversie davanti a un organismo di conciliazione per i consumatori e non vi partecipiamo."
+      ]
+    },
+    {
+      "titel": "Aggiornamento",
+      "absaetze": [
+        "Dicembre 2026. Se le versioni linguistiche differiscono, vale quella tedesca, salvo che norme inderogabili prevedano altro."
+      ]
+    }
   ]
 }
