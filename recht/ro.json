@@ -72,6 +72,10 @@
         "Profil: nume, profesie, firmă, număr de telefon, număr de angajat și număr de înmatriculare.",
         "Locuri de muncă: denumire, adresă, număr de telefon, departament sau centru de cost, persoană de contact cu funcția ei, fus orar și distanță.",
         "Fișe de pontaj: data, începutul, sfârșitul și pauzele, denumirea turei, observații și câmpurile pe care le activezi, de exemplu drumul la muncă, timpul de deplasare, garda, comanda, lucrările efectuate și materialele.",
+        "Plan de ture și concediu: ture planificate cu ore și loc de muncă, zile libere, concediu, timp liber compensatoriu, absențe proprii, zilele de concediu care ți se cuvin și notițele tale despre ele.",
+        "Zile de boală, doar dacă le introduci. Acestea sunt date despre sănătatea ta. Ele servesc numai evidenței tale proprii și nu apar în PDF, în widget, în notificări sau în calendarul telefonului tău.",
+        "Contacte: numele, funcția, numărul de telefon și adresa de e-mail ale angajatorilor, persoanelor de contact și destinatarilor, precum și secții și termene de predare.",
+        "Înregistrarea timpului și trimiterea: începutul și pauzele unei înregistrări în curs, precum și când ai trimis ce fișă de pontaj la ce adresă.",
         "Cheltuieli și fotografii: data, scopul, suma și moneda unei cheltuieli, fotografii ale bonurilor, ale rezultatelor lucrării și ale fișelor pe hârtie, precum și textele scrise de tine sub ele.",
         "Echipă: numele și orele de lucru ale persoanelor pe care le introduci într-o fișă de pontaj comună.",
         "Date din contract: norma de ore, sporurile și sărbătorile legale, dacă le introduci. Aplicația calculează din ele doar situația ta proprie. Ele nu apar în PDF.",
@@ -108,6 +112,7 @@
       "titel": "Date despre alte persoane",
       "absaetze": [
         "Pe o fișă de pontaj pot apărea date despre alte persoane, de exemplu numele, funcția și semnătura persoanei care îți confirmă orele. Introdu doar ce este necesar pentru fișa de pontaj. Pentru aceste date răspunzi tu, iar la utilizarea profesională, după caz, și firma ta.",
+        "Salvează contacte doar în măsura în care ai nevoie de ele pentru fișele tale de pontaj, de preferință adrese profesionale.",
         "Dacă ții o fișă de pontaj pentru o echipă, în ea apar numele și orele de lucru ale colegilor tăi. Clarifică din timp cu firma ta dacă ai voie să faci asta și dă fișa doar acolo unde trebuie să ajungă.",
         "Nu fotografia pe nimeni fără acord și nimic confidențial, de exemplu documentele clienților sau zonele în care fotografierea este interzisă.",
         "Nu introduce date despre pacienți, rezidenți sau clienți care nu au ce căuta pe o fișă de pontaj."
@@ -117,16 +122,19 @@
       "titel": "Când partajezi, tipărești sau faci o copie de siguranță",
       "absaetze": [
         "La partajare, aplicația transmite PDF-ul gata creat aplicației pe care o alegi, de exemplu unui program de e-mail sau WhatsApp. La tipărire, el ajunge la serviciul de tipărire al dispozitivului. Din acel moment se aplică regulile furnizorului și ale destinatarului respectiv.",
+        "Dacă trimiți prin e-mail, aplicația deschide programul tău de e-mail cu destinatarul, subiectul, textul și PDF-ul. De trimis trebuie să îl trimiți tu. Aplicația nu are acces la căsuța ta de e-mail și nu citește e-mailuri.",
         "Exemplarul pentru locul de muncă nu conține drumul la muncă, absența de acasă, numărul de angajat și numărul de înmatriculare, nici cheltuielile și fotografiile. Exemplarul pentru firmă le conține. Dacă pe fișă este trecută o echipă, ambele exemplare conțin numele și orele ei de lucru.",
-        "Cu „Creează copie de siguranță” creezi un fișier cu toate înregistrările, semnăturile și fotografiile. Nu este criptat. Păstrează-l într-un loc în care ai încredere."
+        "Cu „Creează copie de siguranță” creezi un fișier cu toate înregistrările, semnăturile și fotografiile. Nu este criptat. Păstrează-l într-un loc în care ai încredere. Este protejat doar dacă setezi o parolă la crearea copiei."
       ]
     },
     {
       "titel": "Permisiuni și notificări",
       "absaetze": [
-        "Aplicația cere permisiunea pentru notificări abia când activezi un memento. Mementourile sunt planificate chiar de dispozitivul tău, fără server. În notificare apare numele locului de muncă. În funcție de setările dispozitivului, acesta poate fi vizibil pe ecranul de blocare.",
-        "Aplicația folosește camera și fotografiile numai când adaugi o fotografie. În funcție de dispozitiv, ți se cere atunci permisiunea pentru cameră. Aplicația nu accesează locația, microfonul sau contactele.",
-        "Dacă activezi această opțiune, aplicația se deschide numai cu Face ID, Touch ID, amprentă sau codul dispozitivului. Verificarea este făcută de sistemul de operare. Aplicația află doar dacă a reușit și nu primește date despre față sau amprente."
+        "Aplicația cere permisiunea pentru notificări abia când activezi un memento. Mementourile sunt planificate chiar de dispozitivul tău, fără server. În notificare pot apărea tura, ora, locul de muncă și angajatorul. În funcție de setările dispozitivului, acestea pot fi vizibile pe ecranul de blocare.",
+        "Aplicația folosește camera și fotografiile numai când adaugi o fotografie. În funcție de dispozitiv, ți se cere atunci permisiunea pentru cameră. Aplicația nu accesează locația, microfonul sau agenda de contacte a dispozitivului.",
+        "Dacă activezi această opțiune, aplicația se deschide numai cu Face ID, Touch ID, amprentă sau codul dispozitivului. Verificarea este făcută de sistemul de operare. Aplicația află doar dacă a reușit și nu primește date despre față sau amprente.",
+        "Calendar: aplicația cere acces la calendarul tău numai dacă activezi această opțiune. Ea îți trece turele acolo și modifică sau șterge doar evenimentele pe care le-a creat chiar ea. Locul de muncă și concediul se adaugă numai dacă alegi asta. Nu analizează alte evenimente și nu le transmite nicăieri. Dacă un cont, de exemplu de la Apple, Google sau firma ta, administrează calendarul, dispozitivul tău transmite turele și acolo. Cine vede acest calendar le vede atunci și pe ele.",
+        "Widget: dacă îl pui pe ecranul principal, următoarea ta tură, orele săptămânii și o înregistrare a timpului în curs sunt vizibile acolo pentru oricine, chiar și când aplicația este blocată. Locul de muncă apare doar dacă activezi această opțiune."
       ]
     },
     {
@@ -140,7 +148,8 @@
       "absaetze": [
         "Primești aplicația prin App Store de la Apple sau prin Google Play. La descărcare, plată și actualizare, operatorul respectiv prelucrează date, de exemplu contul tău, datele de plată și ora. Pentru aceasta răspunde el însuși. Se aplică politicile de confidențialitate ale Apple (apple.com/legal/privacy) și Google (policies.google.com/privacy).",
         "De la operatori primim rapoarte de vânzări și, la comenzi individuale, putem vedea date precum numărul comenzii, ora, suma și țara, de exemplu pentru o rambursare. Nu primim date de plată precum numere de cont sau de card. Temeiurile juridice sunt art. 6 alin. (1) lit. b RGPD (contract) și lit. c RGPD (obligații fiscale).",
-        "Dacă ai permis pe dispozitiv partajarea datelor de diagnosticare cu dezvoltatorii de aplicații, Apple și Google ne pun la dispoziție rapoarte de blocare. Ele conțin date tehnice, precum modelul dispozitivului și versiunea sistemului de operare, dar nu fișe de pontaj. Temeiul juridic este interesul nostru legitim pentru o aplicație fără erori (art. 6 alin. (1) lit. f RGPD). Poți dezactiva oricând această opțiune în setările dispozitivului."
+        "Dacă ai permis pe dispozitiv partajarea datelor de diagnosticare cu dezvoltatorii de aplicații, Apple și Google ne pun la dispoziție rapoarte de blocare. Ele conțin date tehnice, precum modelul dispozitivului și versiunea sistemului de operare, dar nu fișe de pontaj. Temeiul juridic este interesul nostru legitim pentru o aplicație fără erori (art. 6 alin. (1) lit. f RGPD). Poți dezactiva oricând această opțiune în setările dispozitivului.",
+        "Dacă evaluezi aplicația, recenzia ajunge la Apple sau Google. Fereastra pentru aceasta poate apărea de la sine după ce trimiți o fișă de pontaj semnată. Aplicația nu află dacă ai completat-o. Putem citi recenziile publicate și putem răspunde la ele, ca oricine altcineva."
       ]
     },
     {
@@ -154,6 +163,7 @@
       "titel": "Când ne scrii",
       "absaetze": [
         "Dacă ne scrii un e-mail, prelucrăm adresa și conținutul pentru a-ți răspunde. Temeiul juridic este art. 6 alin. (1) lit. b RGPD, dacă este vorba despre cumpărarea ta, altfel art. 6 alin. (1) lit. f RGPD. Interesul nostru legitim este să răspundem la întrebări și să îmbunătățim aplicația.",
+        "Dacă deschizi e-mailul din aplicație, versiunea aplicației, modelul dispozitivului, sistemul de operare și limba sunt deja trecute în el. Dacă te retragi dintr-o cumpărare, conține în schimb numele tău și, dacă îl indici, numărul comenzii. Vezi totul înainte și trimiți singur e-mailul.",
         "Căsuța noastră de e-mail se află la Google (Gmail). Astfel, datele pot fi transferate în SUA. Mai multe detalii găsești în politica de confidențialitate Google (policies.google.com/privacy).",
         "Ștergem mesajele imediat ce nu mai avem nevoie de ele și niciun termen legal de păstrare nu se opune. Te rugăm să nu ne trimiți fișe de pontaj completate."
       ]
@@ -162,7 +172,7 @@
       "titel": "Cât timp rămân datele",
       "absaetze": [
         "Înregistrările tale rămân pe dispozitiv până le ștergi. Poți șterge separat fișe de pontaj, locuri de muncă și ture sau, în „Setări”, toate datele deodată. Și dacă ștergi aplicația, datele ei sunt șterse de pe dispozitiv.",
-        "Fac excepție copiile pe care le-ai creat înainte: PDF-uri partajate, fișiere cu copii de siguranță și copii de siguranță ale dispozitivului."
+        "Fac excepție copiile pe care le-ai creat înainte: PDF-uri partajate, e-mailuri trimise, fișiere cu copii de siguranță și copii de siguranță ale dispozitivului. Aplicația șterge turele din calendarul telefonului tău când dezactivezi calendarul în aplicație sau când ștergi toate datele. Dacă ștergi doar aplicația, ele rămân în calendar."
       ]
     },
     {

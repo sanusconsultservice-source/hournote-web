@@ -72,6 +72,10 @@
         "Hồ sơ: tên, công việc, công ty, số điện thoại, mã nhân viên và biển số xe.",
         "Nơi làm việc: tên, địa chỉ, số điện thoại, bộ phận hoặc trung tâm chi phí, người liên hệ và chức vụ, múi giờ và khoảng cách.",
         "Bảng chấm công: ngày, giờ bắt đầu, giờ kết thúc và giờ giải lao, tên ca, ghi chú và các mục bạn bật thêm, chẳng hạn quãng đường đi làm, thời gian di chuyển, thời gian trực, đơn hàng, việc đã làm và vật tư.",
+        "Lịch ca và nghỉ phép: các ca đã xếp kèm giờ và nơi làm việc, ngày nghỉ, nghỉ phép, nghỉ bù, các loại vắng mặt riêng, số ngày phép bạn được hưởng và ghi chú của bạn về chúng.",
+        "Ngày nghỉ ốm, chỉ khi bạn nhập. Đây là thông tin về sức khỏe của bạn. Chúng chỉ phục vụ phần tổng quan của riêng bạn và không xuất hiện trong PDF, tiện ích, thông báo hay lịch trên điện thoại của bạn.",
+        "Liên hệ: tên, chức vụ, số điện thoại và địa chỉ email của công ty, người liên hệ và người nhận, cùng với bộ phận và hạn nộp.",
+        "Chấm giờ và gửi: giờ bắt đầu và giờ giải lao của lần chấm giờ đang chạy, cùng với việc bạn đã gửi bảng chấm công nào đến địa chỉ nào và khi nào.",
         "Chi phí và ảnh: ngày, mục đích, số tiền và loại tiền của khoản chi, ảnh hóa đơn, ảnh kết quả công việc và ảnh bảng chấm công giấy, cùng chú thích ảnh của bạn.",
         "Nhóm: tên và giờ làm của những người bạn ghi trên bảng chấm công chung.",
         "Thông tin hợp đồng: giờ định mức, phụ cấp và ngày lễ, nếu bạn nhập. Ứng dụng chỉ dùng chúng để tính phần tổng quan của riêng bạn. Chúng không xuất hiện trong PDF.",
@@ -108,6 +112,7 @@
       "titel": "Thông tin về người khác",
       "absaetze": [
         "Bảng chấm công có thể chứa thông tin về người khác, chẳng hạn tên, chức vụ và chữ ký của người xác nhận giờ của bạn. Chỉ nhập những gì cần cho bảng chấm công. Bạn chịu trách nhiệm về các thông tin này, và khi dùng cho công việc thì có thể cả công ty của bạn.",
+        "Chỉ lưu những liên hệ bạn cần cho bảng chấm công, tốt nhất là địa chỉ công việc.",
         "Nếu bạn lập bảng chấm công cho một nhóm, trong đó có tên và giờ làm của đồng nghiệp. Hãy hỏi trước công ty xem bạn có được phép không, và chỉ chuyển bảng cho nơi cần nhận.",
         "Không chụp ai khi chưa được đồng ý và không chụp thông tin mật, chẳng hạn hồ sơ của khách hàng hoặc khu vực cấm chụp ảnh.",
         "Không nhập thông tin về bệnh nhân, người được chăm sóc hoặc khách hàng nếu không cần cho bảng chấm công."
@@ -117,16 +122,19 @@
       "titel": "Khi bạn chia sẻ, in hoặc sao lưu",
       "absaetze": [
         "Khi chia sẻ, ứng dụng chuyển PDF đã hoàn thành cho ứng dụng bạn chọn, ví dụ ứng dụng email hoặc WhatsApp. Khi in, PDF được gửi đến dịch vụ in của thiết bị. Từ đó, quy định của nhà cung cấp tương ứng và của người nhận được áp dụng.",
+        "Khi bạn gửi qua email, ứng dụng mở ứng dụng email của bạn với người nhận, tiêu đề, nội dung và PDF. Bạn phải tự gửi. Ứng dụng không có quyền truy cập hộp thư của bạn và không đọc email nào.",
         "Bản cho nơi làm việc không có quãng đường đi làm, thời gian xa nhà, mã nhân viên, biển số xe, chi phí và ảnh. Bản cho công ty có các thông tin này. Nếu bảng có nhóm, cả hai bản đều có tên và giờ làm của nhóm.",
-        "Với “Sao lưu dữ liệu”, bạn tạo một tệp chứa mọi nội dung, chữ ký và ảnh. Tệp này không được mã hóa. Hãy cất ở nơi bạn tin tưởng."
+        "Với “Sao lưu dữ liệu”, bạn tạo một tệp chứa mọi nội dung, chữ ký và ảnh. Tệp này không được mã hóa. Hãy cất ở nơi bạn tin tưởng. Tệp chỉ được bảo vệ khi bạn đặt mật khẩu lúc sao lưu."
       ]
     },
     {
       "titel": "Quyền truy cập và thông báo",
       "absaetze": [
-        "Ứng dụng chỉ xin quyền gửi thông báo khi bạn bật lời nhắc. Thiết bị của bạn tự lên lịch nhắc, không cần máy chủ. Thông báo có tên nơi làm việc. Tùy cài đặt thiết bị, tên này có thể hiện trên màn hình khóa.",
-        "Ứng dụng chỉ dùng máy ảnh và ảnh khi bạn thêm ảnh. Tùy thiết bị, bạn sẽ được hỏi quyền dùng máy ảnh. Ứng dụng không truy cập vị trí, micrô và danh bạ.",
-        "Nếu bạn bật tính năng này, ứng dụng chỉ mở bằng Face ID, Touch ID, vân tay hoặc mã của thiết bị. Hệ điều hành thực hiện việc kiểm tra. Ứng dụng chỉ biết kiểm tra có đạt hay không và không nhận dữ liệu khuôn mặt hay vân tay."
+        "Ứng dụng chỉ xin quyền gửi thông báo khi bạn bật lời nhắc. Thiết bị của bạn tự lên lịch nhắc, không cần máy chủ. Thông báo có thể có ca, giờ, nơi làm việc và công ty. Tùy cài đặt thiết bị, nội dung này có thể hiện trên màn hình khóa.",
+        "Ứng dụng chỉ dùng máy ảnh và ảnh khi bạn thêm ảnh. Tùy thiết bị, bạn sẽ được hỏi quyền dùng máy ảnh. Ứng dụng không truy cập vị trí, micrô và danh bạ trên thiết bị của bạn.",
+        "Nếu bạn bật tính năng này, ứng dụng chỉ mở bằng Face ID, Touch ID, vân tay hoặc mã của thiết bị. Hệ điều hành thực hiện việc kiểm tra. Ứng dụng chỉ biết kiểm tra có đạt hay không và không nhận dữ liệu khuôn mặt hay vân tay.",
+        "Lịch: ứng dụng chỉ xin quyền truy cập lịch khi bạn bật tính năng này. Ứng dụng ghi các ca của bạn vào đó và chỉ sửa hoặc xóa những sự kiện do chính nó tạo. Nơi làm việc và nghỉ phép chỉ được thêm khi bạn chọn. Ứng dụng không phân tích các sự kiện khác và không gửi chúng đi đâu. Nếu lịch thuộc về một tài khoản, chẳng hạn của Apple, Google hoặc công ty bạn, thiết bị của bạn cũng chuyển các ca đến đó. Ai xem được lịch này thì cũng xem được các ca.",
+        "Tiện ích: nếu bạn đặt tiện ích lên màn hình chính, ca tiếp theo, số giờ trong tuần và lần chấm giờ đang chạy sẽ hiện công khai ở đó, kể cả khi ứng dụng đang khóa. Tiện ích chỉ hiện nơi làm việc khi bạn bật mục đó."
       ]
     },
     {
@@ -140,7 +148,8 @@
       "absaetze": [
         "Bạn nhận ứng dụng qua App Store của Apple hoặc Google Play. Khi tải xuống, thanh toán và cập nhật, đơn vị vận hành xử lý các dữ liệu như tài khoản khách hàng, thông tin thanh toán và thời điểm. Đơn vị đó tự chịu trách nhiệm về việc này. Chính sách quyền riêng tư của Apple (apple.com/legal/privacy) và Google (policies.google.com/privacy) được áp dụng.",
         "Chúng tôi nhận báo cáo bán hàng từ các đơn vị vận hành và có thể xem thông tin của từng đơn như mã đơn, thời điểm, số tiền và quốc gia, ví dụ để hoàn tiền. Chúng tôi không nhận thông tin thanh toán như số tài khoản hay số thẻ. Cơ sở pháp lý là Điều 6 khoản 1 điểm b GDPR (hợp đồng) và điểm c GDPR (nghĩa vụ thuế).",
-        "Nếu bạn cho phép thiết bị chia sẻ dữ liệu chẩn đoán với nhà phát triển ứng dụng, Apple và Google cung cấp cho chúng tôi báo cáo sự cố. Báo cáo có thông tin kỹ thuật như kiểu thiết bị và phiên bản hệ điều hành, nhưng không có bảng chấm công. Cơ sở pháp lý là lợi ích chính đáng của chúng tôi về một ứng dụng không có lỗi (Điều 6 khoản 1 điểm f GDPR). Bạn có thể tắt bất cứ lúc nào trong cài đặt thiết bị."
+        "Nếu bạn cho phép thiết bị chia sẻ dữ liệu chẩn đoán với nhà phát triển ứng dụng, Apple và Google cung cấp cho chúng tôi báo cáo sự cố. Báo cáo có thông tin kỹ thuật như kiểu thiết bị và phiên bản hệ điều hành, nhưng không có bảng chấm công. Cơ sở pháp lý là lợi ích chính đáng của chúng tôi về một ứng dụng không có lỗi (Điều 6 khoản 1 điểm f GDPR). Bạn có thể tắt bất cứ lúc nào trong cài đặt thiết bị.",
+        "Nếu bạn đánh giá ứng dụng, đánh giá được gửi tới Apple hoặc Google. Cửa sổ đánh giá có thể tự hiện ra sau khi bạn chia sẻ một bảng chấm công đã ký. Ứng dụng không biết bạn có điền hay không. Chúng tôi có thể đọc và trả lời các đánh giá đã công khai như mọi người khác."
       ]
     },
     {
@@ -154,6 +163,7 @@
       "titel": "Khi bạn viết cho chúng tôi",
       "absaetze": [
         "Khi bạn gửi email, chúng tôi xử lý địa chỉ và nội dung để trả lời bạn. Cơ sở pháp lý là Điều 6 khoản 1 điểm b GDPR nếu liên quan đến giao dịch mua của bạn, nếu không là Điều 6 khoản 1 điểm f GDPR. Lợi ích chính đáng của chúng tôi là trả lời câu hỏi và cải thiện ứng dụng.",
+        "Nếu bạn mở email từ trong ứng dụng, phiên bản ứng dụng, mẫu thiết bị, hệ điều hành và ngôn ngữ đã được ghi sẵn. Nếu bạn rút khỏi việc mua, thay vào đó email chứa tên của bạn và mã đơn hàng nếu bạn cung cấp. Bạn thấy toàn bộ nội dung trước và tự gửi email.",
         "Hộp thư của chúng tôi nằm ở Google (Gmail). Dữ liệu có thể được chuyển sang Hoa Kỳ. Chi tiết có trong chính sách quyền riêng tư của Google (policies.google.com/privacy).",
         "Chúng tôi xóa thư ngay khi không còn cần và không có thời hạn lưu giữ theo luật. Vui lòng không gửi cho chúng tôi bảng chấm công đã điền."
       ]
@@ -162,7 +172,7 @@
       "titel": "Dữ liệu được giữ bao lâu",
       "absaetze": [
         "Nội dung bạn nhập ở lại trên thiết bị cho đến khi bạn xóa. Bạn có thể xóa từng bảng chấm công, nơi làm việc và ca, hoặc xóa mọi dữ liệu cùng lúc trong “Cài đặt”. Khi bạn gỡ ứng dụng, dữ liệu của ứng dụng cũng bị xóa khỏi thiết bị.",
-        "Các bản sao bạn đã tạo trước đó không bị ảnh hưởng: PDF đã chia sẻ, tệp sao lưu và bản sao lưu thiết bị."
+        "Các bản sao bạn đã tạo trước đó không bị ảnh hưởng: PDF đã chia sẻ, email đã gửi, tệp sao lưu và bản sao lưu thiết bị. Ứng dụng xóa các ca trong lịch trên điện thoại khi bạn tắt lịch trong ứng dụng hoặc xóa mọi dữ liệu. Nếu bạn chỉ gỡ ứng dụng, các ca vẫn còn trong lịch."
       ]
     },
     {

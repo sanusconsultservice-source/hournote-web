@@ -72,6 +72,10 @@
         "Profil : nom, métier, entreprise, numéro de téléphone, matricule et immatriculation du véhicule.",
         "Lieux de travail : nom, adresse, numéro de téléphone, service ou centre de coûts, interlocuteur et son poste, fuseau horaire et distance.",
         "Feuilles d’heures : date, début, fin et pauses, nom du service, remarques et les champs que vous activez, comme le trajet, le temps de route, l’astreinte, la mission, les travaux effectués et le matériel.",
+        "Planning et congés : services prévus avec horaires et lieu de travail, jours de repos, congés, récupération, vos propres types d’absence, vos droits à congés et vos notes à ce sujet.",
+        "Jours de maladie, uniquement si vous les saisissez. Ce sont des informations sur votre santé. Elles servent seulement à votre propre suivi et ne figurent ni dans le PDF, ni dans le widget, ni dans les notifications, ni dans le calendrier de votre téléphone.",
+        "Contacts : nom, fonction, numéro de téléphone et adresse e-mail des employeurs, interlocuteurs et destinataires, ainsi que les unités et les dates limites de remise.",
+        "Pointage et envoi : début et pauses d’un pointage en cours, et à quel moment vous avez envoyé quelle feuille d’heures à quelle adresse.",
         "Frais et photos : date, motif, montant et devise d’une dépense, photos de justificatifs, du travail réalisé et de feuilles papier, ainsi que vos légendes.",
         "Équipe : noms et horaires des personnes que vous inscrivez sur une feuille d’heures commune.",
         "Données du contrat : heures prévues, majorations et jours fériés, si vous les saisissez. L’app s’en sert uniquement pour calculer votre propre résumé. Elles ne figurent pas dans le PDF.",
@@ -108,6 +112,7 @@
       "titel": "Informations sur d’autres personnes",
       "absaetze": [
         "Une feuille d’heures peut contenir des informations sur d’autres personnes, comme le nom, la fonction et la signature de celle qui confirme vos heures. N’indiquez que ce qui est nécessaire à la feuille d’heures. Vous êtes responsable de ces informations ; en cas d’usage professionnel, votre entreprise peut l’être aussi.",
+        "N’enregistrez des contacts que dans la mesure où vous en avez besoin pour vos feuilles d’heures, de préférence des adresses professionnelles.",
         "Si vous tenez une feuille d’heures pour une équipe, elle contient les noms et horaires de vos collègues. Vérifiez au préalable auprès de votre entreprise que vous en avez le droit, et ne transmettez la feuille qu’aux personnes à qui elle est destinée.",
         "Ne photographiez personne sans son accord ni rien de confidentiel, comme des documents de clients ou des zones où les photos sont interdites.",
         "N’indiquez aucune information sur des patients, des résidents ou des clients qui n’a pas sa place sur une feuille d’heures."
@@ -117,16 +122,19 @@
       "titel": "Lorsque vous partagez, imprimez ou sauvegardez",
       "absaetze": [
         "Lors du partage, l’app remet le PDF terminé à l’app que vous choisissez, par exemple une messagerie ou WhatsApp. À l’impression, il est transmis au service d’impression de votre appareil. À partir de là, les conditions du fournisseur concerné et du destinataire s’appliquent.",
+        "Si vous envoyez par e-mail, l’app ouvre votre messagerie avec le destinataire, l’objet, le texte et le PDF. C’est à vous d’envoyer l’e-mail. L’app n’a pas accès à votre boîte aux lettres et ne lit aucun e-mail.",
         "L’exemplaire pour le lieu de travail ne contient ni trajet, ni absence du domicile, ni matricule, ni immatriculation, ni frais, ni photos. L’exemplaire pour l’entreprise les contient. Si une équipe figure sur la feuille, les deux exemplaires contiennent ses noms et horaires.",
-        "« Sauvegarder les données » crée un fichier avec toutes les saisies, signatures et photos. Il n’est pas chiffré. Conservez-le dans un endroit de confiance."
+        "« Sauvegarder les données » crée un fichier avec toutes les saisies, signatures et photos. Il n’est pas chiffré. Conservez-le dans un endroit de confiance. Il n’est protégé que si vous définissez un mot de passe lors de la sauvegarde."
       ]
     },
     {
       "titel": "Autorisations et notifications",
       "absaetze": [
-        "L’app ne demande l’autorisation d’envoyer des notifications que lorsque vous activez un rappel. Votre appareil planifie lui-même les rappels, sans serveur. La notification contient le nom du lieu de travail. Selon les réglages de votre appareil, il est visible sur l’écran verrouillé.",
-        "L’app n’utilise l’appareil photo et les photos que lorsque vous ajoutez une photo. Selon l’appareil, l’autorisation d’utiliser l’appareil photo vous sera demandée. L’app n’accède ni à la position, ni au microphone, ni aux contacts.",
-        "Si vous l’activez, l’app ne s’ouvre qu’avec Face ID, Touch ID, une empreinte digitale ou le code de votre appareil. C’est le système d’exploitation qui effectue la vérification. L’app apprend seulement si elle a réussi et ne reçoit aucune donnée de visage ou d’empreinte digitale."
+        "L’app ne demande l’autorisation d’envoyer des notifications que lorsque vous activez un rappel. Votre appareil planifie lui-même les rappels, sans serveur. La notification peut contenir le service, l’heure, le lieu de travail et l’employeur. Selon les réglages de votre appareil, ces informations sont visibles sur l’écran verrouillé.",
+        "L’app n’utilise l’appareil photo et les photos que lorsque vous ajoutez une photo. Selon l’appareil, l’autorisation d’utiliser l’appareil photo vous sera demandée. L’app n’accède ni à la position, ni au microphone, ni au carnet d’adresses de votre appareil.",
+        "Si vous l’activez, l’app ne s’ouvre qu’avec Face ID, Touch ID, une empreinte digitale ou le code de votre appareil. C’est le système d’exploitation qui effectue la vérification. L’app apprend seulement si elle a réussi et ne reçoit aucune donnée de visage ou d’empreinte digitale.",
+        "Calendrier : l’app ne demande l’accès à votre calendrier que si vous activez cette fonction. Elle y inscrit vos services et ne modifie ou ne supprime que les événements qu’elle a créés elle-même. Le lieu de travail et les congés ne sont ajoutés que si vous le choisissez. Elle n’exploite pas les autres événements et ne les transmet nulle part. Si le calendrier appartient à un compte, par exemple chez Apple, Google ou votre entreprise, votre appareil y transmet aussi les services. Toute personne qui voit ce calendrier les voit alors également.",
+        "Widget : si vous le placez sur votre écran d’accueil, votre prochain service, les heures de la semaine et un pointage en cours y sont visibles par tous, même lorsque l’app est verrouillée. Il n’affiche le lieu de travail que si vous l’activez."
       ]
     },
     {
@@ -140,7 +148,8 @@
       "absaetze": [
         "Vous obtenez l’app via l’App Store d’Apple ou Google Play. Lors du téléchargement, du paiement et de la mise à jour, l’exploitant concerné traite des données comme votre compte client, vos données de paiement et l’heure. Il en est lui-même responsable. Les politiques de confidentialité d’Apple (apple.com/legal/privacy) et de Google (policies.google.com/privacy) s’appliquent.",
         "Les exploitants nous fournissent des rapports de vente et nous pouvons consulter, pour chaque commande, des indications comme le numéro, l’heure, le montant et le pays, par exemple pour un remboursement. Nous ne recevons pas de données de paiement comme des numéros de compte ou de carte. Les bases juridiques sont l’art. 6, par. 1, point b) RGPD (contrat) et point c) RGPD (obligations fiscales).",
-        "Si vous avez autorisé sur votre appareil le partage de données de diagnostic avec les développeurs d’apps, Apple et Google nous fournissent des rapports de plantage. Ils contiennent des informations techniques comme le modèle de l’appareil et la version du système d’exploitation, mais aucune feuille d’heures. La base juridique est notre intérêt légitime à proposer une app sans erreurs (art. 6, par. 1, point f) RGPD). Vous pouvez désactiver ce partage à tout moment dans les réglages de votre appareil."
+        "Si vous avez autorisé sur votre appareil le partage de données de diagnostic avec les développeurs d’apps, Apple et Google nous fournissent des rapports de plantage. Ils contiennent des informations techniques comme le modèle de l’appareil et la version du système d’exploitation, mais aucune feuille d’heures. La base juridique est notre intérêt légitime à proposer une app sans erreurs (art. 6, par. 1, point f) RGPD). Vous pouvez désactiver ce partage à tout moment dans les réglages de votre appareil.",
+        "Si vous notez l’app, vous déposez votre avis chez Apple ou Google. La fenêtre prévue à cet effet peut apparaître d’elle-même après le partage d’une feuille d’heures signée. L’app ne sait pas si vous l’avez remplie. Nous pouvons lire les avis publiés et y répondre, comme tout le monde."
       ]
     },
     {
@@ -154,6 +163,7 @@
       "titel": "Lorsque vous nous écrivez",
       "absaetze": [
         "Si vous nous envoyez un e-mail, nous traitons votre adresse et le contenu pour vous répondre. La base juridique est l’art. 6, par. 1, point b) RGPD s’il s’agit de votre achat, sinon l’art. 6, par. 1, point f) RGPD. Notre intérêt légitime est de répondre aux demandes et d’améliorer l’app.",
+        "Si vous ouvrez l’e-mail depuis l’app, la version de l’app, le modèle de l’appareil, le système d’exploitation et la langue y figurent déjà. Si vous vous rétractez d’un achat, il contient à la place votre nom et, si vous l’indiquez, le numéro de commande. Vous voyez tout avant et envoyez l’e-mail vous-même.",
         "Notre messagerie est hébergée par Google (Gmail). Des données peuvent alors être transférées aux États-Unis. Vous trouverez plus de détails dans la politique de confidentialité de Google (policies.google.com/privacy).",
         "Nous supprimons les messages dès que nous n’en avons plus besoin et qu’aucune durée légale de conservation ne s’y oppose. Merci de ne pas nous envoyer de feuilles d’heures remplies."
       ]
@@ -162,7 +172,7 @@
       "titel": "Durée de conservation des données",
       "absaetze": [
         "Vos saisies restent sur l’appareil jusqu’à ce que vous les supprimiez. Vous pouvez supprimer des feuilles d’heures, lieux de travail et services un par un, ou toutes les données en une fois sous « Réglages ». Si vous désinstallez l’app, ses données sont également supprimées de l’appareil.",
-        "Ne sont pas concernées les copies que vous avez créées auparavant : PDF partagés, fichiers de sauvegarde et sauvegardes de l’appareil."
+        "Ne sont pas concernées les copies que vous avez créées auparavant : PDF partagés, e-mails envoyés, fichiers de sauvegarde et sauvegardes de l’appareil. L’app supprime les services du calendrier de votre téléphone si vous désactivez le calendrier dans l’app ou si vous supprimez toutes les données. Si vous désinstallez seulement l’app, ils restent dans le calendrier."
       ]
     },
     {
