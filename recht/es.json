@@ -156,7 +156,7 @@
       "titel": "Compra en la app",
       "absaetze": [
         "La primera hoja de horas en la app y una hoja en blanco para imprimir son gratis. La versión completa se compra a través del App Store o Google Play. La app consulta allí el precio y si has comprado la versión completa. Esta consulta se realiza entre tu dispositivo y Apple o Google, no a través de un servidor nuestro. Tus hojas de horas no se transmiten.",
-        "La app recuerda en tu dispositivo si se ha comprado la versión completa y si ya se han usado la hoja de horas gratuita y la hoja en blanco gratuita. Esto se conserva aunque elimines todos los datos, para que no pierdas tu compra. Desaparece cuando desinstalas la app. El acceso a esta información es necesario para que la app haga lo que le pides (§ 25, apdo. 2, n.º 2 TDDDG)."
+        "La app recuerda en tu dispositivo si se ha comprado la versión completa y si ya se han usado la hoja de horas gratuita y la hoja en blanco gratuita. Esto se conserva aunque elimines todos los datos, para que no pierdas tu compra. La nota sobre la compra desaparece cuando desinstalas la app. La nota de que las hojas gratuitas ya se han usado se conserva en el dispositivo aunque desinstales la app: en el iPhone en el Llavero, en Android en los Servicios de Google Play. Si no, volverían a ser gratuitas tras cada reinstalación. Esta nota no contiene ningún dato sobre ti y nosotros no la recibimos. El acceso a esta información es necesario para que la app haga lo que le pides (§ 25, apdo. 2, n.º 2 TDDDG)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Cuánto tiempo se conservan los datos",
       "absaetze": [
-        "Tus datos permanecen en el dispositivo hasta que los eliminas. Puedes eliminar hojas de horas, lugares de trabajo y turnos sueltos, o todos los datos a la vez en «Ajustes». Si desinstalas la app, sus datos también se eliminan del dispositivo.",
+        "Tus datos permanecen en el dispositivo hasta que los eliminas. Puedes eliminar hojas de horas, lugares de trabajo y turnos sueltos, o todos los datos a la vez en «Ajustes». Si desinstalas la app, sus datos también se eliminan del dispositivo. Solo se conserva la nota sobre las hojas gratuitas, consulta «Compra en la app».",
         "Esto no afecta a las copias que hayas creado antes: PDF compartidos, correos enviados, archivos de copia de seguridad y copias del dispositivo. La app elimina los turnos del calendario de tu teléfono si desactivas el calendario en la app o eliminas todos los datos. Si solo desinstalas la app, se quedan en el calendario."
       ]
     },

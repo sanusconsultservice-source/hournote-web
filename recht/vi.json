@@ -156,7 +156,7 @@
       "titel": "Mua trong ứng dụng",
       "absaetze": [
         "Bảng chấm công đầu tiên trong ứng dụng và một bảng trống để in là miễn phí. Bạn mua bản đầy đủ qua App Store hoặc Google Play. Ứng dụng hỏi ở đó về giá và việc bạn đã mua bản đầy đủ hay chưa. Yêu cầu này diễn ra giữa thiết bị của bạn và Apple hoặc Google, không qua máy chủ của chúng tôi. Bảng chấm công của bạn không được truyền đi.",
-        "Trên thiết bị của bạn, ứng dụng ghi nhớ bản đầy đủ đã được mua hay chưa, và bảng chấm công miễn phí cùng bảng trống miễn phí đã được dùng hay chưa. Thông tin này vẫn còn khi bạn xóa mọi dữ liệu, để giao dịch mua không bị mất. Nó biến mất khi bạn gỡ ứng dụng. Việc truy cập này là cần thiết để ứng dụng làm điều bạn muốn (§ 25 khoản 2 số 2 TDDDG)."
+        "Trên thiết bị của bạn, ứng dụng ghi nhớ bản đầy đủ đã được mua hay chưa, và bảng chấm công miễn phí cùng bảng trống miễn phí đã được dùng hay chưa. Thông tin này vẫn còn khi bạn xóa mọi dữ liệu, để giao dịch mua không bị mất. Ghi chú về giao dịch mua biến mất khi bạn gỡ ứng dụng. Ghi chú rằng các bảng miễn phí đã được dùng vẫn nằm trên thiết bị kể cả khi bạn gỡ ứng dụng: trên iPhone trong Chuỗi khóa (Keychain), trên Android tại Dịch vụ Google Play. Nếu không, chúng sẽ lại miễn phí sau mỗi lần cài lại. Ghi chú này không chứa thông tin nào về bạn và chúng tôi không nhận được nó. Việc truy cập này là cần thiết để ứng dụng làm điều bạn muốn (§ 25 khoản 2 số 2 TDDDG)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Dữ liệu được giữ bao lâu",
       "absaetze": [
-        "Nội dung bạn nhập ở lại trên thiết bị cho đến khi bạn xóa. Bạn có thể xóa từng bảng chấm công, nơi làm việc và ca, hoặc xóa mọi dữ liệu cùng lúc trong “Cài đặt”. Khi bạn gỡ ứng dụng, dữ liệu của ứng dụng cũng bị xóa khỏi thiết bị.",
+        "Nội dung bạn nhập ở lại trên thiết bị cho đến khi bạn xóa. Bạn có thể xóa từng bảng chấm công, nơi làm việc và ca, hoặc xóa mọi dữ liệu cùng lúc trong “Cài đặt”. Khi bạn gỡ ứng dụng, dữ liệu của ứng dụng cũng bị xóa khỏi thiết bị. Chỉ còn lại ghi chú về các bảng miễn phí, xem “Mua trong ứng dụng”.",
         "Các bản sao bạn đã tạo trước đó không bị ảnh hưởng: PDF đã chia sẻ, email đã gửi, tệp sao lưu và bản sao lưu thiết bị. Ứng dụng xóa các ca trong lịch trên điện thoại khi bạn tắt lịch trong ứng dụng hoặc xóa mọi dữ liệu. Nếu bạn chỉ gỡ ứng dụng, các ca vẫn còn trong lịch."
       ]
     },

@@ -156,7 +156,7 @@
       "titel": "Vásárlás az alkalmazásban",
       "absaetze": [
         "Az első munkaidőlap az alkalmazásban és egy üres lap nyomtatáshoz ingyenes. A teljes verziót az App Store-on vagy a Google Playen keresztül vásárolhatja meg. Az alkalmazás ott kérdezi le az árat és azt, hogy megvásárolta-e a teljes verziót. Ez a lekérdezés az Ön készüléke és az Apple vagy a Google között zajlik, nem a mi szerverünkön keresztül. A munkaidőlapjai eközben nem kerülnek továbbításra.",
-        "Az alkalmazás a készülékén megjegyzi, hogy megvásárolták-e a teljes verziót, és hogy felhasználták-e az ingyenes munkaidőlapot és az ingyenes üres lapot. Ez akkor is megmarad, ha minden adatot töröl, hogy a vásárlása ne vesszen el. Az alkalmazás eltávolításakor törlődik. Az ehhez való hozzáférés szükséges ahhoz, hogy az alkalmazás azt tegye, amit Ön vár tőle (a német TDDDG 25. § (2) bekezdés 2. pontja)."
+        "Az alkalmazás a készülékén megjegyzi, hogy megvásárolták-e a teljes verziót, és hogy felhasználták-e az ingyenes munkaidőlapot és az ingyenes üres lapot. Ez akkor is megmarad, ha minden adatot töröl, hogy a vásárlása ne vesszen el. A vásárlásra vonatkozó bejegyzés az alkalmazás eltávolításakor törlődik. Az a bejegyzés, hogy az ingyenes lapokat felhasználták, akkor is a készüléken marad, ha eltávolítja az alkalmazást: iPhone-on a Kulcskarikában, Androidon a Google Play-szolgáltatásoknál. Különben minden újratelepítés után ismét ingyenesek lennének. Ez a bejegyzés nem tartalmaz Önre vonatkozó adatot, és mi nem kapjuk meg. Az ehhez való hozzáférés szükséges ahhoz, hogy az alkalmazás azt tegye, amit Ön vár tőle (a német TDDDG 25. § (2) bekezdés 2. pontja)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Meddig maradnak meg az adatok",
       "absaetze": [
-        "A bejegyzései addig maradnak a készüléken, amíg nem törli őket. Törölhet egyes munkaidőlapokat, munkahelyeket és műszakokat, vagy a „Beállítások” részben egyszerre minden adatot. Ha eltávolítja az alkalmazást, az adatai is törlődnek a készülékről.",
+        "A bejegyzései addig maradnak a készüléken, amíg nem törli őket. Törölhet egyes munkaidőlapokat, munkahelyeket és műszakokat, vagy a „Beállítások” részben egyszerre minden adatot. Ha eltávolítja az alkalmazást, az adatai is törlődnek a készülékről. Csak az ingyenes lapokra vonatkozó bejegyzés marad meg, lásd: „Vásárlás az alkalmazásban”.",
         "Kivételt jelentenek a korábban készített másolatok: a megosztott PDF-ek, az elküldött e-mailek, a mentési fájlok és a készülék biztonsági mentései. A telefon naptárában lévő műszakokat az alkalmazás akkor törli, ha az alkalmazásban kikapcsolja a naptárat vagy minden adatot töröl. Ha csak az alkalmazást távolítja el, a naptárban megmaradnak."
       ]
     },

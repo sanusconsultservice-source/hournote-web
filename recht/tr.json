@@ -156,7 +156,7 @@
       "titel": "Uygulama içi satın alma",
       "absaetze": [
         "Uygulamadaki ilk çalışma çizelgesi ve yazdırmak için bir boş çizelge ücretsizdir. Tam sürümü App Store veya Google Play üzerinden satın alırsınız. Uygulama orada fiyatı ve tam sürümü satın alıp almadığınızı sorar. Bu sorgu bizim bir sunucumuz üzerinden değil, cihazınız ile Apple veya Google arasında yapılır. Çalışma çizelgeleriniz bu sırada aktarılmaz.",
-        "Uygulama, tam sürümün satın alınıp alınmadığını ve ücretsiz çalışma çizelgesi ile ücretsiz boş çizelgenin kullanılıp kullanılmadığını cihazınızda hatırlar. Satın almanız kaybolmasın diye bu bilgi tüm verileri silseniz de kalır. Uygulamayı kaldırdığınızda silinir. Uygulamanın ondan istediğinizi yapabilmesi için buna erişim gereklidir (§ 25 fıkra 2 no. 2 TDDDG, Alman yasası)."
+        "Uygulama, tam sürümün satın alınıp alınmadığını ve ücretsiz çalışma çizelgesi ile ücretsiz boş çizelgenin kullanılıp kullanılmadığını cihazınızda hatırlar. Satın almanız kaybolmasın diye bu bilgi tüm verileri silseniz de kalır. Satın alma kaydı, uygulamayı kaldırdığınızda silinir. Ücretsiz çizelgelerin kullanıldığı kaydı ise uygulamayı kaldırsanız bile cihazda kalır: iPhone’da Anahtar Zinciri’nde, Android’de Google Play hizmetlerinde. Aksi halde her yeniden kurulumdan sonra yeniden ücretsiz olurlardı. Bu kayıt sizinle ilgili hiçbir bilgi içermez ve bize ulaşmaz. Uygulamanın ondan istediğinizi yapabilmesi için buna erişim gereklidir (§ 25 fıkra 2 no. 2 TDDDG, Alman yasası)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Verilerin saklanma süresi",
       "absaetze": [
-        "Girdileriniz siz silene kadar cihazda kalır. Çalışma çizelgelerini, çalışma yerlerini ve vardiyaları tek tek veya “Ayarlar” bölümünden tüm verileri bir kerede silebilirsiniz. Uygulamayı kaldırdığınızda da uygulamanın verileri cihazdan silinir.",
+        "Girdileriniz siz silene kadar cihazda kalır. Çalışma çizelgelerini, çalışma yerlerini ve vardiyaları tek tek veya “Ayarlar” bölümünden tüm verileri bir kerede silebilirsiniz. Uygulamayı kaldırdığınızda da uygulamanın verileri cihazdan silinir. Yalnızca ücretsiz çizelgelerle ilgili kayıt kalır, bkz. “Uygulama içi satın alma”.",
         "Daha önce oluşturduğunuz kopyalar bunun dışındadır: paylaşılan PDF’ler, gönderilen e-postalar, yedek dosyaları ve cihaz yedekleri. Uygulamada takvimi kapatırsanız veya tüm verileri silerseniz uygulama vardiyaları telefonunuzun takviminden siler. Yalnızca uygulamayı kaldırırsanız takvimde kalırlar."
       ]
     },

@@ -156,7 +156,7 @@
       "titel": "Compra no app",
       "absaetze": [
         "A primeira folha de ponto no app e uma folha em branco para imprimir são gratuitas. A versão completa é comprada pela App Store ou pelo Google Play. O app consulta ali o preço e se você comprou a versão completa. Essa consulta ocorre entre o seu aparelho e a Apple ou o Google, e não por um servidor nosso. Suas folhas de ponto não são transmitidas.",
-        "O app memoriza no seu aparelho se a versão completa foi comprada e se a folha de ponto grátis e a folha em branco grátis já foram usadas. Isso é mantido mesmo que você exclua todos os dados, para que a sua compra não se perca. Desaparece quando você desinstala o app. Esse acesso é necessário para que o app faça o que você deseja dele (§ 25, par. 2, n.º 2 TDDDG)."
+        "O app memoriza no seu aparelho se a versão completa foi comprada e se a folha de ponto grátis e a folha em branco grátis já foram usadas. Isso é mantido mesmo que você exclua todos os dados, para que a sua compra não se perca. O registro da compra desaparece quando você desinstala o app. O registro de que as folhas grátis já foram usadas fica no aparelho mesmo que você desinstale o app: no iPhone nas Chaves (Keychain), no Android nos Serviços do Google Play. Do contrário, elas voltariam a ser grátis a cada reinstalação. Esse registro não contém dados sobre você e nós não o recebemos. Esse acesso é necessário para que o app faça o que você deseja dele (§ 25, par. 2, n.º 2 TDDDG)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Por quanto tempo os dados ficam",
       "absaetze": [
-        "Seus dados ficam no aparelho até você excluí-los. Você pode excluir folhas de ponto, locais de trabalho e turnos individualmente ou todos os dados de uma vez em “Ajustes”. Se você desinstalar o app, os dados dele também serão excluídos do aparelho.",
+        "Seus dados ficam no aparelho até você excluí-los. Você pode excluir folhas de ponto, locais de trabalho e turnos individualmente ou todos os dados de uma vez em “Ajustes”. Se você desinstalar o app, os dados dele também serão excluídos do aparelho. Só permanece o registro das folhas grátis, veja “Compra no app”.",
         "Isso não afeta as cópias que você tenha criado antes: PDFs compartilhados, e-mails enviados, arquivos de backup e backups do aparelho. O app exclui os turnos do calendário do seu celular quando você desativa o calendário no app ou exclui todos os dados. Se você apenas desinstalar o app, eles continuam no calendário."
       ]
     },
