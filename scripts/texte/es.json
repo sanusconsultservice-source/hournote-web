@@ -79,18 +79,51 @@
       ],
       [
         "monat",
-        "Resumen mensual",
-        "Compara tus horas con la nómina."
+        "Mes y año",
+        "Horas previstas, horas extra y horas nocturnas, de domingo y de festivo con gráficos. Así comparas fácilmente con la nómina."
       ],
       [
         "glocke",
-        "Recordatorio",
-        "Si quieres, tu móvil te avisa antes de que acabe el último turno si todavía falta la firma."
+        "Recordatorios",
+        "Si quieres, tu móvil te recuerda el próximo turno, las horas y firmas que faltan y los plazos de entrega."
       ],
       [
         "papier",
         "También en papel",
         "Imprime una hoja en blanco y rellénala a mano. Si ya tienes una hoja en papel rellenada, guárdala como foto."
+      ]
+    ],
+    "planTitel": "Planificar turnos, registrar el tiempo, ver los totales",
+    "plan": [
+      [
+        "zeit",
+        "Registrar el tiempo",
+        "Inicio, pausa y fin con un toque. El registro en curso se conserva aunque cierres la app."
+      ],
+      [
+        "plan",
+        "Plan de turnos",
+        "Tus propios turnos con color y abreviatura. Copias días y semanas enteras con vista previa, y el plan rellena las nuevas hojas de horas."
+      ],
+      [
+        "urlaub",
+        "Vacaciones y compensación",
+        "Días que te corresponden, traspaso del año anterior y días restantes de un vistazo. También tiempo compensado y tus propios tipos de ausencia."
+      ],
+      [
+        "kalender",
+        "En el calendario",
+        "Si quieres, tus turnos aparecen también en el calendario de tu móvil. Si cambias un turno, la entrada cambia con él."
+      ],
+      [
+        "widget",
+        "En la pantalla de inicio",
+        "El widget muestra tu próximo turno, tus horas de la semana y lo que falta para las horas previstas."
+      ],
+      [
+        "versand",
+        "Envío rápido",
+        "Destinatario, asunto y texto quedan guardados. Vuelves a ver el PDF y el destinatario y confirmas tú cada envío."
       ]
     ],
     "datenTitel": "Tus datos se guardan en tu móvil",
@@ -101,7 +134,7 @@
     "freiPunkte": [
       "Tu primera hoja de horas, con firmas y PDF",
       "Una hoja en blanco para imprimir",
-      "Resumen mensual y copia de seguridad",
+      "Plan de turnos, totales y copia de seguridad",
       "Ver, modificar, compartir y eliminar lo que has anotado"
     ],
     "voll": "Versión completa",
@@ -142,7 +175,7 @@
           ],
           [
             "¿Qué puedo seguir usando sin comprar?",
-            "Todo lo que has anotado puedes verlo, modificarlo, compartirlo, guardarlo como copia de seguridad y eliminarlo siempre. El resumen mensual también sigue siendo gratis. Necesitas la versión completa para cada hoja de horas adicional, también para un segundo lugar de trabajo en la misma semana, y para más hojas en blanco para imprimir."
+            "Todo lo que has anotado puedes verlo, modificarlo, compartirlo, guardarlo como copia de seguridad y eliminarlo siempre. El registro del tiempo, el plan de turnos y los totales también siguen siendo gratis. Necesitas la versión completa para cada hoja de horas adicional, también para un segundo lugar de trabajo en la misma semana, y para más hojas en blanco para imprimir."
           ],
           [
             "Tengo un móvil nuevo. ¿Tengo que volver a comprar?",
@@ -184,10 +217,39 @@
           [
             "¿Para qué profesiones está pensada la app?",
             "Para todas las personas que necesitan que les confirmen sus horas en lugares distintos. En «Ajustes» eliges tu sector y se activan los campos adecuados. Puedes cambiar cada campo por separado."
-          ],
+          ]
+        ]
+      ],
+      [
+        "Plan de turnos y registro del tiempo",
+        [
           [
             "¿Cómo funciona el plan de turnos?",
             "En la página de inicio, abre «Plan de turnos» y anota tus turnos, uno a uno o como secuencia que se repite. La app rellena con ellos las nuevas hojas de horas. Si un día fue distinto, solo tienes que cambiarlo."
+          ],
+          [
+            "¿Tengo que dejar el registro del tiempo en marcha?",
+            "No, también puedes anotar tus horas a mano. Si inicias un registro, sigue en marcha aunque cierres la app o reinicies el móvil. Después todavía puedes cambiar las horas."
+          ],
+          [
+            "¿Aparecen mis turnos también en el calendario del móvil?",
+            "Solo si lo activas y permites el acceso a la app. El calendario lo eliges tú. Si tu calendario se sincroniza con una cuenta, por ejemplo de Apple o Google, los turnos llegan también allí. Sin este permiso, el resto de la app funciona igual."
+          ],
+          [
+            "¿Qué se ve en el widget?",
+            "Tu próximo turno, tus horas de la semana y lo que falta para las horas previstas. El lugar de trabajo solo se muestra si lo activas."
+          ],
+          [
+            "¿Cómo calcula la app las vacaciones que me quedan?",
+            "A partir de los días que te corresponden y del traspaso que anotas tú, menos los días disfrutados y planificados. La app no comprueba lo que te corresponde por ley o contrato."
+          ],
+          [
+            "¿Quién ve si anoto días de enfermedad?",
+            "Solo tú. Es voluntario, y no aparecen ni en el PDF ni en el widget ni en el calendario."
+          ],
+          [
+            "¿La app envía correos por sí sola?",
+            "No. Prepara el destinatario, el asunto y el archivo adjunto. Lo ves todo antes de enviar tú el correo."
           ]
         ]
       ],

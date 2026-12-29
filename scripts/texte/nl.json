@@ -79,18 +79,51 @@
       ],
       [
         "monat",
-        "Maandoverzicht",
-        "Vergelijk je uren met je loonstrook."
+        "Maand en jaar",
+        "Contracturen, overuren, nacht-, zondags- en feestdaguren met grafieken. Zo vergelijk je makkelijk met je loonstrook."
       ],
       [
         "glocke",
-        "Herinnering",
-        "Als je wilt, waarschuwt je telefoon je voordat de laatste dienst eindigt en de handtekening nog ontbreekt."
+        "Herinneringen",
+        "Als je wilt, herinnert je telefoon je aan je volgende dienst, ontbrekende tijden en handtekeningen en inleverdata."
       ],
       [
         "papier",
         "Ook op papier",
         "Druk een leeg briefje af en vul het met de hand in. Een ingevuld papieren briefje bewaar je als foto."
+      ]
+    ],
+    "planTitel": "Diensten plannen, tijd bijhouden, overzicht houden",
+    "plan": [
+      [
+        "zeit",
+        "Tijd bijhouden",
+        "Begin, pauze en einde met één tik. Een lopende registratie blijft bewaard, ook als je de app sluit."
+      ],
+      [
+        "plan",
+        "Rooster",
+        "Eigen diensten met kleur en afkorting. Dagen en hele weken kopieer je met een voorbeeld, en het rooster vult nieuwe urenbriefjes vooraf in."
+      ],
+      [
+        "urlaub",
+        "Vakantie en tijd-voor-tijd",
+        "Tegoed, overdracht en resterende dagen in één oogopslag. Plus tijd-voor-tijd en je eigen soorten afwezigheid."
+      ],
+      [
+        "kalender",
+        "In je agenda",
+        "Als je wilt, staan je diensten ook in de agenda van je telefoon. Wijzig je een dienst, dan wijzigt de afspraak mee."
+      ],
+      [
+        "widget",
+        "Op je beginscherm",
+        "De widget toont je volgende dienst, je uren van deze week en wat er nog ontbreekt tot je contracturen."
+      ],
+      [
+        "versand",
+        "Snel verstuurd",
+        "Ontvanger, onderwerp en tekst zijn opgeslagen. Je ziet de pdf en de ontvanger nog een keer en bevestigt elke verzending zelf."
       ]
     ],
     "datenTitel": "Je gegevens staan op je telefoon",
@@ -101,7 +134,7 @@
     "freiPunkte": [
       "Je eerste urenbriefje, met handtekeningen en pdf",
       "Eén leeg briefje om af te drukken",
-      "Maandoverzicht en reservekopie",
+      "Rooster, overzichten en reservekopie",
       "Bekijken, wijzigen, delen en verwijderen wat je hebt ingevuld"
     ],
     "voll": "Volledige versie",
@@ -142,7 +175,7 @@
           ],
           [
             "Wat kan ik zonder aankoop blijven gebruiken?",
-            "Alles wat je hebt ingevuld, kun je altijd bekijken, wijzigen, delen, als reservekopie bewaren en verwijderen. Ook het maandoverzicht blijft gratis. De volledige versie heb je nodig voor elk volgend urenbriefje, ook voor een tweede werklocatie in dezelfde week, en voor meer lege briefjes om af te drukken."
+            "Alles wat je hebt ingevuld, kun je altijd bekijken, wijzigen, delen, als reservekopie bewaren en verwijderen. Ook tijd bijhouden, het rooster en de overzichten blijven gratis. De volledige versie heb je nodig voor elk volgend urenbriefje, ook voor een tweede werklocatie in dezelfde week, en voor meer lege briefjes om af te drukken."
           ],
           [
             "Ik heb een nieuwe telefoon. Moet ik opnieuw kopen?",
@@ -184,10 +217,39 @@
           [
             "Voor welke beroepen is de app bedoeld?",
             "Voor iedereen die zijn uren op wisselende locaties laat bevestigen. Onder ‘Instellingen’ kies je je branche, dan staan de passende velden aan. Elk veld kun je apart wijzigen."
-          ],
+          ]
+        ]
+      ],
+      [
+        "Rooster en tijdregistratie",
+        [
           [
             "Hoe werkt het rooster?",
             "Open op de startpagina ‘Rooster’ en voer je diensten in, één voor één of als reeks die zich herhaalt. De app vult nieuwe urenbriefjes daarmee vooraf in. Liep een dag anders, dan pas je die gewoon aan."
+          ],
+          [
+            "Moet ik de tijdregistratie laten lopen?",
+            "Nee, je kunt je tijden ook met de hand invullen. Start je een registratie, dan loopt die door, ook als je de app sluit of je telefoon opnieuw start. Daarna kun je de tijden nog wijzigen."
+          ],
+          [
+            "Staan mijn diensten ook in de agenda van mijn telefoon?",
+            "Alleen als je dat aanzet en de app toegang geeft. Je kiest zelf de agenda. Synchroniseert je agenda met een account, bijvoorbeeld van Apple of Google, dan komen de diensten daar ook terecht. Zonder deze toestemming werkt de rest van de app gewoon."
+          ],
+          [
+            "Wat is er in de widget te zien?",
+            "Je volgende dienst, je uren van deze week en wat er nog ontbreekt tot je contracturen. De werklocatie zie je alleen als je dat aanzet."
+          ],
+          [
+            "Hoe berekent de app mijn resterende vakantie?",
+            "Uit het tegoed en de overdracht die je zelf invult, min de opgenomen en geplande dagen. De app controleert niet waar je volgens de wet of je contract recht op hebt."
+          ],
+          [
+            "Wie ziet het als ik ziektedagen invul?",
+            "Alleen jij. Het is vrijwillig, en ze staan niet in de pdf, niet in de widget en niet in de agenda."
+          ],
+          [
+            "Verstuurt de app vanzelf e-mails?",
+            "Nee. Hij zet ontvanger, onderwerp en bijlage klaar. Je ziet alles voordat je de e-mail zelf verstuurt."
           ]
         ]
       ],

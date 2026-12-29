@@ -79,18 +79,51 @@
       ],
       [
         "monat",
-        "Monatsübersicht",
-        "Vergleiche deine Stunden mit der Lohnabrechnung."
+        "Monat und Jahr",
+        "Sollstunden, Überstunden, Nacht-, Sonntags- und Feiertagsstunden mit Diagrammen. So vergleichst du leicht mit der Lohnabrechnung."
       ],
       [
         "glocke",
-        "Erinnerung",
-        "Auf Wunsch meldet sich dein Handy, bevor der letzte Dienst endet und die Unterschrift noch fehlt."
+        "Erinnerungen",
+        "Auf Wunsch erinnert dich dein Handy an den nächsten Dienst, an fehlende Zeiten und Unterschriften und an Abgabefristen."
       ],
       [
         "papier",
         "Auch auf Papier",
         "Leeren Zettel ausdrucken und von Hand ausfüllen. Einen fertigen Papierzettel legst du als Foto ab."
+      ]
+    ],
+    "planTitel": "Planen, erfassen, auswerten",
+    "plan": [
+      [
+        "zeit",
+        "Zeit erfassen",
+        "Beginn, Pause und Ende mit einem Tipp. Eine laufende Erfassung bleibt erhalten, auch wenn du die App schließt."
+      ],
+      [
+        "plan",
+        "Dienstplan",
+        "Eigene Dienste mit Farbe und Kürzel. Tage und ganze Wochen kopierst du mit Vorschau, und neue Stundenzettel füllt der Plan vor."
+      ],
+      [
+        "urlaub",
+        "Urlaub und Ausgleich",
+        "Anspruch, Übertrag und Resturlaub auf einen Blick. Dazu Freizeitausgleich und eigene Arten von Abwesenheit."
+      ],
+      [
+        "kalender",
+        "Im Kalender",
+        "Auf Wunsch stehen deine Dienste auch im Kalender deines Handys. Änderst du einen Dienst, ändert sich der Eintrag mit."
+      ],
+      [
+        "widget",
+        "Auf dem Startbildschirm",
+        "Das Widget zeigt deinen nächsten Dienst, deine Wochenstunden und was noch bis zum Soll fehlt."
+      ],
+      [
+        "versand",
+        "Schnell verschickt",
+        "Empfänger, Betreff und Text sind gespeichert. Du siehst PDF und Empfänger noch einmal und bestätigst jeden Versand selbst."
       ]
     ],
     "datenTitel": "Deine Daten liegen auf deinem Handy",
@@ -101,7 +134,7 @@
     "freiPunkte": [
       "Dein erster Stundenzettel, mit Unterschriften und PDF",
       "Ein leerer Zettel zum Ausdrucken",
-      "Monatsübersicht und Sicherung",
+      "Dienstplan, Auswertungen und Sicherung",
       "Ansehen, ändern, teilen und löschen, was du eingetragen hast"
     ],
     "voll": "Vollversion",
@@ -142,7 +175,7 @@
           ],
           [
             "Was kann ich ohne Kauf weiter nutzen?",
-            "Alles, was du eingetragen hast, kannst du immer ansehen, ändern, teilen, sichern und löschen. Auch die Monatsübersicht bleibt frei. Die Vollversion brauchst du für jeden weiteren Stundenzettel, auch für einen zweiten Einsatzort in derselben Woche, und für weitere leere Zettel zum Ausdrucken."
+            "Alles, was du eingetragen hast, kannst du immer ansehen, ändern, teilen, sichern und löschen. Auch Zeiterfassung, Dienstplan und Auswertungen bleiben frei. Die Vollversion brauchst du für jeden weiteren Stundenzettel, auch für einen zweiten Einsatzort in derselben Woche, und für weitere leere Zettel zum Ausdrucken."
           ],
           [
             "Ich habe ein neues Handy. Muss ich noch einmal kaufen?",
@@ -184,10 +217,39 @@
           [
             "Für welche Berufe ist die App gedacht?",
             "Für alle, die ihre Stunden an wechselnden Einsatzorten bestätigen lassen. Unter „Einstellungen“ wählst du deine Branche, dann sind passende Felder eingeschaltet. Jedes Feld lässt sich einzeln ändern."
-          ],
+          ]
+        ]
+      ],
+      [
+        "Dienstplan und Zeiterfassung",
+        [
           [
             "Wie funktioniert der Dienstplan?",
             "Auf der Startseite öffnest du „Dienstplan“ und trägst deine Dienste ein, einzeln oder als wiederkehrende Folge. Neue Stundenzettel füllt die App daraus vor. War ein Tag anders, änderst du ihn einfach."
+          ],
+          [
+            "Muss ich die Zeiterfassung mitlaufen lassen?",
+            "Nein, du kannst deine Zeiten auch von Hand eintragen. Startest du eine Erfassung, läuft sie weiter, auch wenn du die App schließt oder das Handy neu startest. Die Zeiten kannst du danach noch ändern."
+          ],
+          [
+            "Stehen meine Dienste auch im Kalender meines Handys?",
+            "Nur, wenn du das einschaltest und der App den Zugriff erlaubst. Den Kalender suchst du selbst aus. Gleicht dein Kalender über ein Konto ab, zum Beispiel bei Apple oder Google, kommen die Dienste auch dorthin. Ohne diese Erlaubnis funktioniert der Rest der App genauso."
+          ],
+          [
+            "Was ist im Widget zu sehen?",
+            "Dein nächster Dienst, deine Wochenstunden und was noch bis zum Soll fehlt. Den Einsatzort zeigt das Widget nur, wenn du ihn einschaltest."
+          ],
+          [
+            "Wie rechnet die App meinen Resturlaub aus?",
+            "Aus dem Anspruch und dem Übertrag, die du selbst einträgst, abzüglich der genommenen und geplanten Tage. Was dir laut Gesetz oder Vertrag zusteht, prüft die App nicht."
+          ],
+          [
+            "Wer sieht, wenn ich Krankheitstage eintrage?",
+            "Nur du. Die Angabe ist freiwillig und steht weder im PDF noch im Widget oder im Kalender."
+          ],
+          [
+            "Verschickt die App E-Mails von selbst?",
+            "Nein. Sie bereitet Empfänger, Betreff und Anhang vor. Du siehst alles, bevor du die E-Mail selbst abschickst."
           ]
         ]
       ],

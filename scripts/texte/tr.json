@@ -79,18 +79,51 @@
       ],
       [
         "monat",
-        "Aylık özet",
-        "Saatlerinizi maaş bordronuzla karşılaştırın."
+        "Ay ve yıl",
+        "Hedef saatler, fazla mesai, gece, pazar ve resmî tatil saatleri grafiklerle. Maaş bordronuzla kolayca karşılaştırırsınız."
       ],
       [
         "glocke",
-        "Hatırlatma",
-        "İsterseniz telefonunuz, son vardiya bitmeden önce imza hâlâ eksikse size haber verir."
+        "Hatırlatmalar",
+        "İsterseniz telefonunuz sonraki vardiyayı, eksik saatleri ve imzaları ve teslim tarihlerini hatırlatır."
       ],
       [
         "papier",
         "Kâğıtta da",
         "Boş çizelgeyi yazdırıp elle doldurun. Hazır bir kâğıt çizelgeyi fotoğraf olarak saklarsınız."
+      ]
+    ],
+    "planTitel": "Vardiya planlama, süre kaydı, özetler",
+    "plan": [
+      [
+        "zeit",
+        "Süre kaydı",
+        "Başlangıç, mola ve bitiş tek dokunuşla. Süren kayıt, uygulamayı kapatsanız da korunur."
+      ],
+      [
+        "plan",
+        "Vardiya planı",
+        "Renkli ve kısaltmalı kendi vardiyalarınız. Günleri ve tüm haftaları önizlemeyle kopyalarsınız, plan yeni çalışma çizelgelerini önceden doldurur."
+      ],
+      [
+        "urlaub",
+        "İzin ve serbest zaman",
+        "İzin hakkı, devreden günler ve kalan izin bir bakışta. Ayrıca fazla mesai karşılığı izin ve kendi devamsızlık türleriniz."
+      ],
+      [
+        "kalender",
+        "Takvimde",
+        "İsterseniz vardiyalarınız telefonunuzun takviminde de yer alır. Bir vardiyayı değiştirdiğinizde kayıt da değişir."
+      ],
+      [
+        "widget",
+        "Ana ekranda",
+        "Widget sonraki vardiyanızı, bu haftaki saatlerinizi ve hedefe ne kadar kaldığını gösterir."
+      ],
+      [
+        "versand",
+        "Hızlı gönderim",
+        "Alıcı, konu ve metin kayıtlıdır. PDF’yi ve alıcıyı bir kez daha görür, her gönderimi kendiniz onaylarsınız."
       ]
     ],
     "datenTitel": "Verileriniz telefonunuzda kayıtlıdır",
@@ -101,7 +134,7 @@
     "freiPunkte": [
       "İlk çalışma çizelgeniz, imzalar ve PDF ile",
       "Yazdırmak için bir boş çizelge",
-      "Aylık özet ve yedekleme",
+      "Vardiya planı, özetler ve yedekleme",
       "Girdiklerinizi görüntüleme, değiştirme, paylaşma ve silme"
     ],
     "voll": "Tam sürüm",
@@ -142,7 +175,7 @@
           ],
           [
             "Satın almadan neleri kullanmaya devam edebilirim?",
-            "Girdiğiniz her şeyi her zaman görüntüleyebilir, değiştirebilir, paylaşabilir, yedekleyebilir ve silebilirsiniz. Aylık özet de ücretsiz kalır. Tam sürüm, sonraki her çalışma çizelgesi için, aynı haftadaki ikinci bir çalışma yeri için ve yazdırılacak başka boş çizelgeler için gerekir."
+            "Girdiğiniz her şeyi her zaman görüntüleyebilir, değiştirebilir, paylaşabilir, yedekleyebilir ve silebilirsiniz. Süre kaydı, vardiya planı ve özetler de ücretsiz kalır. Tam sürüm, sonraki her çalışma çizelgesi için, aynı haftadaki ikinci bir çalışma yeri için ve yazdırılacak başka boş çizelgeler için gerekir."
           ],
           [
             "Yeni bir telefonum var. Yeniden satın almam gerekir mi?",
@@ -184,10 +217,39 @@
           [
             "Uygulama hangi meslekler için?",
             "Saatlerini farklı yerlerde onaylatan herkes için. “Ayarlar” bölümünde sektörünüzü seçin, uygun alanlar açılır. Her alan ayrı ayrı değiştirilebilir."
-          ],
+          ]
+        ]
+      ],
+      [
+        "Vardiya planı ve süre kaydı",
+        [
           [
             "Vardiya planı nasıl çalışır?",
             "Başlangıç sayfasında “Vardiya planı” bölümünü açın ve vardiyalarınızı tek tek veya tekrarlanan bir sıra olarak girin. Uygulama yeni çalışma çizelgelerini buna göre önceden doldurur. Bir gün farklı geçtiyse onu değiştirmeniz yeterli."
+          ],
+          [
+            "Süre kaydını açık bırakmam gerekir mi?",
+            "Hayır, saatlerinizi elle de girebilirsiniz. Bir kayıt başlatırsanız, uygulamayı kapatsanız veya telefonu yeniden başlatsanız da sürer. Saatleri sonradan yine değiştirebilirsiniz."
+          ],
+          [
+            "Vardiyalarım telefonumun takviminde de yer alır mı?",
+            "Yalnızca bunu açar ve uygulamaya erişim izni verirseniz. Takvimi kendiniz seçersiniz. Takviminiz Apple veya Google gibi bir hesapla eşitleniyorsa vardiyalar oraya da gider. Bu izin olmadan da uygulamanın geri kalanı aynı şekilde çalışır."
+          ],
+          [
+            "Widget’ta neler görünür?",
+            "Sonraki vardiyanız, bu haftaki saatleriniz ve hedefe ne kadar kaldığı. Çalışma yeri yalnızca siz açarsanız görünür."
+          ],
+          [
+            "Uygulama kalan iznimi nasıl hesaplar?",
+            "Kendi girdiğiniz izin hakkı ve devreden günlerden, kullanılan ve planlanan günleri çıkararak. Yasaya veya sözleşmeye göre neye hakkınız olduğunu uygulama kontrol etmez."
+          ],
+          [
+            "Hastalık günleri girersem bunu kim görür?",
+            "Yalnızca siz. Girmek isteğe bağlıdır; PDF’de, widget’ta ve takvimde yer almaz."
+          ],
+          [
+            "Uygulama kendiliğinden e-posta gönderir mi?",
+            "Hayır. Alıcıyı, konuyu ve eki hazırlar. E-postayı kendiniz göndermeden önce her şeyi görürsünüz."
           ]
         ]
       ],

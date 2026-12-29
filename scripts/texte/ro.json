@@ -79,18 +79,51 @@
       ],
       [
         "monat",
-        "Rezumat lunar",
-        "Compară-ți orele cu fluturașul de salariu."
+        "Lună și an",
+        "Norma de ore, ore suplimentare, ore de noapte, de duminică și de sărbătoare, cu grafice. Le compari ușor cu fluturașul de salariu."
       ],
       [
         "glocke",
-        "Memento",
-        "Dacă vrei, telefonul te anunță înainte să se termine ultima tură, dacă semnătura încă lipsește."
+        "Mementouri",
+        "Dacă vrei, telefonul îți amintește de tura următoare, de orele și semnăturile care lipsesc și de termenele de predare."
       ],
       [
         "papier",
         "Și pe hârtie",
         "Tipărește o fișă goală și completeaz-o de mână. O fișă pe hârtie deja completată o păstrezi ca fotografie."
+      ]
+    ],
+    "planTitel": "Planifici ture, înregistrezi timpul, vezi totalurile",
+    "plan": [
+      [
+        "zeit",
+        "Înregistrarea timpului",
+        "Început, pauză și sfârșit dintr-o atingere. O înregistrare în curs se păstrează chiar dacă închizi aplicația."
+      ],
+      [
+        "plan",
+        "Plan de ture",
+        "Turele tale, cu culoare și prescurtare. Copiezi zile și săptămâni întregi cu previzualizare, iar planul completează noile fișe de pontaj."
+      ],
+      [
+        "urlaub",
+        "Concediu și recuperări",
+        "Zile cuvenite, zile reportate și zile rămase dintr-o privire. În plus, recuperări și propriile tipuri de absență."
+      ],
+      [
+        "kalender",
+        "În calendar",
+        "Dacă vrei, turele apar și în calendarul telefonului. Când modifici o tură, se modifică și evenimentul."
+      ],
+      [
+        "widget",
+        "Pe ecranul de pornire",
+        "Widgetul arată tura următoare, orele din săptămâna aceasta și cât mai lipsește până la normă."
+      ],
+      [
+        "versand",
+        "Trimitere rapidă",
+        "Destinatarul, subiectul și textul sunt salvate. Mai vezi o dată PDF-ul și destinatarul și confirmi tu fiecare trimitere."
       ]
     ],
     "datenTitel": "Datele tale sunt salvate pe telefonul tău",
@@ -101,7 +134,7 @@
     "freiPunkte": [
       "Prima ta fișă de pontaj, cu semnături și PDF",
       "O fișă goală de tipărit",
-      "Rezumat lunar și copie de siguranță",
+      "Plan de ture, totaluri și copie de siguranță",
       "Vizualizare, modificare, distribuire și ștergere a datelor introduse"
     ],
     "voll": "Versiunea completă",
@@ -142,7 +175,7 @@
           ],
           [
             "Ce pot folosi în continuare fără să cumpăr?",
-            "Tot ce ai introdus poți oricând să vezi, să modifici, să distribui, să salvezi într-o copie și să ștergi. Și rezumatul lunar rămâne gratuit. Ai nevoie de versiunea completă pentru fiecare fișă de pontaj următoare, inclusiv pentru un al doilea loc de muncă în aceeași săptămână, și pentru alte fișe goale de tipărit."
+            "Tot ce ai introdus poți oricând să vezi, să modifici, să distribui, să salvezi într-o copie și să ștergi. Și înregistrarea timpului, planul de ture și totalurile rămân gratuite. Ai nevoie de versiunea completă pentru fiecare fișă de pontaj următoare, inclusiv pentru un al doilea loc de muncă în aceeași săptămână, și pentru alte fișe goale de tipărit."
           ],
           [
             "Am un telefon nou. Trebuie să cumpăr din nou?",
@@ -184,10 +217,39 @@
           [
             "Pentru ce meserii este aplicația?",
             "Pentru toți cei cărora li se confirmă orele în locuri diferite. În „Setări” îți alegi domeniul și se activează câmpurile potrivite. Fiecare câmp poate fi schimbat separat."
-          ],
+          ]
+        ]
+      ],
+      [
+        "Plan de ture și înregistrarea timpului",
+        [
           [
             "Cum funcționează planul de ture?",
             "Pe pagina de start deschide „Plan de ture” și trece turele tale, una câte una sau ca succesiune care se repetă. Aplicația completează din ele noile fișe de pontaj. Dacă o zi a fost diferită, o modifici pur și simplu."
+          ],
+          [
+            "Trebuie să las înregistrarea timpului pornită?",
+            "Nu, poți introduce orele și manual. Dacă pornești o înregistrare, ea continuă chiar dacă închizi aplicația sau repornești telefonul. După aceea mai poți modifica orele."
+          ],
+          [
+            "Apar turele mele și în calendarul telefonului?",
+            "Doar dacă activezi asta și permiți accesul aplicației. Calendarul îl alegi tu. Dacă se sincronizează cu un cont, de exemplu Apple sau Google, turele ajung și acolo. Fără această permisiune, restul aplicației funcționează la fel."
+          ],
+          [
+            "Ce se vede în widget?",
+            "Tura următoare, orele din săptămâna aceasta și cât mai lipsește până la normă. Locul de muncă apare doar dacă activezi asta."
+          ],
+          [
+            "Cum calculează aplicația concediul rămas?",
+            "Din zilele cuvenite și cele reportate pe care le introduci tu, minus zilele luate și cele planificate. Aplicația nu verifică la ce ai dreptul prin lege sau contract."
+          ],
+          [
+            "Cine vede dacă introduc zile de boală?",
+            "Doar tu. Este opțional, iar ele nu apar nici în PDF, nici în widget, nici în calendar."
+          ],
+          [
+            "Trimite aplicația e-mailuri singură?",
+            "Nu. Pregătește destinatarul, subiectul și atașamentul. Vezi totul înainte să trimiți tu e-mailul."
           ]
         ]
       ],

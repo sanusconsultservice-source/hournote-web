@@ -79,18 +79,51 @@
       ],
       [
         "monat",
-        "Podsumowanie miesiąca",
-        "Porównaj swoje godziny z paskiem wypłaty."
+        "Miesiąc i rok",
+        "Norma godzin, nadgodziny, godziny nocne, niedzielne i świąteczne z wykresami. Łatwo porównasz je z paskiem wypłaty."
       ],
       [
         "glocke",
-        "Przypomnienie",
-        "Jeśli chcesz, telefon da Ci znać przed końcem ostatniej zmiany, gdy wciąż brakuje podpisu."
+        "Przypomnienia",
+        "Jeśli chcesz, telefon przypomni o następnej zmianie, brakujących godzinach i podpisach oraz terminach oddania kart."
       ],
       [
         "papier",
         "Także na papierze",
         "Wydrukuj pustą kartę i wypełnij ją ręcznie. Gotową papierową kartę zachowasz jako zdjęcie."
+      ]
+    ],
+    "planTitel": "Planowanie zmian, rejestracja czasu, podsumowania",
+    "plan": [
+      [
+        "zeit",
+        "Rejestracja czasu",
+        "Początek, przerwa i koniec jednym dotknięciem. Trwająca rejestracja zostaje zachowana, nawet gdy zamkniesz aplikację."
+      ],
+      [
+        "plan",
+        "Grafik",
+        "Własne zmiany z kolorem i skrótem. Dni i całe tygodnie kopiujesz z podglądem, a grafik wypełnia nowe karty pracy."
+      ],
+      [
+        "urlaub",
+        "Urlop i czas wolny za nadgodziny",
+        "Przysługujące dni, urlop z poprzedniego roku i pozostałe dni w jednym miejscu. Do tego odbiór nadgodzin i własne rodzaje nieobecności."
+      ],
+      [
+        "kalender",
+        "W kalendarzu",
+        "Jeśli chcesz, Twoje zmiany są też w kalendarzu telefonu. Gdy przesuniesz zmianę, wpis też się zaktualizuje."
+      ],
+      [
+        "widget",
+        "Na ekranie głównym",
+        "Widżet pokazuje następną zmianę, godziny z tego tygodnia i ile brakuje do normy."
+      ],
+      [
+        "versand",
+        "Szybka wysyłka",
+        "Odbiorca, temat i treść są zapisane. Jeszcze raz widzisz PDF i odbiorcę i potwierdzasz każdą wysyłkę."
       ]
     ],
     "datenTitel": "Twoje dane są zapisane na Twoim telefonie",
@@ -101,7 +134,7 @@
     "freiPunkte": [
       "Twoja pierwsza karta pracy, z podpisami i PDF",
       "Jedna pusta karta do wydruku",
-      "Podsumowanie miesiąca i kopia zapasowa",
+      "Grafik, podsumowania i kopia zapasowa",
       "Przeglądanie, edycja, udostępnianie i usuwanie wpisów"
     ],
     "voll": "Pełna wersja",
@@ -142,7 +175,7 @@
           ],
           [
             "Z czego mogę korzystać bez zakupu?",
-            "Wszystko, co wpiszesz, możesz zawsze przeglądać, edytować, udostępniać, zapisywać w kopii i usuwać. Podsumowanie miesiąca też pozostaje bezpłatne. Pełnej wersji potrzebujesz do każdej kolejnej karty pracy, także dla drugiego miejsca pracy w tym samym tygodniu, oraz do kolejnych pustych kart do wydruku."
+            "Wszystko, co wpiszesz, możesz zawsze przeglądać, edytować, udostępniać, zapisywać w kopii i usuwać. Rejestracja czasu, grafik i podsumowania też pozostają bezpłatne. Pełnej wersji potrzebujesz do każdej kolejnej karty pracy, także dla drugiego miejsca pracy w tym samym tygodniu, oraz do kolejnych pustych kart do wydruku."
           ],
           [
             "Mam nowy telefon. Czy muszę kupić jeszcze raz?",
@@ -184,10 +217,39 @@
           [
             "Dla jakich zawodów jest ta aplikacja?",
             "Dla wszystkich, którym potwierdza się godziny w różnych miejscach. W „Ustawienia” wybierz branżę, a odpowiednie pola się włączą. Każde pole możesz zmienić osobno."
-          ],
+          ]
+        ]
+      ],
+      [
+        "Grafik i rejestracja czasu",
+        [
           [
             "Jak działa grafik?",
             "Na stronie startowej otwórz „Grafik” i wpisz swoje zmiany, pojedynczo lub jako powtarzającą się sekwencję. Aplikacja wypełnia nimi nowe karty pracy. Jeśli dzień wyglądał inaczej, po prostu go zmień."
+          ],
+          [
+            "Czy rejestracja czasu musi być włączona?",
+            "Nie, godziny możesz też wpisać ręcznie. Jeśli uruchomisz rejestrację, działa dalej, nawet gdy zamkniesz aplikację lub uruchomisz telefon ponownie. Potem nadal możesz zmienić godziny."
+          ],
+          [
+            "Czy moje zmiany są też w kalendarzu telefonu?",
+            "Tylko jeśli to włączysz i zezwolisz aplikacji na dostęp. Kalendarz wybierasz samodzielnie. Jeśli kalendarz synchronizuje się z kontem, na przykład Apple lub Google, zmiany trafią także tam. Bez tej zgody reszta aplikacji działa tak samo."
+          ],
+          [
+            "Co widać w widżecie?",
+            "Następną zmianę, godziny z tego tygodnia i ile brakuje do normy. Miejsce pracy widać tylko wtedy, gdy to włączysz."
+          ],
+          [
+            "Jak aplikacja liczy pozostały urlop?",
+            "Z przysługujących dni i urlopu z poprzedniego roku, które wpisujesz samodzielnie, po odjęciu dni wykorzystanych i zaplanowanych. Aplikacja nie sprawdza, co Ci przysługuje według prawa lub umowy."
+          ],
+          [
+            "Kto widzi, że wpisuję dni choroby?",
+            "Tylko Ty. Wpis jest dobrowolny i nie pojawia się w pliku PDF, widżecie ani kalendarzu."
+          ],
+          [
+            "Czy aplikacja sama wysyła e-maile?",
+            "Nie. Przygotowuje odbiorcę, temat i załącznik. Widzisz wszystko, zanim wyślesz e-mail."
           ]
         ]
       ],

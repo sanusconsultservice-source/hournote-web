@@ -79,18 +79,51 @@
       ],
       [
         "monat",
-        "Ringkasan bulanan",
-        "Bandingkan jam Anda dengan slip gaji."
+        "Bulan dan tahun",
+        "Target jam, lembur, serta jam malam, Minggu, dan hari libur nasional dengan grafik. Mudah dibandingkan dengan slip gaji."
       ],
       [
         "glocke",
         "Pengingat",
-        "Jika Anda mau, ponsel mengingatkan sebelum shift terakhir selesai bila tanda tangan masih belum ada."
+        "Jika Anda mau, ponsel mengingatkan shift berikutnya, jam dan tanda tangan yang belum ada, serta batas waktu penyerahan."
       ],
       [
         "papier",
         "Bisa juga di kertas",
         "Cetak lembar kosong dan isi dengan tangan. Lembar kertas yang sudah jadi bisa disimpan sebagai foto."
+      ]
+    ],
+    "planTitel": "Atur shift, catat waktu, lihat ringkasan",
+    "plan": [
+      [
+        "zeit",
+        "Catat waktu",
+        "Mulai, istirahat, dan selesai dengan satu ketukan. Pencatatan yang berjalan tetap tersimpan meski aplikasi ditutup."
+      ],
+      [
+        "plan",
+        "Jadwal shift",
+        "Shift Anda sendiri dengan warna dan singkatan. Salin hari dan minggu penuh dengan pratinjau, dan jadwal mengisi lembar jam kerja baru."
+      ],
+      [
+        "urlaub",
+        "Cuti dan libur pengganti",
+        "Jatah, sisa tahun lalu, dan sisa cuti dalam sekali lihat. Ditambah libur pengganti dan jenis ketidakhadiran Anda sendiri."
+      ],
+      [
+        "kalender",
+        "Di kalender",
+        "Jika Anda mau, shift juga muncul di kalender ponsel. Saat shift diubah, acaranya ikut berubah."
+      ],
+      [
+        "widget",
+        "Di layar utama",
+        "Widget menampilkan shift berikutnya, jam minggu ini, dan sisa menuju target jam."
+      ],
+      [
+        "versand",
+        "Kirim dengan cepat",
+        "Penerima, subjek, dan teks tersimpan. Anda melihat PDF dan penerimanya sekali lagi dan mengonfirmasi sendiri setiap pengiriman."
       ]
     ],
     "datenTitel": "Data Anda tersimpan di ponsel Anda",
@@ -101,7 +134,7 @@
     "freiPunkte": [
       "Lembar jam kerja pertama Anda, dengan tanda tangan dan PDF",
       "Satu lembar kosong untuk dicetak",
-      "Ringkasan bulanan dan cadangan",
+      "Jadwal shift, ringkasan, dan cadangan",
       "Melihat, mengubah, membagikan, dan menghapus yang sudah Anda isi"
     ],
     "voll": "Versi lengkap",
@@ -142,7 +175,7 @@
           ],
           [
             "Apa yang tetap bisa dipakai tanpa membeli?",
-            "Semua yang sudah Anda isi selalu bisa dilihat, diubah, dibagikan, dicadangkan, dan dihapus. Ringkasan bulanan juga tetap gratis. Versi lengkap diperlukan untuk setiap lembar jam kerja berikutnya, termasuk untuk lokasi kerja kedua di minggu yang sama, dan untuk lembar kosong berikutnya."
+            "Semua yang sudah Anda isi selalu bisa dilihat, diubah, dibagikan, dicadangkan, dan dihapus. Pencatatan waktu, jadwal shift, dan ringkasan juga tetap gratis. Versi lengkap diperlukan untuk setiap lembar jam kerja berikutnya, termasuk untuk lokasi kerja kedua di minggu yang sama, dan untuk lembar kosong berikutnya."
           ],
           [
             "Saya punya ponsel baru. Apakah harus membeli lagi?",
@@ -184,10 +217,39 @@
           [
             "Untuk pekerjaan apa aplikasi ini?",
             "Untuk semua yang jam kerjanya dikonfirmasi di lokasi berbeda-beda. Di “Setelan”, pilih bidang Anda dan kolom yang sesuai akan aktif. Setiap kolom bisa diubah sendiri-sendiri."
-          ],
+          ]
+        ]
+      ],
+      [
+        "Jadwal shift dan pencatatan waktu",
+        [
           [
             "Bagaimana cara kerja jadwal shift?",
             "Di halaman awal, buka “Jadwal shift” lalu masukkan shift Anda satu per satu atau sebagai urutan berulang. Aplikasi memakainya untuk mengisi lembar jam kerja baru. Jika suatu hari berbeda, cukup ubah saja."
+          ],
+          [
+            "Apakah pencatatan waktu harus terus berjalan?",
+            "Tidak, Anda juga bisa mengisi jam secara manual. Jika Anda memulai pencatatan, pencatatan terus berjalan meski aplikasi ditutup atau ponsel dinyalakan ulang. Jamnya masih bisa diubah setelahnya."
+          ],
+          [
+            "Apakah shift saya juga muncul di kalender ponsel?",
+            "Hanya jika Anda mengaktifkannya dan mengizinkan akses aplikasi. Kalendernya Anda pilih sendiri. Jika kalender disinkronkan dengan akun, misalnya Apple atau Google, shift juga masuk ke sana. Tanpa izin ini, bagian lain aplikasi tetap berfungsi seperti biasa."
+          ],
+          [
+            "Apa yang terlihat di widget?",
+            "Shift berikutnya, jam minggu ini, dan sisa menuju target jam. Lokasi kerja hanya terlihat jika Anda mengaktifkannya."
+          ],
+          [
+            "Bagaimana aplikasi menghitung sisa cuti saya?",
+            "Dari jatah dan sisa tahun lalu yang Anda isi sendiri, dikurangi hari yang sudah diambil dan direncanakan. Aplikasi tidak memeriksa hak Anda menurut hukum atau kontrak."
+          ],
+          [
+            "Siapa yang melihat jika saya mengisi hari sakit?",
+            "Hanya Anda. Mengisinya opsional, dan hari itu tidak muncul di PDF, widget, maupun kalender."
+          ],
+          [
+            "Apakah aplikasi mengirim email sendiri?",
+            "Tidak. Aplikasi menyiapkan penerima, subjek, dan lampiran. Anda melihat semuanya sebelum mengirim email sendiri."
           ]
         ]
       ],

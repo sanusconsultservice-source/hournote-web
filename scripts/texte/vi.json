@@ -79,18 +79,51 @@
       ],
       [
         "monat",
-        "Tổng quan tháng",
-        "So sánh số giờ của bạn với phiếu lương."
+        "Tháng và năm",
+        "Giờ định mức, giờ làm thêm, giờ đêm, chủ nhật và ngày lễ kèm biểu đồ. Nhờ vậy dễ so sánh với phiếu lương."
       ],
       [
         "glocke",
         "Nhắc nhở",
-        "Nếu bạn muốn, điện thoại sẽ nhắc trước khi ca cuối kết thúc mà vẫn còn thiếu chữ ký."
+        "Nếu bạn muốn, điện thoại sẽ nhắc ca tiếp theo, giờ và chữ ký còn thiếu cùng hạn nộp."
       ],
       [
         "papier",
         "Cả trên giấy",
         "In bảng trống và điền bằng tay. Bảng giấy đã hoàn tất có thể lưu dưới dạng ảnh."
+      ]
+    ],
+    "planTitel": "Lên lịch ca, ghi giờ và xem tổng kết",
+    "plan": [
+      [
+        "zeit",
+        "Ghi giờ",
+        "Bắt đầu, nghỉ và kết thúc chỉ với một lần chạm. Lượt ghi đang chạy vẫn được giữ, kể cả khi bạn đóng ứng dụng."
+      ],
+      [
+        "plan",
+        "Lịch ca",
+        "Ca của riêng bạn với màu và ký hiệu. Bạn sao chép từng ngày hoặc cả tuần có xem trước, và lịch điền sẵn bảng chấm công mới."
+      ],
+      [
+        "urlaub",
+        "Nghỉ phép và nghỉ bù",
+        "Số ngày phép, ngày chuyển từ năm trước và ngày còn lại trong một màn hình. Kèm theo nghỉ bù và các loại vắng mặt của riêng bạn."
+      ],
+      [
+        "kalender",
+        "Trong lịch điện thoại",
+        "Nếu bạn muốn, các ca cũng có trong lịch của điện thoại. Khi bạn sửa ca, mục trong lịch cũng thay đổi theo."
+      ],
+      [
+        "widget",
+        "Trên màn hình chính",
+        "Tiện ích cho thấy ca tiếp theo, số giờ trong tuần và còn thiếu bao nhiêu so với giờ định mức."
+      ],
+      [
+        "versand",
+        "Gửi nhanh",
+        "Người nhận, tiêu đề và nội dung đã được lưu. Bạn xem lại PDF và người nhận rồi tự xác nhận mỗi lần gửi."
       ]
     ],
     "datenTitel": "Dữ liệu của bạn được lưu trên điện thoại của bạn",
@@ -101,7 +134,7 @@
     "freiPunkte": [
       "Bảng chấm công đầu tiên của bạn, có chữ ký và PDF",
       "Một bảng trống để in",
-      "Tổng quan tháng và sao lưu",
+      "Lịch ca, tổng kết và sao lưu",
       "Xem, sửa, chia sẻ và xóa những gì bạn đã nhập"
     ],
     "voll": "Bản đầy đủ",
@@ -142,7 +175,7 @@
           ],
           [
             "Không mua thì tôi vẫn dùng được những gì?",
-            "Mọi thứ bạn đã nhập luôn có thể xem, sửa, chia sẻ, sao lưu và xóa. Tổng quan tháng cũng vẫn miễn phí. Bạn cần bản đầy đủ cho mỗi bảng chấm công tiếp theo, kể cả cho nơi làm việc thứ hai trong cùng tuần, và cho các bảng trống tiếp theo."
+            "Mọi thứ bạn đã nhập luôn có thể xem, sửa, chia sẻ, sao lưu và xóa. Ghi giờ, lịch ca và các phần tổng kết cũng vẫn miễn phí. Bạn cần bản đầy đủ cho mỗi bảng chấm công tiếp theo, kể cả cho nơi làm việc thứ hai trong cùng tuần, và cho các bảng trống tiếp theo."
           ],
           [
             "Tôi có điện thoại mới. Có phải mua lại không?",
@@ -184,10 +217,39 @@
           [
             "Ứng dụng dành cho nghề nào?",
             "Dành cho mọi người cần xác nhận giờ làm ở nhiều nơi khác nhau. Trong “Cài đặt”, chọn ngành nghề của bạn và các mục phù hợp sẽ được bật. Mỗi mục đều có thể thay đổi riêng."
-          ],
+          ]
+        ]
+      ],
+      [
+        "Lịch ca và ghi giờ",
+        [
           [
             "Lịch ca hoạt động thế nào?",
             "Ở trang đầu, mở “Lịch ca” và nhập ca của bạn, từng ca một hoặc theo chuỗi lặp lại. Ứng dụng dùng lịch đó để điền sẵn bảng chấm công mới. Nếu ngày nào khác đi, bạn chỉ cần sửa lại."
+          ],
+          [
+            "Tôi có phải để chức năng ghi giờ chạy không?",
+            "Không, bạn cũng có thể nhập giờ bằng tay. Khi bạn bắt đầu ghi, lượt ghi vẫn chạy kể cả khi bạn đóng ứng dụng hoặc khởi động lại điện thoại. Sau đó bạn vẫn sửa được giờ."
+          ],
+          [
+            "Các ca của tôi có hiện trong lịch điện thoại không?",
+            "Chỉ khi bạn bật chức năng này và cho phép ứng dụng truy cập. Bạn tự chọn lịch. Nếu lịch đồng bộ với một tài khoản, ví dụ Apple hoặc Google, các ca cũng được chuyển tới đó. Không có quyền này, phần còn lại của ứng dụng vẫn hoạt động như thường."
+          ],
+          [
+            "Tiện ích hiển thị những gì?",
+            "Ca tiếp theo, số giờ trong tuần và còn thiếu bao nhiêu so với giờ định mức. Nơi làm việc chỉ hiện khi bạn bật."
+          ],
+          [
+            "Ứng dụng tính ngày phép còn lại như thế nào?",
+            "Từ số ngày phép và ngày chuyển sang do bạn tự nhập, trừ đi những ngày đã nghỉ và đã lên kế hoạch. Ứng dụng không kiểm tra quyền lợi của bạn theo luật hay hợp đồng."
+          ],
+          [
+            "Ai thấy được nếu tôi nhập ngày nghỉ ốm?",
+            "Chỉ bạn. Việc nhập là tùy chọn, và những ngày đó không có trong PDF, tiện ích hay lịch."
+          ],
+          [
+            "Ứng dụng có tự gửi email không?",
+            "Không. Ứng dụng chuẩn bị người nhận, tiêu đề và tệp đính kèm. Bạn xem mọi thứ trước khi tự gửi email."
           ]
         ]
       ],

@@ -159,6 +159,9 @@ details p { padding-bottom: 4px; }
   main { padding-top: 32px; }
   main > section + section { margin-top: 64px; }
   .karten, .preise { grid-template-columns: 1fr; }
+  .karten { gap: 12px; }
+  .karten .karte { display: grid; grid-template-columns: auto 1fr; column-gap: 14px; padding: 18px; }
+  .karten .symbol { grid-row: span 2; margin: 0; }
   nav { justify-content: space-between; gap: 0 10px; }
   :is(:lang(ru), :lang(uk), :lang(vi)) nav a { font-size: 13.5px; }
   .kopf { column-gap: 12px; }

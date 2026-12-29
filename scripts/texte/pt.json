@@ -79,18 +79,51 @@
       ],
       [
         "monat",
-        "Resumo do mês",
-        "Compare suas horas com o holerite."
+        "Mês e ano",
+        "Horas previstas, horas extras e horas noturnas, de domingo e de feriado com gráficos. Assim fica fácil comparar com o holerite."
       ],
       [
         "glocke",
-        "Lembrete",
-        "Se você quiser, o celular avisa antes do fim do último turno quando ainda falta a assinatura."
+        "Lembretes",
+        "Se você quiser, o celular lembra do próximo turno, de horas e assinaturas que faltam e dos prazos de entrega."
       ],
       [
         "papier",
         "Também em papel",
         "Imprima uma folha em branco e preencha à mão. Uma folha em papel já preenchida pode ser guardada como foto."
+      ]
+    ],
+    "planTitel": "Planejar turnos, registrar o tempo, ver os totais",
+    "plan": [
+      [
+        "zeit",
+        "Registrar o tempo",
+        "Início, pausa e fim com um toque. Um registro em andamento é mantido mesmo que você feche o app."
+      ],
+      [
+        "plan",
+        "Escala",
+        "Seus próprios turnos com cor e sigla. Você copia dias e semanas inteiras com prévia, e a escala preenche as novas folhas de ponto."
+      ],
+      [
+        "urlaub",
+        "Férias e folga compensatória",
+        "Direito, saldo do ano anterior e dias restantes de relance. E também folga compensatória e seus próprios tipos de ausência."
+      ],
+      [
+        "kalender",
+        "No calendário",
+        "Se você quiser, seus turnos aparecem também no calendário do celular. Ao alterar um turno, o evento muda junto."
+      ],
+      [
+        "widget",
+        "Na tela inicial",
+        "O widget mostra seu próximo turno, suas horas da semana e o que falta para as horas previstas."
+      ],
+      [
+        "versand",
+        "Envio rápido",
+        "Destinatário, assunto e texto ficam salvos. Você vê o PDF e o destinatário mais uma vez e confirma cada envio."
       ]
     ],
     "datenTitel": "Seus dados ficam no seu celular",
@@ -101,7 +134,7 @@
     "freiPunkte": [
       "Sua primeira folha de ponto, com assinaturas e PDF",
       "Uma folha em branco para imprimir",
-      "Resumo do mês e backup",
+      "Escala, totais e backup",
       "Ver, alterar, compartilhar e excluir o que você registrou"
     ],
     "voll": "Versão completa",
@@ -142,7 +175,7 @@
           ],
           [
             "O que posso continuar usando sem comprar?",
-            "Tudo o que você registrou pode ser sempre visto, alterado, compartilhado, salvo em backup e excluído. O resumo do mês também continua grátis. Você precisa da versão completa para cada nova folha de ponto, inclusive para um segundo local de trabalho na mesma semana, e para mais folhas em branco para imprimir."
+            "Tudo o que você registrou pode ser sempre visto, alterado, compartilhado, salvo em backup e excluído. O registro do tempo, a escala e os totais também continuam grátis. Você precisa da versão completa para cada nova folha de ponto, inclusive para um segundo local de trabalho na mesma semana, e para mais folhas em branco para imprimir."
           ],
           [
             "Tenho um celular novo. Preciso comprar de novo?",
@@ -184,10 +217,39 @@
           [
             "Para quais profissões o app foi pensado?",
             "Para todos que precisam ter suas horas confirmadas em locais diferentes. Em “Ajustes”, você escolhe o seu setor e os campos adequados são ativados. Cada campo pode ser alterado separadamente."
-          ],
+          ]
+        ]
+      ],
+      [
+        "Escala e registro do tempo",
+        [
           [
             "Como funciona a escala?",
             "Na página inicial, abra “Escala” e registre seus turnos, um a um ou como sequência que se repete. O app preenche as novas folhas de ponto com eles. Se um dia foi diferente, é só alterar."
+          ],
+          [
+            "Preciso deixar o registro do tempo rodando?",
+            "Não, você também pode anotar suas horas à mão. Se iniciar um registro, ele continua mesmo que você feche o app ou reinicie o celular. Depois ainda dá para alterar os horários."
+          ],
+          [
+            "Meus turnos aparecem também no calendário do celular?",
+            "Só se você ativar isso e permitir o acesso ao app. Quem escolhe o calendário é você. Se o seu calendário sincroniza com uma conta, por exemplo da Apple ou do Google, os turnos vão para lá também. Sem essa permissão, o resto do app funciona do mesmo jeito."
+          ],
+          [
+            "O que aparece no widget?",
+            "Seu próximo turno, suas horas da semana e o que falta para as horas previstas. O local de trabalho só aparece se você ativar."
+          ],
+          [
+            "Como o app calcula minhas férias restantes?",
+            "Com o direito e o saldo anterior informados por você, menos os dias tirados e planejados. O app não verifica o que a lei ou o contrato garantem a você."
+          ],
+          [
+            "Quem vê se eu registrar dias de doença?",
+            "Só você. É opcional, e eles não aparecem no PDF, no widget nem no calendário."
+          ],
+          [
+            "O app envia e-mails sozinho?",
+            "Não. Ele prepara destinatário, assunto e anexo. Você vê tudo antes de enviar o e-mail."
           ]
         ]
       ],

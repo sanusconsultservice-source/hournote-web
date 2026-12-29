@@ -46,8 +46,14 @@ const SYMBOLE = {
   monat: '<path d="M5 20V11M12 20V5M19 20v-6"/>',
   glocke: '<path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4"/>',
   papier: '<path d="M7 9V4h10v5M7 17H5a1.5 1.5 0 0 1-1.5-1.5V11A2 2 0 0 1 5.5 9h13a2 2 0 0 1 2 2v4.5A1.5 1.5 0 0 1 19 17h-2"/><path d="M7 14h10v6.5H7z"/>',
+  zeit: '<circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 1.5M9.5 2.5h5"/>',
+  plan: '<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/>',
+  urlaub: '<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/>',
+  kalender: '<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/>',
+  widget: '<rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="14" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="14" width="6.5" height="6.5" rx="2"/>',
+  versand: '<path d="M20.5 3.5L3.5 10.5l6.5 3 3 6.5zM10 13.5l4.5-4.5"/>',
 };
-const TOENE = { orte: 'terrakotta', felder: 'schiefer', zwei: 'petrol', belege: 'gold', team: 'petrol', ueber: 'blau', monat: 'violett', glocke: 'terrakotta', papier: 'schiefer' };
+const TOENE = { orte: 'terrakotta', felder: 'schiefer', zwei: 'petrol', belege: 'gold', team: 'petrol', ueber: 'blau', monat: 'violett', glocke: 'terrakotta', papier: 'schiefer', zeit: 'petrol', plan: 'violett', urlaub: 'gold', kalender: 'blau', widget: 'schiefer', versand: 'terrakotta' };
 const symbol = (id) => `<span class="symbol ton-${TOENE[id]}"><svg viewBox="0 0 24 24" aria-hidden="true">${SYMBOLE[id]}</svg></span>`;
 
 const rahmen = (sprache, seite, inhalt) => {
@@ -121,6 +127,10 @@ const stores = (t, w, sprache) => {
 const bild = (t, w, sprache, id, art = 'loading="lazy"') =>
   `<img src="${w}img/screens/${sprache}-${id}.jpg" alt="${h(t.start.bilder[id])}" width="585" height="1266" decoding="async" ${art}>`;
 
+const karten = (liste) => `<div class="karten">
+    ${liste.map(([id, titel, text]) => `<div class="karte">${symbol(id)}<h3>${titel}</h3><p>${text}</p></div>`).join('\n    ')}
+  </div>`;
+
 const start = (t, w, link, sprache) => {
   const s = t.start;
   return `
@@ -144,9 +154,12 @@ const start = (t, w, link, sprache) => {
 
 <section aria-labelledby="kann">
   <h2 id="kann">${s.kannTitel}</h2>
-  <div class="karten">
-    ${s.kann.map(([id, titel, text]) => `<div class="karte">${symbol(id)}<h3>${titel}</h3><p>${text}</p></div>`).join('\n    ')}
-  </div>
+  ${karten(s.kann)}
+</section>
+
+<section aria-labelledby="plan">
+  <h2 id="plan">${s.planTitel}</h2>
+  ${karten(s.plan)}
 </section>
 
 <section class="daten" aria-labelledby="daten">
