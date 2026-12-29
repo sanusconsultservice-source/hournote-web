@@ -21,8 +21,7 @@
       "Az első munkaidőlap ingyenes",
       "Adatok a telefonján, fiók nélkül"
     ],
-    "bald": "Hamarosan iPhone-ra és Androidra",
-    "baldText": "Még nem elérhető. Amint az lesz, itt találja az App Store és a Google Play linkjeit.",
+    "appleFehlt": "A HourNote iPhone-ra és iPadre még nem érhető el.",
     "bilder": {
       "start": "Kezdőképernyő a heti órákkal",
       "zettel": "Munkaidőlap a napokkal és a heti összeggel",
@@ -113,7 +112,7 @@
       "Tetszőleges számú üres lap nyomtatáshoz",
       "Egyszer fizet, előfizetés nélkül"
     ],
-    "preisFuss": "Tervezett ár Németországban. Más országokban eltérhet. Vásárlás előtt az áruház megmutatja a pontos árat.",
+    "preisFuss": "Ár Németországban. Más országokban eltérhet. Vásárlás előtt az áruház megmutatja a pontos árat.",
     "mehr": "Gyakori kérdések és kapcsolat"
   },
   "support": {

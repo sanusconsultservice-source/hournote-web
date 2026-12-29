@@ -21,8 +21,7 @@
       "Erster Stundenzettel kostenlos",
       "Daten auf deinem Handy, ohne Konto"
     ],
-    "bald": "In Vorbereitung für iPhone und Android",
-    "baldText": "Noch nicht erhältlich. Sobald es so weit ist, stehen hier die Links zum App Store und zu Google Play.",
+    "appleFehlt": "Für iPhone und iPad ist HourNote noch nicht erhältlich.",
     "bilder": {
       "start": "Startseite mit den Stunden der Woche",
       "zettel": "Stundenzettel mit Tagen und Wochensumme",
@@ -113,7 +112,7 @@
       "Beliebig viele leere Zettel zum Ausdrucken",
       "Einmal bezahlen, kein Abo"
     ],
-    "preisFuss": "Geplanter Preis in Deutschland. In anderen Ländern kann er abweichen. Vor dem Kauf zeigt dir der Store den genauen Preis.",
+    "preisFuss": "Preis in Deutschland. In anderen Ländern kann er abweichen. Vor dem Kauf zeigt dir der Store den genauen Preis.",
     "mehr": "Häufige Fragen und Kontakt"
   },
   "support": {

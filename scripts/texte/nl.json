@@ -21,8 +21,7 @@
       "Eerste urenbriefje gratis",
       "Gegevens op je telefoon, zonder account"
     ],
-    "bald": "Binnenkort voor iPhone en Android",
-    "baldText": "Nog niet verkrijgbaar. Zodra het zover is, vind je hier de links naar de App Store en Google Play.",
+    "appleFehlt": "HourNote is nog niet verkrijgbaar voor iPhone en iPad.",
     "bilder": {
       "start": "Startscherm met de uren van de week",
       "zettel": "Urenbriefje met dagen en weektotaal",
@@ -113,7 +112,7 @@
       "Zoveel lege briefjes om af te drukken als je wilt",
       "Eén keer betalen, geen abonnement"
     ],
-    "preisFuss": "Geplande prijs in Duitsland. In andere landen kan die afwijken. Voor de aankoop toont de store je de precieze prijs.",
+    "preisFuss": "Prijs in Duitsland. In andere landen kan die afwijken. Voor de aankoop toont de store je de precieze prijs.",
     "mehr": "Veelgestelde vragen en contact"
   },
   "support": {

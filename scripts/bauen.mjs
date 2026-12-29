@@ -116,8 +116,7 @@ ${inhalt(t, w, link, sprache)}
 const stores = (t, w, sprache) => {
   const apple = STORES.apple && `<a href="${STORES.apple}" rel="noopener"><img src="${w}img/badges/appstore-${sprache}.svg" alt="${t.storeApple}" height="48"></a>`;
   const google = STORES.google && `<a href="${STORES.google}" rel="noopener"><img src="${w}img/badges/googleplay-${sprache}.svg" alt="${t.storeGoogle}" height="48"></a>`;
-  if (apple || google) return `<p class="stores">${apple}${google}</p>`;
-  return `<p class="bald"><strong>${t.start.bald}</strong><span>${t.start.baldText}</span></p>`;
+  return `<p class="stores">${apple}${google}</p>${STORES.apple ? '' : `\n    <p class="klein unter-stores">${t.start.appleFehlt}</p>`}`;
 };
 
 const bild = (t, w, sprache, id, art = 'loading="lazy"') =>
@@ -131,7 +130,7 @@ const start = (t, w, link, sprache) => {
     <h1>${s.h1}</h1>
     <p class="lead">${s.lead}</p>
     <ul class="kurz">${s.kurz.map((p) => `<li>${p}</li>`).join('')}</ul>
-    ${stores(t, w, sprache)}${inApp(sprache) ? '' : `\n    <p class="klein noch-nicht">${t.nochNicht}</p>`}
+    ${stores(t, w, sprache)}${inApp(sprache) ? '' : `\n    <p class="klein unter-stores">${t.nochNicht}</p>`}
   </div>
   <div class="handy">${bild(t, w, sprache, 'start', 'fetchpriority="high"')}</div>
 </section>

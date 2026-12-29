@@ -10,7 +10,7 @@ Startseite, Support, Datenschutz und Impressum in 25 Sprachen. Deutsch liegt im 
 2. App-Bilder je Sprache nach `img/screens/` legen und die Vorschaubilder neu erzeugen.
 3. In allen 25 Texten die Antwort auf die letzte Frage (Sprachen der App) ändern.
 
-**Store-Links:** in `scripts/angaben.mjs` unter `STORES` eintragen und neu bauen. Dann erscheinen die Abzeichen statt „In Vorbereitung“. Dort stehen auch die Adresse der Website und die Anbieterdaten.
+**Store-Links:** in `scripts/angaben.mjs` unter `STORES` eintragen und neu bauen. Dann erscheint das Abzeichen. Google Play ist seit dem 29.12.2026 eingetragen. Sobald auch der Link zu Apple drin ist, verschwindet der Hinweis zu iPhone und iPad von selbst. Dort stehen auch die Adresse der Website und die Anbieterdaten.
 
 **Rechtstexte:** `recht/<sprache>.json` sind Kopien aus der App (`stundenzettel`, `src/texte/recht/`). Ändern sie sich dort, hier ersetzen und neu bauen. Der Abschnitt über die Website selbst steht in den Texten unter `webDatenschutz` und `webImpressum`.
 

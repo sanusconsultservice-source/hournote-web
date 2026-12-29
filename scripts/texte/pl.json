@@ -21,8 +21,7 @@
       "Pierwsza karta pracy bezpłatnie",
       "Dane na Twoim telefonie, bez konta"
     ],
-    "bald": "Wkrótce na iPhone’a i Androida",
-    "baldText": "Jeszcze niedostępna. Gdy się pojawi, znajdziesz tu linki do App Store i Google Play.",
+    "appleFehlt": "HourNote nie jest jeszcze dostępny na iPhone’a i iPada.",
     "bilder": {
       "start": "Ekran startowy z godzinami z tego tygodnia",
       "zettel": "Karta pracy z dniami i sumą tygodnia",
@@ -113,7 +112,7 @@
       "Dowolna liczba pustych kart do wydruku",
       "Płacisz raz, bez abonamentu"
     ],
-    "preisFuss": "Planowana cena w Niemczech. W innych krajach może się różnić. Przed zakupem sklep pokaże Ci dokładną cenę.",
+    "preisFuss": "Cena w Niemczech. W innych krajach może się różnić. Przed zakupem sklep pokaże Ci dokładną cenę.",
     "mehr": "Częste pytania i kontakt"
   },
   "support": {

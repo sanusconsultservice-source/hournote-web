@@ -21,8 +21,7 @@
       "Première feuille d’heures gratuite",
       "Données sur votre téléphone, sans compte"
     ],
-    "bald": "En préparation pour iPhone et Android",
-    "baldText": "Pas encore disponible. Dès que ce sera le cas, vous trouverez ici les liens vers l’App Store et Google Play.",
+    "appleFehlt": "HourNote n’est pas encore disponible pour iPhone et iPad.",
     "bilder": {
       "start": "Page d’accueil avec les heures de la semaine",
       "zettel": "Feuille d’heures avec les jours et le total de la semaine",
@@ -113,7 +112,7 @@
       "Feuilles vierges à imprimer illimitées",
       "Un seul paiement, sans abonnement"
     ],
-    "preisFuss": "Prix prévu en Allemagne. Il peut varier dans d’autres pays. Le store vous indique le prix exact avant l’achat.",
+    "preisFuss": "Prix en Allemagne. Il peut varier dans d’autres pays. Le store vous indique le prix exact avant l’achat.",
     "mehr": "Questions fréquentes et contact"
   },
   "support": {

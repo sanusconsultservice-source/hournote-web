@@ -21,8 +21,7 @@
       "First timesheet free",
       "Data on your phone, no account"
     ],
-    "bald": "Coming to iPhone and Android",
-    "baldText": "Not available yet. Once it is, you will find the App Store and Google Play links here.",
+    "appleFehlt": "HourNote is not available for iPhone and iPad yet.",
     "bilder": {
       "start": "Home screen with this week’s hours",
       "zettel": "Timesheet with days and weekly total",
@@ -113,7 +112,7 @@
       "As many blank timesheets to print as you like",
       "Pay once, no subscription"
     ],
-    "preisFuss": "Planned price in Germany. It may differ in other countries. The store shows you the exact price before you buy.",
+    "preisFuss": "Price in Germany. It may differ in other countries. The store shows you the exact price before you buy.",
     "mehr": "Common questions and contact"
   },
   "support": {

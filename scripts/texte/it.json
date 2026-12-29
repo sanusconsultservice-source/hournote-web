@@ -21,8 +21,7 @@
       "Primo foglio ore gratuito",
       "Dati sul tuo telefono, senza account"
     ],
-    "bald": "In arrivo per iPhone e Android",
-    "baldText": "Non è ancora disponibile. Appena lo sarà, troverai qui i link all’App Store e a Google Play.",
+    "appleFehlt": "HourNote non è ancora disponibile per iPhone e iPad.",
     "bilder": {
       "start": "Schermata iniziale con le ore della settimana",
       "zettel": "Foglio ore con i giorni e il totale della settimana",
@@ -113,7 +112,7 @@
       "Tutti i fogli in bianco da stampare che vuoi",
       "Paghi una volta, senza abbonamento"
     ],
-    "preisFuss": "Prezzo previsto in Germania. In altri paesi può variare. Prima dell’acquisto lo store ti mostra il prezzo esatto.",
+    "preisFuss": "Prezzo in Germania. In altri paesi può variare. Prima dell’acquisto lo store ti mostra il prezzo esatto.",
     "mehr": "Domande frequenti e contatti"
   },
   "support": {

@@ -21,8 +21,7 @@
       "Bảng chấm công đầu tiên miễn phí",
       "Dữ liệu trên điện thoại của bạn, không cần tài khoản"
     ],
-    "bald": "Sắp có cho iPhone và Android",
-    "baldText": "Hiện chưa có. Khi ra mắt, liên kết đến App Store và Google Play sẽ nằm ở đây.",
+    "appleFehlt": "HourNote chưa có cho iPhone và iPad.",
     "bilder": {
       "start": "Màn hình chính với số giờ trong tuần",
       "zettel": "Bảng chấm công với các ngày và tổng tuần",
@@ -113,7 +112,7 @@
       "Không giới hạn số bảng trống để in",
       "Trả một lần, không thuê bao"
     ],
-    "preisFuss": "Giá dự kiến tại Đức. Ở các nước khác, giá có thể khác. Trước khi mua, cửa hàng sẽ hiển thị giá chính xác.",
+    "preisFuss": "Giá tại Đức. Ở các nước khác, giá có thể khác. Trước khi mua, cửa hàng sẽ hiển thị giá chính xác.",
     "mehr": "Câu hỏi thường gặp và liên hệ"
   },
   "support": {

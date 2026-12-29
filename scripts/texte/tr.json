@@ -21,8 +21,7 @@
       "İlk çalışma çizelgesi ücretsiz",
       "Veriler telefonunuzda, hesap gerekmez"
     ],
-    "bald": "iPhone ve Android için hazırlanıyor",
-    "baldText": "Henüz mevcut değil. Hazır olduğunda App Store ve Google Play bağlantılarını burada bulacaksınız.",
+    "appleFehlt": "HourNote, iPhone ve iPad için henüz mevcut değil.",
     "bilder": {
       "start": "Haftanın saatlerini gösteren ana ekran",
       "zettel": "Günleri ve haftalık toplamı gösteren çalışma çizelgesi",
@@ -113,7 +112,7 @@
       "Yazdırmak için istediğiniz kadar boş çizelge",
       "Bir kez ödeyin, abonelik yok"
     ],
-    "preisFuss": "Almanya için planlanan fiyat. Diğer ülkelerde farklı olabilir. Mağaza, satın almadan önce size kesin fiyatı gösterir.",
+    "preisFuss": "Almanya’daki fiyat. Diğer ülkelerde farklı olabilir. Mağaza, satın almadan önce size kesin fiyatı gösterir.",
     "mehr": "Sık sorulan sorular ve iletişim"
   },
   "support": {

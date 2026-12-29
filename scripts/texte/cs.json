@@ -21,8 +21,7 @@
       "První výkaz práce zdarma",
       "Data ve vašem telefonu, bez účtu"
     ],
-    "bald": "Připravujeme pro iPhone a Android",
-    "baldText": "Zatím není k dispozici. Jakmile bude, najdete zde odkazy na App Store a Google Play.",
+    "appleFehlt": "Pro iPhone a iPad zatím HourNote není k dispozici.",
     "bilder": {
       "start": "Úvodní obrazovka s hodinami za týden",
       "zettel": "Výkaz práce se dny a týdenním součtem",
@@ -113,7 +112,7 @@
       "Libovolný počet prázdných výkazů k tisku",
       "Zaplatíte jednou, bez předplatného"
     ],
-    "preisFuss": "Plánovaná cena v Německu. V jiných zemích se může lišit. Před nákupem vám obchod ukáže přesnou cenu.",
+    "preisFuss": "Cena v Německu. V jiných zemích se může lišit. Před nákupem vám obchod ukáže přesnou cenu.",
     "mehr": "Časté otázky a kontakt"
   },
   "support": {

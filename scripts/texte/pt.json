@@ -21,8 +21,7 @@
       "Primeira folha de ponto grátis",
       "Dados no seu celular, sem conta"
     ],
-    "bald": "Em preparação para iPhone e Android",
-    "baldText": "Ainda não disponível. Assim que estiver, os links para a App Store e o Google Play aparecerão aqui.",
+    "appleFehlt": "O HourNote ainda não está disponível para iPhone e iPad.",
     "bilder": {
       "start": "Página inicial com as horas da semana",
       "zettel": "Folha de ponto com os dias e o total da semana",
@@ -113,7 +112,7 @@
       "Quantas folhas em branco para imprimir quiser",
       "Pague uma vez, sem mensalidade"
     ],
-    "preisFuss": "Preço previsto na Alemanha. Em outros países ele pode variar. Antes da compra, a loja mostra o preço exato.",
+    "preisFuss": "Preço na Alemanha. Em outros países ele pode variar. Antes da compra, a loja mostra o preço exato.",
     "mehr": "Perguntas frequentes e contato"
   },
   "support": {

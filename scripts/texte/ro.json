@@ -21,8 +21,7 @@
       "Prima fișă de pontaj este gratuită",
       "Datele sunt pe telefonul tău, fără cont"
     ],
-    "bald": "În curând pentru iPhone și Android",
-    "baldText": "Încă nu este disponibilă. Când va fi, vei găsi aici linkurile către App Store și Google Play.",
+    "appleFehlt": "HourNote nu este încă disponibil pentru iPhone și iPad.",
     "bilder": {
       "start": "Ecranul de pornire cu orele săptămânii",
       "zettel": "Fișă de pontaj cu zilele și totalul săptămânii",
@@ -113,7 +112,7 @@
       "Oricâte fișe goale de tipărit",
       "Plătești o dată, fără abonament"
     ],
-    "preisFuss": "Preț planificat în Germania. În alte țări poate fi diferit. Înainte de cumpărare, magazinul îți arată prețul exact.",
+    "preisFuss": "Preț în Germania. În alte țări poate fi diferit. Înainte de cumpărare, magazinul îți arată prețul exact.",
     "mehr": "Întrebări frecvente și contact"
   },
   "support": {
