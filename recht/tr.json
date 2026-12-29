@@ -72,6 +72,7 @@
         "Profil: ad, meslek, şirket, telefon numarası, personel numarası ve araç plakası.",
         "Çalışma yerleri: ad, adres, telefon numarası, bölüm veya masraf yeri, pozisyonuyla birlikte ilgili kişi, saat dilimi ve mesafe.",
         "Çalışma çizelgeleri: tarih, başlangıç, bitiş ve molalar, vardiyanın adı, notlar ve açtığınız alanlar, örneğin iş yolu, yol süresi, nöbet bekleme, iş emri, yapılan işler ve malzeme.",
+        "Vardiya planı: saatleri ve çalışma yeriyle planlanan vardiyalar, boş günler, izinler ve bunlara yazdığınız notlar.",
         "Masraflar ve fotoğraflar: bir harcamanın tarihi, amacı, tutarı ve para birimi, fişlerin, biten işin ve kâğıt çizelgelerin fotoğrafları ve fotoğraf altına yazdıklarınız.",
         "Ekip: ortak bir çalışma çizelgesine yazdığınız kişilerin adları ve çalışma süreleri.",
         "Sözleşme bilgileri: girdiyseniz hedef saatler, zamlar ve resmî tatiller. Uygulama bunlardan yalnızca sizin kendi özetinizi hesaplar. PDF’de yer almazlar.",
@@ -140,7 +141,8 @@
       "absaetze": [
         "Uygulamayı Apple’ın App Store’undan veya Google Play’den alırsınız. İndirme, ödeme ve güncelleme sırasında ilgili işletmeci hesabınız, ödeme bilgileri ve zaman gibi verileri işler. Bundan kendisi sorumludur. Apple’ın (apple.com/legal/privacy) ve Google’ın (policies.google.com/privacy) gizlilik kuralları geçerlidir.",
         "İşletmecilerden satış raporları alırız ve tek tek siparişlerde, örneğin bir iade için, sipariş numarası, zaman, tutar ve ülke gibi bilgileri görebiliriz. Hesap veya kart numarası gibi ödeme bilgilerini almayız. Hukuki dayanaklar GDPR md. 6 fıkra 1 bent b (sözleşme) ve bent c’dir (vergi yükümlülükleri).",
-        "Cihazınızda tanılama verilerinin uygulama geliştiricileriyle paylaşılmasına izin verdiyseniz Apple ve Google bize çökme raporları sunar. Bunlar cihaz modeli ve işletim sistemi sürümü gibi teknik bilgiler içerir, çalışma çizelgesi içermez. Hukuki dayanak, hatasız bir uygulamaya yönelik meşru menfaatimizdir (GDPR md. 6 fıkra 1 bent f). Bunu cihazınızın ayarlarından dilediğiniz zaman kapatabilirsiniz."
+        "Cihazınızda tanılama verilerinin uygulama geliştiricileriyle paylaşılmasına izin verdiyseniz Apple ve Google bize çökme raporları sunar. Bunlar cihaz modeli ve işletim sistemi sürümü gibi teknik bilgiler içerir, çalışma çizelgesi içermez. Hukuki dayanak, hatasız bir uygulamaya yönelik meşru menfaatimizdir (GDPR md. 6 fıkra 1 bent f). Bunu cihazınızın ayarlarından dilediğiniz zaman kapatabilirsiniz.",
+        "Uygulamayı değerlendirirseniz yorumunuzu Apple’a veya Google’a verirsiniz. Bunun penceresi, imzalı bir çalışma çizelgesi paylaştıktan sonra kendiliğinden çıkabilir. Uygulama, pencereyi doldurup doldurmadığınızı öğrenmez. Yayımlanan yorumları herkes gibi okuyabilir ve yanıtlayabiliriz."
       ]
     },
     {
@@ -154,6 +156,7 @@
       "titel": "Bize yazdığınızda",
       "absaetze": [
         "Bize e-posta yazarsanız size yanıt vermek için adresinizi ve içeriği işleriz. Hukuki dayanak, konu satın almanızsa GDPR md. 6 fıkra 1 bent b, diğer durumlarda GDPR md. 6 fıkra 1 bent f’dir. Meşru menfaatimiz soruları yanıtlamak ve uygulamayı geliştirmektir.",
+        "E-postayı uygulamanın içinden açarsanız uygulama sürümü, cihaz modeli, işletim sistemi ve dil içinde yazılıdır. Bir satın almadan cayarsanız bunların yerine adınızı ve belirtirseniz sipariş numarasını içerir. Her şeyi önceden görür ve e-postayı kendiniz gönderirsiniz.",
         "E-posta kutumuz Google’dadır (Gmail). Bu sırada veriler ABD’ye aktarılabilir. Ayrıntılar Google’ın gizlilik politikasındadır (policies.google.com/privacy).",
         "Mesajları, artık gerek duymadığımızda ve yasal bir saklama süresi engel olmadığında sileriz. Lütfen bize doldurulmuş çalışma çizelgesi göndermeyin."
       ]
@@ -189,6 +192,108 @@
       "absaetze": [
         "Uygulama veya hukuki durum değiştiğinde bu açıklamayı güncelleriz. Güncel sürümü her zaman burada, uygulamada bulabilirsiniz.",
         "Güncellik: Aralık 2026. Dil sürümleri arasında fark varsa, emredici hukuk kuralları başka bir şey öngörmedikçe Almanca sürüm geçerlidir."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Kapsam ve sağlayıcı",
+      "absaetze": [
+        "Bu koşullar {app} uygulaması ve tam sürümün satın alınması için geçerlidir. Sağlayıcı:",
+        "{firma}\nSahibi: {inhaber}\n{strasse}\n{ort}\nAlmanya\nTelefon: {telefon}\nE-posta: {email}",
+        "Uygulamayı Apple’ın App Store’undan veya Google Play’den indirirsiniz. Bunun için ayrıca mağazanın koşulları, App Store’da ayrıca Apple’ın uygulamalar için standart lisans sözleşmesi geçerlidir. Tüketici olarak yasal haklarınız her durumda saklıdır."
+      ]
+    },
+    {
+      "titel": "Uygulama ne yapar",
+      "absaetze": [
+        "{app} ile çalışma saatlerinizi kaydeder, onaylatır ve PDF olarak iletirsiniz. Uygulama sizin girdiklerinizle hesap yapar. Bir çalışma çizelgesini imzalamadan veya iletmeden önce bilgilerinizi kontrol edin.",
+        "Telefonda atılan imzayı kabul edip etmeyeceklerine firmanız ve çalışma yeriniz kendileri karar verir. Uygulama hukuk veya vergi danışmanlığının yerini tutmaz."
+      ]
+    },
+    {
+      "titel": "Ücretsiz kullanım ve tam sürüm",
+      "absaetze": [
+        "Bir çalışma çizelgesi, yani bir çalışma yerinde bir hafta, ve yazdırmak için bir boş çizelge ücretsizdir. Girdiklerinizi her zaman görebilir, değiştirebilir, paylaşabilir, yedekleyebilir ve silebilirsiniz.",
+        "Tam sürüm tek seferlik bir satın almadır, abonelik değildir. Onunla istediğiniz kadar çalışma çizelgesi oluşturur ve boş çizelge yazdırırsınız. Satın aldığınız mağaza hesabı için geçerlidir. Apple ile Google arasında aktarılamaz."
+      ]
+    },
+    {
+      "titel": "Satın alma ve ödeme",
+      "absaetze": [
+        "Mağaza, satın almadan önce vergiler dahil fiyatı gösterir. Sözleşme, siz satın almayı mağazada onayladığınızda ve mağaza bunu kabul ettiğinde kurulur. Ödemeyi mağaza hesabınızla yaparsınız, faturayı da oradan alırsınız.",
+        "App Store’da satın almaya Apple aracılık eder. Avrupa Ekonomik Alanı’nda Google Play’den satın alırsanız Google’ın koşullarına göre satış sözleşmesini Google Commerce Limited ile yaparsınız.",
+        "Tam sürüm satın almanın hemen ardından açılır."
+      ]
+    },
+    {
+      "titel": "Cayma hakkında bilgi",
+      "absaetze": [
+        "Cayma hakkı",
+        "Bu sözleşmeden on dört gün içinde gerekçe göstermeden cayma hakkınız vardır. Cayma süresi, sözleşmenin kurulduğu günden itibaren on dört gündür.",
+        "Cayma hakkınızı kullanmak için bu sözleşmeden cayma kararınızı bize ({firma}, {inhaber}, {strasse}, {ort}, Almanya, telefon: {telefon}, e-posta: {email}) açık bir beyanla (örneğin postayla gönderilen bir mektup veya e-posta) bildirmeniz gerekir. Bunun için ekteki örnek cayma formunu kullanabilirsiniz, ancak bu zorunlu değildir.",
+        "Cayma hakkınızı uygulamada “{einstellungen}” › “{widerruf}” altında çevrimiçi olarak da kullanabilirsiniz. Bu çevrimiçi işlevi kullanırsanız size gecikmeksizin kalıcı bir veri saklayıcısıyla (örneğin e-postayla) cayma beyanının içeriğini ve alındığı tarih ile saati içeren bir alındı onayı göndeririz.",
+        "Cayma süresine uymak için cayma hakkını kullandığınıza ilişkin bildirimi süre dolmadan göndermeniz yeterlidir.",
+        "Caymanın sonuçları",
+        "Bu sözleşmeden cayarsanız sizden aldığımız tüm ödemeleri gecikmeksizin ve en geç cayma bildiriminizin bize ulaştığı günden itibaren on dört gün içinde geri öderiz. Bu geri ödeme için, sizinle açıkça başka bir şey kararlaştırılmadıkça, ilk işlemde kullandığınız ödeme aracını kullanırız; bu geri ödeme nedeniyle sizden hiçbir durumda ücret alınmaz."
+      ]
+    },
+    {
+      "titel": "Apple ve Google’da cayma",
+      "absaetze": [
+        "Ödemeyi mağaza üzerinden yaptığınız için iade de onun üzerinden yapılır. En hızlısı iadeyi ayrıca oradan da istemektir: Apple’da reportaproblem.apple.com, Google’da Google Play hesabınız. Olmazsa bize yazın, biz ilgileniriz."
+      ]
+    },
+    {
+      "titel": "Örnek cayma formu",
+      "absaetze": [
+        "Sözleşmeden caymak istiyorsanız lütfen bu formu doldurup geri gönderin.",
+        "Alıcı: {firma}, {inhaber}, {strasse}, {ort}, Almanya, e-posta: {email}\nAşağıdaki malların satın alınmasına (*)/aşağıdaki hizmetin sunulmasına (*) ilişkin tarafımca/tarafımızca (*) yapılan sözleşmeden işbu beyanla cayıyorum/cayıyoruz (*)\nSipariş tarihi (*)/teslim tarihi (*)\nTüketicinin/tüketicilerin adı\nTüketicinin/tüketicilerin adresi\nTüketicinin/tüketicilerin imzası (yalnızca kâğıt üzerinde bildirimde)\nTarih",
+        "(*) Uygun olmayanı çizin."
+      ]
+    },
+    {
+      "titel": "Kullanım hakkı",
+      "absaetze": [
+        "Uygulamayı kendi cihazlarınızda özel ve mesleki amaçla kullanabilirsiniz. Yalnızca yasanın izin verdiği ölçüde kopyalayabilir, değiştirebilir veya yeniden satabilirsiniz. Çalışma çizelgeleriniz size aittir."
+      ]
+    },
+    {
+      "titel": "Güncellemeler ve ayıplar",
+      "absaetze": [
+        "Uygulamanın kararlaştırıldığı gibi çalışması ve güvenli kalması için gereken güncellemeleri sunarız. Mağazada yayımlanır yayımlanmaz yükleyin. Uygulama ayıplıysa yasal haklarınız geçerlidir. Bu durumda bize {email} adresinden yazın."
+      ]
+    },
+    {
+      "titel": "Verileriniz",
+      "absaetze": [
+        "Girdikleriniz bizde değil, cihazınızda bulunur. Bu yüzden onları geri getiremeyiz. “{sichern}” ile düzenli olarak yedekleyin ve çalışma çizelgelerinizi ihtiyacınız olduğu sürece saklayın."
+      ]
+    },
+    {
+      "titel": "Sorumluluk",
+      "absaetze": [
+        "Kasıt ve ağır ihmalde, yaşam, beden veya sağlığın zarar görmesinde, Alman Ürün Sorumluluğu Yasası uyarınca ve garanti verdiğimiz ölçüde sınırsız sorumluyuz.",
+        "Hafif ihmalde yalnızca, sözleşmenin onsuz yerine getirilemeyeceği ve sizin güvenebileceğiniz bir yükümlülüğü ihlal edersek sorumluyuz. Sorumluluk bu durumda bu tür sözleşmelerde tipik ve öngörülebilir olan zararla sınırlıdır. Bunun dışında hafif ihmalden sorumlu değiliz."
+      ]
+    },
+    {
+      "titel": "Değişiklikler",
+      "absaetze": [
+        "Bu koşulları değiştirirsek yeni metin sonraki satın almalar için geçerlidir. Daha önce yaptığınız bir satın alma için o zamanki koşullar geçerli olmaya devam eder."
+      ]
+    },
+    {
+      "titel": "Hukuk ve uyuşmazlıklar",
+      "absaetze": [
+        "BM Satım Sözleşmesi hariç olmak üzere Alman hukuku geçerlidir. Başka bir ülkede yaşıyorsanız o ülkenin emredici kurallarının size sağladığı korumayı kaybetmezsiniz.",
+        "Bir tüketici uyuşmazlık çözüm kuruluşu önündeki işlemlere katılmakla yükümlü değiliz ve katılmıyoruz."
+      ]
+    },
+    {
+      "titel": "Güncellik",
+      "absaetze": [
+        "Aralık 2026. Dil sürümleri arasında fark varsa, emredici hukuk kuralları başka bir şey öngörmedikçe Almanca sürüm geçerlidir."
       ]
     }
   ]

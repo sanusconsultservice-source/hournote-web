@@ -72,6 +72,7 @@
         "Profil : nom, métier, entreprise, numéro de téléphone, matricule et immatriculation du véhicule.",
         "Lieux de travail : nom, adresse, numéro de téléphone, service ou centre de coûts, interlocuteur et son poste, fuseau horaire et distance.",
         "Feuilles d’heures : date, début, fin et pauses, nom du service, remarques et les champs que vous activez, comme le trajet, le temps de route, l’astreinte, la mission, les travaux effectués et le matériel.",
+        "Planning : services prévus avec horaires et lieu de travail, jours de repos, congés et vos notes.",
         "Frais et photos : date, motif, montant et devise d’une dépense, photos de justificatifs, du travail réalisé et de feuilles papier, ainsi que vos légendes.",
         "Équipe : noms et horaires des personnes que vous inscrivez sur une feuille d’heures commune.",
         "Données du contrat : heures prévues, majorations et jours fériés, si vous les saisissez. L’app s’en sert uniquement pour calculer votre propre résumé. Elles ne figurent pas dans le PDF.",
@@ -140,7 +141,8 @@
       "absaetze": [
         "Vous obtenez l’app via l’App Store d’Apple ou Google Play. Lors du téléchargement, du paiement et de la mise à jour, l’exploitant concerné traite des données comme votre compte client, vos données de paiement et l’heure. Il en est lui-même responsable. Les politiques de confidentialité d’Apple (apple.com/legal/privacy) et de Google (policies.google.com/privacy) s’appliquent.",
         "Les exploitants nous fournissent des rapports de vente et nous pouvons consulter, pour chaque commande, des indications comme le numéro, l’heure, le montant et le pays, par exemple pour un remboursement. Nous ne recevons pas de données de paiement comme des numéros de compte ou de carte. Les bases juridiques sont l’art. 6, par. 1, point b) RGPD (contrat) et point c) RGPD (obligations fiscales).",
-        "Si vous avez autorisé sur votre appareil le partage de données de diagnostic avec les développeurs d’apps, Apple et Google nous fournissent des rapports de plantage. Ils contiennent des informations techniques comme le modèle de l’appareil et la version du système d’exploitation, mais aucune feuille d’heures. La base juridique est notre intérêt légitime à proposer une app sans erreurs (art. 6, par. 1, point f) RGPD). Vous pouvez désactiver ce partage à tout moment dans les réglages de votre appareil."
+        "Si vous avez autorisé sur votre appareil le partage de données de diagnostic avec les développeurs d’apps, Apple et Google nous fournissent des rapports de plantage. Ils contiennent des informations techniques comme le modèle de l’appareil et la version du système d’exploitation, mais aucune feuille d’heures. La base juridique est notre intérêt légitime à proposer une app sans erreurs (art. 6, par. 1, point f) RGPD). Vous pouvez désactiver ce partage à tout moment dans les réglages de votre appareil.",
+        "Si vous notez l’app, vous déposez votre avis chez Apple ou Google. La fenêtre prévue à cet effet peut apparaître d’elle-même après le partage d’une feuille d’heures signée. L’app ne sait pas si vous l’avez remplie. Nous pouvons lire les avis publiés et y répondre, comme tout le monde."
       ]
     },
     {
@@ -154,6 +156,7 @@
       "titel": "Lorsque vous nous écrivez",
       "absaetze": [
         "Si vous nous envoyez un e-mail, nous traitons votre adresse et le contenu pour vous répondre. La base juridique est l’art. 6, par. 1, point b) RGPD s’il s’agit de votre achat, sinon l’art. 6, par. 1, point f) RGPD. Notre intérêt légitime est de répondre aux demandes et d’améliorer l’app.",
+        "Si vous ouvrez l’e-mail depuis l’app, la version de l’app, le modèle de l’appareil, le système d’exploitation et la langue y figurent déjà. Si vous vous rétractez d’un achat, il contient à la place votre nom et, si vous l’indiquez, le numéro de commande. Vous voyez tout avant et envoyez l’e-mail vous-même.",
         "Notre messagerie est hébergée par Google (Gmail). Des données peuvent alors être transférées aux États-Unis. Vous trouverez plus de détails dans la politique de confidentialité de Google (policies.google.com/privacy).",
         "Nous supprimons les messages dès que nous n’en avons plus besoin et qu’aucune durée légale de conservation ne s’y oppose. Merci de ne pas nous envoyer de feuilles d’heures remplies."
       ]
@@ -189,6 +192,108 @@
       "absaetze": [
         "Nous adaptons cette déclaration lorsque l’app ou la législation change. La version actuelle se trouve toujours ici, dans l’app.",
         "Dernière mise à jour : décembre 2026. En cas de divergence entre les versions linguistiques, la version allemande prévaut, sauf disposition légale impérative contraire."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Champ d’application et fournisseur",
+      "absaetze": [
+        "Ces conditions s’appliquent à l’app {app} et à l’achat de la version complète. Le fournisseur est :",
+        "{firma}\nPropriétaire : {inhaber}\n{strasse}\n{ort}\nAllemagne\nTéléphone : {telefon}\nE-mail : {email}",
+        "Vous téléchargez l’app sur l’App Store d’Apple ou sur Google Play. Les conditions du store s’appliquent aussi, et pour l’App Store le contrat de licence standard d’Apple pour les apps. Vos droits légaux de consommateur restent acquis dans tous les cas."
+      ]
+    },
+    {
+      "titel": "Ce que fait l’app",
+      "absaetze": [
+        "Avec {app}, vous notez vos heures de travail, vous les faites confirmer et vous les transmettez en PDF. L’app calcule à partir de ce que vous saisissez. Vérifiez vos données avant de signer ou de transmettre une feuille d’heures.",
+        "Votre entreprise et votre lieu de travail décident eux-mêmes s’ils acceptent une signature sur téléphone. L’app ne remplace pas un conseil juridique ou fiscal."
+      ]
+    },
+    {
+      "titel": "Usage gratuit et version complète",
+      "absaetze": [
+        "Une feuille d’heures, c’est-à-dire une semaine sur un lieu de travail, et une feuille vierge à imprimer sont gratuites. Vous pouvez toujours consulter, modifier, partager, sauvegarder et supprimer ce que vous avez saisi.",
+        "La version complète est un achat unique, sans abonnement. Elle permet de créer autant de feuilles d’heures et d’imprimer autant de feuilles vierges que vous voulez. Elle vaut pour le compte du store utilisé lors de l’achat. Elle ne peut pas être transférée entre Apple et Google."
+      ]
+    },
+    {
+      "titel": "Achat et paiement",
+      "absaetze": [
+        "Le store vous indique le prix toutes taxes comprises avant l’achat. Le contrat est conclu lorsque vous confirmez l’achat dans le store et que celui-ci l’accepte. Vous payez avec votre compte du store, qui vous envoie aussi le reçu.",
+        "Sur l’App Store, Apple sert d’intermédiaire pour l’achat. Si vous achetez sur Google Play dans l’Espace économique européen, vous concluez le contrat avec Google Commerce Limited selon les conditions de Google.",
+        "La version complète est débloquée juste après l’achat."
+      ]
+    },
+    {
+      "titel": "Informations sur la rétractation",
+      "absaetze": [
+        "Droit de rétractation",
+        "Vous avez le droit de vous rétracter du présent contrat sans donner de motif dans un délai de quatorze jours. Le délai de rétractation expire quatorze jours après le jour de la conclusion du contrat.",
+        "Pour exercer le droit de rétractation, vous devez nous notifier ({firma}, {inhaber}, {strasse}, {ort}, Allemagne, téléphone : {telefon}, e-mail : {email}) votre décision de rétractation du présent contrat au moyen d’une déclaration dénuée d’ambiguïté (par exemple, lettre envoyée par la poste ou courrier électronique). Vous pouvez utiliser le modèle de formulaire de rétractation mais ce n’est pas obligatoire.",
+        "Vous pouvez aussi exercer votre droit de rétractation en ligne dans l’app sous « {einstellungen} » › « {widerruf} ». Si vous utilisez cette fonction en ligne, nous vous enverrons sans délai, sur un support durable (par exemple par e-mail), un accusé de réception indiquant le contenu de la déclaration de rétractation ainsi que la date et l’heure de sa réception.",
+        "Pour que le délai de rétractation soit respecté, il suffit que vous transmettiez votre communication relative à l’exercice du droit de rétractation avant l’expiration du délai de rétractation.",
+        "Effets de la rétractation",
+        "En cas de rétractation de votre part du présent contrat, nous vous rembourserons tous les paiements reçus de vous sans retard excessif et, en tout état de cause, au plus tard quatorze jours à compter du jour où nous sommes informés de votre décision de rétractation du présent contrat. Nous procéderons au remboursement en utilisant le même moyen de paiement que celui que vous aurez utilisé pour la transaction initiale, sauf si vous convenez expressément d’un moyen différent ; en tout état de cause, ce remboursement n’occasionnera pas de frais pour vous."
+      ]
+    },
+    {
+      "titel": "Rétractation chez Apple et Google",
+      "absaetze": [
+        "Vous avez payé par le store, le remboursement passe donc aussi par lui. Le plus rapide est de le demander également là-bas : chez Apple sur reportaproblem.apple.com, chez Google dans votre compte Google Play. Si cela ne fonctionne pas, écrivez-nous et nous nous en occuperons."
+      ]
+    },
+    {
+      "titel": "Modèle de formulaire de rétractation",
+      "absaetze": [
+        "Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat.",
+        "À l’attention de {firma}, {inhaber}, {strasse}, {ort}, Allemagne, e-mail : {email}\nJe/Nous (*) vous notifie/notifions (*) par la présente ma/notre (*) rétractation du contrat portant sur la vente du bien (*)/pour la prestation de services (*) ci-dessous\nCommandé le (*)/reçu le (*)\nNom du (des) consommateur(s)\nAdresse du (des) consommateur(s)\nSignature du (des) consommateur(s) (uniquement en cas de notification du présent formulaire sur papier)\nDate",
+        "(*) Rayez la mention inutile."
+      ]
+    },
+    {
+      "titel": "Droit d’utilisation",
+      "absaetze": [
+        "Vous pouvez utiliser l’app sur vos appareils à titre privé et professionnel. Vous ne pouvez la copier, la modifier ou la revendre que dans la mesure où la loi le permet. Vos feuilles d’heures vous appartiennent."
+      ]
+    },
+    {
+      "titel": "Mises à jour et défauts",
+      "absaetze": [
+        "Nous fournissons les mises à jour nécessaires pour que l’app fonctionne comme convenu et reste sûre. Installez-les dès qu’elles sont dans le store. Si l’app présente un défaut, vos droits légaux s’appliquent. Écrivez-nous alors à {email}."
+      ]
+    },
+    {
+      "titel": "Vos données",
+      "absaetze": [
+        "Vos saisies se trouvent sur votre appareil, pas chez nous. Nous ne pouvons donc pas les restaurer. Sauvegardez-les régulièrement avec « {sichern} » et conservez vos feuilles d’heures aussi longtemps que nécessaire."
+      ]
+    },
+    {
+      "titel": "Responsabilité",
+      "absaetze": [
+        "Notre responsabilité est illimitée en cas d’intention et de négligence grave, d’atteinte à la vie, au corps ou à la santé, selon la loi allemande sur la responsabilité du fait des produits et dans la mesure où nous avons donné une garantie.",
+        "En cas de négligence simple, nous ne sommes responsables que si nous manquons à une obligation sans laquelle le contrat ne peut être exécuté et sur laquelle vous pouvez compter. La responsabilité est alors limitée au dommage typique et prévisible pour ce type de contrat. Pour le reste, nous ne sommes pas responsables en cas de négligence simple."
+      ]
+    },
+    {
+      "titel": "Modifications",
+      "absaetze": [
+        "Si nous modifions ces conditions, la nouvelle version s’applique aux achats ultérieurs. Pour un achat déjà effectué, les conditions d’alors restent valables."
+      ]
+    },
+    {
+      "titel": "Droit applicable et litiges",
+      "absaetze": [
+        "Le droit allemand s’applique, à l’exclusion de la Convention de l’ONU sur la vente. Si vous vivez dans un autre pays, vous conservez la protection que vous accordent les règles impératives de ce pays.",
+        "Nous ne sommes pas tenus de participer à une procédure de règlement des litiges devant un organisme de médiation de la consommation et n’y participons pas."
+      ]
+    },
+    {
+      "titel": "Dernière mise à jour",
+      "absaetze": [
+        "Décembre 2026. En cas de divergence entre les versions linguistiques, la version allemande prévaut, sauf disposition légale impérative contraire."
       ]
     }
   ]

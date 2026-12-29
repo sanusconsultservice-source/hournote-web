@@ -72,6 +72,7 @@
         "Hồ sơ: tên, công việc, công ty, số điện thoại, mã nhân viên và biển số xe.",
         "Nơi làm việc: tên, địa chỉ, số điện thoại, bộ phận hoặc trung tâm chi phí, người liên hệ và chức vụ, múi giờ và khoảng cách.",
         "Bảng chấm công: ngày, giờ bắt đầu, giờ kết thúc và giờ giải lao, tên ca, ghi chú và các mục bạn bật thêm, chẳng hạn quãng đường đi làm, thời gian di chuyển, thời gian trực, đơn hàng, việc đã làm và vật tư.",
+        "Lịch ca: các ca đã xếp kèm giờ và nơi làm việc, ngày nghỉ, nghỉ phép và ghi chú của bạn về chúng.",
         "Chi phí và ảnh: ngày, mục đích, số tiền và loại tiền của khoản chi, ảnh hóa đơn, ảnh kết quả công việc và ảnh bảng chấm công giấy, cùng chú thích ảnh của bạn.",
         "Nhóm: tên và giờ làm của những người bạn ghi trên bảng chấm công chung.",
         "Thông tin hợp đồng: giờ định mức, phụ cấp và ngày lễ, nếu bạn nhập. Ứng dụng chỉ dùng chúng để tính phần tổng quan của riêng bạn. Chúng không xuất hiện trong PDF.",
@@ -140,7 +141,8 @@
       "absaetze": [
         "Bạn nhận ứng dụng qua App Store của Apple hoặc Google Play. Khi tải xuống, thanh toán và cập nhật, đơn vị vận hành xử lý các dữ liệu như tài khoản khách hàng, thông tin thanh toán và thời điểm. Đơn vị đó tự chịu trách nhiệm về việc này. Chính sách quyền riêng tư của Apple (apple.com/legal/privacy) và Google (policies.google.com/privacy) được áp dụng.",
         "Chúng tôi nhận báo cáo bán hàng từ các đơn vị vận hành và có thể xem thông tin của từng đơn như mã đơn, thời điểm, số tiền và quốc gia, ví dụ để hoàn tiền. Chúng tôi không nhận thông tin thanh toán như số tài khoản hay số thẻ. Cơ sở pháp lý là Điều 6 khoản 1 điểm b GDPR (hợp đồng) và điểm c GDPR (nghĩa vụ thuế).",
-        "Nếu bạn cho phép thiết bị chia sẻ dữ liệu chẩn đoán với nhà phát triển ứng dụng, Apple và Google cung cấp cho chúng tôi báo cáo sự cố. Báo cáo có thông tin kỹ thuật như kiểu thiết bị và phiên bản hệ điều hành, nhưng không có bảng chấm công. Cơ sở pháp lý là lợi ích chính đáng của chúng tôi về một ứng dụng không có lỗi (Điều 6 khoản 1 điểm f GDPR). Bạn có thể tắt bất cứ lúc nào trong cài đặt thiết bị."
+        "Nếu bạn cho phép thiết bị chia sẻ dữ liệu chẩn đoán với nhà phát triển ứng dụng, Apple và Google cung cấp cho chúng tôi báo cáo sự cố. Báo cáo có thông tin kỹ thuật như kiểu thiết bị và phiên bản hệ điều hành, nhưng không có bảng chấm công. Cơ sở pháp lý là lợi ích chính đáng của chúng tôi về một ứng dụng không có lỗi (Điều 6 khoản 1 điểm f GDPR). Bạn có thể tắt bất cứ lúc nào trong cài đặt thiết bị.",
+        "Nếu bạn đánh giá ứng dụng, đánh giá được gửi tới Apple hoặc Google. Cửa sổ đánh giá có thể tự hiện ra sau khi bạn chia sẻ một bảng chấm công đã ký. Ứng dụng không biết bạn có điền hay không. Chúng tôi có thể đọc và trả lời các đánh giá đã công khai như mọi người khác."
       ]
     },
     {
@@ -154,6 +156,7 @@
       "titel": "Khi bạn viết cho chúng tôi",
       "absaetze": [
         "Khi bạn gửi email, chúng tôi xử lý địa chỉ và nội dung để trả lời bạn. Cơ sở pháp lý là Điều 6 khoản 1 điểm b GDPR nếu liên quan đến giao dịch mua của bạn, nếu không là Điều 6 khoản 1 điểm f GDPR. Lợi ích chính đáng của chúng tôi là trả lời câu hỏi và cải thiện ứng dụng.",
+        "Nếu bạn mở email từ trong ứng dụng, phiên bản ứng dụng, mẫu thiết bị, hệ điều hành và ngôn ngữ đã được ghi sẵn. Nếu bạn rút khỏi việc mua, thay vào đó email chứa tên của bạn và mã đơn hàng nếu bạn cung cấp. Bạn thấy toàn bộ nội dung trước và tự gửi email.",
         "Hộp thư của chúng tôi nằm ở Google (Gmail). Dữ liệu có thể được chuyển sang Hoa Kỳ. Chi tiết có trong chính sách quyền riêng tư của Google (policies.google.com/privacy).",
         "Chúng tôi xóa thư ngay khi không còn cần và không có thời hạn lưu giữ theo luật. Vui lòng không gửi cho chúng tôi bảng chấm công đã điền."
       ]
@@ -189,6 +192,108 @@
       "absaetze": [
         "Chúng tôi điều chỉnh chính sách này khi ứng dụng hoặc luật pháp thay đổi. Bản mới nhất luôn có ở đây trong ứng dụng.",
         "Cập nhật lần cuối: tháng 12 năm 2026. Nếu các bản ngôn ngữ khác nhau, bản tiếng Đức được áp dụng, trừ khi luật bắt buộc quy định khác."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Phạm vi và nhà cung cấp",
+      "absaetze": [
+        "Các điều khoản này áp dụng cho ứng dụng {app} và việc mua bản đầy đủ. Nhà cung cấp là:",
+        "{firma}\nChủ sở hữu: {inhaber}\n{strasse}\n{ort}\nĐức\nĐiện thoại: {telefon}\nEmail: {email}",
+        "Bạn tải ứng dụng từ App Store của Apple hoặc từ Google Play. Điều khoản của cửa hàng cũng được áp dụng, với App Store còn có thỏa thuận cấp phép tiêu chuẩn của Apple cho ứng dụng. Các quyền theo luật của bạn với tư cách người tiêu dùng luôn được giữ nguyên."
+      ]
+    },
+    {
+      "titel": "Ứng dụng làm gì",
+      "absaetze": [
+        "Với {app}, bạn ghi lại giờ làm, nhờ xác nhận và chuyển đi dưới dạng PDF. Ứng dụng tính theo những gì bạn nhập. Hãy kiểm tra thông tin trước khi ký hoặc chuyển bảng chấm công.",
+        "Công ty và nơi làm việc của bạn tự quyết định có chấp nhận chữ ký trên điện thoại hay không. Ứng dụng không thay thế tư vấn pháp lý hoặc thuế."
+      ]
+    },
+    {
+      "titel": "Miễn phí và bản đầy đủ",
+      "absaetze": [
+        "Miễn phí gồm một bảng chấm công, tức là một tuần tại một nơi làm việc, và một bảng trống để in. Những gì đã nhập, bạn luôn có thể xem, sửa, chia sẻ, sao lưu và xóa.",
+        "Bản đầy đủ là mua một lần, không phải gói thuê bao. Nhờ đó bạn tạo và in bao nhiêu bảng tùy ý. Bản này gắn với tài khoản cửa hàng mà bạn dùng để mua. Không thể chuyển giữa Apple và Google."
+      ]
+    },
+    {
+      "titel": "Mua và thanh toán",
+      "absaetze": [
+        "Cửa hàng hiển thị giá gồm thuế trước khi bạn mua. Hợp đồng được ký kết khi bạn xác nhận việc mua trong cửa hàng và cửa hàng chấp nhận. Bạn trả tiền qua tài khoản cửa hàng và cũng nhận biên nhận từ đó.",
+        "Ở App Store, Apple làm trung gian cho việc mua. Nếu bạn mua trên Google Play trong Khu vực Kinh tế Châu Âu, theo điều khoản của Google, bạn ký hợp đồng mua với Google Commerce Limited.",
+        "Bản đầy đủ được mở ngay sau khi mua."
+      ]
+    },
+    {
+      "titel": "Hướng dẫn về quyền rút khỏi hợp đồng",
+      "absaetze": [
+        "Quyền rút khỏi hợp đồng",
+        "Bạn có quyền rút khỏi hợp đồng này trong vòng mười bốn ngày mà không cần nêu lý do. Thời hạn rút là mười bốn ngày kể từ ngày ký kết hợp đồng.",
+        "Để thực hiện quyền rút, bạn phải thông báo cho chúng tôi ({firma}, {inhaber}, {strasse}, {ort}, Đức, điện thoại: {telefon}, email: {email}) về quyết định rút khỏi hợp đồng này bằng một tuyên bố rõ ràng (ví dụ thư gửi bưu điện hoặc email). Bạn có thể dùng mẫu đơn rút kèm theo, nhưng không bắt buộc.",
+        "Bạn cũng có thể thực hiện quyền rút trực tuyến trong ứng dụng tại “{einstellungen}” › “{widerruf}”. Nếu bạn dùng chức năng trực tuyến này, chúng tôi sẽ gửi ngay cho bạn trên phương tiện lưu giữ lâu dài (ví dụ qua email) một xác nhận đã nhận, gồm nội dung tuyên bố rút cùng ngày giờ nhận.",
+        "Để kịp thời hạn, bạn chỉ cần gửi thông báo thực hiện quyền rút trước khi thời hạn kết thúc.",
+        "Hệ quả của việc rút",
+        "Nếu bạn rút khỏi hợp đồng này, chúng tôi hoàn lại mọi khoản thanh toán đã nhận từ bạn không chậm trễ và muộn nhất trong mười bốn ngày kể từ ngày chúng tôi nhận được thông báo rút của bạn. Chúng tôi hoàn tiền bằng chính phương thức bạn đã dùng trong giao dịch ban đầu, trừ khi có thỏa thuận rõ ràng khác với bạn; trong mọi trường hợp, bạn không phải chịu phí cho việc hoàn tiền này."
+      ]
+    },
+    {
+      "titel": "Rút khỏi hợp đồng ở Apple và Google",
+      "absaetze": [
+        "Bạn đã trả tiền qua cửa hàng, vì vậy việc hoàn tiền cũng đi qua cửa hàng. Nhanh nhất là bạn cũng yêu cầu hoàn tiền tại đó: với Apple tại reportaproblem.apple.com, với Google trong tài khoản Google Play của bạn. Nếu không được, hãy viết cho chúng tôi, chúng tôi sẽ xử lý."
+      ]
+    },
+    {
+      "titel": "Mẫu đơn rút khỏi hợp đồng",
+      "absaetze": [
+        "Nếu bạn muốn rút khỏi hợp đồng, hãy điền mẫu này và gửi lại.",
+        "Gửi {firma}, {inhaber}, {strasse}, {ort}, Đức, email: {email}\nTôi/Chúng tôi (*) xin rút khỏi hợp đồng do tôi/chúng tôi (*) ký kết về việc mua hàng hóa sau (*)/cung cấp dịch vụ sau (*)\nĐặt ngày (*)/nhận ngày (*)\nTên người tiêu dùng\nĐịa chỉ người tiêu dùng\nChữ ký người tiêu dùng (chỉ khi thông báo bằng giấy)\nNgày",
+        "(*) Gạch bỏ phần không phù hợp."
+      ]
+    },
+    {
+      "titel": "Quyền sử dụng",
+      "absaetze": [
+        "Bạn được dùng ứng dụng trên thiết bị của mình cho mục đích riêng và công việc. Chỉ được sao chép, sửa đổi hoặc bán lại trong phạm vi luật cho phép. Bảng chấm công của bạn thuộc về bạn."
+      ]
+    },
+    {
+      "titel": "Cập nhật và lỗi",
+      "absaetze": [
+        "Chúng tôi cung cấp các bản cập nhật cần thiết để ứng dụng hoạt động như đã thỏa thuận và luôn an toàn. Hãy cài đặt ngay khi có trên cửa hàng. Nếu ứng dụng có lỗi, các quyền theo luật của bạn được áp dụng. Khi đó hãy viết cho chúng tôi tại {email}."
+      ]
+    },
+    {
+      "titel": "Dữ liệu của bạn",
+      "absaetze": [
+        "Những gì bạn nhập nằm trên thiết bị của bạn, không phải ở chỗ chúng tôi. Vì vậy chúng tôi không thể khôi phục. Hãy sao lưu thường xuyên bằng “{sichern}” và giữ bảng chấm công chừng nào bạn còn cần."
+      ]
+    },
+    {
+      "titel": "Trách nhiệm",
+      "absaetze": [
+        "Chúng tôi chịu trách nhiệm không giới hạn khi cố ý và sơ suất nghiêm trọng, khi gây tổn hại tính mạng, thân thể hoặc sức khỏe, theo Luật Trách nhiệm sản phẩm của Đức và trong phạm vi chúng tôi đã bảo đảm.",
+        "Với sơ suất nhẹ, chúng tôi chỉ chịu trách nhiệm nếu vi phạm một nghĩa vụ mà thiếu nó hợp đồng không thể thực hiện và bạn có quyền tin cậy. Khi đó trách nhiệm giới hạn ở thiệt hại điển hình và có thể lường trước với loại hợp đồng này. Ngoài ra, chúng tôi không chịu trách nhiệm về sơ suất nhẹ."
+      ]
+    },
+    {
+      "titel": "Thay đổi",
+      "absaetze": [
+        "Nếu chúng tôi thay đổi các điều khoản này, bản mới áp dụng cho các lần mua sau. Với lần mua bạn đã thực hiện, các điều khoản khi đó vẫn có hiệu lực."
+      ]
+    },
+    {
+      "titel": "Luật áp dụng và tranh chấp",
+      "absaetze": [
+        "Áp dụng luật Đức, không áp dụng Công ước Liên Hợp Quốc về mua bán hàng hóa quốc tế. Nếu bạn sống ở nước khác, bạn vẫn được bảo vệ theo các quy định bắt buộc của nước đó.",
+        "Chúng tôi không có nghĩa vụ tham gia thủ tục giải quyết tranh chấp trước cơ quan hòa giải người tiêu dùng và không tham gia."
+      ]
+    },
+    {
+      "titel": "Cập nhật lần cuối",
+      "absaetze": [
+        "Tháng 12 năm 2026. Nếu các bản ngôn ngữ khác nhau, bản tiếng Đức được áp dụng, trừ khi luật bắt buộc quy định khác."
       ]
     }
   ]

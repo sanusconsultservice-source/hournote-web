@@ -9,7 +9,8 @@
     "start": "Home",
     "support": "Support",
     "datenschutz": "Privacy",
-    "impressum": "Legal notice"
+    "impressum": "Legal notice",
+    "agb": "Terms and conditions"
   },
   "start": {
     "titel": "HourNote: fill in, sign and send your timesheet as a PDF",
@@ -183,6 +184,10 @@
           [
             "Which jobs is the app for?",
             "For everyone who has their hours confirmed at changing locations. Choose your industry in “Settings” and suitable fields are switched on. You can change every field individually."
+          ],
+          [
+            "How does the shift plan work?",
+            "Open “Shift plan” on the start page and enter your shifts, one by one or as a repeating pattern. The app uses it to prefill new timesheets. If a day turned out differently, just change it."
           ]
         ]
       ],
@@ -219,8 +224,16 @@
             "iPhones and iPads with version 16 of the operating system or later, and Android devices with Android 8 or later."
           ],
           [
+            "Can I make the text larger?",
+            "Yes, in your device settings under display or accessibility. The app follows that size."
+          ],
+          [
+            "I don’t get any reminders. Why?",
+            "Turn them on under “Settings” › “Reminders” and allow notifications for the app in your device settings. A battery saver can delay them."
+          ],
+          [
             "Which languages does HourNote support?",
-            "Ten: German, English, Spanish, French, Portuguese, Russian, Chinese, Japanese, Hindi and Arabic. You can choose the PDF language separately from the app language."
+            "25, the same ones as this website. You can choose the PDF language separately from the app language."
           ]
         ]
       ]
@@ -237,6 +250,11 @@
     "beschreibung": "Legal notice for the HourNote app and this website.",
     "h1": "Legal notice",
     "lead": "It applies to the HourNote app and to this website."
+  },
+  "agb": {
+    "titel": "HourNote: Terms and conditions",
+    "beschreibung": "HourNote: Free use and full version, Purchase and payment, Instructions on withdrawal, Model withdrawal form.",
+    "h1": "Terms and conditions"
   },
   "webDatenschutz": {
     "titel": "This website",

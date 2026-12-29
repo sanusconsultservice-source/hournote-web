@@ -9,7 +9,8 @@
     "start": "Úvod",
     "support": "Podpora",
     "datenschutz": "Soukromí",
-    "impressum": "Provozovatel"
+    "impressum": "Provozovatel",
+    "agb": "Obchodní podmínky"
   },
   "start": {
     "titel": "HourNote: vyplňte výkaz práce, nechte ho podepsat a pošlete jako PDF",
@@ -145,7 +146,7 @@
           ],
           [
             "Mám nový telefon. Musím kupovat znovu?",
-            "Ne, pokud používáte stejný účet ve stejném obchodě. Otevřete „{e}“ › „{v}“ a klepněte na „{k}“. Mezi Applem a Googlem nákup přenést nelze."
+            "Ne, pokud používáte stejný účet ve stejném obchodě. Otevřete „Nastavení“ › „Plná verze“ a klepněte na „Obnovit nákup“. Mezi Applem a Googlem nákup přenést nelze."
           ],
           [
             "Jak dostanu peníze zpět?",
@@ -158,7 +159,7 @@
         [
           [
             "Jak se podepíše pracoviště?",
-            "Na chvíli předejte telefon. Daná osoba zapíše své jméno a podepíše se prstem. Pokud se u vás podepisuje jen na papíře, výkaz vytiskněte a potom ho uložte do archivu přes „{p}“."
+            "Na chvíli předejte telefon. Daná osoba zapíše své jméno a podepíše se prstem. Pokud se u vás podepisuje jen na papíře, výkaz vytiskněte a potom ho uložte do archivu přes „Podepsáno na papíře“."
           ],
           [
             "Uzná moje firma podpis na telefonu?",
@@ -166,7 +167,7 @@
           ],
           [
             "Mohu podepsaný výkaz ještě změnit?",
-            "Ano, přes „{a}“. Všechny podpisy se přitom odstraní a obě strany se musí podepsat znovu. Podpis tak vždy odpovídá časům ve výkazu."
+            "Ano, přes „Upravit“. Všechny podpisy se přitom odstraní a obě strany se musí podepsat znovu. Podpis tak vždy odpovídá časům ve výkazu."
           ],
           [
             "Jak aplikace počítá noční směny a přestávky?",
@@ -182,7 +183,11 @@
           ],
           [
             "Pro jaká povolání je aplikace určená?",
-            "Pro všechny, kdo si nechávají potvrzovat hodiny na různých místech. V „{e}“ vyberte svůj obor a zapnou se vhodná pole. Každé pole lze změnit zvlášť."
+            "Pro všechny, kdo si nechávají potvrzovat hodiny na různých místech. V „Nastavení“ vyberte svůj obor a zapnou se vhodná pole. Každé pole lze změnit zvlášť."
+          ],
+          [
+            "Jak funguje plán směn?",
+            "Na úvodní stránce otevřete „Plán směn“ a zapište své směny, jednotlivě nebo jako opakující se sled. Aplikace podle nich předvyplní nové výkazy práce. Pokud den proběhl jinak, prostě ho změňte."
           ]
         ]
       ],
@@ -195,15 +200,15 @@
           ],
           [
             "Mohu aplikaci zamknout?",
-            "Ano. V „{e}“ zapnete Face ID, Touch ID, otisk prstu nebo kód zařízení. Aplikace o něj požádá při otevření a po pauze."
+            "Ano. V „Nastavení“ zapnete Face ID, Touch ID, otisk prstu nebo kód zařízení. Aplikace o něj požádá při otevření a po pauze."
           ],
           [
             "Jak si výkazy práce zálohuji?",
-            "V „{e}“ klepněte na „{s}“ a soubor uložte na místo, kterému důvěřujete. Soubor není šifrovaný a obsahuje i podpisy a fotky."
+            "V „Nastavení“ klepněte na „Zálohovat data“ a soubor uložte na místo, kterému důvěřujete. Soubor není šifrovaný a obsahuje i podpisy a fotky."
           ],
           [
             "Jak přejdu na nový telefon?",
-            "Na starém zařízení vytvořte zálohu, přeneste soubor na nové a tam v „{e}“ klepněte na „{r}“."
+            "Na starém zařízení vytvořte zálohu, přeneste soubor na nové a tam v „Nastavení“ klepněte na „Obnovit zálohu“."
           ],
           [
             "Co se stane, když aplikaci smažu?",
@@ -219,8 +224,16 @@
             "Na iPhonech a iPadech s verzí systému 16 nebo novější a na zařízeních Android s Androidem 8 nebo novějším."
           ],
           [
+            "Mohu zvětšit písmo?",
+            "Ano, v nastavení zařízení v části displej nebo usnadnění. Aplikace tuto velikost převezme."
+          ],
+          [
+            "Nechodí mi připomenutí. Proč?",
+            "Zapněte je v „Nastavení“ › „Připomenutí“ a v nastavení zařízení povolte aplikaci oznámení. Úsporný režim je může zdržet."
+          ],
+          [
             "V jakých jazycích HourNote je?",
-            "V deseti: němčině, angličtině, španělštině, francouzštině, portugalštině, ruštině, čínštině, japonštině, hindštině a arabštině. Jazyk PDF volíte nezávisle na jazyku aplikace."
+            "Ve 25 jazycích, stejných jako tento web. Jazyk PDF volíte nezávisle na jazyku aplikace."
           ]
         ]
       ]
@@ -237,6 +250,11 @@
     "beschreibung": "Údaje o provozovateli aplikace HourNote a tohoto webu.",
     "h1": "Údaje o provozovateli",
     "lead": "Platí pro aplikaci HourNote a pro tento web."
+  },
+  "agb": {
+    "titel": "HourNote: Obchodní podmínky",
+    "beschreibung": "HourNote: Zdarma a plná verze, Nákup a platba, Poučení o odstoupení, Vzorový formulář pro odstoupení od smlouvy.",
+    "h1": "Obchodní podmínky"
   },
   "webDatenschutz": {
     "titel": "Tento web",
@@ -258,7 +276,5 @@
     "link": "Na úvodní stránku"
   },
   "storeApple": "Stáhnout HourNote v App Storu",
-  "storeGoogle": "Stáhnout HourNote na Google Play",
-  "nochNicht": "Aplikace zatím není v češtině. Prozatím ji můžete používat například v angličtině.",
-  "bilderEnglisch": "Obrázky z anglické verze aplikace. Všechna jména a časy jsou smyšlené."
+  "storeGoogle": "Stáhnout HourNote na Google Play"
 }

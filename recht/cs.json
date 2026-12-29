@@ -72,6 +72,7 @@
         "Profil: jméno, povolání, firma, telefonní číslo, osobní číslo a registrační značka.",
         "Pracoviště: název, adresa, telefonní číslo, oddělení nebo nákladové středisko, kontaktní osoba s funkcí, časové pásmo a vzdálenost.",
         "Výkazy práce: datum, začátek, konec a přestávky, název směny, poznámky a pole, která zapnete, například cesta do práce, doba jízdy, pohotovost, zakázka, provedené práce a materiál.",
+        "Plán směn: naplánované směny s časy a pracovištěm, volné dny, dovolená a vaše poznámky k nim.",
         "Výdaje a fotky: datum, účel, částka a měna výdaje, fotky účtenek, výsledku práce a papírových výkazů a vaše popisky k nim.",
         "Tým: jména a pracovní doba lidí, které zapíšete do společného výkazu práce.",
         "Údaje ze smlouvy: norma hodin, příplatky a svátky, pokud je zadáte. Aplikace z nich počítá jen váš vlastní přehled. V PDF nejsou.",
@@ -140,7 +141,8 @@
       "absaetze": [
         "Aplikaci získáte přes App Store od Applu nebo přes Google Play. Při stažení, platbě a aktualizaci zpracovává příslušný provozovatel údaje, například váš účet, platební údaje a čas. Odpovídá za to sám. Platí zásady ochrany osobních údajů společností Apple (apple.com/legal/privacy) a Google (policies.google.com/privacy).",
         "Od provozovatelů dostáváme přehledy prodejů a u jednotlivých objednávek můžeme vidět údaje jako číslo objednávky, čas, částku a zemi, například kvůli vrácení peněz. Platební údaje, jako čísla účtů nebo karet, nedostáváme. Právním základem je čl. 6 odst. 1 písm. b) GDPR (smlouva) a písm. c) GDPR (daňové povinnosti).",
-        "Pokud jste v zařízení povolili sdílení diagnostických údajů s vývojáři aplikací, poskytují nám Apple a Google hlášení o pádech. Obsahují technické údaje, jako model zařízení a verzi operačního systému, ale žádné výkazy práce. Právním základem je náš oprávněný zájem na bezchybné aplikaci (čl. 6 odst. 1 písm. f) GDPR). Můžete to kdykoli vypnout v nastavení zařízení."
+        "Pokud jste v zařízení povolili sdílení diagnostických údajů s vývojáři aplikací, poskytují nám Apple a Google hlášení o pádech. Obsahují technické údaje, jako model zařízení a verzi operačního systému, ale žádné výkazy práce. Právním základem je náš oprávněný zájem na bezchybné aplikaci (čl. 6 odst. 1 písm. f) GDPR). Můžete to kdykoli vypnout v nastavení zařízení.",
+        "Když aplikaci ohodnotíte, odevzdáváte hodnocení společnosti Apple nebo Google. Okno k tomu se může objevit samo poté, co sdílíte podepsaný výkaz práce. Aplikace se nedozví, zda jste ho vyplnili. Zveřejněná hodnocení můžeme číst a odpovídat na ně jako kdokoli jiný."
       ]
     },
     {
@@ -154,6 +156,7 @@
       "titel": "Když nám napíšete",
       "absaetze": [
         "Když nám napíšete e-mail, zpracujeme vaši adresu a obsah, abychom vám odpověděli. Právním základem je čl. 6 odst. 1 písm. b) GDPR, pokud jde o váš nákup, jinak čl. 6 odst. 1 písm. f) GDPR. Naším oprávněným zájmem je odpovídat na dotazy a zlepšovat aplikaci.",
+        "Když otevřete e-mail z aplikace, jsou v něm už uvedené verze aplikace, model zařízení, operační systém a jazyk. Když odstupujete od nákupu, obsahuje místo toho vaše jméno a, pokud ho uvedete, číslo objednávky. Vše vidíte předem a e-mail odesíláte sami.",
         "Naše e-mailová schránka je u společnosti Google (Gmail). Údaje se přitom mohou předávat do USA. Více najdete v zásadách ochrany soukromí společnosti Google (policies.google.com/privacy).",
         "Zprávy mažeme, jakmile je už nepotřebujeme a nebrání tomu zákonná lhůta pro uchování. Neposílejte nám prosím vyplněné výkazy práce."
       ]
@@ -189,6 +192,108 @@
       "absaetze": [
         "Toto prohlášení upravujeme, když se změní aplikace nebo právní předpisy. Aktuální znění najdete vždy zde v aplikaci.",
         "Stav: prosinec 2026. Pokud se jazykové verze liší, platí německá verze, nestanoví-li kogentní právní předpisy jinak."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Rozsah a poskytovatel",
+      "absaetze": [
+        "Tyto podmínky platí pro aplikaci {app} a nákup plné verze. Poskytovatelem je:",
+        "{firma}\nMajitel: {inhaber}\n{strasse}\n{ort}\nNěmecko\nTelefon: {telefon}\nE-mail: {email}",
+        "Aplikaci stahujete z App Store společnosti Apple nebo z Google Play. Platí také podmínky obchodu a u App Store i standardní licenční smlouva Apple pro aplikace. Vaše zákonná práva spotřebitele zůstávají v každém případě zachována."
+      ]
+    },
+    {
+      "titel": "Co aplikace dělá",
+      "absaetze": [
+        "S {app} zaznamenáváte pracovní dobu, necháváte si ji potvrdit a předáváte ji jako PDF. Aplikace počítá s tím, co zadáte. Než výkaz práce podepíšete nebo předáte, zkontrolujte své údaje.",
+        "Zda vaše firma nebo pracoviště přijme podpis na telefonu, rozhodují samy. Aplikace nenahrazuje právní ani daňové poradenství."
+      ]
+    },
+    {
+      "titel": "Zdarma a plná verze",
+      "absaetze": [
+        "Zdarma je jeden výkaz práce, tedy jeden týden na jednom pracovišti, a jeden prázdný výkaz k vytištění. Co zadáte, můžete vždy prohlížet, měnit, sdílet, zálohovat a mazat.",
+        "Plná verze je jednorázový nákup, ne předplatné. Můžete s ní vytvořit libovolný počet výkazů a vytisknout libovolný počet prázdných. Platí pro účet v obchodě, se kterým jste nakoupili. Mezi Apple a Google ji nelze převést."
+      ]
+    },
+    {
+      "titel": "Nákup a platba",
+      "absaetze": [
+        "Cenu včetně daní vám obchod ukáže před nákupem. Smlouva vzniká, když nákup v obchodě potvrdíte a obchod ho přijme. Platíte přes svůj účet v obchodě a odtud dostanete i účtenku.",
+        "V App Store nákup zprostředkovává Apple. Kupujete-li v Google Play v Evropském hospodářském prostoru, uzavíráte podle podmínek Google kupní smlouvu se společností Google Commerce Limited.",
+        "Plná verze se odemkne hned po nákupu."
+      ]
+    },
+    {
+      "titel": "Poučení o odstoupení",
+      "absaetze": [
+        "Právo odstoupit od smlouvy",
+        "Do 14 dnů máte právo odstoupit od této smlouvy bez udání důvodu. Lhůta pro odstoupení od smlouvy uplyne po 14 dnech ode dne uzavření smlouvy.",
+        "Pro účely uplatnění práva na odstoupení od smlouvy musíte o svém odstoupení od této smlouvy informovat nás ({firma}, {inhaber}, {strasse}, {ort}, Německo, telefon: {telefon}, e-mail: {email}) formou jednoznačného prohlášení (například dopisem zaslaným poštou nebo e-mailem). Můžete použít přiložený vzorový formulář pro odstoupení od smlouvy, není to však vaší povinností.",
+        "Právo odstoupit od smlouvy můžete uplatnit také online v aplikaci v „{einstellungen}“ › „{widerruf}“. Využijete-li tuto online funkci, zašleme vám bez zbytečného odkladu na trvalém nosiči (například e-mailem) potvrzení o přijetí s obsahem prohlášení o odstoupení a s datem a časem jeho přijetí.",
+        "Aby byla dodržena lhůta pro odstoupení od smlouvy, postačuje odeslat sdělení o uplatnění práva odstoupit od smlouvy před uplynutím příslušné lhůty.",
+        "Důsledky odstoupení od smlouvy",
+        "Pokud odstoupíte od této smlouvy, vrátíme vám bez zbytečného odkladu, nejpozději do 14 dnů ode dne, kdy nám došlo vaše oznámení o odstoupení od smlouvy, všechny platby, které jsme od vás obdrželi. Pro vrácení plateb použijeme stejný platební prostředek, který jste použili pro provedení počáteční transakce, pokud jste výslovně neurčili jinak; v žádném případě vám tím nevzniknou další náklady."
+      ]
+    },
+    {
+      "titel": "Odstoupení u Apple a Google",
+      "absaetze": [
+        "Platili jste přes obchod, proto i vrácení peněz probíhá přes něj. Nejrychlejší je požádat o vrácení i přímo tam: u Apple na reportaproblem.apple.com, u Google ve svém účtu Google Play. Pokud to nevyjde, napište nám a postaráme se o to."
+      ]
+    },
+    {
+      "titel": "Vzorový formulář pro odstoupení od smlouvy",
+      "absaetze": [
+        "Vyplňte tento formulář a pošlete ho zpět pouze v případě, že chcete odstoupit od smlouvy.",
+        "Adresát: {firma}, {inhaber}, {strasse}, {ort}, Německo, e-mail: {email}\nOznamuji/oznamujeme (*), že tímto odstupuji/odstupujeme (*) od smlouvy o nákupu tohoto zboží (*)/o poskytnutí těchto služeb (*)\nDatum objednání (*)/datum obdržení (*)\nJméno a příjmení spotřebitele/spotřebitelů\nAdresa spotřebitele/spotřebitelů\nPodpis spotřebitele/spotřebitelů (pouze pokud je tento formulář zasílán v listinné podobě)\nDatum",
+        "(*) Nehodící se škrtněte."
+      ]
+    },
+    {
+      "titel": "Právo užívání",
+      "absaetze": [
+        "Aplikaci smíte na svých zařízeních používat soukromě i pracovně. Kopírovat, měnit nebo dále prodávat ji smíte jen v rozsahu, který dovoluje zákon. Vaše výkazy práce patří vám."
+      ]
+    },
+    {
+      "titel": "Aktualizace a vady",
+      "absaetze": [
+        "Poskytujeme aktualizace potřebné k tomu, aby aplikace fungovala podle smlouvy a zůstala bezpečná. Nainstalujte je, jakmile budou v obchodě. Má-li aplikace vadu, platí vaše zákonná práva. Napište nám pak na {email}."
+      ]
+    },
+    {
+      "titel": "Vaše data",
+      "absaetze": [
+        "Vaše záznamy jsou ve vašem zařízení, ne u nás. Proto je nemůžeme obnovit. Pravidelně je zálohujte pomocí „{sichern}“ a výkazy práce uchovávejte tak dlouho, jak je potřebujete."
+      ]
+    },
+    {
+      "titel": "Odpovědnost",
+      "absaetze": [
+        "Neomezeně odpovídáme při úmyslu a hrubé nedbalosti, při újmě na životě, těle nebo zdraví, podle německého zákona o odpovědnosti za výrobek a v rozsahu, v jakém jsme poskytli záruku.",
+        "Při prosté nedbalosti odpovídáme jen tehdy, porušíme-li povinnost, bez níž nelze smlouvu splnit a na kterou se můžete spolehnout. Odpovědnost je pak omezena na škodu, která je u smluv tohoto druhu typická a předvídatelná. Jinak při prosté nedbalosti neodpovídáme."
+      ]
+    },
+    {
+      "titel": "Změny",
+      "absaetze": [
+        "Změníme-li tyto podmínky, platí nové znění pro pozdější nákupy. Pro nákup, který jste už provedli, platí dál tehdejší podmínky."
+      ]
+    },
+    {
+      "titel": "Právo a spory",
+      "absaetze": [
+        "Platí německé právo s vyloučením Úmluvy OSN o smlouvách o mezinárodní koupi zboží. Žijete-li v jiné zemi, zůstává vám ochrana, kterou vám dávají kogentní předpisy této země.",
+        "Nejsme povinni účastnit se řízení o řešení sporů před orgánem pro mimosoudní řešení spotřebitelských sporů a neúčastníme se ho."
+      ]
+    },
+    {
+      "titel": "Stav",
+      "absaetze": [
+        "Prosinec 2026. Pokud se jazykové verze liší, platí německá verze, nestanoví-li kogentní právní předpisy jinak."
       ]
     }
   ]

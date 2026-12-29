@@ -9,7 +9,8 @@
     "start": "Kezdőlap",
     "support": "Segítség",
     "datenschutz": "Adatvédelem",
-    "impressum": "Impresszum"
+    "impressum": "Impresszum",
+    "agb": "Általános szerződési feltételek"
   },
   "start": {
     "titel": "HourNote: munkaidőlap kitöltése, aláíratása és küldése PDF-ben",
@@ -145,7 +146,7 @@
           ],
           [
             "Új telefonom van. Újra meg kell vennem?",
-            "Nem, ha ugyanazt a fiókot használja ugyanabban az áruházban. Nyissa meg: „{e}” › „{v}”, és koppintson erre: „{k}”. A vásárlás nem vihető át az Apple és a Google között."
+            "Nem, ha ugyanazt a fiókot használja ugyanabban az áruházban. Nyissa meg: „Beállítások” › „Teljes verzió”, és koppintson erre: „Vásárlás visszaállítása”. A vásárlás nem vihető át az Apple és a Google között."
           ],
           [
             "Hogyan kapom vissza a pénzemet?",
@@ -158,7 +159,7 @@
         [
           [
             "Hogyan ír alá a munkahely?",
-            "Adja át egy pillanatra a telefonját. Az illető beírja a nevét, és ujjal aláír. Ha Önöknél csak papíron lehet, nyomtassa ki a lapot, majd tegye az archívumba ezzel: „{p}”."
+            "Adja át egy pillanatra a telefonját. Az illető beírja a nevét, és ujjal aláír. Ha Önöknél csak papíron lehet, nyomtassa ki a lapot, majd tegye az archívumba ezzel: „Papíron aláírva”."
           ],
           [
             "Elfogadja a cégem a telefonos aláírást?",
@@ -166,7 +167,7 @@
           ],
           [
             "Módosíthatok még egy aláírt lapot?",
-            "Igen, ezzel: „{a}”. Ekkor minden aláírás törlődik, és mindkét félnek újra alá kell írnia. Így az aláírás mindig megfelel a lapon szereplő időknek."
+            "Igen, ezzel: „Módosítás”. Ekkor minden aláírás törlődik, és mindkét félnek újra alá kell írnia. Így az aláírás mindig megfelel a lapon szereplő időknek."
           ],
           [
             "Hogyan számolja az alkalmazás az éjszakai műszakot és a szünetet?",
@@ -182,7 +183,11 @@
           ],
           [
             "Milyen foglalkozásoknak készült az alkalmazás?",
-            "Mindenkinek, aki változó helyeken igazoltatja az óráit. A „{e}” alatt válassza ki az ágazatát, és bekapcsolnak a megfelelő mezők. Minden mező külön is módosítható."
+            "Mindenkinek, aki változó helyeken igazoltatja az óráit. A „Beállítások” alatt válassza ki az ágazatát, és bekapcsolnak a megfelelő mezők. Minden mező külön is módosítható."
+          ],
+          [
+            "Hogyan működik a műszakbeosztás?",
+            "A kezdőlapon nyissa meg a „Műszakbeosztás” oldalt, és írja be a műszakjait egyenként vagy ismétlődő sorrendként. Az alkalmazás ebből előre kitölti az új munkaidőlapokat. Ha egy nap másként alakult, egyszerűen módosítsa."
           ]
         ]
       ],
@@ -195,15 +200,15 @@
           ],
           [
             "Zárolhatom az alkalmazást?",
-            "Igen. A „{e}” alatt kapcsolja be a Face ID-t, a Touch ID-t, az ujjlenyomatot vagy a készülék kódját. Az alkalmazás megnyitáskor és szünet után kéri."
+            "Igen. A „Beállítások” alatt kapcsolja be a Face ID-t, a Touch ID-t, az ujjlenyomatot vagy a készülék kódját. Az alkalmazás megnyitáskor és szünet után kéri."
           ],
           [
             "Hogyan készítek mentést a munkaidőlapjaimról?",
-            "A „{e}” alatt koppintson erre: „{s}”, és a fájlt megbízható helyen őrizze. A fájl nincs titkosítva, és aláírásokat és fotókat is tartalmaz."
+            "A „Beállítások” alatt koppintson erre: „Biztonsági mentés”, és a fájlt megbízható helyen őrizze. A fájl nincs titkosítva, és aláírásokat és fotókat is tartalmaz."
           ],
           [
             "Hogyan váltok új telefonra?",
-            "Készítsen mentést a régi készüléken, vigye át a fájlt az újra, és ott a „{e}” alatt koppintson erre: „{r}”."
+            "Készítsen mentést a régi készüléken, vigye át a fájlt az újra, és ott a „Beállítások” alatt koppintson erre: „Mentés visszaállítása”."
           ],
           [
             "Mi történik, ha törlöm az alkalmazást?",
@@ -219,8 +224,16 @@
             "A rendszer 16-os vagy újabb verzióját futtató iPhone-okon és iPadeken, valamint Android 8-as vagy újabb Android-készülékeken."
           ],
           [
+            "Nagyobbra állíthatom a betűket?",
+            "Igen, a készülék beállításaiban a kijelzőnél vagy a kisegítő lehetőségeknél. Az alkalmazás ezt a méretet használja."
+          ],
+          [
+            "Nem kapok emlékeztetőt. Miért?",
+            "Kapcsolja be itt: „Beállítások” › „Emlékeztetők”, és engedélyezze az alkalmazás értesítéseit a készülék beállításaiban. Az energiatakarékos mód késleltetheti."
+          ],
+          [
             "Milyen nyelveken érhető el a HourNote?",
-            "Tíz nyelven: német, angol, spanyol, francia, portugál, orosz, kínai, japán, hindi és arab. A PDF nyelve az alkalmazás nyelvétől külön választható."
+            "25 nyelven, ugyanazokon, mint ez a weboldal. A PDF nyelve az alkalmazás nyelvétől külön választható."
           ]
         ]
       ]
@@ -237,6 +250,11 @@
     "beschreibung": "A HourNote alkalmazás és e webhely impresszuma.",
     "h1": "Impresszum",
     "lead": "A HourNote alkalmazásra és erre a webhelyre érvényes."
+  },
+  "agb": {
+    "titel": "HourNote: Általános szerződési feltételek",
+    "beschreibung": "HourNote: Ingyenes használat és teljes verzió, Vásárlás és fizetés, Tájékoztató az elállásról, Elállási nyilatkozatminta.",
+    "h1": "Általános szerződési feltételek"
   },
   "webDatenschutz": {
     "titel": "Ez a webhely",
@@ -258,7 +276,5 @@
     "link": "A kezdőlapra"
   },
   "storeApple": "A HourNote letöltése az App Store-ból",
-  "storeGoogle": "A HourNote letöltése a Google Playről",
-  "nochNicht": "Az alkalmazás magyarul még nem érhető el. Egyelőre például angolul használhatja.",
-  "bilderEnglisch": "Képek az alkalmazás angol változatából. Minden név és időpont kitalált."
+  "storeGoogle": "A HourNote letöltése a Google Playről"
 }

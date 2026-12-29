@@ -9,7 +9,8 @@
     "start": "Start",
     "support": "Pomoc",
     "datenschutz": "Prywatność",
-    "impressum": "Dane wydawcy"
+    "impressum": "Dane wydawcy",
+    "agb": "Regulamin"
   },
   "start": {
     "titel": "HourNote: wypełnij kartę pracy, zbierz podpis i wyślij PDF",
@@ -145,7 +146,7 @@
           ],
           [
             "Mam nowy telefon. Czy muszę kupić jeszcze raz?",
-            "Nie, jeśli używasz tego samego konta w tym samym sklepie. Otwórz „{e}” › „{v}” i dotknij „{k}”. Zakupu nie da się przenieść między Apple a Google."
+            "Nie, jeśli używasz tego samego konta w tym samym sklepie. Otwórz „Ustawienia” › „Pełna wersja” i dotknij „Przywróć zakup”. Zakupu nie da się przenieść między Apple a Google."
           ],
           [
             "Jak odzyskać pieniądze?",
@@ -158,7 +159,7 @@
         [
           [
             "Jak podpisuje się miejsce pracy?",
-            "Podaj na chwilę telefon. Dana osoba wpisuje swoje imię i nazwisko i podpisuje się palcem. Jeśli u Was podpisuje się tylko na papierze, wydrukuj kartę, a potem umieść ją w archiwum przez „{p}”."
+            "Podaj na chwilę telefon. Dana osoba wpisuje swoje imię i nazwisko i podpisuje się palcem. Jeśli u Was podpisuje się tylko na papierze, wydrukuj kartę, a potem umieść ją w archiwum przez „Podpisana na papierze”."
           ],
           [
             "Czy moja firma uzna podpis na telefonie?",
@@ -166,7 +167,7 @@
           ],
           [
             "Czy mogę jeszcze zmienić podpisaną kartę?",
-            "Tak, przez „{a}”. Wszystkie podpisy zostaną wtedy usunięte i obie strony muszą podpisać się ponownie. Dzięki temu podpis zawsze zgadza się z godzinami na karcie."
+            "Tak, przez „Edytuj”. Wszystkie podpisy zostaną wtedy usunięte i obie strony muszą podpisać się ponownie. Dzięki temu podpis zawsze zgadza się z godzinami na karcie."
           ],
           [
             "Jak aplikacja liczy nocne zmiany i przerwy?",
@@ -182,7 +183,11 @@
           ],
           [
             "Dla jakich zawodów jest ta aplikacja?",
-            "Dla wszystkich, którym potwierdza się godziny w różnych miejscach. W „{e}” wybierz branżę, a odpowiednie pola się włączą. Każde pole możesz zmienić osobno."
+            "Dla wszystkich, którym potwierdza się godziny w różnych miejscach. W „Ustawienia” wybierz branżę, a odpowiednie pola się włączą. Każde pole możesz zmienić osobno."
+          ],
+          [
+            "Jak działa grafik?",
+            "Na stronie startowej otwórz „Grafik” i wpisz swoje zmiany, pojedynczo lub jako powtarzającą się sekwencję. Aplikacja wypełnia nimi nowe karty pracy. Jeśli dzień wyglądał inaczej, po prostu go zmień."
           ]
         ]
       ],
@@ -195,15 +200,15 @@
           ],
           [
             "Czy mogę zablokować aplikację?",
-            "Tak. W „{e}” włączysz Face ID, Touch ID, odcisk palca lub kod urządzenia. Aplikacja poprosi o to przy otwarciu i po przerwie."
+            "Tak. W „Ustawienia” włączysz Face ID, Touch ID, odcisk palca lub kod urządzenia. Aplikacja poprosi o to przy otwarciu i po przerwie."
           ],
           [
             "Jak zrobić kopię zapasową kart pracy?",
-            "W „{e}” dotknij „{s}” i przechowuj plik w miejscu, któremu ufasz. Plik nie jest zaszyfrowany i zawiera też podpisy i zdjęcia."
+            "W „Ustawienia” dotknij „Utwórz kopię zapasową” i przechowuj plik w miejscu, któremu ufasz. Plik nie jest zaszyfrowany i zawiera też podpisy i zdjęcia."
           ],
           [
             "Jak przejść na nowy telefon?",
-            "Utwórz kopię na starym urządzeniu, przenieś plik na nowe i tam w „{e}” dotknij „{r}”."
+            "Utwórz kopię na starym urządzeniu, przenieś plik na nowe i tam w „Ustawienia” dotknij „Przywróć kopię zapasową”."
           ],
           [
             "Co się stanie, gdy usunę aplikację?",
@@ -219,8 +224,16 @@
             "Na iPhone’ach i iPadach z systemem w wersji 16 lub nowszej oraz na urządzeniach z Androidem 8 lub nowszym."
           ],
           [
+            "Czy mogę powiększyć tekst?",
+            "Tak, w ustawieniach urządzenia, w sekcji ekranu lub ułatwień dostępu. Aplikacja przejmuje ten rozmiar."
+          ],
+          [
+            "Nie dostaję przypomnień. Dlaczego?",
+            "Włącz je w „Ustawienia” › „Przypomnienia” i zezwól aplikacji na powiadomienia w ustawieniach urządzenia. Tryb oszczędzania energii może je opóźnić."
+          ],
+          [
             "W jakich językach jest HourNote?",
-            "W dziesięciu: niemieckim, angielskim, hiszpańskim, francuskim, portugalskim, rosyjskim, chińskim, japońskim, hindi i arabskim. Język pliku PDF wybierasz niezależnie od języka aplikacji."
+            "W 25 językach, tych samych co ta strona. Język pliku PDF wybierasz niezależnie od języka aplikacji."
           ]
         ]
       ]
@@ -237,6 +250,11 @@
     "beschreibung": "Dane wydawcy aplikacji HourNote i tej strony internetowej.",
     "h1": "Dane wydawcy",
     "lead": "Dotyczą aplikacji HourNote i tej strony internetowej."
+  },
+  "agb": {
+    "titel": "HourNote: Regulamin",
+    "beschreibung": "HourNote: Bezpłatnie i pełna wersja, Zakup i płatność, Pouczenie o odstąpieniu od umowy, Wzór formularza odstąpienia od umowy.",
+    "h1": "Regulamin"
   },
   "webDatenschutz": {
     "titel": "Ta strona internetowa",
@@ -258,7 +276,5 @@
     "link": "Do strony startowej"
   },
   "storeApple": "Pobierz HourNote z App Store",
-  "storeGoogle": "Pobierz HourNote z Google Play",
-  "nochNicht": "Aplikacja nie jest jeszcze dostępna po polsku. Na razie możesz korzystać z niej na przykład po angielsku.",
-  "bilderEnglisch": "Obrazy z angielskiej wersji aplikacji. Wszystkie nazwiska i godziny są zmyślone."
+  "storeGoogle": "Pobierz HourNote z Google Play"
 }

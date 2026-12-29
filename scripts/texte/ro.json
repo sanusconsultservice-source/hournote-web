@@ -9,7 +9,8 @@
     "start": "Acasă",
     "support": "Asistență",
     "datenschutz": "Confidențialitate",
-    "impressum": "Furnizor"
+    "impressum": "Furnizor",
+    "agb": "Termeni și condiții"
   },
   "start": {
     "titel": "HourNote: completezi fișa de pontaj, o semnezi și o trimiți ca PDF",
@@ -145,7 +146,7 @@
           ],
           [
             "Am un telefon nou. Trebuie să cumpăr din nou?",
-            "Nu, atât timp cât folosești același cont în același magazin. Deschide „{e}” › „{v}” și atinge „{k}”. Achiziția nu poate fi transferată între Apple și Google."
+            "Nu, atât timp cât folosești același cont în același magazin. Deschide „Setări” › „Versiunea completă” și atinge „Restaurează achiziția”. Achiziția nu poate fi transferată între Apple și Google."
           ],
           [
             "Cum îmi recuperez banii?",
@@ -158,7 +159,7 @@
         [
           [
             "Cum semnează locul de muncă?",
-            "Dă telefonul pentru o clipă. Persoana își scrie numele și semnează cu degetul. Dacă la voi se semnează doar pe hârtie, tipărește fișa și apoi pune-o în arhivă cu „{p}”."
+            "Dă telefonul pentru o clipă. Persoana își scrie numele și semnează cu degetul. Dacă la voi se semnează doar pe hârtie, tipărește fișa și apoi pune-o în arhivă cu „Semnată pe hârtie”."
           ],
           [
             "Firma mea acceptă o semnătură pe telefon?",
@@ -166,7 +167,7 @@
           ],
           [
             "Mai pot modifica o fișă semnată?",
-            "Da, cu „{a}”. Toate semnăturile sunt eliminate și ambele părți trebuie să semneze din nou. Astfel, semnătura corespunde mereu orelor din fișă."
+            "Da, cu „Modifică”. Toate semnăturile sunt eliminate și ambele părți trebuie să semneze din nou. Astfel, semnătura corespunde mereu orelor din fișă."
           ],
           [
             "Cum calculează aplicația turele de noapte și pauzele?",
@@ -182,7 +183,11 @@
           ],
           [
             "Pentru ce meserii este aplicația?",
-            "Pentru toți cei cărora li se confirmă orele în locuri diferite. În „{e}” îți alegi domeniul și se activează câmpurile potrivite. Fiecare câmp poate fi schimbat separat."
+            "Pentru toți cei cărora li se confirmă orele în locuri diferite. În „Setări” îți alegi domeniul și se activează câmpurile potrivite. Fiecare câmp poate fi schimbat separat."
+          ],
+          [
+            "Cum funcționează planul de ture?",
+            "Pe pagina de start deschide „Plan de ture” și trece turele tale, una câte una sau ca succesiune care se repetă. Aplicația completează din ele noile fișe de pontaj. Dacă o zi a fost diferită, o modifici pur și simplu."
           ]
         ]
       ],
@@ -195,15 +200,15 @@
           ],
           [
             "Pot bloca aplicația?",
-            "Da. În „{e}” activezi Face ID, Touch ID, amprenta sau codul dispozitivului. Aplicația le cere la deschidere și după o pauză."
+            "Da. În „Setări” activezi Face ID, Touch ID, amprenta sau codul dispozitivului. Aplicația le cere la deschidere și după o pauză."
           ],
           [
             "Cum fac o copie de siguranță a fișelor de pontaj?",
-            "În „{e}” atinge „{s}” și păstrează fișierul într-un loc în care ai încredere. Fișierul nu este criptat și conține și semnături și fotografii."
+            "În „Setări” atinge „Creează copie de siguranță” și păstrează fișierul într-un loc în care ai încredere. Fișierul nu este criptat și conține și semnături și fotografii."
           ],
           [
             "Cum trec la un telefon nou?",
-            "Fă o copie de siguranță pe dispozitivul vechi, transferă fișierul pe cel nou și atinge acolo, în „{e}”, „{r}”."
+            "Fă o copie de siguranță pe dispozitivul vechi, transferă fișierul pe cel nou și atinge acolo, în „Setări”, „Restaurează copia de siguranță”."
           ],
           [
             "Ce se întâmplă dacă șterg aplicația?",
@@ -219,8 +224,16 @@
             "Pe iPhone și iPad cu versiunea 16 a sistemului de operare sau mai nouă și pe dispozitive Android cu Android 8 sau mai nou."
           ],
           [
+            "Pot mări textul?",
+            "Da, în setările dispozitivului, la afișaj sau accesibilitate. Aplicația preia acea mărime."
+          ],
+          [
+            "Nu primesc mementouri. De ce?",
+            "Activează-le în „Setări” › „Mementouri” și permite notificările aplicației în setările dispozitivului. Modul de economisire a bateriei le poate întârzia."
+          ],
+          [
             "În ce limbi este disponibil HourNote?",
-            "În zece limbi: germană, engleză, spaniolă, franceză, portugheză, rusă, chineză, japoneză, hindi și arabă. Limba PDF-ului se alege separat de limba aplicației."
+            "În 25 de limbi, aceleași ca pe acest site. Limba PDF-ului se alege separat de limba aplicației."
           ]
         ]
       ]
@@ -237,6 +250,11 @@
     "beschreibung": "Date despre furnizorul aplicației HourNote și al acestui site.",
     "h1": "Date despre furnizor",
     "lead": "Sunt valabile pentru aplicația HourNote și pentru acest site."
+  },
+  "agb": {
+    "titel": "HourNote: Termeni și condiții",
+    "beschreibung": "HourNote: Gratuit și versiunea completă, Cumpărare și plată, Informații privind retragerea, Model de formular de retragere.",
+    "h1": "Termeni și condiții"
   },
   "webDatenschutz": {
     "titel": "Acest site",
@@ -258,7 +276,5 @@
     "link": "La pagina de pornire"
   },
   "storeApple": "Descarcă HourNote din App Store",
-  "storeGoogle": "Descarcă HourNote de pe Google Play",
-  "nochNicht": "Aplicația nu este încă disponibilă în română. Deocamdată o poți folosi, de exemplu, în engleză.",
-  "bilderEnglisch": "Imagini din versiunea în engleză a aplicației. Toate numele și orele sunt inventate."
+  "storeGoogle": "Descarcă HourNote de pe Google Play"
 }

@@ -9,7 +9,8 @@
     "start": "Home",
     "support": "Assistenza",
     "datenschutz": "Privacy",
-    "impressum": "Note legali"
+    "impressum": "Note legali",
+    "agb": "Condizioni generali"
   },
   "start": {
     "titel": "HourNote: compila, fai firmare e invia il foglio ore in PDF",
@@ -145,7 +146,7 @@
           ],
           [
             "Ho un telefono nuovo. Devo acquistare di nuovo?",
-            "No, se usi lo stesso account nello stesso store. Apri “{e}” › “{v}” e tocca “{k}”. L’acquisto non si può trasferire tra Apple e Google."
+            "No, se usi lo stesso account nello stesso store. Apri “Impostazioni” › “Versione completa” e tocca “Ripristina acquisto”. L’acquisto non si può trasferire tra Apple e Google."
           ],
           [
             "Come ottengo un rimborso?",
@@ -158,7 +159,7 @@
         [
           [
             "Come firma il luogo di lavoro?",
-            "Passa un attimo il telefono. La persona inserisce il proprio nome e firma con il dito. Se lì si firma solo su carta, stampa il foglio e poi mettilo in archivio con “{p}”."
+            "Passa un attimo il telefono. La persona inserisce il proprio nome e firma con il dito. Se lì si firma solo su carta, stampa il foglio e poi mettilo in archivio con “Firmato su carta”."
           ],
           [
             "La mia azienda accetta una firma sul telefono?",
@@ -166,7 +167,7 @@
           ],
           [
             "Posso ancora modificare un foglio firmato?",
-            "Sì, con “{a}”. Tutte le firme vengono rimosse ed entrambe le parti devono firmare di nuovo. Così la firma corrisponde sempre agli orari del foglio."
+            "Sì, con “Modifica”. Tutte le firme vengono rimosse ed entrambe le parti devono firmare di nuovo. Così la firma corrisponde sempre agli orari del foglio."
           ],
           [
             "Come calcola l’app i turni di notte e le pause?",
@@ -182,7 +183,11 @@
           ],
           [
             "Per quali professioni è pensata l’app?",
-            "Per tutte le persone che si fanno confermare le ore in luoghi sempre diversi. In “{e}” scegli il tuo settore e si attivano i campi adatti. Ogni campo si può cambiare singolarmente."
+            "Per tutte le persone che si fanno confermare le ore in luoghi sempre diversi. In “Impostazioni” scegli il tuo settore e si attivano i campi adatti. Ogni campo si può cambiare singolarmente."
+          ],
+          [
+            "Come funziona il piano turni?",
+            "Nella pagina iniziale apri «Piano turni» e inserisci i tuoi turni, uno per uno o come sequenza che si ripete. L’app li usa per precompilare i nuovi fogli ore. Se un giorno è andato diversamente, basta modificarlo."
           ]
         ]
       ],
@@ -195,15 +200,15 @@
           ],
           [
             "Posso bloccare l’app?",
-            "Sì. In “{e}” attivi Face ID, Touch ID, l’impronta digitale o il codice del dispositivo. L’app lo chiede all’apertura e dopo una pausa."
+            "Sì. In “Impostazioni” attivi Face ID, Touch ID, l’impronta digitale o il codice del dispositivo. L’app lo chiede all’apertura e dopo una pausa."
           ],
           [
             "Come faccio il backup dei miei fogli ore?",
-            "In “{e}” tocca “{s}” e conserva il file in un luogo di cui ti fidi. Il file non è cifrato e contiene anche firme e foto."
+            "In “Impostazioni” tocca “Esegui backup” e conserva il file in un luogo di cui ti fidi. Il file non è cifrato e contiene anche firme e foto."
           ],
           [
             "Come passo a un telefono nuovo?",
-            "Fai il backup sul vecchio dispositivo, trasferisci il file su quello nuovo e lì, in “{e}”, tocca “{r}”."
+            "Fai il backup sul vecchio dispositivo, trasferisci il file su quello nuovo e lì, in “Impostazioni”, tocca “Ripristina backup”."
           ],
           [
             "Che cosa succede se elimino l’app?",
@@ -219,8 +224,16 @@
             "Su iPhone e iPad con la versione 16 del sistema operativo o successiva e su dispositivi Android con Android 8 o successivo."
           ],
           [
+            "Posso ingrandire il testo?",
+            "Sì, nelle impostazioni del dispositivo, alla voce schermo o accessibilità. L’app usa quella dimensione."
+          ],
+          [
+            "Non ricevo promemoria. Perché?",
+            "Attivali in «Impostazioni» › «Promemoria» e consenti le notifiche dell’app nelle impostazioni del dispositivo. Il risparmio energetico può ritardarli."
+          ],
+          [
             "In quali lingue è disponibile HourNote?",
-            "In dieci lingue: tedesco, inglese, spagnolo, francese, portoghese, russo, cinese, giapponese, hindi e arabo. La lingua del PDF si sceglie separatamente da quella dell’app."
+            "In 25 lingue, le stesse di questo sito. La lingua del PDF si sceglie separatamente da quella dell’app."
           ]
         ]
       ]
@@ -237,6 +250,11 @@
     "beschreibung": "Dati del fornitore dell’app HourNote e di questo sito web.",
     "h1": "Dati del fornitore",
     "lead": "Valgono per l’app HourNote e per questo sito web."
+  },
+  "agb": {
+    "titel": "HourNote: Condizioni generali",
+    "beschreibung": "HourNote: Uso gratuito e versione completa, Acquisto e pagamento, Informazioni sul recesso, Modulo tipo di recesso.",
+    "h1": "Condizioni generali"
   },
   "webDatenschutz": {
     "titel": "Questo sito web",
@@ -258,7 +276,5 @@
     "link": "Alla pagina iniziale"
   },
   "storeApple": "Scarica HourNote dall’App Store",
-  "storeGoogle": "Scarica HourNote da Google Play",
-  "nochNicht": "L’app non è ancora disponibile in italiano. Per ora puoi usarla per esempio in inglese.",
-  "bilderEnglisch": "Immagini dalla versione inglese dell’app. Tutti i nomi e gli orari sono inventati."
+  "storeGoogle": "Scarica HourNote da Google Play"
 }

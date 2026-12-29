@@ -9,7 +9,8 @@
     "start": "Inicio",
     "support": "Soporte",
     "datenschutz": "Privacidad",
-    "impressum": "Aviso legal"
+    "impressum": "Aviso legal",
+    "agb": "Condiciones generales"
   },
   "start": {
     "titel": "HourNote: rellena, firma y envía tu hoja de horas en PDF",
@@ -183,6 +184,10 @@
           [
             "¿Para qué profesiones está pensada la app?",
             "Para todas las personas que necesitan que les confirmen sus horas en lugares distintos. En «Ajustes» eliges tu sector y se activan los campos adecuados. Puedes cambiar cada campo por separado."
+          ],
+          [
+            "¿Cómo funciona el plan de turnos?",
+            "En la página de inicio, abre «Plan de turnos» y anota tus turnos, uno a uno o como secuencia que se repite. La app rellena con ellos las nuevas hojas de horas. Si un día fue distinto, solo tienes que cambiarlo."
           ]
         ]
       ],
@@ -219,8 +224,16 @@
             "En iPhone y iPad con la versión 16 del sistema operativo o posterior y en dispositivos Android con Android 8 o posterior."
           ],
           [
+            "¿Puedo aumentar el tamaño del texto?",
+            "Sí, en los ajustes de tu dispositivo, en pantalla o accesibilidad. La app usa ese tamaño."
+          ],
+          [
+            "No recibo recordatorios. ¿Por qué?",
+            "Actívalos en «Ajustes» › «Recordatorios» y permite las notificaciones de la app en los ajustes de tu dispositivo. El modo de ahorro de energía puede retrasarlos."
+          ],
+          [
             "¿En qué idiomas está disponible HourNote?",
-            "En diez idiomas: alemán, inglés, español, francés, portugués, ruso, chino, japonés, hindi y árabe. El idioma del PDF se elige por separado del idioma de la app."
+            "En 25 idiomas, los mismos que esta web. El idioma del PDF se elige por separado del idioma de la app."
           ]
         ]
       ]
@@ -237,6 +250,11 @@
     "beschreibung": "Aviso legal de la app HourNote y de este sitio web.",
     "h1": "Aviso legal",
     "lead": "Se aplica a la app HourNote y a este sitio web."
+  },
+  "agb": {
+    "titel": "HourNote: Condiciones generales",
+    "beschreibung": "HourNote: Uso gratuito y versión completa, Compra y pago, Información sobre el desistimiento, Modelo de formulario de desistimiento.",
+    "h1": "Condiciones generales"
   },
   "webDatenschutz": {
     "titel": "Este sitio web",

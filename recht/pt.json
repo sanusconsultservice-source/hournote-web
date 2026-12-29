@@ -72,6 +72,7 @@
         "Perfil: nome, função, empresa, número de telefone, matrícula e placa do veículo.",
         "Locais de trabalho: nome, endereço, número de telefone, setor ou centro de custo, pessoa de contato com o cargo, fuso horário e distância.",
         "Folhas de ponto: data, início, fim e intervalos, nome do turno, observações e os campos que você ativar, como deslocamento, tempo de viagem, sobreaviso, serviço, trabalhos realizados e material.",
+        "Escala: turnos planejados com horários e local de trabalho, folgas, férias e suas notas.",
         "Despesas e fotos: data, finalidade, valor e moeda de uma despesa, fotos de comprovantes, do trabalho realizado e de folhas em papel, além das suas legendas.",
         "Equipe: nomes e horários das pessoas que você inclui em uma folha de ponto conjunta.",
         "Dados do contrato: horas previstas, adicionais e feriados, se você os informar. O app os usa somente para calcular o seu próprio resumo. Eles não aparecem no PDF.",
@@ -140,7 +141,8 @@
       "absaetze": [
         "Você obtém o app na App Store da Apple ou no Google Play. Ao baixar, pagar e atualizar, o respectivo operador trata dados como a sua conta de cliente, dados de pagamento e horário. Ele mesmo é responsável por isso. Valem as políticas de privacidade da Apple (apple.com/legal/privacy) e do Google (policies.google.com/privacy).",
         "Os operadores nos enviam relatórios de vendas e podemos ver dados de pedidos individuais, como número do pedido, horário, valor e país, por exemplo para um reembolso. Não recebemos dados de pagamento, como números de conta ou de cartão. As bases legais são o art. 6, par. 1, alínea b, do RGPD (contrato) e a alínea c do RGPD (obrigações fiscais).",
-        "Se você permitiu no seu aparelho o compartilhamento de dados de diagnóstico com desenvolvedores de apps, a Apple e o Google nos fornecem relatórios de falhas. Eles contêm dados técnicos, como o modelo do aparelho e a versão do sistema operacional, mas nenhuma folha de ponto. A base legal é o nosso interesse legítimo em um app sem erros (art. 6, par. 1, alínea f, do RGPD). Você pode desativar isso a qualquer momento nas configurações do seu aparelho."
+        "Se você permitiu no seu aparelho o compartilhamento de dados de diagnóstico com desenvolvedores de apps, a Apple e o Google nos fornecem relatórios de falhas. Eles contêm dados técnicos, como o modelo do aparelho e a versão do sistema operacional, mas nenhuma folha de ponto. A base legal é o nosso interesse legítimo em um app sem erros (art. 6, par. 1, alínea f, do RGPD). Você pode desativar isso a qualquer momento nas configurações do seu aparelho.",
+        "Se você avaliar o app, a avaliação é entregue à Apple ou ao Google. A janela para isso pode aparecer sozinha depois que você compartilha uma folha de ponto assinada. O app não fica sabendo se você a preencheu. Podemos ler e responder às avaliações publicadas como qualquer outra pessoa."
       ]
     },
     {
@@ -154,6 +156,7 @@
       "titel": "Quando você nos escreve",
       "absaetze": [
         "Se você nos escrever um e-mail, tratamos o seu endereço e o conteúdo para responder. A base legal é o art. 6, par. 1, alínea b, do RGPD quando se trata da sua compra; nos demais casos, o art. 6, par. 1, alínea f, do RGPD. Nosso interesse legítimo é responder às consultas e melhorar o app.",
+        "Se você abrir o e-mail pelo app, a versão do app, o modelo do aparelho, o sistema operacional e o idioma já estarão nele. Se você desistir de uma compra, ele contém em vez disso seu nome e, se você informar, o número do pedido. Você vê tudo antes e envia o e-mail por conta própria.",
         "Nossa caixa de e-mail fica no Google (Gmail). Com isso, dados podem ser transferidos para os EUA. Mais detalhes estão na política de privacidade do Google (policies.google.com/privacy).",
         "Excluímos as mensagens assim que não precisamos mais delas e nenhum prazo legal de guarda o impeça. Por favor, não nos envie folhas de ponto preenchidas."
       ]
@@ -189,6 +192,108 @@
       "absaetze": [
         "Adaptamos esta política quando o app ou a legislação muda. A versão atual está sempre aqui no app.",
         "Última atualização: dezembro de 2026. Se as versões nos diferentes idiomas divergirem, vale a versão alemã, salvo disposição legal obrigatória em contrário."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Aplicação e fornecedor",
+      "absaetze": [
+        "Estes termos valem para o app {app} e para a compra da versão completa. O fornecedor é:",
+        "{firma}\nProprietário: {inhaber}\n{strasse}\n{ort}\nAlemanha\nTelefone: {telefon}\nE-mail: {email}",
+        "Você baixa o app na App Store da Apple ou no Google Play. Também valem os termos da loja e, na App Store, o contrato de licença padrão da Apple para apps. Seus direitos legais como consumidor são mantidos em qualquer caso."
+      ]
+    },
+    {
+      "titel": "O que o app faz",
+      "absaetze": [
+        "Com o {app} você registra horas de trabalho, pede a confirmação delas e as entrega em PDF. O app calcula com o que você insere. Confira seus dados antes de assinar ou entregar uma folha de ponto.",
+        "Sua empresa e seu local de trabalho decidem se aceitam uma assinatura no celular. O app não substitui orientação jurídica ou fiscal."
+      ]
+    },
+    {
+      "titel": "Uso gratuito e versão completa",
+      "absaetze": [
+        "São grátis uma folha de ponto, ou seja, uma semana em um local de trabalho, e uma folha em branco para imprimir. Você sempre pode ver, alterar, compartilhar, salvar e excluir o que inseriu.",
+        "A versão completa é uma compra única, não uma assinatura. Com ela você cria quantas folhas de ponto quiser e imprime quantas folhas em branco quiser. Ela vale para a conta da loja com que você comprou. Não pode ser transferida entre Apple e Google."
+      ]
+    },
+    {
+      "titel": "Compra e pagamento",
+      "absaetze": [
+        "A loja mostra o preço com impostos antes da compra. O contrato é fechado quando você confirma a compra na loja e ela a aceita. Você paga pela sua conta da loja e recebe dela também o recibo.",
+        "Na App Store, a Apple intermedeia a compra. Se você comprar no Google Play dentro do Espaço Econômico Europeu, segundo os termos do Google o contrato é fechado com a Google Commerce Limited.",
+        "A versão completa é liberada logo após a compra."
+      ]
+    },
+    {
+      "titel": "Informações sobre a desistência",
+      "absaetze": [
+        "Direito de desistência",
+        "Você tem o direito de desistir deste contrato no prazo de 14 dias, sem precisar dar qualquer motivo. O prazo de desistência termina 14 dias após o dia da celebração do contrato.",
+        "Para exercer o direito de desistência, você deve nos comunicar ({firma}, {inhaber}, {strasse}, {ort}, Alemanha, telefone: {telefon}, e-mail: {email}) sua decisão de desistir deste contrato por meio de uma declaração inequívoca (por exemplo, carta enviada pelo correio ou e-mail). Você pode usar o modelo de formulário de desistência abaixo, mas isso não é obrigatório.",
+        "Você também pode exercer o direito de desistência on-line no app em “{einstellungen}” › “{widerruf}”. Se usar essa função on-line, enviaremos sem demora, em um suporte durável (por exemplo, por e-mail), uma confirmação de recebimento com o conteúdo da declaração de desistência e a data e a hora do recebimento.",
+        "Para cumprir o prazo de desistência, basta enviar a comunicação sobre o exercício desse direito antes do fim do prazo.",
+        "Efeitos da desistência",
+        "Se você desistir deste contrato, devolveremos todos os pagamentos recebidos de você sem demora indevida e, em qualquer caso, no máximo 14 dias a partir do dia em que formos informados da sua decisão de desistir deste contrato. Faremos a devolução pelo mesmo meio de pagamento que você usou na transação inicial, salvo acordo expresso em contrário; em nenhum caso você terá custos por causa dessa devolução."
+      ]
+    },
+    {
+      "titel": "Desistência na Apple e no Google",
+      "absaetze": [
+        "Você pagou pela loja, por isso a devolução também passa por ela. O mais rápido é pedir o reembolso também por lá: na Apple em reportaproblem.apple.com, no Google na sua conta do Google Play. Se não der certo, escreva para nós e cuidamos disso."
+      ]
+    },
+    {
+      "titel": "Modelo de formulário de desistência",
+      "absaetze": [
+        "Preencha e devolva este formulário apenas se quiser desistir do contrato.",
+        "Para {firma}, {inhaber}, {strasse}, {ort}, Alemanha, e-mail: {email}\nPela presente comunico/comunicamos (*) que desisto/desistimos (*) do meu/nosso (*) contrato de compra e venda dos seguintes bens (*)/de prestação do seguinte serviço (*)\nPedido em (*)/recebido em (*)\nNome do(s) consumidor(es)\nEndereço do(s) consumidor(es)\nAssinatura do(s) consumidor(es) (somente se este formulário for enviado em papel)\nData",
+        "(*) Riscar o que não se aplica."
+      ]
+    },
+    {
+      "titel": "Direito de uso",
+      "absaetze": [
+        "Você pode usar o app nos seus aparelhos para fins particulares e de trabalho. Só pode copiá-lo, alterá-lo ou revendê-lo na medida em que a lei permitir. Suas folhas de ponto pertencem a você."
+      ]
+    },
+    {
+      "titel": "Atualizações e defeitos",
+      "absaetze": [
+        "Oferecemos as atualizações necessárias para que o app funcione conforme combinado e continue seguro. Instale-as assim que estiverem na loja. Se o app tiver um defeito, valem seus direitos legais. Nesse caso, escreva para {email}."
+      ]
+    },
+    {
+      "titel": "Seus dados",
+      "absaetze": [
+        "O que você insere fica no seu aparelho, não conosco. Por isso não podemos restaurar esses dados. Salve-os regularmente com “{sichern}” e guarde suas folhas de ponto enquanto precisar delas."
+      ]
+    },
+    {
+      "titel": "Responsabilidade",
+      "absaetze": [
+        "Respondemos sem limite em caso de dolo e culpa grave, de danos à vida, ao corpo ou à saúde, segundo a lei alemã de responsabilidade pelo produto e na medida em que tenhamos dado uma garantia.",
+        "Em caso de culpa leve, só respondemos se violarmos um dever sem o qual o contrato não pode ser cumprido e no qual você pode confiar. A responsabilidade fica então limitada ao dano típico e previsível nesse tipo de contrato. No mais, não respondemos por culpa leve."
+      ]
+    },
+    {
+      "titel": "Alterações",
+      "absaetze": [
+        "Se alterarmos estes termos, a nova versão vale para compras posteriores. Para uma compra que você já fez, continuam valendo os termos da época."
+      ]
+    },
+    {
+      "titel": "Lei aplicável e conflitos",
+      "absaetze": [
+        "Vale a lei alemã, excluída a Convenção da ONU sobre compra e venda. Se você mora em outro país, mantém a proteção que as normas obrigatórias desse país lhe dão.",
+        "Não somos obrigados a participar de procedimentos de solução de conflitos perante um órgão de conciliação de consumo e não participamos deles."
+      ]
+    },
+    {
+      "titel": "Última atualização",
+      "absaetze": [
+        "Dezembro de 2026. Se as versões nos diferentes idiomas divergirem, vale a versão alemã, salvo disposição legal obrigatória em contrário."
       ]
     }
   ]

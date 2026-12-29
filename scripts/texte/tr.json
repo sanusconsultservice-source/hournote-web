@@ -9,7 +9,8 @@
     "start": "Ana sayfa",
     "support": "Destek",
     "datenschutz": "Gizlilik",
-    "impressum": "Yasal bilgiler"
+    "impressum": "Yasal bilgiler",
+    "agb": "Kullanım koşulları"
   },
   "start": {
     "titel": "HourNote: çalışma çizelgesini doldurun, imzalatın, PDF olarak gönderin",
@@ -145,7 +146,7 @@
           ],
           [
             "Yeni bir telefonum var. Yeniden satın almam gerekir mi?",
-            "Hayır, aynı mağazada aynı hesabı kullandığınız sürece gerekmez. “{e}” › “{v}” bölümünü açın ve “{k}” seçeneğine dokunun. Satın alma, Apple ile Google arasında aktarılamaz."
+            "Hayır, aynı mağazada aynı hesabı kullandığınız sürece gerekmez. “Ayarlar” › “Tam sürüm” bölümünü açın ve “Satın almayı geri yükle” seçeneğine dokunun. Satın alma, Apple ile Google arasında aktarılamaz."
           ],
           [
             "Paramı nasıl geri alırım?",
@@ -158,7 +159,7 @@
         [
           [
             "Çalışma yeri nasıl imzalar?",
-            "Telefonunuzu kısaca verin. Kişi adını yazar ve parmakla imzalar. Orada yalnızca kâğıt üzerinde imzalanıyorsa çizelgeyi yazdırın ve ardından “{p}” ile arşive koyun."
+            "Telefonunuzu kısaca verin. Kişi adını yazar ve parmakla imzalar. Orada yalnızca kâğıt üzerinde imzalanıyorsa çizelgeyi yazdırın ve ardından “Kâğıt üzerinde imzalandı” ile arşive koyun."
           ],
           [
             "Şirketim telefondaki imzayı kabul eder mi?",
@@ -166,7 +167,7 @@
           ],
           [
             "İmzalı bir çizelgeyi değiştirebilir miyim?",
-            "Evet, “{a}” ile. Bu sırada tüm imzalar kaldırılır ve iki tarafın da yeniden imzalaması gerekir. Böylece imza her zaman çizelgedeki saatlerle uyuşur."
+            "Evet, “Değiştir” ile. Bu sırada tüm imzalar kaldırılır ve iki tarafın da yeniden imzalaması gerekir. Böylece imza her zaman çizelgedeki saatlerle uyuşur."
           ],
           [
             "Uygulama gece vardiyalarını ve molaları nasıl hesaplar?",
@@ -182,7 +183,11 @@
           ],
           [
             "Uygulama hangi meslekler için?",
-            "Saatlerini farklı yerlerde onaylatan herkes için. “{e}” bölümünde sektörünüzü seçin, uygun alanlar açılır. Her alan ayrı ayrı değiştirilebilir."
+            "Saatlerini farklı yerlerde onaylatan herkes için. “Ayarlar” bölümünde sektörünüzü seçin, uygun alanlar açılır. Her alan ayrı ayrı değiştirilebilir."
+          ],
+          [
+            "Vardiya planı nasıl çalışır?",
+            "Başlangıç sayfasında “Vardiya planı” bölümünü açın ve vardiyalarınızı tek tek veya tekrarlanan bir sıra olarak girin. Uygulama yeni çalışma çizelgelerini buna göre önceden doldurur. Bir gün farklı geçtiyse onu değiştirmeniz yeterli."
           ]
         ]
       ],
@@ -195,15 +200,15 @@
           ],
           [
             "Uygulamayı kilitleyebilir miyim?",
-            "Evet. “{e}” bölümünde Face ID, Touch ID, parmak izi veya cihaz kodunu açın. Uygulama bunu açılışta ve bir aradan sonra ister."
+            "Evet. “Ayarlar” bölümünde Face ID, Touch ID, parmak izi veya cihaz kodunu açın. Uygulama bunu açılışta ve bir aradan sonra ister."
           ],
           [
             "Çalışma çizelgelerimi nasıl yedeklerim?",
-            "“{e}” bölümünde “{s}” seçeneğine dokunun ve dosyayı güvendiğiniz bir yerde saklayın. Dosya şifreli değildir, imzaları ve fotoğrafları da içerir."
+            "“Ayarlar” bölümünde “Verileri yedekle” seçeneğine dokunun ve dosyayı güvendiğiniz bir yerde saklayın. Dosya şifreli değildir, imzaları ve fotoğrafları da içerir."
           ],
           [
             "Yeni bir telefona nasıl geçerim?",
-            "Eski cihazda verilerinizi yedekleyin, dosyayı yeni cihaza aktarın ve orada “{e}” bölümünde “{r}” seçeneğine dokunun."
+            "Eski cihazda verilerinizi yedekleyin, dosyayı yeni cihaza aktarın ve orada “Ayarlar” bölümünde “Yedeği geri yükle” seçeneğine dokunun."
           ],
           [
             "Uygulamayı silersem ne olur?",
@@ -219,8 +224,16 @@
             "İşletim sistemi sürümü 16 veya üzeri olan iPhone ve iPad’lerde ve Android 8 veya üzeri Android cihazlarda."
           ],
           [
+            "Yazıyı büyütebilir miyim?",
+            "Evet, cihazınızın ayarlarında ekran veya erişilebilirlik bölümünden. Uygulama bu boyutu kullanır."
+          ],
+          [
+            "Hatırlatma almıyorum. Neden?",
+            "“Ayarlar” › “Hatırlatmalar” bölümünde açın ve cihaz ayarlarında uygulamanın bildirimlerine izin verin. Güç tasarrufu modu geciktirebilir."
+          ],
+          [
             "HourNote hangi dillerde var?",
-            "On dilde: Almanca, İngilizce, İspanyolca, Fransızca, Portekizce, Rusça, Çince, Japonca, Hintçe ve Arapça. PDF’nin dilini uygulamanın dilinden ayrı seçersiniz."
+            "25 dilde, bu web sitesiyle aynı dillerde. PDF’nin dilini uygulamanın dilinden ayrı seçersiniz."
           ]
         ]
       ]
@@ -237,6 +250,11 @@
     "beschreibung": "HourNote uygulamasının ve bu web sitesinin yasal bilgileri.",
     "h1": "Yasal bilgiler",
     "lead": "HourNote uygulaması ve bu web sitesi için geçerlidir."
+  },
+  "agb": {
+    "titel": "HourNote: Kullanım koşulları",
+    "beschreibung": "HourNote: Ücretsiz kullanım ve tam sürüm, Satın alma ve ödeme, Cayma hakkında bilgi, Örnek cayma formu.",
+    "h1": "Kullanım koşulları"
   },
   "webDatenschutz": {
     "titel": "Bu web sitesi",
@@ -258,7 +276,5 @@
     "link": "Ana sayfaya git"
   },
   "storeApple": "HourNote’u App Store’dan indirin",
-  "storeGoogle": "HourNote’u Google Play’den indirin",
-  "nochNicht": "Uygulama henüz Türkçe değil. Şimdilik örneğin İngilizce olarak kullanabilirsiniz.",
-  "bilderEnglisch": "Görseller uygulamanın İngilizce sürümünden alınmıştır. Tüm adlar ve saatler uydurmadır."
+  "storeGoogle": "HourNote’u Google Play’den indirin"
 }

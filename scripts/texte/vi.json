@@ -9,7 +9,8 @@
     "start": "Trang chủ",
     "support": "Hỗ trợ",
     "datenschutz": "Quyền riêng tư",
-    "impressum": "Nhà cung cấp"
+    "impressum": "Nhà cung cấp",
+    "agb": "Điều khoản và điều kiện"
   },
   "start": {
     "titel": "HourNote: điền, ký và gửi bảng chấm công dưới dạng PDF",
@@ -145,7 +146,7 @@
           ],
           [
             "Tôi có điện thoại mới. Có phải mua lại không?",
-            "Không, miễn là bạn dùng cùng tài khoản trong cùng cửa hàng. Mở “{e}” › “{v}” và chạm vào “{k}”. Không thể chuyển giao dịch mua giữa Apple và Google."
+            "Không, miễn là bạn dùng cùng tài khoản trong cùng cửa hàng. Mở “Cài đặt” › “Bản đầy đủ” và chạm vào “Khôi phục giao dịch mua”. Không thể chuyển giao dịch mua giữa Apple và Google."
           ],
           [
             "Làm sao để được hoàn tiền?",
@@ -158,7 +159,7 @@
         [
           [
             "Nơi làm việc ký như thế nào?",
-            "Đưa điện thoại cho họ một lát. Người đó nhập tên và ký bằng ngón tay. Nếu ở đó chỉ ký trên giấy, hãy in bảng ra rồi đưa vào mục lưu trữ bằng “{p}”."
+            "Đưa điện thoại cho họ một lát. Người đó nhập tên và ký bằng ngón tay. Nếu ở đó chỉ ký trên giấy, hãy in bảng ra rồi đưa vào mục lưu trữ bằng “Đã ký trên giấy”."
           ],
           [
             "Công ty tôi có chấp nhận chữ ký trên điện thoại không?",
@@ -166,7 +167,7 @@
           ],
           [
             "Tôi có thể sửa bảng đã ký không?",
-            "Có, bằng “{a}”. Khi đó mọi chữ ký bị xóa và cả hai bên phải ký lại. Nhờ vậy chữ ký luôn khớp với giờ trên bảng."
+            "Có, bằng “Sửa”. Khi đó mọi chữ ký bị xóa và cả hai bên phải ký lại. Nhờ vậy chữ ký luôn khớp với giờ trên bảng."
           ],
           [
             "Ứng dụng tính ca đêm và giải lao như thế nào?",
@@ -182,7 +183,11 @@
           ],
           [
             "Ứng dụng dành cho nghề nào?",
-            "Dành cho mọi người cần xác nhận giờ làm ở nhiều nơi khác nhau. Trong “{e}”, chọn ngành nghề của bạn và các mục phù hợp sẽ được bật. Mỗi mục đều có thể thay đổi riêng."
+            "Dành cho mọi người cần xác nhận giờ làm ở nhiều nơi khác nhau. Trong “Cài đặt”, chọn ngành nghề của bạn và các mục phù hợp sẽ được bật. Mỗi mục đều có thể thay đổi riêng."
+          ],
+          [
+            "Lịch ca hoạt động thế nào?",
+            "Ở trang đầu, mở “Lịch ca” và nhập ca của bạn, từng ca một hoặc theo chuỗi lặp lại. Ứng dụng dùng lịch đó để điền sẵn bảng chấm công mới. Nếu ngày nào khác đi, bạn chỉ cần sửa lại."
           ]
         ]
       ],
@@ -195,15 +200,15 @@
           ],
           [
             "Tôi có thể khóa ứng dụng không?",
-            "Có. Trong “{e}”, hãy bật Face ID, Touch ID, vân tay hoặc mã khóa thiết bị. Ứng dụng sẽ hỏi khi mở và sau một lúc không dùng."
+            "Có. Trong “Cài đặt”, hãy bật Face ID, Touch ID, vân tay hoặc mã khóa thiết bị. Ứng dụng sẽ hỏi khi mở và sau một lúc không dùng."
           ],
           [
             "Làm sao để sao lưu bảng chấm công?",
-            "Trong “{e}”, chạm vào “{s}” và giữ tệp ở nơi bạn tin tưởng. Tệp không được mã hóa và có cả chữ ký lẫn ảnh."
+            "Trong “Cài đặt”, chạm vào “Sao lưu dữ liệu” và giữ tệp ở nơi bạn tin tưởng. Tệp không được mã hóa và có cả chữ ký lẫn ảnh."
           ],
           [
             "Làm sao để chuyển sang điện thoại mới?",
-            "Sao lưu dữ liệu trên thiết bị cũ, chuyển tệp sang thiết bị mới, rồi ở đó chạm vào “{r}” trong “{e}”."
+            "Sao lưu dữ liệu trên thiết bị cũ, chuyển tệp sang thiết bị mới, rồi ở đó chạm vào “Khôi phục bản sao lưu” trong “Cài đặt”."
           ],
           [
             "Nếu tôi xóa ứng dụng thì sao?",
@@ -219,8 +224,16 @@
             "Trên iPhone và iPad có hệ điều hành phiên bản 16 trở lên, và trên thiết bị Android từ Android 8 trở lên."
           ],
           [
+            "Tôi có thể phóng to chữ không?",
+            "Có, trong cài đặt thiết bị, ở mục màn hình hoặc trợ năng. Ứng dụng dùng theo cỡ chữ đó."
+          ],
+          [
+            "Tôi không nhận được lời nhắc. Vì sao?",
+            "Hãy bật trong “Cài đặt” › “Lời nhắc” và cho phép ứng dụng gửi thông báo trong cài đặt thiết bị. Chế độ tiết kiệm pin có thể làm chậm lời nhắc."
+          ],
+          [
             "HourNote có những ngôn ngữ nào?",
-            "Mười ngôn ngữ: Đức, Anh, Tây Ban Nha, Pháp, Bồ Đào Nha, Nga, Trung, Nhật, Hindi và Ả Rập. Ngôn ngữ của PDF được chọn riêng với ngôn ngữ của ứng dụng."
+            "25 ngôn ngữ, giống như trang web này. Ngôn ngữ của PDF được chọn riêng với ngôn ngữ của ứng dụng."
           ]
         ]
       ]
@@ -237,6 +250,11 @@
     "beschreibung": "Thông tin nhà cung cấp ứng dụng HourNote và trang web này.",
     "h1": "Thông tin nhà cung cấp",
     "lead": "Áp dụng cho ứng dụng HourNote và trang web này."
+  },
+  "agb": {
+    "titel": "HourNote: Điều khoản và điều kiện",
+    "beschreibung": "HourNote: Miễn phí và bản đầy đủ, Mua và thanh toán, Hướng dẫn về quyền rút khỏi hợp đồng, Mẫu đơn rút khỏi hợp đồng.",
+    "h1": "Điều khoản và điều kiện"
   },
   "webDatenschutz": {
     "titel": "Trang web này",
@@ -258,7 +276,5 @@
     "link": "Về trang chủ"
   },
   "storeApple": "Tải HourNote trên App Store",
-  "storeGoogle": "Tải HourNote trên Google Play",
-  "nochNicht": "Ứng dụng chưa có tiếng Việt. Tạm thời bạn có thể dùng ứng dụng bằng tiếng Anh chẳng hạn.",
-  "bilderEnglisch": "Hình ảnh từ phiên bản tiếng Anh của ứng dụng. Mọi tên và giờ đều là hư cấu."
+  "storeGoogle": "Tải HourNote trên Google Play"
 }

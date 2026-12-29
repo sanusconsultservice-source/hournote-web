@@ -9,7 +9,8 @@
     "start": "Start",
     "support": "Support",
     "datenschutz": "Datenschutz",
-    "impressum": "Impressum"
+    "impressum": "Impressum",
+    "agb": "AGB"
   },
   "start": {
     "titel": "HourNote: Stundenzettel ausfüllen, unterschreiben, als PDF verschicken",
@@ -183,6 +184,10 @@
           [
             "Für welche Berufe ist die App gedacht?",
             "Für alle, die ihre Stunden an wechselnden Einsatzorten bestätigen lassen. Unter „Einstellungen“ wählst du deine Branche, dann sind passende Felder eingeschaltet. Jedes Feld lässt sich einzeln ändern."
+          ],
+          [
+            "Wie funktioniert der Dienstplan?",
+            "Auf der Startseite öffnest du „Dienstplan“ und trägst deine Dienste ein, einzeln oder als wiederkehrende Folge. Neue Stundenzettel füllt die App daraus vor. War ein Tag anders, änderst du ihn einfach."
           ]
         ]
       ],
@@ -219,8 +224,16 @@
             "Auf iPhones und iPads ab Version 16 des Betriebssystems und auf Android-Geräten ab Android 8."
           ],
           [
+            "Kann ich die Schrift größer stellen?",
+            "Ja, in den Einstellungen deines Geräts unter Anzeige oder Bedienungshilfen. Die App übernimmt die Größe."
+          ],
+          [
+            "Ich bekomme keine Erinnerung. Woran liegt das?",
+            "Schalte sie unter „Einstellungen“ › „Erinnerungen“ ein und erlaube der App in den Einstellungen deines Geräts Mitteilungen. Ein Stromsparmodus kann sie verzögern."
+          ],
+          [
             "In welchen Sprachen gibt es HourNote?",
-            "In zehn Sprachen: Deutsch, Englisch, Spanisch, Französisch, Portugiesisch, Russisch, Chinesisch, Japanisch, Hindi und Arabisch. Die Sprache des PDFs wählst du getrennt von der Sprache der App."
+            "In 25 Sprachen, denselben wie diese Website. Die Sprache des PDFs wählst du getrennt von der Sprache der App."
           ]
         ]
       ]
@@ -237,6 +250,11 @@
     "beschreibung": "Impressum der App HourNote und dieser Website.",
     "h1": "Impressum",
     "lead": "Es gilt für die App HourNote und für diese Website."
+  },
+  "agb": {
+    "titel": "HourNote: AGB",
+    "beschreibung": "HourNote: Kostenlos und Vollversion, Kauf und Bezahlung, Widerrufsbelehrung, Muster-Widerrufsformular.",
+    "h1": "AGB"
   },
   "webDatenschutz": {
     "titel": "Diese Website",

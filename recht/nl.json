@@ -72,6 +72,7 @@
         "Profiel: naam, beroep, bedrijf, telefoonnummer, personeelsnummer en kenteken.",
         "Werklocaties: naam, adres, telefoonnummer, afdeling of kostenplaats, contactpersoon met functie, tijdzone en afstand.",
         "Urenbriefjes: datum, begin, einde en pauzes, naam van de dienst, opmerkingen en de velden die je aanzet, zoals reisafstand, reistijd, oproepdienst, opdracht, werkzaamheden en materiaal.",
+        "Rooster: geplande diensten met tijden en werklocatie, vrije dagen, vakantie en je notities daarbij.",
         "Onkosten en foto’s: datum, doel, bedrag en valuta van een uitgave, foto’s van bonnen, van het resultaat van het werk en van papieren urenbriefjes, en je bijschriften daarbij.",
         "Team: namen en werktijden van de personen die je op een gezamenlijk urenbriefje zet.",
         "Contractgegevens: contracturen, toeslagen en feestdagen, als je die invult. De app berekent daaruit alleen je eigen overzicht. In de pdf staan ze niet.",
@@ -140,7 +141,8 @@
       "absaetze": [
         "Je krijgt de app via de App Store van Apple of via Google Play. Bij het downloaden, betalen en bijwerken verwerkt de aanbieder gegevens, zoals je account, betaalgegevens en het tijdstip. Daarvoor is die zelf verantwoordelijk. De privacybepalingen van Apple (apple.com/legal/privacy) en Google (policies.google.com/privacy) zijn van toepassing.",
         "Wij krijgen van deze aanbieders verkooprapporten en kunnen bij afzonderlijke bestellingen gegevens zien zoals bestelnummer, tijdstip, bedrag en land, bijvoorbeeld voor een terugbetaling. Betaalgegevens zoals rekening- of kaartnummers krijgen wij niet. De rechtsgronden zijn artikel 6 lid 1 onder b AVG (overeenkomst) en onder c AVG (fiscale verplichtingen).",
-        "Heb je op je toestel toegestaan om diagnosegegevens met app-ontwikkelaars te delen, dan stellen Apple en Google ons crashrapporten beschikbaar. Die bevatten technische gegevens zoals het toestelmodel en de versie van het besturingssysteem, maar geen urenbriefjes. De rechtsgrond is ons gerechtvaardigde belang bij een app zonder fouten (artikel 6 lid 1 onder f AVG). Je kunt dit altijd uitzetten in de instellingen van je toestel."
+        "Heb je op je toestel toegestaan om diagnosegegevens met app-ontwikkelaars te delen, dan stellen Apple en Google ons crashrapporten beschikbaar. Die bevatten technische gegevens zoals het toestelmodel en de versie van het besturingssysteem, maar geen urenbriefjes. De rechtsgrond is ons gerechtvaardigde belang bij een app zonder fouten (artikel 6 lid 1 onder f AVG). Je kunt dit altijd uitzetten in de instellingen van je toestel.",
+        "Als je de app beoordeelt, geef je de beoordeling bij Apple of Google af. Het venster daarvoor kan vanzelf verschijnen nadat je een ondertekend urenbriefje hebt gedeeld. De app weet niet of je het hebt ingevuld. Gepubliceerde beoordelingen kunnen we net als ieder ander lezen en beantwoorden."
       ]
     },
     {
@@ -154,6 +156,7 @@
       "titel": "Als je ons schrijft",
       "absaetze": [
         "Schrijf je ons een e-mail, dan verwerken wij je adres en de inhoud om je te antwoorden. De rechtsgrond is artikel 6 lid 1 onder b AVG als het om je aankoop gaat en anders artikel 6 lid 1 onder f AVG. Ons gerechtvaardigde belang is vragen te beantwoorden en de app te verbeteren.",
+        "Open je de e-mail vanuit de app, dan staan de versie van de app, het model van je toestel, het besturingssysteem en de taal er al in. Herroep je een aankoop, dan bevat hij in plaats daarvan je naam en, als je dat invult, het bestelnummer. Je ziet alles vooraf en verstuurt de e-mail zelf.",
         "Onze mailbox staat bij Google (Gmail). Daarbij kunnen gegevens naar de VS worden doorgegeven. Meer informatie staat in het privacybeleid van Google (policies.google.com/privacy).",
         "Wij verwijderen berichten zodra we ze niet meer nodig hebben en er geen wettelijke bewaartermijn geldt. Stuur ons geen ingevulde urenbriefjes."
       ]
@@ -189,6 +192,108 @@
       "absaetze": [
         "Wij passen deze verklaring aan als de app of de wet verandert. De actuele versie vind je altijd hier in de app.",
         "Versie: december 2026. Als de taalversies van elkaar afwijken, geldt de Duitse versie, tenzij dwingend recht anders bepaalt."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Toepassing en aanbieder",
+      "absaetze": [
+        "Deze voorwaarden gelden voor de app {app} en de aankoop van de volledige versie. De aanbieder is:",
+        "{firma}\nEigenaar: {inhaber}\n{strasse}\n{ort}\nDuitsland\nTelefoon: {telefon}\nE-mail: {email}",
+        "Je downloadt de app in de App Store van Apple of bij Google Play. Daarvoor gelden ook de voorwaarden van de store en bij de App Store de standaardlicentieovereenkomst van Apple voor apps. Je wettelijke rechten als consument blijven in elk geval bestaan."
+      ]
+    },
+    {
+      "titel": "Wat de app doet",
+      "absaetze": [
+        "Met {app} leg je werktijden vast, laat je ze bevestigen en geef je ze als pdf door. De app rekent met wat je invult. Controleer je gegevens voordat je een urenbriefje ondertekent of doorgeeft.",
+        "Of je bedrijf of werklocatie een handtekening op de telefoon accepteert, bepalen zij zelf. De app vervangt geen juridisch of fiscaal advies."
+      ]
+    },
+    {
+      "titel": "Gratis en volledige versie",
+      "absaetze": [
+        "Gratis zijn één urenbriefje, dus één week op één werklocatie, en één leeg briefje om af te drukken. Wat je hebt ingevuld, kun je altijd bekijken, wijzigen, delen, back-uppen en verwijderen.",
+        "De volledige versie is een eenmalige aankoop, geen abonnement. Daarmee maak je zoveel urenbriefjes en druk je zoveel lege briefjes af als je wilt. Ze geldt voor het storeaccount waarmee je hebt gekocht. Overzetten tussen Apple en Google kan niet."
+      ]
+    },
+    {
+      "titel": "Aankoop en betaling",
+      "absaetze": [
+        "De store toont je de prijs inclusief belasting voordat je koopt. De overeenkomst komt tot stand wanneer je de aankoop in de store bevestigt en de store die aanvaardt. Je betaalt via je account in de store en krijgt daarvandaan ook de bon.",
+        "In de App Store bemiddelt Apple bij de aankoop. Koop je bij Google Play binnen de Europese Economische Ruimte, dan sluit je de koopovereenkomst volgens de voorwaarden van Google met Google Commerce Limited.",
+        "De volledige versie is direct na de aankoop ontgrendeld."
+      ]
+    },
+    {
+      "titel": "Informatie over herroeping",
+      "absaetze": [
+        "Herroepingsrecht",
+        "U heeft het recht om binnen een termijn van 14 dagen zonder opgave van redenen de overeenkomst te herroepen. De herroepingstermijn verstrijkt 14 dagen na de dag van de sluiting van de overeenkomst.",
+        "Om het herroepingsrecht uit te oefenen, moet u ons ({firma}, {inhaber}, {strasse}, {ort}, Duitsland, telefoon: {telefon}, e-mail: {email}) via een ondubbelzinnige verklaring (bijvoorbeeld schriftelijk per post of e-mail) op de hoogte stellen van uw beslissing de overeenkomst te herroepen. U kunt hiervoor gebruikmaken van het bijgevoegde modelformulier voor herroeping, maar bent hiertoe niet verplicht.",
+        "U kunt uw herroepingsrecht ook online uitoefenen in de app onder ‘{einstellungen}’ › ‘{widerruf}’. Als u van deze onlinefunctie gebruikmaakt, sturen wij u onverwijld op een duurzame gegevensdrager (bijvoorbeeld per e-mail) een ontvangstbevestiging met de inhoud van de herroepingsverklaring en de datum en het tijdstip van ontvangst.",
+        "Om de herroepingstermijn na te leven volstaat het om uw mededeling betreffende uw uitoefening van het herroepingsrecht te verzenden voordat de herroepingstermijn is verstreken.",
+        "Gevolgen van de herroeping",
+        "Als u de overeenkomst herroept, ontvangt u alle betalingen die u tot op dat moment heeft gedaan onverwijld en in ieder geval niet later dan 14 dagen nadat wij op de hoogte zijn gesteld van uw beslissing de overeenkomst te herroepen, van ons terug. Wij betalen u terug met hetzelfde betaalmiddel als waarmee u de oorspronkelijke transactie heeft verricht, tenzij u uitdrukkelijk anderszins heeft ingestemd; in ieder geval zullen u voor zulke terugbetaling geen kosten in rekening worden gebracht."
+      ]
+    },
+    {
+      "titel": "Herroeping bij Apple en Google",
+      "absaetze": [
+        "Je hebt via de store betaald, dus loopt ook de terugbetaling via de store. Het snelst gaat het als je de terugbetaling ook daar aanvraagt: bij Apple via reportaproblem.apple.com, bij Google in je Google Play-account. Lukt dat niet, schrijf ons dan, dan regelen wij het."
+      ]
+    },
+    {
+      "titel": "Modelformulier voor herroeping",
+      "absaetze": [
+        "Dit formulier alleen invullen en terugzenden wanneer u de overeenkomst wilt herroepen.",
+        "Aan {firma}, {inhaber}, {strasse}, {ort}, Duitsland, e-mail: {email}\nIk/Wij (*) deel/delen (*) u hierbij mede dat ik/wij (*) onze overeenkomst betreffende de verkoop van de volgende goederen (*)/levering van de volgende dienst (*) herroep/herroepen (*)\nBesteld op (*)/ontvangen op (*)\nNaam/namen consument(en)\nAdres consument(en)\nHandtekening van consument(en) (alleen wanneer dit formulier op papier wordt ingediend)\nDatum",
+        "(*) Doorhalen wat niet van toepassing is."
+      ]
+    },
+    {
+      "titel": "Gebruiksrecht",
+      "absaetze": [
+        "Je mag de app op je toestellen privé en voor je werk gebruiken. Kopiëren, wijzigen of doorverkopen mag alleen voor zover de wet dat toestaat. Je urenbriefjes zijn van jou."
+      ]
+    },
+    {
+      "titel": "Updates en gebreken",
+      "absaetze": [
+        "We leveren de updates die nodig zijn om de app te laten werken zoals afgesproken en veilig te houden. Installeer ze zodra ze in de store staan. Heeft de app een gebrek, dan gelden je wettelijke rechten. Schrijf ons dan op {email}."
+      ]
+    },
+    {
+      "titel": "Je gegevens",
+      "absaetze": [
+        "Wat je invult staat op je toestel, niet bij ons. We kunnen het daarom niet herstellen. Bewaar het regelmatig met ‘{sichern}’ en houd je urenbriefjes zolang je ze nodig hebt."
+      ]
+    },
+    {
+      "titel": "Aansprakelijkheid",
+      "absaetze": [
+        "We zijn onbeperkt aansprakelijk bij opzet en grove nalatigheid, bij letsel aan leven, lichaam of gezondheid, volgens de Duitse wet op de productaansprakelijkheid en voor zover we een garantie hebben gegeven.",
+        "Bij lichte nalatigheid zijn we alleen aansprakelijk als we een verplichting schenden zonder welke de overeenkomst niet kan worden nagekomen en waarop je mag vertrouwen. De aansprakelijkheid is dan beperkt tot de schade die bij dit soort overeenkomsten typisch en voorzienbaar is. Voor het overige zijn we bij lichte nalatigheid niet aansprakelijk."
+      ]
+    },
+    {
+      "titel": "Wijzigingen",
+      "absaetze": [
+        "Wijzigen we deze voorwaarden, dan geldt de nieuwe versie voor latere aankopen. Voor een aankoop die je al hebt gedaan, blijven de toenmalige voorwaarden gelden."
+      ]
+    },
+    {
+      "titel": "Recht en geschillen",
+      "absaetze": [
+        "Duits recht is van toepassing, met uitsluiting van het Weens Koopverdrag. Woon je in een ander land, dan behoud je de bescherming die de dwingende regels van dat land je geven.",
+        "We zijn niet verplicht deel te nemen aan een geschillenprocedure bij een consumentengeschillencommissie en nemen daar ook niet aan deel."
+      ]
+    },
+    {
+      "titel": "Versie",
+      "absaetze": [
+        "December 2026. Als de taalversies van elkaar afwijken, geldt de Duitse versie, tenzij dwingend recht anders bepaalt."
       ]
     }
   ]

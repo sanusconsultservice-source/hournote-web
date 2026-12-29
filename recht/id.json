@@ -72,6 +72,7 @@
         "Profil: nama, pekerjaan, perusahaan, nomor telepon, nomor karyawan, dan nomor polisi kendaraan.",
         "Lokasi kerja: nama, alamat, nomor telepon, departemen atau pusat biaya, narahubung beserta jabatan, zona waktu, dan jarak.",
         "Lembar jam kerja: tanggal, mulai, selesai dan istirahat, nama shift, catatan, serta kolom yang Anda aktifkan, seperti perjalanan kerja, waktu perjalanan, waktu siaga, pesanan, pekerjaan yang dilakukan, dan material.",
+        "Jadwal shift: shift yang direncanakan beserta jam dan lokasi kerja, hari libur, cuti, dan catatan Anda tentangnya.",
         "Pengeluaran dan foto: tanggal, tujuan, jumlah dan mata uang pengeluaran, foto bukti, hasil kerja, dan lembar jam kerja kertas, serta keterangan foto Anda.",
         "Tim: nama dan jam kerja orang yang Anda tulis di lembar jam kerja bersama.",
         "Data kontrak: target jam, tunjangan, dan hari libur, jika Anda mengisinya. Aplikasi hanya memakainya untuk menghitung ringkasan Anda sendiri. Data ini tidak muncul di PDF.",
@@ -140,7 +141,8 @@
       "absaetze": [
         "Anda mendapatkan aplikasi melalui App Store dari Apple atau Google Play. Saat mengunduh, membayar, dan memperbarui, pengelola toko memproses data seperti akun pelanggan, data pembayaran, dan waktu. Pengelola tersebut bertanggung jawab atas hal itu. Kebijakan privasi Apple (apple.com/legal/privacy) dan Google (policies.google.com/privacy) berlaku.",
         "Kami menerima laporan penjualan dari pengelola dan dapat melihat data pesanan tertentu seperti nomor pesanan, waktu, jumlah, dan negara, misalnya untuk pengembalian dana. Kami tidak menerima data pembayaran seperti nomor rekening atau kartu. Dasar hukumnya adalah Pasal 6 ayat 1 huruf b GDPR (kontrak) dan huruf c GDPR (kewajiban pajak).",
-        "Jika Anda mengizinkan perangkat membagikan data diagnostik kepada pengembang aplikasi, Apple dan Google menyediakan laporan kerusakan kepada kami. Laporan memuat data teknis seperti model perangkat dan versi sistem operasi, tetapi tidak memuat lembar jam kerja. Dasar hukumnya adalah kepentingan sah kami atas aplikasi yang bebas kesalahan (Pasal 6 ayat 1 huruf f GDPR). Anda dapat menonaktifkannya kapan saja di setelan perangkat."
+        "Jika Anda mengizinkan perangkat membagikan data diagnostik kepada pengembang aplikasi, Apple dan Google menyediakan laporan kerusakan kepada kami. Laporan memuat data teknis seperti model perangkat dan versi sistem operasi, tetapi tidak memuat lembar jam kerja. Dasar hukumnya adalah kepentingan sah kami atas aplikasi yang bebas kesalahan (Pasal 6 ayat 1 huruf f GDPR). Anda dapat menonaktifkannya kapan saja di setelan perangkat.",
+        "Jika Anda menilai aplikasi, ulasan diserahkan kepada Apple atau Google. Jendela untuk itu dapat muncul sendiri setelah Anda membagikan lembar jam kerja yang sudah ditandatangani. Aplikasi tidak mengetahui apakah Anda mengisinya. Kami dapat membaca dan menjawab ulasan yang diterbitkan seperti orang lain."
       ]
     },
     {
@@ -154,6 +156,7 @@
       "titel": "Jika Anda menulis kepada kami",
       "absaetze": [
         "Jika Anda mengirim email, kami memproses alamat dan isinya untuk membalas Anda. Dasar hukumnya adalah Pasal 6 ayat 1 huruf b GDPR jika menyangkut pembelian Anda, selain itu Pasal 6 ayat 1 huruf f GDPR. Kepentingan sah kami adalah menjawab pertanyaan dan memperbaiki aplikasi.",
+        "Jika Anda membuka email dari aplikasi, versi aplikasi, model perangkat, sistem operasi, dan bahasa sudah tercantum di dalamnya. Jika Anda membatalkan pembelian, email itu berisi nama Anda dan, jika Anda mengisinya, nomor pesanan. Anda melihat semuanya lebih dulu dan mengirim email itu sendiri.",
         "Kotak surat kami berada di Google (Gmail). Data dapat dikirim ke Amerika Serikat. Rinciannya ada di kebijakan privasi Google (policies.google.com/privacy).",
         "Kami menghapus pesan segera setelah tidak diperlukan lagi dan tidak ada kewajiban penyimpanan menurut hukum. Mohon jangan mengirimkan lembar jam kerja yang sudah diisi."
       ]
@@ -189,6 +192,108 @@
       "absaetze": [
         "Kami menyesuaikan kebijakan ini jika aplikasi atau hukum berubah. Versi terbaru selalu ada di sini di dalam aplikasi.",
         "Terakhir diperbarui: Desember 2026. Jika versi bahasa berbeda, versi bahasa Jerman yang berlaku, kecuali hukum yang bersifat wajib menentukan lain."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Ruang lingkup dan penyedia",
+      "absaetze": [
+        "Ketentuan ini berlaku untuk aplikasi {app} dan pembelian versi lengkap. Penyedianya adalah:",
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman\nTelepon: {telefon}\nEmail: {email}",
+        "Anda mengunduh aplikasi dari App Store milik Apple atau dari Google Play. Ketentuan toko tersebut juga berlaku, dan di App Store juga perjanjian lisensi standar Apple untuk aplikasi. Hak Anda sebagai konsumen menurut undang-undang tetap berlaku dalam keadaan apa pun."
+      ]
+    },
+    {
+      "titel": "Kegunaan aplikasi",
+      "absaetze": [
+        "Dengan {app} Anda mencatat jam kerja, meminta konfirmasinya, dan meneruskannya sebagai PDF. Aplikasi menghitung berdasarkan apa yang Anda isi. Periksa data Anda sebelum menandatangani atau meneruskan lembar jam kerja.",
+        "Perusahaan dan lokasi kerja Anda memutuskan sendiri apakah menerima tanda tangan di ponsel. Aplikasi ini tidak menggantikan nasihat hukum atau pajak."
+      ]
+    },
+    {
+      "titel": "Gratis dan versi lengkap",
+      "absaetze": [
+        "Satu lembar jam kerja, yaitu satu minggu di satu lokasi kerja, dan satu lembar kosong untuk dicetak tersedia gratis. Apa yang sudah Anda isi selalu dapat dilihat, diubah, dibagikan, dicadangkan, dan dihapus.",
+        "Versi lengkap adalah pembelian satu kali, bukan langganan. Dengannya Anda membuat lembar jam kerja dan mencetak lembar kosong sebanyak yang Anda mau. Versi ini berlaku untuk akun toko yang Anda pakai saat membeli. Versi ini tidak dapat dipindahkan antara Apple dan Google."
+      ]
+    },
+    {
+      "titel": "Pembelian dan pembayaran",
+      "absaetze": [
+        "Toko menampilkan harga termasuk pajak sebelum Anda membeli. Kontrak terbentuk ketika Anda mengonfirmasi pembelian di toko dan toko menerimanya. Anda membayar lewat akun toko dan menerima tanda terima dari sana.",
+        "Di App Store, Apple menjadi perantara pembelian. Jika Anda membeli di Google Play di Wilayah Ekonomi Eropa, menurut ketentuan Google Anda membuat kontrak pembelian dengan Google Commerce Limited.",
+        "Versi lengkap terbuka segera setelah pembelian."
+      ]
+    },
+    {
+      "titel": "Informasi pembatalan",
+      "absaetze": [
+        "Hak pembatalan",
+        "Anda berhak membatalkan kontrak ini dalam empat belas hari tanpa memberikan alasan. Jangka waktu pembatalan adalah empat belas hari sejak hari kontrak dibuat.",
+        "Untuk menggunakan hak pembatalan, Anda harus memberi tahu kami ({firma}, {inhaber}, {strasse}, {ort}, Jerman, telepon: {telefon}, email: {email}) tentang keputusan Anda membatalkan kontrak ini melalui pernyataan yang jelas (misalnya surat lewat pos atau email). Anda dapat memakai contoh formulir pembatalan terlampir, tetapi tidak wajib.",
+        "Anda juga dapat menggunakan hak pembatalan secara daring di aplikasi pada “{einstellungen}” › “{widerruf}”. Jika Anda memakai fungsi daring ini, kami segera mengirimkan konfirmasi penerimaan pada media yang tahan lama (misalnya lewat email), berisi isi pernyataan pembatalan serta tanggal dan jam penerimaannya.",
+        "Untuk memenuhi jangka waktu, cukup jika Anda mengirim pemberitahuan penggunaan hak pembatalan sebelum jangka waktu itu berakhir.",
+        "Akibat pembatalan",
+        "Jika Anda membatalkan kontrak ini, kami mengembalikan semua pembayaran yang kami terima dari Anda tanpa penundaan dan paling lambat empat belas hari sejak hari pemberitahuan pembatalan Anda kami terima. Untuk pengembalian ini kami memakai alat pembayaran yang sama dengan yang Anda pakai pada transaksi awal, kecuali disepakati lain secara tegas dengan Anda; dalam keadaan apa pun Anda tidak dikenai biaya atas pengembalian ini."
+      ]
+    },
+    {
+      "titel": "Pembatalan di Apple dan Google",
+      "absaetze": [
+        "Anda membayar lewat toko, karena itu pengembaliannya juga berjalan lewat toko. Paling cepat jika Anda juga meminta pengembalian dana di sana: di Apple melalui reportaproblem.apple.com, di Google melalui akun Google Play Anda. Jika tidak berhasil, tulis kepada kami dan kami akan mengurusnya."
+      ]
+    },
+    {
+      "titel": "Contoh formulir pembatalan",
+      "absaetze": [
+        "Jika Anda ingin membatalkan kontrak, isi formulir ini dan kirimkan kembali.",
+        "Kepada {firma}, {inhaber}, {strasse}, {ort}, Jerman, email: {email}\nDengan ini saya/kami (*) membatalkan kontrak yang saya/kami (*) buat tentang pembelian barang berikut (*)/penyediaan jasa berikut (*)\nDipesan pada (*)/diterima pada (*)\nNama konsumen\nAlamat konsumen\nTanda tangan konsumen (hanya jika disampaikan di atas kertas)\nTanggal",
+        "(*) Coret yang tidak perlu."
+      ]
+    },
+    {
+      "titel": "Hak pemakaian",
+      "absaetze": [
+        "Anda boleh memakai aplikasi di perangkat Anda untuk keperluan pribadi dan pekerjaan. Menyalin, mengubah, atau menjualnya kembali hanya boleh sejauh diizinkan undang-undang. Lembar jam kerja Anda adalah milik Anda."
+      ]
+    },
+    {
+      "titel": "Pembaruan dan cacat",
+      "absaetze": [
+        "Kami menyediakan pembaruan yang diperlukan agar aplikasi bekerja sesuai kesepakatan dan tetap aman. Pasang segera setelah tersedia di toko. Jika aplikasi memiliki cacat, hak Anda menurut undang-undang berlaku. Silakan tulis kepada kami di {email}."
+      ]
+    },
+    {
+      "titel": "Data Anda",
+      "absaetze": [
+        "Isian Anda ada di perangkat Anda, bukan pada kami. Karena itu kami tidak dapat memulihkannya. Cadangkan secara rutin dengan “{sichern}” dan simpan lembar jam kerja selama Anda memerlukannya."
+      ]
+    },
+    {
+      "titel": "Tanggung jawab",
+      "absaetze": [
+        "Kami bertanggung jawab tanpa batas atas kesengajaan dan kelalaian berat, atas cedera jiwa, tubuh, atau kesehatan, menurut Undang-Undang Tanggung Jawab Produk Jerman, dan sejauh kami memberikan jaminan.",
+        "Pada kelalaian ringan kami hanya bertanggung jawab jika melanggar kewajiban yang tanpanya kontrak tidak dapat dipenuhi dan yang boleh Anda andalkan. Tanggung jawab itu terbatas pada kerugian yang lazim dan dapat diperkirakan untuk kontrak semacam ini. Selebihnya kami tidak bertanggung jawab atas kelalaian ringan."
+      ]
+    },
+    {
+      "titel": "Perubahan",
+      "absaetze": [
+        "Jika kami mengubah ketentuan ini, versi baru berlaku untuk pembelian berikutnya. Untuk pembelian yang sudah Anda lakukan, ketentuan saat itu tetap berlaku."
+      ]
+    },
+    {
+      "titel": "Hukum dan sengketa",
+      "absaetze": [
+        "Hukum Jerman berlaku, tanpa Konvensi PBB tentang Kontrak Jual Beli Barang Internasional. Jika Anda tinggal di negara lain, Anda tetap mendapat perlindungan dari aturan wajib negara itu.",
+        "Kami tidak wajib mengikuti proses penyelesaian sengketa di lembaga arbitrase konsumen dan tidak mengikutinya."
+      ]
+    },
+    {
+      "titel": "Terakhir diperbarui",
+      "absaetze": [
+        "Desember 2026. Jika versi bahasa berbeda, versi bahasa Jerman yang berlaku, kecuali hukum yang bersifat wajib menentukan lain."
       ]
     }
   ]
