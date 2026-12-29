@@ -84,7 +84,7 @@
       ],
       [
         "glocke",
-        "Nhắc nhở",
+        "Lời nhắc",
         "Nếu bạn muốn, điện thoại sẽ nhắc ca tiếp theo, giờ và chữ ký còn thiếu cùng hạn nộp."
       ],
       [
@@ -97,7 +97,7 @@
     "plan": [
       [
         "zeit",
-        "Ghi giờ",
+        "Chấm giờ",
         "Bắt đầu, nghỉ và kết thúc chỉ với một lần chạm. Lượt ghi đang chạy vẫn được giữ, kể cả khi bạn đóng ứng dụng."
       ],
       [
@@ -175,7 +175,7 @@
           ],
           [
             "Không mua thì tôi vẫn dùng được những gì?",
-            "Mọi thứ bạn đã nhập luôn có thể xem, sửa, chia sẻ, sao lưu và xóa. Ghi giờ, lịch ca và các phần tổng kết cũng vẫn miễn phí. Bạn cần bản đầy đủ cho mỗi bảng chấm công tiếp theo, kể cả cho nơi làm việc thứ hai trong cùng tuần, và cho các bảng trống tiếp theo."
+            "Mọi thứ bạn đã nhập luôn có thể xem, sửa, chia sẻ, sao lưu và xóa. Lịch ca, nghỉ phép, thống kê, lời nhắc, lịch và tiện ích cũng vẫn miễn phí. Bạn cần bản đầy đủ cho mỗi bảng chấm công tiếp theo, kể cả cho nơi làm việc thứ hai trong cùng tuần, và cho các bảng trống tiếp theo để in."
           ],
           [
             "Tôi có điện thoại mới. Có phải mua lại không?",
@@ -200,7 +200,7 @@
           ],
           [
             "Tôi có thể sửa bảng đã ký không?",
-            "Có, bằng “Sửa”. Khi đó mọi chữ ký bị xóa và cả hai bên phải ký lại. Nhờ vậy chữ ký luôn khớp với giờ trên bảng."
+            "Có, bằng “Sửa”. Phiên bản đã ký vẫn được giữ lại. Bạn bắt đầu một phiên bản mới mà cả hai bên phải ký lại. Nhờ vậy chữ ký luôn khớp với giờ trên bảng."
           ],
           [
             "Ứng dụng tính ca đêm và giải lao như thế nào?",
@@ -215,6 +215,14 @@
             "Có. Bạn lưu ảnh vào đúng tuần và nơi làm việc. Ứng dụng không đọc nội dung ảnh. Hãy tự nhập số giờ để tổng và tổng quan tháng chính xác."
           ],
           [
+            "Làm sao để gửi bảng chấm công qua email?",
+            "Trong “Tuần” › “Gửi qua email”. Bạn chọn bảng chấm công và người nhận, và trước khi gửi bạn thấy nội dung nào đến với ai. Sau đó ứng dụng email của bạn mở ra, bạn phải tự gửi. Bạn lưu người nhận trong “Cài đặt” › “Liên hệ và mục yêu thích”."
+          ],
+          [
+            "Tôi có phải nhập lại mọi thứ mỗi tuần không?",
+            "Không. Ứng dụng gợi ý những nơi làm việc, ca và giờ nghỉ bạn hay dùng. Không có gì được nhập cho đến khi bạn chạm vào. Những gì hay cần, hãy đánh dấu sao trong “Liên hệ và mục yêu thích” để chúng đứng đầu trong mọi danh sách chọn."
+          ],
+          [
             "Ứng dụng dành cho nghề nào?",
             "Dành cho mọi người cần xác nhận giờ làm ở nhiều nơi khác nhau. Trong “Cài đặt”, chọn ngành nghề của bạn và các mục phù hợp sẽ được bật. Mỗi mục đều có thể thay đổi riêng."
           ]
@@ -225,31 +233,31 @@
         [
           [
             "Lịch ca hoạt động thế nào?",
-            "Ở trang đầu, mở “Lịch ca” và nhập ca của bạn, từng ca một hoặc theo chuỗi lặp lại. Ứng dụng dùng lịch đó để điền sẵn bảng chấm công mới. Nếu ngày nào khác đi, bạn chỉ cần sửa lại."
+            "Ở trang chủ, mở “Lịch ca” và nhập ca của bạn. Với “Sao chép ngày”, bạn sao chép các ngày, tuần hoặc cả chu kỳ ca, có thể lặp lại nhiều lần. Ứng dụng dùng lịch đó để điền sẵn bảng chấm công mới. Nếu ngày nào khác đi, bạn chỉ cần sửa lại."
           ],
           [
-            "Tôi có phải để chức năng ghi giờ chạy không?",
-            "Không, bạn cũng có thể nhập giờ bằng tay. Khi bạn bắt đầu ghi, lượt ghi vẫn chạy kể cả khi bạn đóng ứng dụng hoặc khởi động lại điện thoại. Sau đó bạn vẫn sửa được giờ."
+            "Ứng dụng có thể tính giờ trong lúc tôi làm việc không?",
+            "Có, bằng “Chấm giờ” ở trang chủ. Bạn chạm khi bắt đầu, giải lao và kết thúc. Giờ vẫn tiếp tục chạy, kể cả khi bạn đóng ứng dụng hoặc khởi động lại điện thoại. Cuối cùng bạn kiểm tra mọi thứ rồi nhập vào bảng chấm công."
           ],
           [
-            "Các ca của tôi có hiện trong lịch điện thoại không?",
-            "Chỉ khi bạn bật chức năng này và cho phép ứng dụng truy cập. Bạn tự chọn lịch. Nếu lịch đồng bộ với một tài khoản, ví dụ Apple hoặc Google, các ca cũng được chuyển tới đó. Không có quyền này, phần còn lại của ứng dụng vẫn hoạt động như thường."
-          ],
-          [
-            "Tiện ích hiển thị những gì?",
-            "Ca tiếp theo, số giờ trong tuần và còn thiếu bao nhiêu so với giờ định mức. Nơi làm việc chỉ hiện khi bạn bật."
-          ],
-          [
-            "Ứng dụng tính ngày phép còn lại như thế nào?",
-            "Từ số ngày phép và ngày chuyển sang do bạn tự nhập, trừ đi những ngày đã nghỉ và đã lên kế hoạch. Ứng dụng không kiểm tra quyền lợi của bạn theo luật hay hợp đồng."
+            "Làm sao để theo dõi ngày phép của tôi?",
+            "Trong “Lịch ca”, mở “Nghỉ phép và nghỉ bù” và nhập số ngày bạn được hưởng. Ứng dụng tính số ngày còn lại. Bạn xem số ngày được hưởng trong hợp đồng, ứng dụng không đưa ra con số nào."
           ],
           [
             "Ai thấy được nếu tôi nhập ngày nghỉ ốm?",
             "Chỉ bạn. Việc nhập là tùy chọn, và những ngày đó không có trong PDF, tiện ích hay lịch."
           ],
           [
-            "Ứng dụng có tự gửi email không?",
-            "Không. Ứng dụng chuẩn bị người nhận, tiêu đề và tệp đính kèm. Bạn xem mọi thứ trước khi tự gửi email."
+            "Làm sao để đưa các ca vào lịch trên điện thoại?",
+            "Bật trong “Cài đặt” › “Lịch trên điện thoại” và chọn một lịch. Nếu bạn đổi một ca trong ứng dụng, sự kiện trong lịch cũng thay đổi. Thay đổi trong lịch không được chuyển về ứng dụng. Nếu lịch của bạn đồng bộ qua một tài khoản, ví dụ của Apple hoặc Google, các ca cũng hiện ở đó."
+          ],
+          [
+            "Có tiện ích không?",
+            "Có, cho iPhone và Android. Nhấn giữ màn hình chính rồi chọn HourNote trong phần tiện ích. Tiện ích hiện ca tiếp theo và số giờ trong tuần. Ai nhìn vào màn hình chính của bạn cũng sẽ thấy. Nơi làm việc chỉ hiện khi bạn bật."
+          ],
+          [
+            "Tôi có thể nhận số giờ của mình dưới dạng bảng tính không?",
+            "Có. Mở “Thống kê” và chạm vào “Chia sẻ dạng bảng tính”. Bảng tính mở được bằng Excel hoặc Numbers và có đủ từng ca."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "Làm sao để sao lưu bảng chấm công?",
-            "Trong “Cài đặt”, chạm vào “Sao lưu dữ liệu” và giữ tệp ở nơi bạn tin tưởng. Tệp không được mã hóa và có cả chữ ký lẫn ảnh."
+            "Trong “Cài đặt”, chạm vào “Sao lưu dữ liệu” và giữ tệp ở nơi bạn tin tưởng. Tệp không được mã hóa và có cả chữ ký lẫn ảnh. Tệp chỉ được bảo vệ khi bạn đặt mật khẩu lúc sao lưu."
           ],
           [
             "Làm sao để chuyển sang điện thoại mới?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Ứng dụng dành cho nghề nào?",
+      "Dành cho mọi người cần xác nhận giờ làm ở nhiều nơi khác nhau. Trong “Cài đặt”, chọn ngành nghề của bạn và các mục phù hợp sẽ được bật. Mỗi mục đều có thể thay đổi riêng."
+    ],
+    "krank": [
+      "Ai thấy được nếu tôi nhập ngày nghỉ ốm?",
+      "Chỉ bạn. Việc nhập là tùy chọn, và những ngày đó không có trong PDF, tiện ích hay lịch."
+    ],
+    "widgetOrt": "Nơi làm việc chỉ hiện khi bạn bật."
   },
   "datenschutz": {
     "titel": "Chính sách quyền riêng tư của HourNote",

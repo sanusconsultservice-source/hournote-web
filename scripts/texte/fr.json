@@ -97,7 +97,7 @@
     "plan": [
       [
         "zeit",
-        "Enregistrer le temps",
+        "Pointer",
         "Début, pause et fin en un geste. Un enregistrement en cours est conservé, même si vous fermez l’app."
       ],
       [
@@ -175,7 +175,7 @@
           ],
           [
             "Que puis-je continuer à utiliser sans acheter ?",
-            "Vous pouvez toujours voir, modifier, partager, sauvegarder et supprimer tout ce que vous avez saisi. L’enregistrement du temps, le planning et les bilans restent gratuits eux aussi. La version complète est nécessaire pour chaque nouvelle feuille d’heures, y compris pour un deuxième lieu de travail la même semaine, et pour d’autres feuilles vierges à imprimer."
+            "Vous pouvez toujours voir, modifier, partager, sauvegarder et supprimer tout ce que vous avez saisi. Le planning, les congés, les statistiques, les rappels, le calendrier et le widget restent gratuits eux aussi. La version complète est nécessaire pour chaque nouvelle feuille d’heures, y compris pour un deuxième lieu de travail la même semaine, et pour d’autres feuilles vierges à imprimer."
           ],
           [
             "J’ai un nouveau téléphone. Dois-je racheter l’app ?",
@@ -200,7 +200,7 @@
           ],
           [
             "Puis-je encore modifier une feuille signée ?",
-            "Oui, avec « Modifier ». Toutes les signatures sont alors supprimées et les deux parties doivent signer à nouveau. Ainsi, la signature correspond toujours aux horaires de la feuille."
+            "Oui, avec « Modifier ». La version signée est conservée. Vous en commencez une nouvelle, que les deux parties devront signer à nouveau. Ainsi, la signature correspond toujours aux horaires de la feuille."
           ],
           [
             "Comment l’app compte-t-elle les services de nuit et les pauses ?",
@@ -215,6 +215,14 @@
             "Oui. Vous classez la photo avec sa semaine et son lieu de travail. L’app ne la lit pas. Saisissez les heures vous-même pour que le total et le résumé du mois soient justes."
           ],
           [
+            "Comment envoyer des feuilles d’heures par e-mail ?",
+            "Sous « Semaine » › « Envoyer par e-mail ». Vous choisissez les feuilles d’heures et le destinataire, et vous voyez avant l’envoi ce qui part et à qui. Votre messagerie s’ouvre ensuite ; c’est à vous d’envoyer l’e-mail. Vous enregistrez les destinataires sous « Réglages » › « Contacts et favoris »."
+          ],
+          [
+            "Dois-je tout ressaisir chaque semaine ?",
+            "Non. L’app vous propose les lieux de travail, services et pauses que vous utilisez souvent. Rien n’est repris tant que vous n’appuyez pas dessus. Ce dont vous avez souvent besoin, marquez-le d’une étoile sous « Contacts et favoris » : il apparaît alors en premier dans chaque liste."
+          ],
+          [
             "À quels métiers l’app s’adresse-t-elle ?",
             "À toutes les personnes qui font confirmer leurs heures sur des lieux différents. Dans « Réglages », choisissez votre secteur : les champs adaptés sont alors activés. Chaque champ peut être modifié séparément."
           ]
@@ -224,32 +232,32 @@
         "Planning et enregistrement du temps",
         [
           [
-            "Comment fonctionne le planning ?",
-            "Sur la page d’accueil, ouvrez « Planning » et saisissez vos services, un par un ou comme une suite qui se répète. L’app s’en sert pour préremplir les nouvelles feuilles d’heures. Si un jour s’est passé autrement, modifiez-le simplement."
+            "Comment fonctionne le planning ?",
+            "Sur la page d’accueil, ouvrez « Planning » et saisissez vos services. Avec « Copier des jours », vous reportez des jours, des semaines ou un rythme entier, même plusieurs fois. L’app s’en sert pour préremplir les nouvelles feuilles d’heures. Si un jour s’est passé autrement, modifiez-le simplement."
           ],
           [
-            "Dois-je laisser tourner l’enregistrement du temps ?",
-            "Non, vous pouvez aussi saisir vos heures à la main. Si vous lancez un enregistrement, il continue même si vous fermez l’app ou redémarrez le téléphone. Vous pouvez encore modifier les heures ensuite."
+            "L’app peut-elle compter mon temps pendant que je travaille ?",
+            "Oui, avec « Pointer » sur la page d’accueil. Vous touchez au début, à la pause et à la fin. Le temps continue de tourner, même si vous fermez l’app ou redémarrez le téléphone. Pour finir, vous vérifiez tout et le reportez sur la feuille d’heures."
           ],
           [
-            "Mes services figurent-ils aussi dans le calendrier du téléphone ?",
-            "Seulement si vous l’activez et autorisez l’accès à l’app. Vous choisissez vous-même le calendrier. Si votre calendrier se synchronise avec un compte, par exemple Apple ou Google, les services y arrivent aussi. Sans cette autorisation, le reste de l’app fonctionne de la même façon."
-          ],
-          [
-            "Que voit-on dans le widget ?",
-            "Votre prochain service, vos heures de la semaine et ce qui manque pour atteindre les heures prévues. Le lieu de travail n’apparaît que si vous l’activez."
-          ],
-          [
-            "Comment l’app calcule-t-elle mon solde de congés ?",
-            "À partir du droit et du report que vous saisissez vous-même, moins les jours pris et prévus. L’app ne vérifie pas ce à quoi vous avez droit selon la loi ou le contrat."
+            "Comment suivre mes congés ?",
+            "Dans « Planning », ouvrez « Congés et récupération » et indiquez vos droits. L’app calcule ce qu’il en reste. Vous trouverez vos droits dans votre contrat ; l’app ne propose aucune valeur."
           ],
           [
             "Qui voit que j’ai saisi des jours de maladie ?",
             "Personne d’autre que vous. C’est facultatif, et ces jours ne figurent ni dans le PDF, ni dans le widget, ni dans le calendrier."
           ],
           [
-            "L’app envoie-t-elle des e-mails toute seule ?",
-            "Non. Elle prépare le destinataire, l’objet et la pièce jointe. Vous voyez tout avant d’envoyer vous-même l’e-mail."
+            "Comment mettre mes services dans le calendrier du téléphone ?",
+            "Sous « Réglages » › « Calendrier du téléphone », activez cette fonction et choisissez un calendrier. Si vous modifiez un service dans l’app, l’événement change aussi. Les modifications faites dans le calendrier ne reviennent pas dans l’app. Si votre calendrier se synchronise avec un compte, par exemple chez Apple ou Google, les services y figurent aussi."
+          ],
+          [
+            "Existe-t-il un widget ?",
+            "Oui, pour iPhone et Android. Maintenez le doigt sur l’écran d’accueil et choisissez HourNote parmi les widgets. Il affiche votre prochain service et les heures de la semaine. Toute personne qui regarde votre écran d’accueil le voit aussi. Le lieu de travail n’apparaît que si vous l’activez."
+          ],
+          [
+            "Puis-je obtenir mes heures sous forme de tableau ?",
+            "Oui. Ouvrez « Statistiques » et appuyez sur « Partager en tableau ». Le tableau s’ouvre avec Excel ou Numbers et contient chaque service."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "Comment sauvegarder mes feuilles d’heures ?",
-            "Dans « Réglages », touchez « Sauvegarder les données » et conservez le fichier dans un endroit de confiance. Le fichier n’est pas chiffré et contient aussi les signatures et les photos."
+            "Dans « Réglages », touchez « Sauvegarder les données » et conservez le fichier dans un endroit de confiance. Le fichier n’est pas chiffré et contient aussi les signatures et les photos. Il n’est protégé que si vous définissez un mot de passe lors de la sauvegarde."
           ],
           [
             "Comment passer à un nouveau téléphone ?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "À quels métiers l’app s’adresse-t-elle ?",
+      "À toutes les personnes qui font confirmer leurs heures sur des lieux différents. Dans « Réglages », choisissez votre secteur : les champs adaptés sont alors activés. Chaque champ peut être modifié séparément."
+    ],
+    "krank": [
+      "Qui voit que j’ai saisi des jours de maladie ?",
+      "Personne d’autre que vous. C’est facultatif, et ces jours ne figurent ni dans le PDF, ni dans le widget, ni dans le calendrier."
+    ],
+    "widgetOrt": "Le lieu de travail n’apparaît que si vous l’activez."
   },
   "datenschutz": {
     "titel": "Politique de confidentialité de HourNote",

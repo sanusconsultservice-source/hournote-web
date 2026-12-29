@@ -97,7 +97,7 @@
     "plan": [
       [
         "zeit",
-        "Registrare il tempo",
+        "Registra il tempo",
         "Inizio, pausa e fine con un tocco. Una registrazione in corso resta attiva anche se chiudi l’app."
       ],
       [
@@ -107,7 +107,7 @@
       ],
       [
         "urlaub",
-        "Ferie e recuperi",
+        "Ferie e riposi",
         "Giorni spettanti, residuo dell’anno prima e ferie rimaste a colpo d’occhio. In più i recuperi e i tuoi tipi di assenza."
       ],
       [
@@ -175,7 +175,7 @@
           ],
           [
             "Che cosa posso continuare a usare senza acquistare?",
-            "Tutto ciò che hai inserito puoi sempre vederlo, modificarlo, condividerlo, salvarlo in un backup ed eliminarlo. Anche la registrazione del tempo, il piano turni e i riepiloghi restano gratuiti. La versione completa serve per ogni altro foglio ore, anche per un secondo luogo di lavoro nella stessa settimana, e per altri fogli in bianco da stampare."
+            "Tutto ciò che hai inserito puoi sempre vederlo, modificarlo, condividerlo, salvarlo in un backup ed eliminarlo. Anche piano turni, ferie, statistiche, promemoria, calendario e widget restano gratuiti. La versione completa serve per ogni altro foglio ore, anche per un secondo luogo di lavoro nella stessa settimana, e per altri fogli in bianco da stampare."
           ],
           [
             "Ho un telefono nuovo. Devo acquistare di nuovo?",
@@ -200,7 +200,7 @@
           ],
           [
             "Posso ancora modificare un foglio firmato?",
-            "Sì, con “Modifica”. Tutte le firme vengono rimosse ed entrambe le parti devono firmare di nuovo. Così la firma corrisponde sempre agli orari del foglio."
+            "Sì, con “Modifica”. La versione firmata viene conservata. Ne inizi una nuova, che entrambe le parti dovranno firmare di nuovo. Così la firma corrisponde sempre agli orari del foglio."
           ],
           [
             "Come calcola l’app i turni di notte e le pause?",
@@ -215,6 +215,14 @@
             "Sì. Archivi la foto nella settimana e nel luogo di lavoro corrispondenti. L’app non ne legge il contenuto. Inserisci tu le ore, così il totale e il riepilogo mensile sono corretti."
           ],
           [
+            "Come invio i fogli ore per e-mail?",
+            "In “Settimana” › “Invia per e-mail”. Scegli i fogli ore e il destinatario e prima dell’invio vedi che cosa va a chi. Poi si apre il tuo programma di posta e l’invio lo fai tu. I destinatari li salvi in “Impostazioni” › “Contatti e preferiti”."
+          ],
+          [
+            "Devo inserire tutto da capo ogni settimana?",
+            "No. L’app ti suggerisce luoghi di lavoro, turni e pause che usi spesso. Non viene inserito nulla finché non tocchi. Ciò che ti serve spesso lo segni con la stella in “Contatti e preferiti”, così compare per primo in ogni scelta."
+          ],
+          [
             "Per quali professioni è pensata l’app?",
             "Per tutte le persone che si fanno confermare le ore in luoghi sempre diversi. In “Impostazioni” scegli il tuo settore e si attivano i campi adatti. Ogni campo si può cambiare singolarmente."
           ]
@@ -225,31 +233,31 @@
         [
           [
             "Come funziona il piano turni?",
-            "Nella pagina iniziale apri «Piano turni» e inserisci i tuoi turni, uno per uno o come sequenza che si ripete. L’app li usa per precompilare i nuovi fogli ore. Se un giorno è andato diversamente, basta modificarlo."
+            "Nella pagina iniziale apri “Piano turni” e inserisci i tuoi turni. Con “Copia giorni” riporti giorni, settimane o un ritmo intero, anche più volte. L’app li usa per precompilare i nuovi fogli ore. Se un giorno è andato diversamente, basta modificarlo."
           ],
           [
-            "Devo lasciare attiva la registrazione del tempo?",
-            "No, puoi anche inserire gli orari a mano. Se avvii una registrazione, continua anche se chiudi l’app o riavvii il telefono. Dopo puoi ancora modificare gli orari."
+            "L’app può contare il tempo mentre lavoro?",
+            "Sì, con “Registra il tempo” nella pagina iniziale. Tocchi all’inizio, per la pausa e alla fine. Il tempo continua a scorrere anche se chiudi l’app o riavvii il telefono. Alla fine controlli tutto e lo inserisci nel foglio ore."
           ],
           [
-            "I miei turni compaiono anche nel calendario del telefono?",
-            "Solo se lo attivi e consenti l’accesso all’app. Il calendario lo scegli tu. Se il tuo calendario si sincronizza con un account, per esempio Apple o Google, i turni arrivano anche lì. Senza questo permesso il resto dell’app funziona allo stesso modo."
-          ],
-          [
-            "Che cosa si vede nel widget?",
-            "Il prossimo turno, le ore della settimana e quanto manca alle ore previste. Il luogo di lavoro compare solo se lo attivi."
-          ],
-          [
-            "Come calcola l’app le ferie rimaste?",
-            "Dai giorni spettanti e dal residuo che inserisci tu, meno i giorni goduti e pianificati. L’app non verifica che cosa ti spetta per legge o per contratto."
+            "Come tengo d’occhio le mie ferie?",
+            "In “Piano turni” apri “Ferie e riposi” e inserisci i giorni che ti spettano. L’app calcola quanti ne restano. I giorni spettanti li trovi nel tuo contratto, l’app non ne propone."
           ],
           [
             "Chi vede se inserisco giorni di malattia?",
             "Solo tu. È facoltativo, e non compaiono né nel PDF né nel widget né nel calendario."
           ],
           [
-            "L’app invia e-mail da sola?",
-            "No. Prepara destinatario, oggetto e allegato. Vedi tutto prima di inviare tu l’e-mail."
+            "Come porto i miei turni nel calendario del telefono?",
+            "In “Impostazioni” › “Calendario del telefono” attivi la funzione e scegli un calendario. Se modifichi un turno nell’app, cambia anche l’evento. Le modifiche nel calendario non tornano nell’app. Se il calendario si sincronizza con un account, per esempio di Apple o Google, i turni compaiono anche lì."
+          ],
+          [
+            "C’è un widget?",
+            "Sì, per iPhone e Android. Tieni premuta la schermata Home e scegli HourNote tra i widget. Mostra il tuo prossimo turno e le ore della settimana. Lo vede anche chi guarda la tua schermata Home. Il luogo di lavoro compare solo se lo attivi."
+          ],
+          [
+            "Posso avere le mie ore in una tabella?",
+            "Sì. Apri “Statistiche” e tocca “Condividi come tabella”. La tabella si apre con Excel o Numbers e contiene ogni turno."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "Come faccio il backup dei miei fogli ore?",
-            "In “Impostazioni” tocca “Esegui backup” e conserva il file in un luogo di cui ti fidi. Il file non è cifrato e contiene anche firme e foto."
+            "In “Impostazioni” tocca “Esegui backup” e conserva il file in un luogo di cui ti fidi. Il file non è cifrato e contiene anche firme e foto. È protetto solo se imposti una password durante il backup."
           ],
           [
             "Come passo a un telefono nuovo?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Per quali professioni è pensata l’app?",
+      "Per tutte le persone che si fanno confermare le ore in luoghi sempre diversi. In “Impostazioni” scegli il tuo settore e si attivano i campi adatti. Ogni campo si può cambiare singolarmente."
+    ],
+    "krank": [
+      "Chi vede se inserisco giorni di malattia?",
+      "Solo tu. È facoltativo, e non compaiono né nel PDF né nel widget né nel calendario."
+    ],
+    "widgetOrt": "Il luogo di lavoro compare solo se lo attivi."
   },
   "datenschutz": {
     "titel": "Informativa sulla privacy di HourNote",

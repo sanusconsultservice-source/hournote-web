@@ -72,7 +72,10 @@
         "Profil: imię i nazwisko, zawód, firma, numer telefonu, numer pracownika i numer rejestracyjny.",
         "Miejsca pracy: nazwa, adres, numer telefonu, dział lub centrum kosztów, osoba kontaktowa ze stanowiskiem, strefa czasowa i odległość.",
         "Karty pracy: data, początek, koniec i przerwy, nazwa zmiany, uwagi oraz pola, które włączysz, na przykład dojazd, czas przejazdu, dyżur, zlecenie, wykonane prace i materiały.",
-        "Grafik: zaplanowane zmiany z godzinami i miejscem pracy, dni wolne, urlop i Twoje notatki do nich.",
+        "Grafik i urlop: zaplanowane zmiany z godzinami i miejscem pracy, dni wolne, urlop, odbiór nadgodzin, własne rodzaje nieobecności, przysługujący Ci urlop i Twoje notatki do nich.",
+        "Dni choroby tylko wtedy, gdy je wpiszesz. Są to dane o Twoim zdrowiu. Służą wyłącznie Twojemu własnemu podsumowaniu i nie ma ich ani w pliku PDF, ani w widżecie, w powiadomieniach czy w kalendarzu telefonu.",
+        "Kontakty: nazwa, funkcja, numer telefonu i adres e-mail pracodawców, osób kontaktowych i odbiorców, a także działy i terminy oddania.",
+        "Pomiar czasu i wysyłanie: początek i przerwy trwającego pomiaru oraz to, kiedy i na jaki adres wysłano daną kartę pracy.",
         "Wydatki i zdjęcia: data, cel, kwota i waluta wydatku, zdjęcia paragonów, efektów pracy i papierowych kart pracy oraz Twoje podpisy pod zdjęciami.",
         "Zespół: nazwiska i godziny pracy osób, które wpiszesz na wspólną kartę pracy.",
         "Dane z umowy: norma godzin, dodatki i święta, jeśli je wpiszesz. Aplikacja oblicza z nich tylko Twoje własne podsumowanie. W pliku PDF ich nie ma.",
@@ -109,6 +112,7 @@
       "titel": "Dane innych osób",
       "absaetze": [
         "Na karcie pracy mogą być dane innych osób, na przykład nazwisko, funkcja i podpis osoby potwierdzającej Twoje godziny. Wpisuj tylko to, co jest potrzebne na karcie pracy. Za te dane odpowiadasz Ty, a przy użytku służbowym w danym przypadku także Twoja firma.",
+        "Zapisuj kontakty tylko w zakresie potrzebnym do Twoich kart pracy, najlepiej adresy służbowe.",
         "Jeśli prowadzisz kartę pracy dla zespołu, są na niej nazwiska i godziny pracy innych osób z zespołu. Ustal wcześniej z firmą, że wolno Ci to robić, i przekazuj kartę tylko tam, dokąd jest przeznaczona.",
         "Nie fotografuj nikogo bez zgody ani niczego poufnego, na przykład dokumentów klientów lub miejsc, w których fotografowanie jest zabronione.",
         "Nie wpisuj danych pacjentów, mieszkańców placówek ani klientów, które nie powinny znaleźć się na karcie pracy."
@@ -118,16 +122,19 @@
       "titel": "Gdy coś udostępniasz, drukujesz lub tworzysz kopię zapasową",
       "absaetze": [
         "Przy udostępnianiu aplikacja przekazuje gotowy plik PDF wybranej przez Ciebie aplikacji, na przykład programowi pocztowemu lub WhatsAppowi. Przy drukowaniu plik trafia do usługi drukowania na urządzeniu. Od tej chwili obowiązują zasady danego dostawcy i odbiorcy.",
+        "Przy wysyłaniu e-mailem aplikacja otwiera Twój program pocztowy z odbiorcą, tematem, treścią i plikiem PDF. Wiadomość musisz wysłać samodzielnie. Aplikacja nie ma dostępu do Twojej skrzynki i nie czyta żadnych e-maili.",
         "Egzemplarz dla miejsca pracy nie zawiera dojazdu, nieobecności w domu, numeru pracownika i numeru rejestracyjnego ani wydatków i zdjęć. Egzemplarz dla firmy je zawiera. Jeśli na karcie jest zespół, oba egzemplarze zawierają nazwiska i godziny pracy jego członków.",
-        "Przyciskiem „Utwórz kopię zapasową” tworzysz plik ze wszystkimi wpisami, podpisami i zdjęciami. Nie jest on szyfrowany. Przechowuj go w miejscu, któremu ufasz."
+        "Przyciskiem „Utwórz kopię zapasową” tworzysz plik ze wszystkimi wpisami, podpisami i zdjęciami. Nie jest on szyfrowany. Przechowuj go w miejscu, któremu ufasz. Jest chroniony tylko wtedy, gdy przy tworzeniu kopii ustawisz hasło."
       ]
     },
     {
       "titel": "Uprawnienia i powiadomienia",
       "absaetze": [
-        "Aplikacja pyta o zgodę na powiadomienia dopiero wtedy, gdy włączysz przypomnienie. Przypomnienia planuje samo urządzenie, bez serwera. W powiadomieniu jest nazwa miejsca pracy. Zależnie od ustawień urządzenia może być widoczna na ekranie blokady.",
-        "Aplikacja korzysta z aparatu i zdjęć tylko wtedy, gdy dodajesz zdjęcie. Zależnie od urządzenia pojawi się pytanie o zgodę na użycie aparatu. Aplikacja nie ma dostępu do lokalizacji, mikrofonu ani kontaktów.",
-        "Jeśli to włączysz, aplikacja otworzy się tylko za pomocą Face ID, Touch ID, odcisku palca lub kodu urządzenia. Sprawdza to system operacyjny. Aplikacja dowiaduje się tylko, czy sprawdzenie się powiodło, i nie otrzymuje danych twarzy ani odcisków palców."
+        "Aplikacja pyta o zgodę na powiadomienia dopiero wtedy, gdy włączysz przypomnienie. Przypomnienia planuje samo urządzenie, bez serwera. W powiadomieniu mogą być zmiana, godzina, miejsce pracy i pracodawca. Zależnie od ustawień urządzenia może to być widoczne na ekranie blokady.",
+        "Aplikacja korzysta z aparatu i zdjęć tylko wtedy, gdy dodajesz zdjęcie. Zależnie od urządzenia pojawi się pytanie o zgodę na użycie aparatu. Aplikacja nie ma dostępu do lokalizacji, mikrofonu ani książki adresowej urządzenia.",
+        "Jeśli to włączysz, aplikacja otworzy się tylko za pomocą Face ID, Touch ID, odcisku palca lub kodu urządzenia. Sprawdza to system operacyjny. Aplikacja dowiaduje się tylko, czy sprawdzenie się powiodło, i nie otrzymuje danych twarzy ani odcisków palców.",
+        "Kalendarz: aplikacja pyta o dostęp do kalendarza tylko wtedy, gdy to włączysz. Wpisuje tam Twoje zmiany i zmienia lub usuwa tylko wydarzenia, które sama utworzyła. Miejsce pracy i urlop są dodawane tylko wtedy, gdy to wybierzesz. Innych wydarzeń nie analizuje i nigdzie nie przesyła. Jeśli kalendarz należy do konta, na przykład Apple, Google lub Twojej firmy, urządzenie przesyła zmiany także tam. Kto widzi ten kalendarz, zobaczy wtedy również je.",
+        "Widżet: jeśli umieścisz go na ekranie głównym, będą tam widoczne dla każdego Twoja następna zmiana, godziny tygodnia i trwający pomiar czasu, nawet gdy aplikacja jest zablokowana. Miejsce pracy pokazuje tylko wtedy, gdy to włączysz."
       ]
     },
     {
@@ -165,7 +172,7 @@
       "titel": "Jak długo dane pozostają",
       "absaetze": [
         "Twoje wpisy pozostają na urządzeniu, dopóki ich nie usuniesz. Możesz usuwać pojedyncze karty pracy, miejsca pracy i zmiany albo w „Ustawieniach” wszystkie dane naraz. Także po usunięciu aplikacji jej dane znikają z urządzenia.",
-        "Nie dotyczy to kopii utworzonych wcześniej: udostępnionych plików PDF, plików kopii zapasowej i kopii zapasowych urządzenia."
+        "Nie dotyczy to kopii utworzonych wcześniej: udostępnionych plików PDF, wysłanych e-maili, plików kopii zapasowej i kopii zapasowych urządzenia. Zmiany w kalendarzu telefonu aplikacja usuwa, gdy wyłączysz kalendarz w aplikacji lub usuniesz wszystkie dane. Jeśli usuniesz tylko aplikację, pozostaną w kalendarzu."
       ]
     },
     {

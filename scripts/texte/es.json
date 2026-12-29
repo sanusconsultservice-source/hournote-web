@@ -97,7 +97,7 @@
     "plan": [
       [
         "zeit",
-        "Registrar el tiempo",
+        "Registrar tiempo",
         "Inicio, pausa y fin con un toque. El registro en curso se conserva aunque cierres la app."
       ],
       [
@@ -107,7 +107,7 @@
       ],
       [
         "urlaub",
-        "Vacaciones y compensación",
+        "Vacaciones y descansos",
         "Días que te corresponden, traspaso del año anterior y días restantes de un vistazo. También tiempo compensado y tus propios tipos de ausencia."
       ],
       [
@@ -175,7 +175,7 @@
           ],
           [
             "¿Qué puedo seguir usando sin comprar?",
-            "Todo lo que has anotado puedes verlo, modificarlo, compartirlo, guardarlo como copia de seguridad y eliminarlo siempre. El registro del tiempo, el plan de turnos y los totales también siguen siendo gratis. Necesitas la versión completa para cada hoja de horas adicional, también para un segundo lugar de trabajo en la misma semana, y para más hojas en blanco para imprimir."
+            "Todo lo que has anotado puedes verlo, modificarlo, compartirlo, guardarlo como copia de seguridad y eliminarlo siempre. El plan de turnos, las vacaciones, las estadísticas, los recordatorios, el calendario y el widget también siguen siendo gratis. Necesitas la versión completa para cada hoja de horas adicional, también para un segundo lugar de trabajo en la misma semana, y para más hojas en blanco para imprimir."
           ],
           [
             "Tengo un móvil nuevo. ¿Tengo que volver a comprar?",
@@ -200,7 +200,7 @@
           ],
           [
             "¿Puedo modificar una hoja ya firmada?",
-            "Sí, con «Modificar». Al hacerlo se eliminan todas las firmas y ambas partes tienen que firmar de nuevo. Así la firma siempre corresponde a las horas de la hoja."
+            "Sí, con «Modificar». La versión firmada se conserva. Empiezas una nueva, que ambas partes tendrán que firmar de nuevo. Así la firma siempre corresponde a las horas de la hoja."
           ],
           [
             "¿Cómo calcula la app los turnos de noche y las pausas?",
@@ -215,6 +215,14 @@
             "Sí. Guardas la foto con su semana y su lugar de trabajo. La app no la lee. Introduce tú las horas para que el total y el resumen mensual sean correctos."
           ],
           [
+            "¿Cómo envío hojas de horas por correo electrónico?",
+            "En «Semana» › «Enviar por correo». Eliges las hojas de horas y el destinatario, y antes de enviar ves qué recibe cada uno. Después se abre tu programa de correo; el envío lo haces tú. Los destinatarios los guardas en «Ajustes» › «Contactos y favoritos»."
+          ],
+          [
+            "¿Tengo que anotarlo todo de nuevo cada semana?",
+            "No. La app te sugiere lugares de trabajo, turnos y pausas que usas a menudo. No se anota nada hasta que lo tocas. Lo que necesitas con frecuencia lo marcas con la estrella en «Contactos y favoritos» y así aparece primero en cada selección."
+          ],
+          [
             "¿Para qué profesiones está pensada la app?",
             "Para todas las personas que necesitan que les confirmen sus horas en lugares distintos. En «Ajustes» eliges tu sector y se activan los campos adecuados. Puedes cambiar cada campo por separado."
           ]
@@ -225,31 +233,31 @@
         [
           [
             "¿Cómo funciona el plan de turnos?",
-            "En la página de inicio, abre «Plan de turnos» y anota tus turnos, uno a uno o como secuencia que se repite. La app rellena con ellos las nuevas hojas de horas. Si un día fue distinto, solo tienes que cambiarlo."
+            "En la página de inicio, abre «Plan de turnos» y anota tus turnos. Con «Copiar días» copias días, semanas o un ritmo completo, también varias veces. La app rellena con ellos las nuevas hojas de horas. Si un día fue distinto, solo tienes que cambiarlo."
           ],
           [
-            "¿Tengo que dejar el registro del tiempo en marcha?",
-            "No, también puedes anotar tus horas a mano. Si inicias un registro, sigue en marcha aunque cierres la app o reinicies el móvil. Después todavía puedes cambiar las horas."
+            "¿Puede la app contar el tiempo mientras trabajo?",
+            "Sí, con «Registrar tiempo» en la página de inicio. Tocas al empezar, en la pausa y al terminar. El tiempo sigue corriendo aunque cierres la app o reinicies el teléfono. Al final lo revisas todo y lo pasas a la hoja de horas."
           ],
           [
-            "¿Aparecen mis turnos también en el calendario del móvil?",
-            "Solo si lo activas y permites el acceso a la app. El calendario lo eliges tú. Si tu calendario se sincroniza con una cuenta, por ejemplo de Apple o Google, los turnos llegan también allí. Sin este permiso, el resto de la app funciona igual."
-          ],
-          [
-            "¿Qué se ve en el widget?",
-            "Tu próximo turno, tus horas de la semana y lo que falta para las horas previstas. El lugar de trabajo solo se muestra si lo activas."
-          ],
-          [
-            "¿Cómo calcula la app las vacaciones que me quedan?",
-            "A partir de los días que te corresponden y del traspaso que anotas tú, menos los días disfrutados y planificados. La app no comprueba lo que te corresponde por ley o contrato."
+            "¿Cómo controlo mis vacaciones?",
+            "En «Plan de turnos», abre «Vacaciones y descansos» e introduce los días que te corresponden. La app calcula los que te quedan. Los días que te corresponden figuran en tu contrato; la app no propone ninguno."
           ],
           [
             "¿Quién ve si anoto días de enfermedad?",
             "Solo tú. Es voluntario, y no aparecen ni en el PDF ni en el widget ni en el calendario."
           ],
           [
-            "¿La app envía correos por sí sola?",
-            "No. Prepara el destinatario, el asunto y el archivo adjunto. Lo ves todo antes de enviar tú el correo."
+            "¿Cómo paso mis turnos al calendario del teléfono?",
+            "En «Ajustes» › «Calendario de tu teléfono» lo activas y eliges un calendario. Si cambias un turno en la app, también cambia el evento. Los cambios en el calendario no vuelven a la app. Si tu calendario se sincroniza con una cuenta, por ejemplo de Apple o Google, los turnos aparecen también allí."
+          ],
+          [
+            "¿Hay un widget?",
+            "Sí, para iPhone y Android. Mantén pulsada la pantalla de inicio y elige HourNote entre los widgets. Muestra tu próximo turno y las horas de la semana. Quien mire tu pantalla de inicio también lo verá. El lugar de trabajo solo se muestra si lo activas."
+          ],
+          [
+            "¿Puedo obtener mis horas en una tabla?",
+            "Sí. Abre «Estadísticas» y toca «Compartir como tabla». La tabla se abre con Excel o Numbers y contiene todos los turnos."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "¿Cómo hago una copia de seguridad de mis hojas de horas?",
-            "En «Ajustes», toca «Hacer copia de seguridad» y guarda el archivo en un lugar de confianza. El archivo no está cifrado y contiene también firmas y fotos."
+            "En «Ajustes», toca «Hacer copia de seguridad» y guarda el archivo en un lugar de confianza. El archivo no está cifrado y contiene también firmas y fotos. Solo está protegido si estableces una contraseña al hacer la copia."
           ],
           [
             "¿Cómo paso mis datos a un móvil nuevo?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "¿Para qué profesiones está pensada la app?",
+      "Para todas las personas que necesitan que les confirmen sus horas en lugares distintos. En «Ajustes» eliges tu sector y se activan los campos adecuados. Puedes cambiar cada campo por separado."
+    ],
+    "krank": [
+      "¿Quién ve si anoto días de enfermedad?",
+      "Solo tú. Es voluntario, y no aparecen ni en el PDF ni en el widget ni en el calendario."
+    ],
+    "widgetOrt": "El lugar de trabajo solo se muestra si lo activas."
   },
   "datenschutz": {
     "titel": "Política de privacidad de HourNote",

@@ -97,7 +97,7 @@
     "plan": [
       [
         "zeit",
-        "Rejestracja czasu",
+        "Pomiar czasu",
         "Początek, przerwa i koniec jednym dotknięciem. Trwająca rejestracja zostaje zachowana, nawet gdy zamkniesz aplikację."
       ],
       [
@@ -107,7 +107,7 @@
       ],
       [
         "urlaub",
-        "Urlop i czas wolny za nadgodziny",
+        "Urlop i odbiór godzin",
         "Przysługujące dni, urlop z poprzedniego roku i pozostałe dni w jednym miejscu. Do tego odbiór nadgodzin i własne rodzaje nieobecności."
       ],
       [
@@ -175,7 +175,7 @@
           ],
           [
             "Z czego mogę korzystać bez zakupu?",
-            "Wszystko, co wpiszesz, możesz zawsze przeglądać, edytować, udostępniać, zapisywać w kopii i usuwać. Rejestracja czasu, grafik i podsumowania też pozostają bezpłatne. Pełnej wersji potrzebujesz do każdej kolejnej karty pracy, także dla drugiego miejsca pracy w tym samym tygodniu, oraz do kolejnych pustych kart do wydruku."
+            "Wszystko, co wpiszesz, możesz zawsze przeglądać, edytować, udostępniać, zapisywać w kopii i usuwać. Grafik, urlop, statystyka, przypomnienia, kalendarz i widżet też pozostają bezpłatne. Pełnej wersji potrzebujesz do każdej kolejnej karty pracy, także dla drugiego miejsca pracy w tym samym tygodniu, oraz do kolejnych pustych kart do wydruku."
           ],
           [
             "Mam nowy telefon. Czy muszę kupić jeszcze raz?",
@@ -200,7 +200,7 @@
           ],
           [
             "Czy mogę jeszcze zmienić podpisaną kartę?",
-            "Tak, przez „Edytuj”. Wszystkie podpisy zostaną wtedy usunięte i obie strony muszą podpisać się ponownie. Dzięki temu podpis zawsze zgadza się z godzinami na karcie."
+            "Tak, przez „Edytuj”. Podpisana wersja zostaje zachowana. Zaczynasz nową, którą obie strony muszą podpisać od nowa. Dzięki temu podpis zawsze zgadza się z godzinami na karcie."
           ],
           [
             "Jak aplikacja liczy nocne zmiany i przerwy?",
@@ -215,6 +215,14 @@
             "Tak. Zdjęcie zapisujesz przy odpowiednim tygodniu i miejscu pracy. Aplikacja go nie odczytuje. Wpisz godziny samodzielnie, aby suma i podsumowanie miesiąca się zgadzały."
           ],
           [
+            "Jak wysłać karty pracy e-mailem?",
+            "W „Tydzień” › „Wyślij e-mailem”. Wybierasz karty pracy i odbiorcę, a przed wysłaniem widzisz, co do kogo trafi. Potem otwiera się Twój program pocztowy, wiadomość musisz wysłać samodzielnie. Odbiorców zapiszesz w „Ustawienia” › „Kontakty i ulubione”."
+          ],
+          [
+            "Czy co tydzień muszę wpisywać wszystko od nowa?",
+            "Nie. Aplikacja podpowiada często używane miejsca pracy, zmiany i przerwy. Nic nie zostanie wpisane, dopóki tego nie dotkniesz. To, czego często potrzebujesz, oznacz gwiazdką w „Kontakty i ulubione”, a będzie na początku każdej listy."
+          ],
+          [
             "Dla jakich zawodów jest ta aplikacja?",
             "Dla wszystkich, którym potwierdza się godziny w różnych miejscach. W „Ustawienia” wybierz branżę, a odpowiednie pola się włączą. Każde pole możesz zmienić osobno."
           ]
@@ -225,31 +233,31 @@
         [
           [
             "Jak działa grafik?",
-            "Na stronie startowej otwórz „Grafik” i wpisz swoje zmiany, pojedynczo lub jako powtarzającą się sekwencję. Aplikacja wypełnia nimi nowe karty pracy. Jeśli dzień wyglądał inaczej, po prostu go zmień."
+            "Na stronie startowej otwórz „Grafik” i wpisz swoje zmiany. Przez „Kopiuj dni” przeniesiesz dni, tygodnie lub cały rytm, także wielokrotnie. Aplikacja wypełnia nimi nowe karty pracy. Jeśli dzień wyglądał inaczej, po prostu go zmień."
           ],
           [
-            "Czy rejestracja czasu musi być włączona?",
-            "Nie, godziny możesz też wpisać ręcznie. Jeśli uruchomisz rejestrację, działa dalej, nawet gdy zamkniesz aplikację lub uruchomisz telefon ponownie. Potem nadal możesz zmienić godziny."
+            "Czy aplikacja może mierzyć mój czas pracy na bieżąco?",
+            "Tak, przez „Pomiar czasu” na stronie startowej. Dotykasz na początku, przy przerwie i na końcu. Czas biegnie dalej, nawet gdy zamkniesz aplikację lub ponownie uruchomisz telefon. Na koniec wszystko sprawdzasz i wpisujesz do karty pracy."
           ],
           [
-            "Czy moje zmiany są też w kalendarzu telefonu?",
-            "Tylko jeśli to włączysz i zezwolisz aplikacji na dostęp. Kalendarz wybierasz samodzielnie. Jeśli kalendarz synchronizuje się z kontem, na przykład Apple lub Google, zmiany trafią także tam. Bez tej zgody reszta aplikacji działa tak samo."
-          ],
-          [
-            "Co widać w widżecie?",
-            "Następną zmianę, godziny z tego tygodnia i ile brakuje do normy. Miejsce pracy widać tylko wtedy, gdy to włączysz."
-          ],
-          [
-            "Jak aplikacja liczy pozostały urlop?",
-            "Z przysługujących dni i urlopu z poprzedniego roku, które wpisujesz samodzielnie, po odjęciu dni wykorzystanych i zaplanowanych. Aplikacja nie sprawdza, co Ci przysługuje według prawa lub umowy."
+            "Jak kontrolować swój urlop?",
+            "W „Grafik” otwórz „Urlop i odbiór godzin” i wpisz, ile dni Ci przysługuje. Aplikacja obliczy, ile jeszcze zostało. Liczbę dni znajdziesz w umowie, aplikacja niczego nie podpowiada."
           ],
           [
             "Kto widzi, że wpisuję dni choroby?",
             "Tylko Ty. Wpis jest dobrowolny i nie pojawia się w pliku PDF, widżecie ani kalendarzu."
           ],
           [
-            "Czy aplikacja sama wysyła e-maile?",
-            "Nie. Przygotowuje odbiorcę, temat i załącznik. Widzisz wszystko, zanim wyślesz e-mail."
+            "Jak przenieść moje zmiany do kalendarza telefonu?",
+            "Włącz to w „Ustawienia” › „Kalendarz telefonu” i wybierz kalendarz. Gdy zmodyfikujesz zmianę w aplikacji, zaktualizuje się też wydarzenie. To, co zmienisz w kalendarzu, nie wraca do aplikacji. Jeśli Twój kalendarz synchronizuje się z kontem, na przykład Apple lub Google, zmiany z grafiku będą widoczne także tam."
+          ],
+          [
+            "Czy jest widżet?",
+            "Tak, na iPhone’a i Androida. Przytrzymaj ekran główny i wybierz HourNote wśród widżetów. Widżet pokazuje Twoją następną zmianę i godziny tygodnia. Zobaczy to też każdy, kto spojrzy na Twój ekran główny. Miejsce pracy widać tylko wtedy, gdy to włączysz."
+          ],
+          [
+            "Czy mogę dostać swoje godziny w arkuszu?",
+            "Tak. Otwórz „Statystyka” i dotknij „Udostępnij jako arkusz”. Arkusz otworzysz w Excelu lub Numbers, zawiera każdą zmianę."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "Jak zrobić kopię zapasową kart pracy?",
-            "W „Ustawienia” dotknij „Utwórz kopię zapasową” i przechowuj plik w miejscu, któremu ufasz. Plik nie jest zaszyfrowany i zawiera też podpisy i zdjęcia."
+            "W „Ustawienia” dotknij „Utwórz kopię zapasową” i przechowuj plik w miejscu, któremu ufasz. Plik nie jest zaszyfrowany i zawiera też podpisy i zdjęcia. Jest chroniony tylko wtedy, gdy przy tworzeniu kopii ustawisz hasło."
           ],
           [
             "Jak przejść na nowy telefon?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Dla jakich zawodów jest ta aplikacja?",
+      "Dla wszystkich, którym potwierdza się godziny w różnych miejscach. W „Ustawienia” wybierz branżę, a odpowiednie pola się włączą. Każde pole możesz zmienić osobno."
+    ],
+    "krank": [
+      "Kto widzi, że wpisuję dni choroby?",
+      "Tylko Ty. Wpis jest dobrowolny i nie pojawia się w pliku PDF, widżecie ani kalendarzu."
+    ],
+    "widgetOrt": "Miejsce pracy widać tylko wtedy, gdy to włączysz."
   },
   "datenschutz": {
     "titel": "Polityka prywatności HourNote",

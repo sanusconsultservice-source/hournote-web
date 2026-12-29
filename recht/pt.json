@@ -72,7 +72,10 @@
         "Perfil: nome, função, empresa, número de telefone, matrícula e placa do veículo.",
         "Locais de trabalho: nome, endereço, número de telefone, setor ou centro de custo, pessoa de contato com o cargo, fuso horário e distância.",
         "Folhas de ponto: data, início, fim e intervalos, nome do turno, observações e os campos que você ativar, como deslocamento, tempo de viagem, sobreaviso, serviço, trabalhos realizados e material.",
-        "Escala: turnos planejados com horários e local de trabalho, folgas, férias e suas notas.",
+        "Escala e férias: turnos planejados com horários e local de trabalho, folgas, férias, folga compensatória, ausências próprias, os dias de férias a que você tem direito e suas notas.",
+        "Dias de doença, somente se você os registrar. São informações sobre a sua saúde. Elas servem apenas para o seu próprio controle e não aparecem no PDF, no widget, nas notificações nem no calendário do seu celular.",
+        "Contatos: nome, cargo, número de telefone e endereço de e-mail de empresas, pessoas de contato e destinatários, além de setores e prazos de entrega.",
+        "Registro de tempo e envio: início e intervalos de um registro em andamento e quando você enviou qual folha de ponto para qual endereço.",
         "Despesas e fotos: data, finalidade, valor e moeda de uma despesa, fotos de comprovantes, do trabalho realizado e de folhas em papel, além das suas legendas.",
         "Equipe: nomes e horários das pessoas que você inclui em uma folha de ponto conjunta.",
         "Dados do contrato: horas previstas, adicionais e feriados, se você os informar. O app os usa somente para calcular o seu próprio resumo. Eles não aparecem no PDF.",
@@ -109,6 +112,7 @@
       "titel": "Dados sobre outras pessoas",
       "absaetze": [
         "Uma folha de ponto pode conter dados de outras pessoas, como nome, cargo e assinatura de quem confirma os seus horários. Informe apenas o necessário para a folha de ponto. Você é responsável por esses dados e, em caso de uso profissional, possivelmente também a sua empresa.",
+        "Salve contatos somente na medida em que precisar deles para as suas folhas de ponto, de preferência endereços profissionais.",
         "Se você mantém uma folha de ponto para uma equipe, ela contém nomes e horários dos seus colegas. Esclareça antes com a sua empresa se você pode fazer isso e entregue a folha somente a quem ela se destina.",
         "Não fotografe ninguém sem consentimento nem nada confidencial, como documentos de clientes ou áreas em que é proibido fotografar.",
         "Não informe dados sobre pacientes, moradores ou clientes que não pertençam a uma folha de ponto."
@@ -118,16 +122,19 @@
       "titel": "Quando você compartilha, imprime ou faz backup",
       "absaetze": [
         "Ao compartilhar, o app entrega o PDF pronto ao app que você escolher, por exemplo um programa de e-mail ou o WhatsApp. Ao imprimir, ele vai para o serviço de impressão do seu aparelho. A partir daí valem as condições do respectivo fornecedor e do destinatário.",
+        "Se você enviar por e-mail, o app abre o seu programa de e-mail com destinatário, assunto, texto e PDF. O envio é feito por você. O app não tem acesso à sua caixa de e-mail e não lê nenhum e-mail.",
         "A via do local de trabalho não contém deslocamento, tempo fora de casa, matrícula, placa do veículo, despesas nem fotos. A via da empresa os contém. Se houver uma equipe na folha, as duas vias contêm os nomes e horários dela.",
-        "Com “Fazer backup”, você cria um arquivo com todos os dados, assinaturas e fotos. Ele não é criptografado. Guarde-o em um lugar de sua confiança."
+        "Com “Fazer backup”, você cria um arquivo com todos os dados, assinaturas e fotos. Ele não é criptografado. Guarde-o em um lugar de sua confiança. Ele só fica protegido se você definir uma senha ao fazer o backup."
       ]
     },
     {
       "titel": "Permissões e notificações",
       "absaetze": [
-        "O app só pede permissão para notificações quando você ativa um lembrete. O próprio aparelho programa os lembretes, sem servidor. A notificação mostra o nome do local de trabalho. Dependendo das configurações do seu aparelho, ele fica visível na tela de bloqueio.",
-        "O app só usa a câmera e as fotos quando você adiciona uma foto. Dependendo do aparelho, será solicitada a permissão para usar a câmera. O app não acessa a localização, o microfone nem os contatos.",
-        "Se você ativar essa opção, o app só abre com Face ID, Touch ID, impressão digital ou a senha do seu aparelho. A verificação é feita pelo sistema operacional. O app só fica sabendo se ela foi aprovada e não recebe dados do rosto nem de impressões digitais."
+        "O app só pede permissão para notificações quando você ativa um lembrete. O próprio aparelho programa os lembretes, sem servidor. A notificação pode mostrar o turno, o horário, o local de trabalho e a empresa. Dependendo das configurações do seu aparelho, isso fica visível na tela de bloqueio.",
+        "O app só usa a câmera e as fotos quando você adiciona uma foto. Dependendo do aparelho, será solicitada a permissão para usar a câmera. O app não acessa a localização, o microfone nem a agenda de contatos do seu aparelho.",
+        "Se você ativar essa opção, o app só abre com Face ID, Touch ID, impressão digital ou a senha do seu aparelho. A verificação é feita pelo sistema operacional. O app só fica sabendo se ela foi aprovada e não recebe dados do rosto nem de impressões digitais.",
+        "Calendário: o app só pede acesso ao seu calendário se você ativar essa opção. Ele adiciona ali os seus turnos e só altera ou exclui eventos que ele mesmo criou. O local de trabalho e as férias só são incluídos se você escolher isso. Ele não analisa outros eventos nem os transmite para lugar nenhum. Se o calendário pertencer a uma conta, por exemplo da Apple, do Google ou da sua empresa, o seu aparelho transmite os turnos também para lá. Quem pode ver esse calendário também os vê.",
+        "Widget: se você o colocar na tela de início, ele mostra abertamente o seu próximo turno, as horas da semana e um registro de tempo em andamento, mesmo quando o app está bloqueado. O local de trabalho só aparece se você ativar essa opção."
       ]
     },
     {
@@ -165,7 +172,7 @@
       "titel": "Por quanto tempo os dados ficam",
       "absaetze": [
         "Seus dados ficam no aparelho até você excluí-los. Você pode excluir folhas de ponto, locais de trabalho e turnos individualmente ou todos os dados de uma vez em “Ajustes”. Se você desinstalar o app, os dados dele também serão excluídos do aparelho.",
-        "Isso não afeta as cópias que você tenha criado antes: PDFs compartilhados, arquivos de backup e backups do aparelho."
+        "Isso não afeta as cópias que você tenha criado antes: PDFs compartilhados, e-mails enviados, arquivos de backup e backups do aparelho. O app exclui os turnos do calendário do seu celular quando você desativa o calendário no app ou exclui todos os dados. Se você apenas desinstalar o app, eles continuam no calendário."
       ]
     },
     {

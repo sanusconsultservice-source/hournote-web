@@ -72,7 +72,10 @@
         "Profil: név, foglalkozás, cég, telefonszám, törzsszám és rendszám.",
         "Munkahelyek: név, cím, telefonszám, részleg vagy költséghely, kapcsolattartó a beosztásával, időzóna és távolság.",
         "Munkaidőlapok: dátum, kezdés, befejezés és szünetek, a műszak neve, megjegyzések és a bekapcsolt mezők, például munkába járás, utazási idő, készenlét, megrendelés, elvégzett munkák és anyagok.",
-        "Műszakbeosztás: tervezett műszakok időpontokkal és munkahellyel, szabadnapok, szabadság és az Ön ezekhez írt jegyzetei.",
+        "Műszakbeosztás és szabadság: tervezett műszakok időpontokkal és munkahellyel, szabadnapok, szabadság, lecsúsztatás, saját távolléttípusok, az Önnek járó szabadság és az Ön ezekhez írt jegyzetei.",
+        "Betegnapok, de csak akkor, ha beírja őket. Ezek az egészségére vonatkozó adatok. Kizárólag az Ön saját áttekintését szolgálják, és nem szerepelnek sem a PDF-ben, sem a widgeten, sem az értesítésekben, sem a telefon naptárában.",
+        "Kapcsolatok: munkáltatók, kapcsolattartók és címzettek neve, beosztása, telefonszáma és e-mail-címe, továbbá részlegek és leadási határidők.",
+        "Időmérés és küldés: egy futó mérés kezdete és szünetei, valamint az, hogy mikor melyik munkaidőlapot milyen címre küldte.",
         "Kiadások és fotók: egy kiadás dátuma, célja, összege és pénzneme, fotók a bizonylatokról, az elvégzett munkáról és a papíralapú lapokról, valamint az Ön képaláírásai.",
         "Csapat: azoknak a neve és munkaideje, akiket Ön egy közös munkaidőlapra felvesz.",
         "Szerződéses adatok: előírt órák, pótlékok és ünnepnapok, ha beírja őket. Az alkalmazás ezekből csak az Ön saját áttekintését számolja ki. A PDF-ben nem szerepelnek.",
@@ -109,6 +112,7 @@
       "titel": "Más emberek adatai",
       "absaetze": [
         "Egy munkaidőlapon más emberek adatai is szerepelhetnek, például annak a neve, beosztása és aláírása, aki igazolja az Ön óráit. Csak azt írja be, ami a munkaidőlaphoz szükséges. Ezekért az adatokért Ön felel, munkahelyi használat esetén adott esetben a cége is.",
+        "Csak olyan kapcsolatokat mentsen el, amelyekre a munkaidőlapjaihoz szüksége van, lehetőleg munkahelyi címeket.",
         "Ha egy csapat munkaidőlapját vezeti, azon a munkatársai neve és munkaideje szerepel. Előre tisztázza a cégével, hogy ezt megteheti, és csak oda adja tovább a lapot, ahová való.",
         "Ne fényképezzen senkit hozzájárulás nélkül, és semmi bizalmasat, például ügyfelek iratait vagy olyan területeket, ahol tilos a fényképezés.",
         "Ne írjon be betegekről, gondozottakról vagy ügyfelekről olyan adatot, amely nem tartozik a munkaidőlapra."
@@ -118,16 +122,19 @@
       "titel": "Ha megoszt, nyomtat vagy ment valamit",
       "absaetze": [
         "Megosztáskor az alkalmazás átadja a kész PDF-et az Ön által választott alkalmazásnak, például egy levelezőprogramnak vagy a WhatsAppnak. Nyomtatáskor a készülék nyomtatási szolgáltatásához kerül. Ettől kezdve az adott szolgáltató és a címzett szabályai érvényesek.",
+        "Ha e-mailben küld, az alkalmazás megnyitja a levelezőprogramját a címzettel, a tárggyal, a szöveggel és a PDF-fel. Elküldeni Önnek kell. Az alkalmazás nem fér hozzá a postafiókjához, és nem olvas e-maileket.",
         "A munkahelynek szánt példány nem tartalmazza a munkába járást, az otthontól való távollétet, a törzsszámot és a rendszámot, sem a kiadásokat és a fotókat. A cégnek szánt példány tartalmazza ezeket. Ha csapat is szerepel a lapon, mindkét példány tartalmazza a csapattagok nevét és munkaidejét.",
-        "A „Biztonsági mentés” gombbal fájlt hoz létre az összes bejegyzéssel, aláírással és fotóval. A fájl nincs titkosítva. Olyan helyen őrizze, amelyben megbízik."
+        "A „Biztonsági mentés” gombbal fájlt hoz létre az összes bejegyzéssel, aláírással és fotóval. A fájl nincs titkosítva. Olyan helyen őrizze, amelyben megbízik. Csak akkor védett, ha mentéskor jelszót ad meg."
       ]
     },
     {
       "titel": "Engedélyek és értesítések",
       "absaetze": [
-        "Az alkalmazás csak akkor kér engedélyt az értesítésekhez, ha bekapcsol egy emlékeztetőt. Az emlékeztetőket maga a készülék ütemezi, szerver nélkül. Az értesítésben a munkahely neve szerepel. A készülék beállításától függően ez a zárolt képernyőn is látható lehet.",
-        "A kamerát és a fotókat az alkalmazás csak akkor használja, ha Ön fotót ad hozzá. Készüléktől függően ilyenkor engedélyt kér a kamerához. A helyzetéhez, a mikrofonhoz és a névjegyeihez az alkalmazás nem fér hozzá.",
-        "Ha bekapcsolja, az alkalmazás csak Face ID-val, Touch ID-val, ujjlenyomattal vagy a készülék kódjával nyílik meg. Az ellenőrzést az operációs rendszer végzi. Az alkalmazás csak azt tudja meg, hogy sikerült-e, arc- vagy ujjlenyomatadatokat nem kap."
+        "Az alkalmazás csak akkor kér engedélyt az értesítésekhez, ha bekapcsol egy emlékeztetőt. Az emlékeztetőket maga a készülék ütemezi, szerver nélkül. Az értesítésben a műszak, az időpont, a munkahely és a munkáltató szerepelhet. A készülék beállításától függően ez a zárolt képernyőn is látható lehet.",
+        "A kamerát és a fotókat az alkalmazás csak akkor használja, ha Ön fotót ad hozzá. Készüléktől függően ilyenkor engedélyt kér a kamerához. A helyzetéhez, a mikrofonhoz és a készülék címjegyzékéhez az alkalmazás nem fér hozzá.",
+        "Ha bekapcsolja, az alkalmazás csak Face ID-val, Touch ID-val, ujjlenyomattal vagy a készülék kódjával nyílik meg. Az ellenőrzést az operációs rendszer végzi. Az alkalmazás csak azt tudja meg, hogy sikerült-e, arc- vagy ujjlenyomatadatokat nem kap.",
+        "Naptár: az alkalmazás csak akkor kér hozzáférést a naptárához, ha Ön ezt bekapcsolja. Beírja oda a műszakjait, és csak azokat az eseményeket módosítja vagy törli, amelyeket maga hozott létre. A munkahely és a szabadság csak akkor kerül be, ha ezt választja. Más eseményeket nem értékel ki, és sehová sem továbbít. Ha a naptár egy fiókhoz tartozik, például az Apple-nél, a Google-nál vagy a cégénél, a készüléke oda is továbbítja a műszakokat. Aki látja ezt a naptárat, az ezeket is látja.",
+        "Widget: ha a kezdőképernyőre helyezi, ott bárki számára láthatóan megjelenik a következő műszakja, a heti óraszáma és a futó időmérés, akkor is, ha az alkalmazás zárolva van. A munkahelyet csak akkor mutatja, ha ezt bekapcsolja."
       ]
     },
     {
@@ -165,7 +172,7 @@
       "titel": "Meddig maradnak meg az adatok",
       "absaetze": [
         "A bejegyzései addig maradnak a készüléken, amíg nem törli őket. Törölhet egyes munkaidőlapokat, munkahelyeket és műszakokat, vagy a „Beállítások” részben egyszerre minden adatot. Ha eltávolítja az alkalmazást, az adatai is törlődnek a készülékről.",
-        "Kivételt jelentenek a korábban készített másolatok: a megosztott PDF-ek, a mentési fájlok és a készülék biztonsági mentései."
+        "Kivételt jelentenek a korábban készített másolatok: a megosztott PDF-ek, az elküldött e-mailek, a mentési fájlok és a készülék biztonsági mentései. A telefon naptárában lévő műszakokat az alkalmazás akkor törli, ha az alkalmazásban kikapcsolja a naptárat vagy minden adatot töröl. Ha csak az alkalmazást távolítja el, a naptárban megmaradnak."
       ]
     },
     {

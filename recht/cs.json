@@ -72,7 +72,10 @@
         "Profil: jméno, povolání, firma, telefonní číslo, osobní číslo a registrační značka.",
         "Pracoviště: název, adresa, telefonní číslo, oddělení nebo nákladové středisko, kontaktní osoba s funkcí, časové pásmo a vzdálenost.",
         "Výkazy práce: datum, začátek, konec a přestávky, název směny, poznámky a pole, která zapnete, například cesta do práce, doba jízdy, pohotovost, zakázka, provedené práce a materiál.",
-        "Plán směn: naplánované směny s časy a pracovištěm, volné dny, dovolená a vaše poznámky k nim.",
+        "Plán směn a dovolená: naplánované směny s časy a pracovištěm, volné dny, dovolená, náhradní volno, vlastní druhy nepřítomnosti, váš nárok na dovolenou a vaše poznámky k nim.",
+        "Dny nemoci, jen pokud je zapíšete. Jde o údaje o vašem zdraví. Slouží výhradně vašemu vlastnímu přehledu a nejsou v PDF ani ve widgetu, v oznámeních nebo v kalendáři vašeho telefonu.",
+        "Kontakty: jméno, funkce, telefonní číslo a e-mailová adresa zaměstnavatelů, kontaktních osob a příjemců, dále oddělení a termíny odevzdání.",
+        "Měření času a odesílání: začátek a přestávky běžícího měření a kdy jste který výkaz práce poslali na jakou adresu.",
         "Výdaje a fotky: datum, účel, částka a měna výdaje, fotky účtenek, výsledku práce a papírových výkazů a vaše popisky k nim.",
         "Tým: jména a pracovní doba lidí, které zapíšete do společného výkazu práce.",
         "Údaje ze smlouvy: norma hodin, příplatky a svátky, pokud je zadáte. Aplikace z nich počítá jen váš vlastní přehled. V PDF nejsou.",
@@ -109,6 +112,7 @@
       "titel": "Údaje o jiných lidech",
       "absaetze": [
         "Ve výkazu práce mohou být údaje o jiných lidech, například jméno, funkce a podpis osoby, která vám potvrzuje hodiny. Zadávejte jen to, co je pro výkaz práce potřeba. Za tyto údaje odpovídáte vy, při služebním použití podle okolností také vaše firma.",
+        "Ukládejte jen kontakty, které potřebujete pro své výkazy práce, nejlépe pracovní adresy.",
         "Pokud vedete výkaz práce pro tým, jsou v něm jména a pracovní doba vašich kolegů. Předem si s firmou ujasněte, že to smíte dělat, a výkaz předávejte jen tam, kam patří.",
         "Nefotografujte nikoho bez souhlasu ani nic důvěrného, například podklady zákazníků nebo místa, kde je fotografování zakázáno.",
         "Nezadávejte údaje o pacientech, obyvatelích zařízení nebo zákaznících, které do výkazu práce nepatří."
@@ -118,16 +122,19 @@
       "titel": "Když něco sdílíte, tisknete nebo zálohujete",
       "absaetze": [
         "Při sdílení předá aplikace hotové PDF aplikaci, kterou vyberete, například e-mailovému programu nebo WhatsAppu. Při tisku jde do tiskové služby vašeho zařízení. Od té chvíle platí pravidla daného poskytovatele a příjemce.",
+        "Když posíláte e-mailem, otevře aplikace váš e-mailový program s příjemcem, předmětem, textem a PDF. Odeslat ho musíte sami. Aplikace nemá přístup do vaší schránky a nečte žádné e-maily.",
         "Vyhotovení pro pracoviště neobsahuje cestu do práce, nepřítomnost doma, osobní číslo a registrační značku ani výdaje a fotky. Vyhotovení pro firmu je obsahuje. Je-li ve výkazu tým, obsahují obě vyhotovení jeho jména a pracovní dobu.",
-        "Tlačítkem „Zálohovat data“ vytvoříte soubor se všemi záznamy, podpisy a fotkami. Není šifrovaný. Uložte ho na místo, kterému důvěřujete."
+        "Tlačítkem „Zálohovat data“ vytvoříte soubor se všemi záznamy, podpisy a fotkami. Není šifrovaný. Uložte ho na místo, kterému důvěřujete. Chráněný je jen tehdy, když při zálohování zadáte heslo."
       ]
     },
     {
       "titel": "Oprávnění a oznámení",
       "absaetze": [
-        "Aplikace se na povolení oznámení zeptá, až když zapnete připomínku. Připomínky plánuje samo zařízení, bez serveru. V oznámení je název pracoviště. Podle nastavení zařízení může být vidět na zamčené obrazovce.",
-        "Fotoaparát a fotky používá aplikace, jen když přidáváte fotku. Podle zařízení se vás přitom zeptá na povolení fotoaparátu. K poloze, mikrofonu ani kontaktům aplikace nepřistupuje.",
-        "Pokud to zapnete, otevře se aplikace jen pomocí Face ID, Touch ID, otisku prstu nebo kódu zařízení. Kontrolu provádí operační systém. Aplikace se dozví jen to, zda se zdařila, a nedostává žádné údaje o obličeji ani otisku prstu."
+        "Aplikace se na povolení oznámení zeptá, až když zapnete připomínku. Připomínky plánuje samo zařízení, bez serveru. V oznámení může být směna, čas, pracoviště a zaměstnavatel. Podle nastavení zařízení to může být vidět na zamčené obrazovce.",
+        "Fotoaparát a fotky používá aplikace, jen když přidáváte fotku. Podle zařízení se vás přitom zeptá na povolení fotoaparátu. K poloze, mikrofonu ani adresáři vašeho zařízení aplikace nepřistupuje.",
+        "Pokud to zapnete, otevře se aplikace jen pomocí Face ID, Touch ID, otisku prstu nebo kódu zařízení. Kontrolu provádí operační systém. Aplikace se dozví jen to, zda se zdařila, a nedostává žádné údaje o obličeji ani otisku prstu.",
+        "Kalendář: o přístup k vašemu kalendáři aplikace požádá, jen když to zapnete. Zapisuje tam vaše směny a mění nebo maže jen události, které sama vytvořila. Pracoviště a dovolená se přidají, jen pokud to zvolíte. Jiné události nevyhodnocuje a nikam je nepřenáší. Pokud kalendář patří k účtu, například u Applu, Googlu nebo vaší firmy, přenese vaše zařízení směny i tam. Kdo tento kalendář vidí, uvidí pak i je.",
+        "Widget: když si ho dáte na plochu, je tam volně vidět vaše další směna, hodiny za týden a běžící měření času, i když je aplikace zamčená. Pracoviště ukazuje, jen pokud to zapnete."
       ]
     },
     {
@@ -165,7 +172,7 @@
       "titel": "Jak dlouho údaje zůstávají",
       "absaetze": [
         "Vaše záznamy zůstávají v zařízení, dokud je nesmažete. Můžete mazat jednotlivé výkazy práce, pracoviště a směny nebo v „Nastavení“ všechna data najednou. I když aplikaci odstraníte, její data se ze zařízení smažou.",
-        "Výjimkou jsou kopie, které jste vytvořili dříve: sdílená PDF, soubory záloh a zálohy zařízení."
+        "Výjimkou jsou kopie, které jste vytvořili dříve: sdílená PDF, odeslané e-maily, soubory záloh a zálohy zařízení. Směny v kalendáři telefonu aplikace smaže, když kalendář v aplikaci vypnete nebo smažete všechna data. Pokud odstraníte jen aplikaci, v kalendáři zůstanou."
       ]
     },
     {

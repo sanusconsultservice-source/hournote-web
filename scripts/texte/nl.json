@@ -97,7 +97,7 @@
     "plan": [
       [
         "zeit",
-        "Tijd bijhouden",
+        "Tijd registreren",
         "Begin, pauze en einde met één tik. Een lopende registratie blijft bewaard, ook als je de app sluit."
       ],
       [
@@ -107,7 +107,7 @@
       ],
       [
         "urlaub",
-        "Vakantie en tijd-voor-tijd",
+        "Vakantie en tijd voor tijd",
         "Tegoed, overdracht en resterende dagen in één oogopslag. Plus tijd-voor-tijd en je eigen soorten afwezigheid."
       ],
       [
@@ -175,7 +175,7 @@
           ],
           [
             "Wat kan ik zonder aankoop blijven gebruiken?",
-            "Alles wat je hebt ingevuld, kun je altijd bekijken, wijzigen, delen, als reservekopie bewaren en verwijderen. Ook tijd bijhouden, het rooster en de overzichten blijven gratis. De volledige versie heb je nodig voor elk volgend urenbriefje, ook voor een tweede werklocatie in dezelfde week, en voor meer lege briefjes om af te drukken."
+            "Alles wat je hebt ingevuld, kun je altijd bekijken, wijzigen, delen, als reservekopie bewaren en verwijderen. Ook rooster, vakantie, statistiek, herinneringen, agenda en widget blijven gratis. De volledige versie heb je nodig voor elk volgend urenbriefje, ook voor een tweede werklocatie in dezelfde week, en voor meer lege briefjes om af te drukken."
           ],
           [
             "Ik heb een nieuwe telefoon. Moet ik opnieuw kopen?",
@@ -200,7 +200,7 @@
           ],
           [
             "Kan ik een ondertekend briefje nog wijzigen?",
-            "Ja, via ‘Wijzigen’. Daarbij worden alle handtekeningen verwijderd en moeten beide partijen opnieuw tekenen. Zo klopt de handtekening altijd met de tijden op het briefje."
+            "Ja, via ‘Wijzigen’. De ondertekende versie blijft bewaard. Je begint een nieuwe, die beide partijen opnieuw moeten ondertekenen. Zo klopt de handtekening altijd met de tijden op het briefje."
           ],
           [
             "Hoe rekent de app nachtdiensten en pauzes?",
@@ -215,6 +215,14 @@
             "Ja. Je bewaart de foto bij de juiste week en werklocatie. De app leest de foto niet uit. Vul de uren zelf in, dan kloppen het totaal en het maandoverzicht."
           ],
           [
+            "Hoe verstuur ik urenbriefjes per e-mail?",
+            "Via ‘Week’ › ‘Per e-mail versturen’. Je kiest urenbriefjes en ontvanger en ziet voor het versturen wat naar wie gaat. Daarna gaat je mailprogramma open, versturen moet je zelf doen. Ontvangers sla je op via ‘Instellingen’ › ‘Contacten en favorieten’."
+          ],
+          [
+            "Moet ik elke week alles opnieuw invullen?",
+            "Nee. De app stelt werklocaties, diensten en pauzes voor die je vaak gebruikt. Er wordt niets ingevuld tot je erop tikt. Wat je vaak nodig hebt, markeer je onder ‘Contacten en favorieten’ met de ster. Dan staat het in elke keuzelijst vooraan."
+          ],
+          [
             "Voor welke beroepen is de app bedoeld?",
             "Voor iedereen die zijn uren op wisselende locaties laat bevestigen. Onder ‘Instellingen’ kies je je branche, dan staan de passende velden aan. Elk veld kun je apart wijzigen."
           ]
@@ -225,31 +233,31 @@
         [
           [
             "Hoe werkt het rooster?",
-            "Open op de startpagina ‘Rooster’ en voer je diensten in, één voor één of als reeks die zich herhaalt. De app vult nieuwe urenbriefjes daarmee vooraf in. Liep een dag anders, dan pas je die gewoon aan."
+            "Open op de startpagina ‘Rooster’ en vul je diensten in. Met ‘Dagen kopiëren’ zet je dagen, weken of een heel ritme over, ook meerdere keren. De app vult nieuwe urenbriefjes daarmee vooraf in. Liep een dag anders, dan pas je die gewoon aan."
           ],
           [
-            "Moet ik de tijdregistratie laten lopen?",
-            "Nee, je kunt je tijden ook met de hand invullen. Start je een registratie, dan loopt die door, ook als je de app sluit of je telefoon opnieuw start. Daarna kun je de tijden nog wijzigen."
+            "Kan ik mijn werktijd laten meelopen?",
+            "Ja, met ‘Tijd registreren’ op de startpagina. Je tikt bij begin, pauze en einde. De tijd loopt door, ook als je de app sluit of je telefoon opnieuw opstart. Aan het eind controleer je alles en zet je het in het urenbriefje."
           ],
           [
-            "Staan mijn diensten ook in de agenda van mijn telefoon?",
-            "Alleen als je dat aanzet en de app toegang geeft. Je kiest zelf de agenda. Synchroniseert je agenda met een account, bijvoorbeeld van Apple of Google, dan komen de diensten daar ook terecht. Zonder deze toestemming werkt de rest van de app gewoon."
-          ],
-          [
-            "Wat is er in de widget te zien?",
-            "Je volgende dienst, je uren van deze week en wat er nog ontbreekt tot je contracturen. De werklocatie zie je alleen als je dat aanzet."
-          ],
-          [
-            "Hoe berekent de app mijn resterende vakantie?",
-            "Uit het tegoed en de overdracht die je zelf invult, min de opgenomen en geplande dagen. De app controleert niet waar je volgens de wet of je contract recht op hebt."
+            "Hoe houd ik mijn vakantie in de gaten?",
+            "Open in ‘Rooster’ de pagina ‘Vakantie en tijd voor tijd’ en vul in op hoeveel dagen je recht hebt. De app berekent wat er nog over is. Het aantal vind je in je contract, de app stelt niets voor."
           ],
           [
             "Wie ziet het als ik ziektedagen invul?",
             "Alleen jij. Het is vrijwillig, en ze staan niet in de pdf, niet in de widget en niet in de agenda."
           ],
           [
-            "Verstuurt de app vanzelf e-mails?",
-            "Nee. Hij zet ontvanger, onderwerp en bijlage klaar. Je ziet alles voordat je de e-mail zelf verstuurt."
+            "Hoe komen mijn diensten in de agenda van mijn telefoon?",
+            "Via ‘Instellingen’ › ‘Agenda van je telefoon’ zet je dat aan en kies je een agenda. Wijzig je een dienst in de app, dan verandert ook de afspraak. Wijzigingen in de agenda komen niet terug in de app. Synchroniseert je agenda via een account, bijvoorbeeld bij Apple of Google, dan staan de diensten ook daar."
+          ],
+          [
+            "Is er een widget?",
+            "Ja, voor iPhone en Android. Houd het beginscherm ingedrukt en kies HourNote bij de widgets. Die toont je volgende dienst en de uren van de week. Wie op je beginscherm kijkt, ziet dat ook. De werklocatie zie je alleen als je dat aanzet."
+          ],
+          [
+            "Kan ik mijn uren als spreadsheet krijgen?",
+            "Ja. Open ‘Statistiek’ en tik op ‘Als spreadsheet delen’. De spreadsheet opent in Excel of Numbers en bevat elke dienst."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "Hoe maak ik een reservekopie van mijn urenbriefjes?",
-            "Tik onder ‘Instellingen’ op ‘Reservekopie maken’ en bewaar het bestand op een plek die je vertrouwt. Het bestand is niet versleuteld en bevat ook handtekeningen en foto’s."
+            "Tik onder ‘Instellingen’ op ‘Reservekopie maken’ en bewaar het bestand op een plek die je vertrouwt. Het bestand is niet versleuteld en bevat ook handtekeningen en foto’s. Het is alleen beveiligd als je bij het maken van de kopie een wachtwoord instelt."
           ],
           [
             "Hoe stap ik over op een nieuwe telefoon?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Voor welke beroepen is de app bedoeld?",
+      "Voor iedereen die zijn uren op wisselende locaties laat bevestigen. Onder ‘Instellingen’ kies je je branche, dan staan de passende velden aan. Elk veld kun je apart wijzigen."
+    ],
+    "krank": [
+      "Wie ziet het als ik ziektedagen invul?",
+      "Alleen jij. Het is vrijwillig, en ze staan niet in de pdf, niet in de widget en niet in de agenda."
+    ],
+    "widgetOrt": "De werklocatie zie je alleen als je dat aanzet."
   },
   "datenschutz": {
     "titel": "Privacyverklaring van HourNote",

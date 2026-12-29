@@ -97,7 +97,7 @@
     "plan": [
       [
         "zeit",
-        "Süre kaydı",
+        "Süre kaydet",
         "Başlangıç, mola ve bitiş tek dokunuşla. Süren kayıt, uygulamayı kapatsanız da korunur."
       ],
       [
@@ -107,7 +107,7 @@
       ],
       [
         "urlaub",
-        "İzin ve serbest zaman",
+        "İzinler",
         "İzin hakkı, devreden günler ve kalan izin bir bakışta. Ayrıca fazla mesai karşılığı izin ve kendi devamsızlık türleriniz."
       ],
       [
@@ -174,8 +174,8 @@
             "İndirme, ilk çalışma çizelgeniz ve yazdırmak için bir boş çizelge. İlk çalışma çizelgesi, bir çalışma yerinde bir haftayı kapsar, imzalar ve PDF dahildir."
           ],
           [
-            "Satın almadan neleri kullanmaya devam edebilirim?",
-            "Girdiğiniz her şeyi her zaman görüntüleyebilir, değiştirebilir, paylaşabilir, yedekleyebilir ve silebilirsiniz. Süre kaydı, vardiya planı ve özetler de ücretsiz kalır. Tam sürüm, sonraki her çalışma çizelgesi için, aynı haftadaki ikinci bir çalışma yeri için ve yazdırılacak başka boş çizelgeler için gerekir."
+            "Satın almadan neleri kullanabilirim?",
+            "Girdiğiniz her şeyi her zaman görebilir, değiştirebilir, paylaşabilir, yedekleyebilir ve silebilirsiniz. Vardiya planı, izinler, istatistik, hatırlatmalar, takvim ve widget da ücretsiz kalır. Aynı haftadaki ikinci bir çalışma yeri dahil her yeni çalışma çizelgesi ve yazdırılacak diğer boş çizelgeler için tam sürüm gerekir."
           ],
           [
             "Yeni bir telefonum var. Yeniden satın almam gerekir mi?",
@@ -200,7 +200,7 @@
           ],
           [
             "İmzalı bir çizelgeyi değiştirebilir miyim?",
-            "Evet, “Değiştir” ile. Bu sırada tüm imzalar kaldırılır ve iki tarafın da yeniden imzalaması gerekir. Böylece imza her zaman çizelgedeki saatlerle uyuşur."
+            "Evet, “Değiştir” ile. İmzalı sürüm saklanır. İki tarafın da yeniden imzalaması gereken yeni bir sürüm başlatırsınız. Böylece imza her zaman çizelgedeki saatlerle uyuşur."
           ],
           [
             "Uygulama gece vardiyalarını ve molaları nasıl hesaplar?",
@@ -215,6 +215,14 @@
             "Evet. Fotoğrafı ilgili haftaya ve çalışma yerine kaydedersiniz. Uygulama fotoğrafı okumaz. Toplamın ve aylık özetin doğru olması için saatleri kendiniz girin."
           ],
           [
+            "Çalışma çizelgelerini e-postayla nasıl gönderirim?",
+            "“Hafta” › “E-postayla gönder” bölümünden. Çizelgeleri ve alıcıyı seçersiniz, göndermeden önce kime ne gideceğini görürsünüz. Ardından e-posta programınız açılır, göndermeyi kendiniz yaparsınız. Alıcıları “Ayarlar” › “Kişiler ve favoriler” bölümünde kaydedersiniz."
+          ],
+          [
+            "Her hafta her şeyi yeniden girmem gerekiyor mu?",
+            "Hayır. Uygulama sık kullandığınız çalışma yerlerini, vardiyaları ve molaları önerir. Siz dokunmadan hiçbir şey girilmez. Sık kullandıklarınızı “Kişiler ve favoriler” bölümünde yıldızla işaretleyin, böylece her seçimde en başta yer alır."
+          ],
+          [
             "Uygulama hangi meslekler için?",
             "Saatlerini farklı yerlerde onaylatan herkes için. “Ayarlar” bölümünde sektörünüzü seçin, uygun alanlar açılır. Her alan ayrı ayrı değiştirilebilir."
           ]
@@ -225,31 +233,31 @@
         [
           [
             "Vardiya planı nasıl çalışır?",
-            "Başlangıç sayfasında “Vardiya planı” bölümünü açın ve vardiyalarınızı tek tek veya tekrarlanan bir sıra olarak girin. Uygulama yeni çalışma çizelgelerini buna göre önceden doldurur. Bir gün farklı geçtiyse onu değiştirmeniz yeterli."
+            "Ana sayfada “Vardiya planı” bölümünü açın ve vardiyalarınızı girin. “Günleri kopyala” ile günleri, haftaları veya tüm bir düzeni birden çok kez de aktarabilirsiniz. Uygulama yeni çalışma çizelgelerini bu plandan önceden doldurur. Farklı geçen bir gün varsa onu değiştirmeniz yeterlidir."
           ],
           [
-            "Süre kaydını açık bırakmam gerekir mi?",
-            "Hayır, saatlerinizi elle de girebilirsiniz. Bir kayıt başlatırsanız, uygulamayı kapatsanız veya telefonu yeniden başlatsanız da sürer. Saatleri sonradan yine değiştirebilirsiniz."
+            "Çalışırken sürem kaydedilebilir mi?",
+            "Evet, ana sayfadaki “Süre kaydet” ile. Başlangıçta, molada ve bitişte dokunursunuz. Uygulamayı kapatsanız veya telefonu yeniden başlatsanız da süre işlemeye devam eder. Sonunda her şeyi kontrol edip çalışma çizelgesine girersiniz."
           ],
           [
-            "Vardiyalarım telefonumun takviminde de yer alır mı?",
-            "Yalnızca bunu açar ve uygulamaya erişim izni verirseniz. Takvimi kendiniz seçersiniz. Takviminiz Apple veya Google gibi bir hesapla eşitleniyorsa vardiyalar oraya da gider. Bu izin olmadan da uygulamanın geri kalanı aynı şekilde çalışır."
-          ],
-          [
-            "Widget’ta neler görünür?",
-            "Sonraki vardiyanız, bu haftaki saatleriniz ve hedefe ne kadar kaldığı. Çalışma yeri yalnızca siz açarsanız görünür."
-          ],
-          [
-            "Uygulama kalan iznimi nasıl hesaplar?",
-            "Kendi girdiğiniz izin hakkı ve devreden günlerden, kullanılan ve planlanan günleri çıkararak. Yasaya veya sözleşmeye göre neye hakkınız olduğunu uygulama kontrol etmez."
+            "İzinlerimi nasıl takip ederim?",
+            "“Vardiya planı” içinde “İzinler” bölümünü açın ve izin hakkınızı girin. Uygulama ne kadar kaldığını hesaplar. İzin hakkınızı sözleşmenizde bulursunuz, uygulama bir değer önermez."
           ],
           [
             "Hastalık günleri girersem bunu kim görür?",
             "Yalnızca siz. Girmek isteğe bağlıdır; PDF’de, widget’ta ve takvimde yer almaz."
           ],
           [
-            "Uygulama kendiliğinden e-posta gönderir mi?",
-            "Hayır. Alıcıyı, konuyu ve eki hazırlar. E-postayı kendiniz göndermeden önce her şeyi görürsünüz."
+            "Vardiyalarım telefonun takvimine nasıl gelir?",
+            "“Ayarlar” › “Telefonunuzun takvimi” bölümünde bunu açın ve bir takvim seçin. Uygulamada bir vardiyayı değiştirirseniz takvimdeki etkinlik de değişir. Takvimde yapılan değişiklikler uygulamaya geri gelmez. Takviminiz bir hesapla eşitleniyorsa, örneğin Apple veya Google ile, vardiyalar orada da görünür."
+          ],
+          [
+            "Widget var mı?",
+            "Evet, iPhone ve Android için. Ana ekrana basılı tutun ve widget’lardan HourNote uygulamasını seçin. Sonraki vardiyanızı ve haftanın saatlerini gösterir. Ana ekranınıza bakan herkes bunu da görür. Çalışma yeri yalnızca siz açarsanız görünür."
+          ],
+          [
+            "Saatlerimi tablo olarak alabilir miyim?",
+            "Evet. “İstatistik” sayfasını açın ve “Tablo olarak paylaş” düğmesine dokunun. Tablo Excel veya Numbers ile açılır ve her vardiyayı içerir."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "Çalışma çizelgelerimi nasıl yedeklerim?",
-            "“Ayarlar” bölümünde “Verileri yedekle” seçeneğine dokunun ve dosyayı güvendiğiniz bir yerde saklayın. Dosya şifreli değildir, imzaları ve fotoğrafları da içerir."
+            "“Ayarlar” bölümünde “Verileri yedekle” seçeneğine dokunun ve dosyayı güvendiğiniz bir yerde saklayın. Dosya şifreli değildir, imzaları ve fotoğrafları da içerir. Yalnızca yedekleme sırasında bir parola belirlerseniz korunur."
           ],
           [
             "Yeni bir telefona nasıl geçerim?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Uygulama hangi meslekler için?",
+      "Saatlerini farklı yerlerde onaylatan herkes için. “Ayarlar” bölümünde sektörünüzü seçin, uygun alanlar açılır. Her alan ayrı ayrı değiştirilebilir."
+    ],
+    "krank": [
+      "Hastalık günleri girersem bunu kim görür?",
+      "Yalnızca siz. Girmek isteğe bağlıdır; PDF’de, widget’ta ve takvimde yer almaz."
+    ],
+    "widgetOrt": "Çalışma yeri yalnızca siz açarsanız görünür."
   },
   "datenschutz": {
     "titel": "HourNote gizlilik politikası",

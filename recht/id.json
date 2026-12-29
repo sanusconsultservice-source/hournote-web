@@ -72,7 +72,10 @@
         "Profil: nama, pekerjaan, perusahaan, nomor telepon, nomor karyawan, dan nomor polisi kendaraan.",
         "Lokasi kerja: nama, alamat, nomor telepon, departemen atau pusat biaya, narahubung beserta jabatan, zona waktu, dan jarak.",
         "Lembar jam kerja: tanggal, mulai, selesai dan istirahat, nama shift, catatan, serta kolom yang Anda aktifkan, seperti perjalanan kerja, waktu perjalanan, waktu siaga, pesanan, pekerjaan yang dilakukan, dan material.",
-        "Jadwal shift: shift yang direncanakan beserta jam dan lokasi kerja, hari libur, cuti, dan catatan Anda tentangnya.",
+        "Jadwal shift dan cuti: shift yang direncanakan beserta jam dan lokasi kerja, hari bebas, cuti, libur pengganti, jenis ketidakhadiran sendiri, jatah cuti, dan catatan Anda tentangnya.",
+        "Hari sakit, hanya jika Anda mengisinya. Ini adalah data tentang kesehatan Anda. Data ini hanya untuk ringkasan Anda sendiri dan tidak muncul di PDF, widget, notifikasi, maupun kalender ponsel Anda.",
+        "Kontak: nama, jabatan, nomor telepon, dan alamat email pemberi kerja, narahubung, dan penerima, serta departemen dan batas penyerahan.",
+        "Pencatatan waktu dan pengiriman: mulai dan istirahat dari pencatatan yang sedang berjalan, serta kapan Anda mengirim lembar jam kerja yang mana ke alamat yang mana.",
         "Pengeluaran dan foto: tanggal, tujuan, jumlah dan mata uang pengeluaran, foto bukti, hasil kerja, dan lembar jam kerja kertas, serta keterangan foto Anda.",
         "Tim: nama dan jam kerja orang yang Anda tulis di lembar jam kerja bersama.",
         "Data kontrak: target jam, tunjangan, dan hari libur, jika Anda mengisinya. Aplikasi hanya memakainya untuk menghitung ringkasan Anda sendiri. Data ini tidak muncul di PDF.",
@@ -109,6 +112,7 @@
       "titel": "Data tentang orang lain",
       "absaetze": [
         "Lembar jam kerja dapat memuat data orang lain, seperti nama, jabatan, dan tanda tangan orang yang mengonfirmasi jam Anda. Isi hanya yang diperlukan untuk lembar jam kerja. Anda bertanggung jawab atas data ini, dan untuk penggunaan kerja mungkin juga perusahaan Anda.",
+        "Simpan kontak hanya sejauh diperlukan untuk lembar jam kerja Anda, sebaiknya alamat kantor.",
         "Jika Anda membuat lembar jam kerja untuk tim, di dalamnya tercantum nama dan jam kerja rekan Anda. Pastikan dulu dengan perusahaan bahwa Anda boleh melakukannya, dan serahkan lembar hanya kepada pihak yang dituju.",
         "Jangan memotret siapa pun tanpa persetujuan atau hal rahasia, seperti dokumen pelanggan atau area yang melarang pemotretan.",
         "Jangan mengisi data tentang pasien, penghuni, atau pelanggan yang tidak perlu ada di lembar jam kerja."
@@ -118,16 +122,19 @@
       "titel": "Saat Anda membagikan, mencetak, atau mencadangkan",
       "absaetze": [
         "Saat membagikan, aplikasi menyerahkan PDF yang sudah jadi kepada aplikasi yang Anda pilih, misalnya aplikasi email atau WhatsApp. Saat mencetak, PDF dikirim ke layanan cetak perangkat Anda. Sejak itu berlaku ketentuan penyedia tersebut dan penerimanya.",
+        "Jika Anda mengirim lewat email, aplikasi membuka aplikasi email Anda dengan penerima, subjek, teks, dan PDF. Anda harus mengirimnya sendiri. Aplikasi tidak memiliki akses ke kotak surat Anda dan tidak membaca email.",
         "Salinan untuk lokasi kerja tidak memuat perjalanan kerja, waktu jauh dari rumah, nomor karyawan, nomor polisi, pengeluaran, dan foto. Salinan untuk perusahaan memuatnya. Jika ada tim di lembar tersebut, kedua salinan memuat nama dan jam kerja anggotanya.",
-        "Dengan “Cadangkan data” Anda membuat file berisi semua isian, tanda tangan, dan foto. File ini tidak dienkripsi. Simpan di tempat yang Anda percayai."
+        "Dengan “Cadangkan data” Anda membuat file berisi semua isian, tanda tangan, dan foto. File ini tidak dienkripsi. Simpan di tempat yang Anda percayai. Berkas hanya terlindungi jika Anda menetapkan kata sandi saat mencadangkan."
       ]
     },
     {
       "titel": "Izin dan notifikasi",
       "absaetze": [
-        "Aplikasi baru meminta izin notifikasi saat Anda mengaktifkan pengingat. Perangkat Anda menjadwalkan pengingat sendiri, tanpa server. Notifikasi memuat nama lokasi kerja. Tergantung setelan perangkat, nama ini terlihat di layar kunci.",
-        "Aplikasi memakai kamera dan foto hanya saat Anda menambahkan foto. Tergantung perangkat, Anda akan dimintai izin kamera. Aplikasi tidak mengakses lokasi, mikrofon, dan kontak.",
-        "Jika Anda mengaktifkannya, aplikasi hanya terbuka dengan Face ID, Touch ID, sidik jari, atau kode perangkat Anda. Pemeriksaan dilakukan oleh sistem operasi. Aplikasi hanya mengetahui apakah pemeriksaan berhasil dan tidak menerima data wajah maupun sidik jari."
+        "Aplikasi baru meminta izin notifikasi saat Anda mengaktifkan pengingat. Perangkat Anda menjadwalkan pengingat sendiri, tanpa server. Notifikasi dapat memuat shift, jam, lokasi kerja, dan pemberi kerja. Tergantung setelan perangkat, ini terlihat di layar kunci.",
+        "Aplikasi memakai kamera dan foto hanya saat Anda menambahkan foto. Tergantung perangkat, Anda akan dimintai izin kamera. Aplikasi tidak mengakses lokasi, mikrofon, dan buku alamat perangkat Anda.",
+        "Jika Anda mengaktifkannya, aplikasi hanya terbuka dengan Face ID, Touch ID, sidik jari, atau kode perangkat Anda. Pemeriksaan dilakukan oleh sistem operasi. Aplikasi hanya mengetahui apakah pemeriksaan berhasil dan tidak menerima data wajah maupun sidik jari.",
+        "Kalender: aplikasi meminta akses ke kalender Anda hanya jika Anda mengaktifkannya. Aplikasi memasukkan shift Anda di sana dan hanya mengubah atau menghapus acara yang dibuatnya sendiri. Lokasi kerja dan cuti hanya ditambahkan jika Anda memilihnya. Aplikasi tidak menganalisis acara lain dan tidak mengirimkannya ke mana pun. Jika kalender itu milik sebuah akun, misalnya Apple, Google, atau perusahaan Anda, perangkat Anda juga mengirim shift ke sana. Siapa pun yang melihat kalender itu juga akan melihat shift tersebut.",
+        "Widget: jika Anda menaruhnya di layar utama, shift berikutnya, jam kerja minggu ini, dan pencatatan waktu yang sedang berjalan terlihat jelas di sana, juga saat aplikasi terkunci. Lokasi kerja hanya ditampilkan jika Anda mengaktifkannya."
       ]
     },
     {
@@ -165,7 +172,7 @@
       "titel": "Berapa lama data disimpan",
       "absaetze": [
         "Isian Anda tetap di perangkat sampai Anda menghapusnya. Anda dapat menghapus lembar jam kerja, lokasi kerja, dan shift satu per satu, atau semua data sekaligus di “Setelan”. Jika Anda menghapus aplikasi, datanya juga dihapus dari perangkat.",
-        "Salinan yang Anda buat sebelumnya tidak terpengaruh: PDF yang dibagikan, file cadangan, dan cadangan perangkat."
+        "Salinan yang Anda buat sebelumnya tidak terpengaruh: PDF yang dibagikan, email yang dikirim, file cadangan, dan cadangan perangkat. Shift di kalender ponsel dihapus oleh aplikasi saat Anda menonaktifkan kalender di aplikasi atau menghapus semua data. Jika Anda hanya menghapus aplikasinya, shift tetap ada di kalender."
       ]
     },
     {

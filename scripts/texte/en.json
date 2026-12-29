@@ -97,7 +97,7 @@
     "plan": [
       [
         "zeit",
-        "Record your time",
+        "Record time",
         "Start, break and end with one tap. A running recording is kept, even if you close the app."
       ],
       [
@@ -107,7 +107,7 @@
       ],
       [
         "urlaub",
-        "Holiday and time off in lieu",
+        "Leave and time off",
         "Entitlement, carry-over and remaining days at a glance. Plus time off in lieu and your own types of absence."
       ],
       [
@@ -175,7 +175,7 @@
           ],
           [
             "What can I still use without buying?",
-            "You can always view, change, share, back up and delete everything you have entered. Time recording, the shift plan and all totals stay free too. You need the full version for every further timesheet, including a second workplace in the same week, and for further blank timesheets to print."
+            "You can always view, change, share, back up and delete everything you have entered. The shift plan, leave, statistics, reminders, calendar and widget stay free too. You need the full version for every further timesheet, including a second workplace in the same week, and for further blank timesheets to print."
           ],
           [
             "I have a new phone. Do I have to buy again?",
@@ -200,7 +200,7 @@
           ],
           [
             "Can I still change a signed timesheet?",
-            "Yes, with “Make changes”. This removes all signatures and both sides have to sign again. That way the signature always matches the hours on the timesheet."
+            "Yes, with “Make changes”. The signed version is kept. You start a new one, which both sides have to sign again. That way the signature always matches the hours on the timesheet."
           ],
           [
             "How does the app handle night shifts and breaks?",
@@ -215,6 +215,14 @@
             "Yes. You file the photo under the right week and workplace. The app does not read it. Enter the hours yourself so that the total and the monthly overview are correct."
           ],
           [
+            "How do I send timesheets by email?",
+            "Under “Week” › “Send by email”. Choose timesheets and a recipient, and before sending you see what goes to whom. Your email program then opens; you send the email yourself. Save recipients under “Settings” › “Contacts and favourites”."
+          ],
+          [
+            "Do I have to enter everything again each week?",
+            "No. The app suggests workplaces, shifts and breaks you use often. Nothing is entered until you tap it. Mark what you need often with the star under “Contacts and favourites” and it comes first in every selection."
+          ],
+          [
             "Which jobs is the app for?",
             "For everyone who has their hours confirmed at changing locations. Choose your industry in “Settings” and suitable fields are switched on. You can change every field individually."
           ]
@@ -225,31 +233,31 @@
         [
           [
             "How does the shift plan work?",
-            "Open “Shift plan” on the start page and enter your shifts, one by one or as a repeating pattern. The app uses it to prefill new timesheets. If a day turned out differently, just change it."
+            "Open “Shift plan” on the start page and enter your shifts. With “Copy days” you transfer days, weeks or a whole pattern, several times if you like. The app uses the plan to prefill new timesheets. If a day turned out differently, just change it."
           ],
           [
-            "Do I have to keep the time recording running?",
-            "No, you can also enter your hours by hand. Once you start a recording, it keeps going, even if you close the app or restart your phone. You can still change the times afterwards."
+            "Can the app time my work while it runs?",
+            "Yes, with “Record time” on the start page. Tap at the start, for breaks and at the end. The time keeps running even if you close the app or restart your phone. At the end you check everything and enter it in the timesheet."
           ],
           [
-            "Do my shifts also appear in my phone’s calendar?",
-            "Only if you switch this on and allow the app access. You choose the calendar yourself. If your calendar syncs with an account, such as Apple or Google, the shifts go there too. Without this permission, the rest of the app works just the same."
-          ],
-          [
-            "What does the widget show?",
-            "Your next shift, your hours this week and what is left to reach your target. It only shows the workplace if you switch that on."
-          ],
-          [
-            "How does the app work out my remaining holiday?",
-            "From the entitlement and carry-over you enter yourself, minus the days taken and planned. The app does not check what you are entitled to by law or contract."
+            "How do I keep track of my leave?",
+            "Open “Leave and time off” in the “Shift plan” and enter your entitlement. The app works out what is left. You will find the entitlement in your contract; the app does not suggest one."
           ],
           [
             "Who can see it if I enter sick days?",
             "Only you. Entering them is optional, and they do not appear in the PDF, the widget or the calendar."
           ],
           [
-            "Does the app send emails by itself?",
-            "No. It prepares the recipient, subject and attachment. You see everything before you send the email yourself."
+            "How do my shifts get into my phone's calendar?",
+            "Switch it on under “Settings” › “Your phone's calendar” and choose a calendar. If you change a shift in the app, the event changes too. Changes made in the calendar do not come back into the app. If your calendar syncs with an account, for example with Apple or Google, the shifts appear there as well."
+          ],
+          [
+            "Is there a widget?",
+            "Yes, for iPhone and Android. Touch and hold the home screen and choose HourNote among the widgets. It shows your next shift and the hours of the week. Anyone looking at your home screen can see this too. It only shows the workplace if you switch that on."
+          ],
+          [
+            "Can I get my hours as a spreadsheet?",
+            "Yes. Open “Statistics” and tap “Share as spreadsheet”. The spreadsheet opens in Excel or Numbers and contains every shift."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "How do I back up my timesheets?",
-            "Tap “Back up data” in “Settings” and keep the file somewhere you trust. The file is not encrypted and also contains signatures and photos."
+            "Tap “Back up data” in “Settings” and keep the file somewhere you trust. The file is not encrypted and also contains signatures and photos. It is only protected if you set a password when backing up."
           ],
           [
             "How do I move to a new phone?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Which jobs is the app for?",
+      "For everyone who has their hours confirmed at changing locations. Choose your industry in “Settings” and suitable fields are switched on. You can change every field individually."
+    ],
+    "krank": [
+      "Who can see it if I enter sick days?",
+      "Only you. Entering them is optional, and they do not appear in the PDF, the widget or the calendar."
+    ],
+    "widgetOrt": "It only shows the workplace if you switch that on."
   },
   "datenschutz": {
     "titel": "HourNote privacy policy",

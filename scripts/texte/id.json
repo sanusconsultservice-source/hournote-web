@@ -175,7 +175,7 @@
           ],
           [
             "Apa yang tetap bisa dipakai tanpa membeli?",
-            "Semua yang sudah Anda isi selalu bisa dilihat, diubah, dibagikan, dicadangkan, dan dihapus. Pencatatan waktu, jadwal shift, dan ringkasan juga tetap gratis. Versi lengkap diperlukan untuk setiap lembar jam kerja berikutnya, termasuk untuk lokasi kerja kedua di minggu yang sama, dan untuk lembar kosong berikutnya."
+            "Semua yang sudah Anda isi selalu bisa dilihat, diubah, dibagikan, dicadangkan, dan dihapus. Jadwal shift, cuti, statistik, pengingat, kalender, dan widget juga tetap gratis. Versi lengkap diperlukan untuk setiap lembar jam kerja berikutnya, termasuk untuk lokasi kerja kedua di minggu yang sama, dan untuk lembar kosong berikutnya yang akan dicetak."
           ],
           [
             "Saya punya ponsel baru. Apakah harus membeli lagi?",
@@ -200,7 +200,7 @@
           ],
           [
             "Apakah lembar yang sudah ditandatangani masih bisa diubah?",
-            "Ya, lewat “Ubah”. Semua tanda tangan akan dihapus dan kedua pihak harus menandatangani lagi. Dengan begitu tanda tangan selalu sesuai dengan jam di lembar."
+            "Ya, lewat “Ubah”. Versi yang ditandatangani tetap disimpan. Anda memulai versi baru yang harus ditandatangani lagi oleh kedua pihak. Dengan begitu tanda tangan selalu sesuai dengan jam di lembar."
           ],
           [
             "Bagaimana aplikasi menghitung shift malam dan istirahat?",
@@ -215,6 +215,14 @@
             "Ya. Foto disimpan di minggu dan lokasi kerja yang sesuai. Aplikasi tidak membaca isinya. Isi sendiri jamnya agar total dan ringkasan bulanan benar."
           ],
           [
+            "Bagaimana cara mengirim lembar jam kerja lewat email?",
+            "Di “Minggu” › “Kirim lewat email”. Anda memilih lembar jam kerja dan penerima, dan sebelum mengirim terlihat apa yang dikirim kepada siapa. Lalu aplikasi email Anda terbuka, dan Anda harus mengirimnya sendiri. Penerima disimpan di “Setelan” › “Kontak dan favorit”."
+          ],
+          [
+            "Apakah saya harus mengisi semuanya lagi setiap minggu?",
+            "Tidak. Aplikasi menyarankan lokasi kerja, shift, dan istirahat yang sering Anda gunakan. Tidak ada yang diisi sebelum Anda mengetuknya. Tandai yang sering diperlukan dengan bintang di “Kontak dan favorit”, lalu itu muncul paling depan di setiap pilihan."
+          ],
+          [
             "Untuk pekerjaan apa aplikasi ini?",
             "Untuk semua yang jam kerjanya dikonfirmasi di lokasi berbeda-beda. Di “Setelan”, pilih bidang Anda dan kolom yang sesuai akan aktif. Setiap kolom bisa diubah sendiri-sendiri."
           ]
@@ -225,31 +233,31 @@
         [
           [
             "Bagaimana cara kerja jadwal shift?",
-            "Di halaman awal, buka “Jadwal shift” lalu masukkan shift Anda satu per satu atau sebagai urutan berulang. Aplikasi memakainya untuk mengisi lembar jam kerja baru. Jika suatu hari berbeda, cukup ubah saja."
+            "Di beranda, buka “Jadwal shift” lalu isi shift Anda. Dengan “Salin hari” Anda menyalin hari, minggu, atau seluruh pola shift, juga beberapa kali. Aplikasi memakainya untuk mengisi lembar jam kerja baru. Jika suatu hari berbeda, cukup ubah saja."
           ],
           [
-            "Apakah pencatatan waktu harus terus berjalan?",
-            "Tidak, Anda juga bisa mengisi jam secara manual. Jika Anda memulai pencatatan, pencatatan terus berjalan meski aplikasi ditutup atau ponsel dinyalakan ulang. Jamnya masih bisa diubah setelahnya."
+            "Bisakah aplikasi mencatat waktu selama saya bekerja?",
+            "Ya, dengan “Catat waktu” di beranda. Anda mengetuk saat mulai, istirahat, dan selesai. Waktu tetap berjalan meskipun Anda menutup aplikasi atau memulai ulang ponsel. Di akhir, Anda memeriksa semuanya lalu mengisinya ke lembar jam kerja."
           ],
           [
-            "Apakah shift saya juga muncul di kalender ponsel?",
-            "Hanya jika Anda mengaktifkannya dan mengizinkan akses aplikasi. Kalendernya Anda pilih sendiri. Jika kalender disinkronkan dengan akun, misalnya Apple atau Google, shift juga masuk ke sana. Tanpa izin ini, bagian lain aplikasi tetap berfungsi seperti biasa."
-          ],
-          [
-            "Apa yang terlihat di widget?",
-            "Shift berikutnya, jam minggu ini, dan sisa menuju target jam. Lokasi kerja hanya terlihat jika Anda mengaktifkannya."
-          ],
-          [
-            "Bagaimana aplikasi menghitung sisa cuti saya?",
-            "Dari jatah dan sisa tahun lalu yang Anda isi sendiri, dikurangi hari yang sudah diambil dan direncanakan. Aplikasi tidak memeriksa hak Anda menurut hukum atau kontrak."
+            "Bagaimana cara memantau cuti saya?",
+            "Di “Jadwal shift”, buka “Cuti dan libur pengganti” lalu isi jatah cuti Anda. Aplikasi menghitung sisanya. Jatahnya dapat Anda lihat di kontrak, aplikasi tidak menentukannya."
           ],
           [
             "Siapa yang melihat jika saya mengisi hari sakit?",
             "Hanya Anda. Mengisinya opsional, dan hari itu tidak muncul di PDF, widget, maupun kalender."
           ],
           [
-            "Apakah aplikasi mengirim email sendiri?",
-            "Tidak. Aplikasi menyiapkan penerima, subjek, dan lampiran. Anda melihat semuanya sebelum mengirim email sendiri."
+            "Bagaimana agar shift saya masuk ke kalender ponsel?",
+            "Aktifkan di “Setelan” › “Kalender ponsel” lalu pilih kalender. Jika Anda mengubah shift di aplikasi, acaranya ikut berubah. Perubahan di kalender tidak kembali ke aplikasi. Jika kalender Anda disinkronkan lewat akun, misalnya Apple atau Google, shift juga tampil di sana."
+          ],
+          [
+            "Apakah ada widget?",
+            "Ya, untuk iPhone dan Android. Tekan lama layar utama, lalu pilih HourNote di daftar widget. Widget menampilkan shift Anda berikutnya dan jam kerja minggu ini. Siapa pun yang melihat layar utama Anda juga akan melihatnya. Lokasi kerja hanya terlihat jika Anda mengaktifkannya."
+          ],
+          [
+            "Bisakah saya mendapatkan jam kerja saya sebagai tabel?",
+            "Bisa. Buka “Statistik” dan ketuk “Bagikan sebagai tabel”. Tabelnya dapat dibuka dengan Excel atau Numbers dan memuat setiap shift."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "Bagaimana cara mencadangkan lembar jam kerja?",
-            "Di “Setelan”, ketuk “Cadangkan data” dan simpan berkasnya di tempat yang Anda percaya. Berkas ini tidak dienkripsi dan juga berisi tanda tangan serta foto."
+            "Di “Setelan”, ketuk “Cadangkan data” dan simpan berkasnya di tempat yang Anda percaya. Berkas ini tidak dienkripsi dan juga berisi tanda tangan serta foto. Berkas hanya terlindungi jika Anda menetapkan kata sandi saat mencadangkan."
           ],
           [
             "Bagaimana cara pindah ke ponsel baru?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Untuk pekerjaan apa aplikasi ini?",
+      "Untuk semua yang jam kerjanya dikonfirmasi di lokasi berbeda-beda. Di “Setelan”, pilih bidang Anda dan kolom yang sesuai akan aktif. Setiap kolom bisa diubah sendiri-sendiri."
+    ],
+    "krank": [
+      "Siapa yang melihat jika saya mengisi hari sakit?",
+      "Hanya Anda. Mengisinya opsional, dan hari itu tidak muncul di PDF, widget, maupun kalender."
+    ],
+    "widgetOrt": "Lokasi kerja hanya terlihat jika Anda mengaktifkannya."
   },
   "datenschutz": {
     "titel": "Kebijakan privasi HourNote",

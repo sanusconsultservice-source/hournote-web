@@ -107,7 +107,7 @@
       ],
       [
         "urlaub",
-        "Szabadság és csúszó szabadnap",
+        "Szabadság, csúsztatás",
         "Éves keret, áthozott napok és maradék egy pillantásra. Emellett csúszó szabadnap és saját távolléttípusok."
       ],
       [
@@ -175,7 +175,7 @@
           ],
           [
             "Mit használhatok tovább vásárlás nélkül?",
-            "Mindent, amit beírt, bármikor megtekinthet, módosíthat, megoszthat, elmenthet és törölhet. Az időmérés, a műszakbeosztás és az összesítések is ingyenesek maradnak. A teljes verzió minden további munkaidőlaphoz kell, ugyanazon a héten egy második munkahelyhez is, valamint a további üres lapokhoz."
+            "Mindent, amit beírt, bármikor megtekinthet, módosíthat, megoszthat, elmenthet és törölhet. A műszakbeosztás, a szabadság, a statisztika, az emlékeztetők, a naptár és a widget is ingyenes marad. A teljes verzió minden további munkaidőlaphoz kell, ugyanazon a héten egy második munkahelyhez is, valamint a további nyomtatható üres lapokhoz."
           ],
           [
             "Új telefonom van. Újra meg kell vennem?",
@@ -200,7 +200,7 @@
           ],
           [
             "Módosíthatok még egy aláírt lapot?",
-            "Igen, ezzel: „Módosítás”. Ekkor minden aláírás törlődik, és mindkét félnek újra alá kell írnia. Így az aláírás mindig megfelel a lapon szereplő időknek."
+            "Igen, ezzel: „Módosítás”. Az aláírt változat megmarad. Új változatot kezd, amelyet mindkét félnek újra alá kell írnia. Így az aláírás mindig megfelel a lapon szereplő időknek."
           ],
           [
             "Hogyan számolja az alkalmazás az éjszakai műszakot és a szünetet?",
@@ -215,6 +215,14 @@
             "Igen. A fotót a megfelelő héthez és munkahelyhez mentheti. Az alkalmazás nem olvassa ki. Írja be az órákat Ön, hogy az összeg és a havi áttekintés pontos legyen."
           ],
           [
+            "Hogyan küldök munkaidőlapot e-mailben?",
+            "Itt: „Hét” › „Küldés e-mailben”. Kiválasztja a munkaidőlapokat és a címzettet, és küldés előtt látja, mi kihez kerül. Ezután megnyílik a levelezőprogramja, elküldeni Önnek kell. Címzetteket itt menthet: „Beállítások” › „Kapcsolatok, kedvencek”."
+          ],
+          [
+            "Minden héten mindent újra be kell írnom?",
+            "Nem. Az app javasolja a gyakran használt munkahelyeket, műszakokat és szüneteket. Semmi nem kerül be, amíg rá nem koppint. Amire gyakran van szüksége, azt a „Kapcsolatok, kedvencek” alatt csillaggal jelölheti meg, így minden választásnál elöl áll."
+          ],
+          [
             "Milyen foglalkozásoknak készült az alkalmazás?",
             "Mindenkinek, aki változó helyeken igazoltatja az óráit. A „Beállítások” alatt válassza ki az ágazatát, és bekapcsolnak a megfelelő mezők. Minden mező külön is módosítható."
           ]
@@ -225,31 +233,31 @@
         [
           [
             "Hogyan működik a műszakbeosztás?",
-            "A kezdőlapon nyissa meg a „Műszakbeosztás” oldalt, és írja be a műszakjait egyenként vagy ismétlődő sorrendként. Az alkalmazás ebből előre kitölti az új munkaidőlapokat. Ha egy nap másként alakult, egyszerűen módosítsa."
+            "A kezdőlapon nyissa meg a „Műszakbeosztás” oldalt, és írja be a műszakjait. Ezzel napokat, heteket vagy egy teljes ritmust vihet át, akár többször is: „Napok másolása”. Az alkalmazás ebből előre kitölti az új munkaidőlapokat. Ha egy nap másként alakult, egyszerűen módosítsa."
           ],
           [
-            "Futnia kell az időmérésnek?",
-            "Nem, az időket kézzel is beírhatja. Ha elindít egy mérést, az tovább fut, akkor is, ha bezárja az alkalmazást vagy újraindítja a telefont. Az időket utána még módosíthatja."
+            "Mérheti az alkalmazás folyamatosan a munkaidőmet?",
+            "Igen, a kezdőlapon ezzel: „Időmérés”. Kezdéskor, szünetnél és befejezéskor koppintson. Az idő akkor is tovább fut, ha bezárja az alkalmazást vagy újraindítja a telefont. A végén mindent ellenőriz, és beírja a munkaidőlapra."
           ],
           [
-            "A műszakjaim a telefon naptárában is megjelennek?",
-            "Csak ha bekapcsolja, és engedélyezi az alkalmazásnak a hozzáférést. A naptárat Ön választja ki. Ha a naptár egy fiókkal szinkronizál, például Apple vagy Google fiókkal, a műszakok oda is eljutnak. Az engedély nélkül az alkalmazás többi része ugyanúgy működik."
-          ],
-          [
-            "Mi látható a widgeten?",
-            "A következő műszak, a heti órái és az, mennyi hiányzik az előírt órákhoz. A munkahely csak akkor látszik, ha bekapcsolja."
-          ],
-          [
-            "Hogyan számolja az alkalmazás a maradék szabadságot?",
-            "Az Ön által beírt keretből és áthozott napokból, levonva a kivett és a tervezett napokat. Azt, hogy törvény vagy szerződés szerint mi jár Önnek, az alkalmazás nem ellenőrzi."
+            "Hogyan követhetem a szabadságomat?",
+            "Nyissa meg itt: „Műszakbeosztás” › „Szabadság, csúsztatás”, és írja be, hány nap jár Önnek. Az alkalmazás kiszámolja, mennyi maradt még. A járó napok számát a szerződésében találja, az alkalmazás nem ad meg ilyet."
           ],
           [
             "Ki látja, ha betegnapokat írok be?",
             "Csak Ön. A megadása önkéntes, és nem jelenik meg sem a PDF-ben, sem a widgeten, sem a naptárban."
           ],
           [
-            "Küld az alkalmazás magától e-mailt?",
-            "Nem. Előkészíti a címzettet, a tárgyat és a mellékletet. Mindent lát, mielőtt elküldi az e-mailt."
+            "Hogyan kerülnek a műszakjaim a telefon naptárába?",
+            "Itt kapcsolja be, és válasszon egy naptárat: „Beállítások” › „A telefon naptára”. Ha módosít egy műszakot az alkalmazásban, az esemény is módosul. A naptárban végzett módosítások nem kerülnek vissza az alkalmazásba. Ha a naptára egy fiókkal szinkronizál, például az Apple-nél vagy a Google-nál, a műszakok ott is megjelennek."
+          ],
+          [
+            "Van widget?",
+            "Igen, iPhone-ra és Androidra is. Tartsa nyomva a kezdőképernyőt, és a widgetek között válassza ki: HourNote. A következő műszakját és a heti óráit mutatja. Ezt az is látja, aki a kezdőképernyőjére néz. A munkahely csak akkor látszik, ha bekapcsolja."
+          ],
+          [
+            "Megkaphatom az óráimat táblázatként?",
+            "Igen. Nyissa meg: „Statisztika”, majd koppintson erre: „Megosztás táblázatként”. A táblázat Excelben vagy Numbersben nyitható meg, és minden műszakot tartalmaz."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "Hogyan készítek mentést a munkaidőlapjaimról?",
-            "A „Beállítások” alatt koppintson erre: „Biztonsági mentés”, és a fájlt megbízható helyen őrizze. A fájl nincs titkosítva, és aláírásokat és fotókat is tartalmaz."
+            "A „Beállítások” alatt koppintson erre: „Biztonsági mentés”, és a fájlt megbízható helyen őrizze. A fájl nincs titkosítva, és aláírásokat és fotókat is tartalmaz. Csak akkor védett, ha mentéskor jelszót ad meg."
           ],
           [
             "Hogyan váltok új telefonra?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Milyen foglalkozásoknak készült az alkalmazás?",
+      "Mindenkinek, aki változó helyeken igazoltatja az óráit. A „Beállítások” alatt válassza ki az ágazatát, és bekapcsolnak a megfelelő mezők. Minden mező külön is módosítható."
+    ],
+    "krank": [
+      "Ki látja, ha betegnapokat írok be?",
+      "Csak Ön. A megadása önkéntes, és nem jelenik meg sem a PDF-ben, sem a widgeten, sem a naptárban."
+    ],
+    "widgetOrt": "A munkahely csak akkor látszik, ha bekapcsolja."
   },
   "datenschutz": {
     "titel": "A HourNote adatvédelmi nyilatkozata",

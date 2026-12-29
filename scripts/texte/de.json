@@ -175,7 +175,7 @@
           ],
           [
             "Was kann ich ohne Kauf weiter nutzen?",
-            "Alles, was du eingetragen hast, kannst du immer ansehen, ändern, teilen, sichern und löschen. Auch Zeiterfassung, Dienstplan und Auswertungen bleiben frei. Die Vollversion brauchst du für jeden weiteren Stundenzettel, auch für einen zweiten Einsatzort in derselben Woche, und für weitere leere Zettel zum Ausdrucken."
+            "Alles, was du eingetragen hast, kannst du immer ansehen, ändern, teilen, sichern und löschen. Auch Dienstplan, Urlaub, Statistik, Erinnerungen, Kalender und Widget bleiben frei. Die Vollversion brauchst du für jeden weiteren Stundenzettel, auch für einen zweiten Einsatzort in derselben Woche, und für weitere leere Zettel zum Ausdrucken."
           ],
           [
             "Ich habe ein neues Handy. Muss ich noch einmal kaufen?",
@@ -200,7 +200,7 @@
           ],
           [
             "Kann ich einen unterschriebenen Zettel noch ändern?",
-            "Ja, über „Ändern“. Dabei werden alle Unterschriften entfernt, und beide Seiten müssen neu unterschreiben. So passt die Unterschrift immer zu den Zeiten auf dem Zettel."
+            "Ja, über „Ändern“. Die unterschriebene Fassung bleibt aufbewahrt. Du beginnst eine neue, die beide Seiten neu unterschreiben müssen. So passt die Unterschrift immer zu den Zeiten auf dem Zettel."
           ],
           [
             "Wie rechnet die App Nachtdienste und Pausen?",
@@ -215,6 +215,14 @@
             "Ja. Du legst das Foto bei der passenden Woche und dem Einsatzort ab. Die App liest es nicht aus. Trag die Stunden selbst ein, damit Summe und Monatsübersicht stimmen."
           ],
           [
+            "Wie schicke ich Stundenzettel per E-Mail?",
+            "Unter „Woche“ › „Per E-Mail senden“. Du wählst Stundenzettel und Empfänger und siehst vor dem Senden, was an wen geht. Dann öffnet sich dein E-Mail-Programm, abschicken musst du selbst. Empfänger speicherst du unter „Einstellungen“ › „Kontakte und Favoriten“."
+          ],
+          [
+            "Muss ich jede Woche alles neu eintragen?",
+            "Nein. Die App schlägt dir häufige Einsatzorte, Dienste und Pausen vor. Übernommen wird erst etwas, wenn du darauf tippst. Was du oft brauchst, markierst du unter „Kontakte und Favoriten“ mit dem Stern, dann steht es in jeder Auswahl vorn."
+          ],
+          [
             "Für welche Berufe ist die App gedacht?",
             "Für alle, die ihre Stunden an wechselnden Einsatzorten bestätigen lassen. Unter „Einstellungen“ wählst du deine Branche, dann sind passende Felder eingeschaltet. Jedes Feld lässt sich einzeln ändern."
           ]
@@ -225,31 +233,31 @@
         [
           [
             "Wie funktioniert der Dienstplan?",
-            "Auf der Startseite öffnest du „Dienstplan“ und trägst deine Dienste ein, einzeln oder als wiederkehrende Folge. Neue Stundenzettel füllt die App daraus vor. War ein Tag anders, änderst du ihn einfach."
+            "Auf der Startseite öffnest du „Dienstplan“ und trägst deine Dienste ein. Mit „Tage kopieren“ überträgst du Tage, Wochen oder einen ganzen Rhythmus, auch mehrmals. Neue Stundenzettel füllt die App daraus vor. War ein Tag anders, änderst du ihn einfach."
           ],
           [
-            "Muss ich die Zeiterfassung mitlaufen lassen?",
-            "Nein, du kannst deine Zeiten auch von Hand eintragen. Startest du eine Erfassung, läuft sie weiter, auch wenn du die App schließt oder das Handy neu startest. Die Zeiten kannst du danach noch ändern."
+            "Kann ich meine Arbeitszeit mitlaufen lassen?",
+            "Ja, mit „Zeit erfassen“ auf der Startseite. Du tippst bei Beginn, Pause und Ende. Die Zeit läuft weiter, auch wenn du die App schließt oder das Handy neu startest. Am Schluss prüfst du alles und trägst es in den Stundenzettel ein."
           ],
           [
-            "Stehen meine Dienste auch im Kalender meines Handys?",
-            "Nur, wenn du das einschaltest und der App den Zugriff erlaubst. Den Kalender suchst du selbst aus. Gleicht dein Kalender über ein Konto ab, zum Beispiel bei Apple oder Google, kommen die Dienste auch dorthin. Ohne diese Erlaubnis funktioniert der Rest der App genauso."
-          ],
-          [
-            "Was ist im Widget zu sehen?",
-            "Dein nächster Dienst, deine Wochenstunden und was noch bis zum Soll fehlt. Den Einsatzort zeigt das Widget nur, wenn du ihn einschaltest."
-          ],
-          [
-            "Wie rechnet die App meinen Resturlaub aus?",
-            "Aus dem Anspruch und dem Übertrag, die du selbst einträgst, abzüglich der genommenen und geplanten Tage. Was dir laut Gesetz oder Vertrag zusteht, prüft die App nicht."
+            "Wie behalte ich meinen Urlaub im Blick?",
+            "Im „Dienstplan“ öffnest du „Urlaub und Ausgleich“ und trägst deinen Anspruch ein. Die App rechnet aus, was noch übrig ist. Den Anspruch entnimmst du deinem Vertrag, die App gibt keinen vor."
           ],
           [
             "Wer sieht, wenn ich Krankheitstage eintrage?",
             "Nur du. Die Angabe ist freiwillig und steht weder im PDF noch im Widget oder im Kalender."
           ],
           [
-            "Verschickt die App E-Mails von selbst?",
-            "Nein. Sie bereitet Empfänger, Betreff und Anhang vor. Du siehst alles, bevor du die E-Mail selbst abschickst."
+            "Wie kommen meine Dienste in den Kalender des Handys?",
+            "Unter „Einstellungen“ › „Kalender deines Handys“ schaltest du das ein und wählst einen Kalender. Änderst du einen Dienst in der App, ändert sich auch der Termin. Änderungen im Kalender kommen nicht zurück in die App. Gleicht dein Kalender über ein Konto ab, zum Beispiel bei Apple oder Google, stehen die Dienste auch dort."
+          ],
+          [
+            "Gibt es ein Widget?",
+            "Ja, für iPhone und Android. Halte den Startbildschirm gedrückt und wähle HourNote bei den Widgets. Es zeigt deinen nächsten Dienst und die Stunden der Woche. Wer auf deinen Startbildschirm schaut, sieht das auch. Den Einsatzort zeigt das Widget nur, wenn du ihn einschaltest."
+          ],
+          [
+            "Kann ich meine Stunden als Tabelle bekommen?",
+            "Ja. Öffne „Statistik“ und tippe auf „Als Tabelle teilen“. Die Tabelle lässt sich mit Excel oder Numbers öffnen und enthält jeden Dienst."
           ]
         ]
       ],
@@ -266,7 +274,7 @@
           ],
           [
             "Wie sichere ich meine Stundenzettel?",
-            "Tippe unter „Einstellungen“ auf „Daten sichern“ und bewahre die Datei an einem Ort auf, dem du vertraust. Die Datei ist nicht verschlüsselt und enthält auch Unterschriften und Fotos."
+            "Tippe unter „Einstellungen“ auf „Daten sichern“ und bewahre die Datei an einem Ort auf, dem du vertraust. Die Datei ist nicht verschlüsselt und enthält auch Unterschriften und Fotos. Nur mit einem Passwort, das du beim Sichern festlegst, ist die Datei geschützt."
           ],
           [
             "Wie ziehe ich auf ein neues Handy um?",
@@ -299,7 +307,16 @@
           ]
         ]
       ]
-    ]
+    ],
+    "berufe": [
+      "Für welche Berufe ist die App gedacht?",
+      "Für alle, die ihre Stunden an wechselnden Einsatzorten bestätigen lassen. Unter „Einstellungen“ wählst du deine Branche, dann sind passende Felder eingeschaltet. Jedes Feld lässt sich einzeln ändern."
+    ],
+    "krank": [
+      "Wer sieht, wenn ich Krankheitstage eintrage?",
+      "Nur du. Die Angabe ist freiwillig und steht weder im PDF noch im Widget oder im Kalender."
+    ],
+    "widgetOrt": "Den Einsatzort zeigt das Widget nur, wenn du ihn einschaltest."
   },
   "datenschutz": {
     "titel": "Datenschutzerklärung von HourNote",
