@@ -156,7 +156,7 @@
       "titel": "Aankoop in de app",
       "absaetze": [
         "Het eerste urenbriefje in de app en één leeg briefje om af te drukken zijn gratis. De volledige versie koop je via de App Store of Google Play. De app vraagt daar de prijs op en of je de volledige versie hebt gekocht. Dit verloopt tussen je toestel en Apple of Google, niet via een server van ons. Je urenbriefjes worden daarbij niet verstuurd.",
-        "Op je toestel onthoudt de app of de volledige versie is gekocht en of het gratis urenbriefje en het gratis lege briefje zijn gebruikt. Dat blijft ook bewaard als je alle gegevens verwijdert, zodat je aankoop niet verloren gaat. Het verdwijnt als je de app verwijdert. De toegang hiertoe is nodig om de app te laten doen wat je ervan vraagt (§ 25 lid 2 nr. 2 TDDDG, Duitse wet)."
+        "Op je toestel onthoudt de app of de volledige versie is gekocht en of het gratis urenbriefje en het gratis lege briefje zijn gebruikt. Dat blijft ook bewaard als je alle gegevens verwijdert, zodat je aankoop niet verloren gaat. De notitie over de aankoop verdwijnt als je de app verwijdert. De notitie dat de gratis briefjes zijn gebruikt, blijft op het toestel bewaard, ook als je de app verwijdert: op de iPhone in de Sleutelhanger, op Android bij Google Play-services. Anders waren ze na elke nieuwe installatie weer gratis. Deze notitie bevat geen gegevens over jou en wij ontvangen haar niet. De toegang hiertoe is nodig om de app te laten doen wat je ervan vraagt (§ 25 lid 2 nr. 2 TDDDG, Duitse wet)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Hoe lang de gegevens bewaard blijven",
       "absaetze": [
-        "Je gegevens blijven op het toestel tot je ze verwijdert. Je kunt afzonderlijke urenbriefjes, werklocaties en diensten verwijderen of onder “Instellingen” alle gegevens in één keer. Ook als je de app verwijdert, worden de gegevens van de app van het toestel gewist.",
+        "Je gegevens blijven op het toestel tot je ze verwijdert. Je kunt afzonderlijke urenbriefjes, werklocaties en diensten verwijderen of onder “Instellingen” alle gegevens in één keer. Ook als je de app verwijdert, worden de gegevens van de app van het toestel gewist. Alleen de notitie over de gratis briefjes blijft, zie “Aankoop in de app”.",
         "Dat geldt niet voor kopieën die je eerder hebt gemaakt: gedeelde pdf’s, verstuurde e-mails, bestanden met een reservekopie en reservekopieën van het toestel. Diensten in de agenda van je telefoon verwijdert de app als je de agenda in de app uitzet of alle gegevens verwijdert. Verwijder je alleen de app, dan blijven ze in de agenda staan."
       ]
     },

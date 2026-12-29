@@ -156,7 +156,7 @@
       "titel": "Pembelian di aplikasi",
       "absaetze": [
         "Lembar jam kerja pertama di aplikasi dan satu lembar kosong untuk dicetak gratis. Versi lengkap dibeli melalui App Store atau Google Play. Di sana aplikasi menanyakan harga dan apakah Anda sudah membeli versi lengkap. Permintaan ini berjalan antara perangkat Anda dan Apple atau Google, bukan melalui server kami. Lembar jam kerja Anda tidak dikirimkan.",
-        "Di perangkat Anda, aplikasi mengingat apakah versi lengkap sudah dibeli dan apakah lembar jam kerja gratis serta lembar kosong gratis sudah terpakai. Catatan ini tetap ada meskipun Anda menghapus semua data, agar pembelian Anda tidak hilang. Catatan ini hilang jika Anda menghapus aplikasi. Akses ini diperlukan agar aplikasi melakukan yang Anda minta (§ 25 ayat 2 nomor 2 TDDDG)."
+        "Di perangkat Anda, aplikasi mengingat apakah versi lengkap sudah dibeli dan apakah lembar jam kerja gratis serta lembar kosong gratis sudah terpakai. Catatan ini tetap ada meskipun Anda menghapus semua data, agar pembelian Anda tidak hilang. Catatan tentang pembelian hilang jika Anda menghapus aplikasi. Catatan bahwa lembar gratis sudah terpakai tetap tersimpan di perangkat meskipun Anda menghapus aplikasi: di iPhone dalam Rantai Kunci (Keychain), di Android pada layanan Google Play. Jika tidak, lembar itu akan gratis lagi setiap kali aplikasi dipasang ulang. Catatan ini tidak berisi keterangan tentang Anda, dan kami tidak menerimanya. Akses ini diperlukan agar aplikasi melakukan yang Anda minta (§ 25 ayat 2 nomor 2 TDDDG)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Berapa lama data disimpan",
       "absaetze": [
-        "Isian Anda tetap di perangkat sampai Anda menghapusnya. Anda dapat menghapus lembar jam kerja, lokasi kerja, dan shift satu per satu, atau semua data sekaligus di “Setelan”. Jika Anda menghapus aplikasi, datanya juga dihapus dari perangkat.",
+        "Isian Anda tetap di perangkat sampai Anda menghapusnya. Anda dapat menghapus lembar jam kerja, lokasi kerja, dan shift satu per satu, atau semua data sekaligus di “Setelan”. Jika Anda menghapus aplikasi, datanya juga dihapus dari perangkat. Hanya catatan tentang lembar gratis yang tetap ada, lihat “Pembelian di aplikasi”.",
         "Salinan yang Anda buat sebelumnya tidak terpengaruh: PDF yang dibagikan, email yang dikirim, file cadangan, dan cadangan perangkat. Shift di kalender ponsel dihapus oleh aplikasi saat Anda menonaktifkan kalender di aplikasi atau menghapus semua data. Jika Anda hanya menghapus aplikasinya, shift tetap ada di kalender."
       ]
     },

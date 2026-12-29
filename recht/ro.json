@@ -156,7 +156,7 @@
       "titel": "Cumpărarea în aplicație",
       "absaetze": [
         "Prima fișă de pontaj din aplicație și o fișă goală pentru tipărit sunt gratuite. Versiunea completă se cumpără prin App Store sau Google Play. Aplicația întreabă acolo prețul și dacă ai cumpărat versiunea completă. Această interogare are loc între dispozitivul tău și Apple sau Google, nu printr-un server al nostru. Fișele tale de pontaj nu sunt transmise.",
-        "Pe dispozitiv, aplicația reține dacă versiunea completă este cumpărată și dacă fișa de pontaj gratuită și fișa goală gratuită au fost folosite. Informația rămâne și dacă ștergi toate datele, ca să nu îți pierzi cumpărarea. Dispare când ștergi aplicația. Accesul la ea este necesar pentru ca aplicația să facă ceea ce îi ceri (§ 25 alin. 2 nr. 2 TDDDG, lege germană)."
+        "Pe dispozitiv, aplicația reține dacă versiunea completă este cumpărată și dacă fișa de pontaj gratuită și fișa goală gratuită au fost folosite. Informația rămâne și dacă ștergi toate datele, ca să nu îți pierzi cumpărarea. Nota despre cumpărare dispare când ștergi aplicația. Nota că fișele gratuite au fost folosite rămâne pe dispozitiv chiar dacă ștergi aplicația: pe iPhone în Portchei (Keychain), pe Android la Serviciile Google Play. Altfel ar fi din nou gratuite după fiecare reinstalare. Această notă nu conține date despre tine, iar noi nu o primim. Accesul la ea este necesar pentru ca aplicația să facă ceea ce îi ceri (§ 25 alin. 2 nr. 2 TDDDG, lege germană)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Cât timp rămân datele",
       "absaetze": [
-        "Înregistrările tale rămân pe dispozitiv până le ștergi. Poți șterge separat fișe de pontaj, locuri de muncă și ture sau, în „Setări”, toate datele deodată. Și dacă ștergi aplicația, datele ei sunt șterse de pe dispozitiv.",
+        "Înregistrările tale rămân pe dispozitiv până le ștergi. Poți șterge separat fișe de pontaj, locuri de muncă și ture sau, în „Setări”, toate datele deodată. Și dacă ștergi aplicația, datele ei sunt șterse de pe dispozitiv. Rămâne doar nota despre fișele gratuite, vezi „Cumpărarea în aplicație”.",
         "Fac excepție copiile pe care le-ai creat înainte: PDF-uri partajate, e-mailuri trimise, fișiere cu copii de siguranță și copii de siguranță ale dispozitivului. Aplicația șterge turele din calendarul telefonului tău când dezactivezi calendarul în aplicație sau când ștergi toate datele. Dacă ștergi doar aplicația, ele rămân în calendar."
       ]
     },

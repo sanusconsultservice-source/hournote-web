@@ -156,7 +156,7 @@
       "titel": "Zakup w aplikacji",
       "absaetze": [
         "Pierwsza karta pracy w aplikacji i jedna pusta karta do wydruku są bezpłatne. Pełną wersję kupujesz przez App Store lub Google Play. Aplikacja pyta tam o cenę i o to, czy pełna wersja została kupiona. To zapytanie odbywa się między Twoim urządzeniem a Apple lub Google, nie przez nasz serwer. Twoje karty pracy nie są przy tym przesyłane.",
-        "Na urządzeniu aplikacja zapamiętuje, czy kupiono pełną wersję oraz czy wykorzystano bezpłatną kartę pracy i bezpłatną pustą kartę. Ta informacja pozostaje także po usunięciu wszystkich danych, aby Twój zakup nie przepadł. Znika, gdy usuniesz aplikację. Dostęp do niej jest konieczny, aby aplikacja robiła to, czego od niej oczekujesz (§ 25 ust. 2 nr 2 TDDDG, ustawa niemiecka)."
+        "Na urządzeniu aplikacja zapamiętuje, czy kupiono pełną wersję oraz czy wykorzystano bezpłatną kartę pracy i bezpłatną pustą kartę. Ta informacja pozostaje także po usunięciu wszystkich danych, aby Twój zakup nie przepadł. Informacja o zakupie znika, gdy usuniesz aplikację. Informacja, że bezpłatne karty zostały wykorzystane, pozostaje na urządzeniu także po usunięciu aplikacji: na iPhonie w Pęku kluczy, na Androidzie w Usługach Google Play. Inaczej po każdej ponownej instalacji byłyby znowu bezpłatne. Ta informacja nie zawiera żadnych danych o Tobie i my jej nie otrzymujemy. Dostęp do niej jest konieczny, aby aplikacja robiła to, czego od niej oczekujesz (§ 25 ust. 2 nr 2 TDDDG, ustawa niemiecka)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Jak długo dane pozostają",
       "absaetze": [
-        "Twoje wpisy pozostają na urządzeniu, dopóki ich nie usuniesz. Możesz usuwać pojedyncze karty pracy, miejsca pracy i zmiany albo w „Ustawieniach” wszystkie dane naraz. Także po usunięciu aplikacji jej dane znikają z urządzenia.",
+        "Twoje wpisy pozostają na urządzeniu, dopóki ich nie usuniesz. Możesz usuwać pojedyncze karty pracy, miejsca pracy i zmiany albo w „Ustawieniach” wszystkie dane naraz. Także po usunięciu aplikacji jej dane znikają z urządzenia. Pozostaje tylko informacja o bezpłatnych kartach, zobacz „Zakup w aplikacji”.",
         "Nie dotyczy to kopii utworzonych wcześniej: udostępnionych plików PDF, wysłanych e-maili, plików kopii zapasowej i kopii zapasowych urządzenia. Zmiany w kalendarzu telefonu aplikacja usuwa, gdy wyłączysz kalendarz w aplikacji lub usuniesz wszystkie dane. Jeśli usuniesz tylko aplikację, pozostaną w kalendarzu."
       ]
     },

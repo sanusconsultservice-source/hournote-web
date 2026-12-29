@@ -156,7 +156,7 @@
       "titel": "Achat dans l’app",
       "absaetze": [
         "La première feuille d’heures dans l’app et une feuille vierge à imprimer sont gratuites. La version complète s’achète via l’App Store ou Google Play. L’app y demande le prix et si vous avez acheté la version complète. Cette demande se fait entre votre appareil et Apple ou Google, sans passer par un serveur de notre part. Vos feuilles d’heures ne sont pas transmises.",
-        "L’app retient sur votre appareil si la version complète a été achetée et si la feuille d’heures gratuite et la feuille vierge gratuite ont été utilisées. Cela est conservé même si vous supprimez toutes les données, afin que votre achat ne soit pas perdu. Cela disparaît lorsque vous désinstallez l’app. Cet accès est nécessaire pour que l’app fasse ce que vous attendez d’elle (§ 25, al. 2, n° 2 TDDDG)."
+        "L’app retient sur votre appareil si la version complète a été achetée et si la feuille d’heures gratuite et la feuille vierge gratuite ont été utilisées. Cela est conservé même si vous supprimez toutes les données, afin que votre achat ne soit pas perdu. La mention de l’achat disparaît lorsque vous désinstallez l’app. La mention indiquant que les feuilles gratuites ont été utilisées reste sur l’appareil même si vous désinstallez l’app : sur iPhone dans le Trousseau, sur Android auprès des services Google Play. Sinon, elles seraient de nouveau gratuites après chaque réinstallation. Cette mention ne contient aucune information sur vous et nous ne la recevons pas. Cet accès est nécessaire pour que l’app fasse ce que vous attendez d’elle (§ 25, al. 2, n° 2 TDDDG)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Durée de conservation des données",
       "absaetze": [
-        "Vos saisies restent sur l’appareil jusqu’à ce que vous les supprimiez. Vous pouvez supprimer des feuilles d’heures, lieux de travail et services un par un, ou toutes les données en une fois sous « Réglages ». Si vous désinstallez l’app, ses données sont également supprimées de l’appareil.",
+        "Vos saisies restent sur l’appareil jusqu’à ce que vous les supprimiez. Vous pouvez supprimer des feuilles d’heures, lieux de travail et services un par un, ou toutes les données en une fois sous « Réglages ». Si vous désinstallez l’app, ses données sont également supprimées de l’appareil. Seule la mention des feuilles gratuites est conservée, voir « Achat dans l’app ».",
         "Ne sont pas concernées les copies que vous avez créées auparavant : PDF partagés, e-mails envoyés, fichiers de sauvegarde et sauvegardes de l’appareil. L’app supprime les services du calendrier de votre téléphone si vous désactivez le calendrier dans l’app ou si vous supprimez toutes les données. Si vous désinstallez seulement l’app, ils restent dans le calendrier."
       ]
     },

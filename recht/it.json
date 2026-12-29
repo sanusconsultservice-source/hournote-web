@@ -156,7 +156,7 @@
       "titel": "Acquisto nell’app",
       "absaetze": [
         "Il primo foglio ore nell’app e un foglio in bianco da stampare sono gratuiti. La versione completa si acquista tramite l’App Store o Google Play. L’app chiede lì il prezzo e se hai acquistato la versione completa. Questa richiesta avviene tra il tuo dispositivo e Apple o Google, non tramite un nostro server. I tuoi fogli ore non vengono trasmessi.",
-        "Sul tuo dispositivo l’app ricorda se la versione completa è stata acquistata e se il foglio ore gratuito e il foglio in bianco gratuito sono già stati usati. Questa informazione resta anche se elimini tutti i dati, così il tuo acquisto non va perso. Scompare quando rimuovi l’app. L’accesso a essa è necessario perché l’app faccia ciò che le chiedi (§ 25, comma 2, n. 2 TDDDG, legge tedesca)."
+        "Sul tuo dispositivo l’app ricorda se la versione completa è stata acquistata e se il foglio ore gratuito e il foglio in bianco gratuito sono già stati usati. Questa informazione resta anche se elimini tutti i dati, così il tuo acquisto non va perso. La nota sull’acquisto scompare quando rimuovi l’app. La nota che i fogli gratuiti sono già stati usati resta sul dispositivo anche se rimuovi l’app: su iPhone nel Portachiavi, su Android presso Google Play Services. Altrimenti tornerebbero gratuiti dopo ogni reinstallazione. Questa nota non contiene dati su di te e noi non la riceviamo. L’accesso a essa è necessario perché l’app faccia ciò che le chiedi (§ 25, comma 2, n. 2 TDDDG, legge tedesca)."
       ]
     },
     {
@@ -171,7 +171,7 @@
     {
       "titel": "Per quanto tempo restano i dati",
       "absaetze": [
-        "I tuoi dati restano sul dispositivo finché non li elimini. Puoi eliminare singoli fogli ore, luoghi di lavoro e turni oppure, in “Impostazioni”, tutti i dati in una volta. Anche quando rimuovi l’app, i suoi dati vengono eliminati dal dispositivo.",
+        "I tuoi dati restano sul dispositivo finché non li elimini. Puoi eliminare singoli fogli ore, luoghi di lavoro e turni oppure, in “Impostazioni”, tutti i dati in una volta. Anche quando rimuovi l’app, i suoi dati vengono eliminati dal dispositivo. Resta solo la nota sui fogli gratuiti, vedi “Acquisto nell’app”.",
         "Fanno eccezione le copie che hai creato prima: PDF condivisi, e-mail inviate, file di backup e backup del dispositivo. L’app elimina i turni dal calendario del telefono se disattivi il calendario nell’app o se elimini tutti i dati. Se rimuovi soltanto l’app, i turni restano nel calendario."
       ]
     },
