@@ -118,7 +118,7 @@ ${inhalt(t, w, link, sprache)}
 const stores = (t, w, sprache) => {
   const apple = STORES.apple && `<a href="${STORES.apple}" rel="noopener"><img src="${w}img/badges/appstore-${sprache}.svg" alt="${t.storeApple}" height="48"></a>`;
   const google = STORES.google && `<a href="${STORES.google}" rel="noopener"><img src="${w}img/badges/googleplay-${sprache}.svg" alt="${t.storeGoogle}" height="48"></a>`;
-  return `<p class="stores">${apple}${google}</p>${STORES.apple ? '' : `\n    <p class="klein unter-stores">${t.start.appleFehlt}</p>`}`;
+  return `<p class="stores">${apple}${google}</p>`;
 };
 
 const bild = (t, w, sprache, id, alt = t.start.bilder[id], art = 'loading="lazy"') =>
