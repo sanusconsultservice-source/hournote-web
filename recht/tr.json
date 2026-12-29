@@ -72,6 +72,10 @@
         "Profil: ad, meslek, şirket, telefon numarası, personel numarası ve araç plakası.",
         "Çalışma yerleri: ad, adres, telefon numarası, bölüm veya masraf yeri, pozisyonuyla birlikte ilgili kişi, saat dilimi ve mesafe.",
         "Çalışma çizelgeleri: tarih, başlangıç, bitiş ve molalar, vardiyanın adı, notlar ve açtığınız alanlar, örneğin iş yolu, yol süresi, nöbet bekleme, iş emri, yapılan işler ve malzeme.",
+        "Vardiya planı ve izin: saatleri ve çalışma yeriyle planlanan vardiyalar, boş günler, yıllık izin, mesai karşılığı izin, kendi devamsızlık türleriniz, izin hakkınız ve bunlara yazdığınız notlar.",
+        "Hastalık günleri, yalnızca siz girerseniz. Bunlar sağlığınızla ilgili bilgilerdir. Yalnızca kendi takibinize yarar; PDF’de, widget’ta, bildirimlerde ve telefonunuzun takviminde yer almaz.",
+        "Kişiler: işverenlerin, ilgili kişilerin ve alıcıların adı, görevi, telefon numarası ve e-posta adresi, ayrıca bölümler ve teslim süreleri.",
+        "Süre kaydı ve gönderme: işleyen bir kaydın başlangıcı ve molaları ile hangi çizelgeyi ne zaman hangi adrese gönderdiğiniz.",
         "Masraflar ve fotoğraflar: bir harcamanın tarihi, amacı, tutarı ve para birimi, fişlerin, biten işin ve kâğıt çizelgelerin fotoğrafları ve fotoğraf altına yazdıklarınız.",
         "Ekip: ortak bir çalışma çizelgesine yazdığınız kişilerin adları ve çalışma süreleri.",
         "Sözleşme bilgileri: girdiyseniz hedef saatler, zamlar ve resmî tatiller. Uygulama bunlardan yalnızca sizin kendi özetinizi hesaplar. PDF’de yer almazlar.",
@@ -108,6 +112,7 @@
       "titel": "Başka kişilere ait bilgiler",
       "absaetze": [
         "Bir çalışma çizelgesinde başkalarına ait bilgiler bulunabilir, örneğin saatlerinizi onaylayan kişinin adı, görevi ve imzası. Yalnızca çalışma çizelgesi için gerekli olanı girin. Bu bilgilerden siz, mesleki kullanımda duruma göre şirketiniz de sorumludur.",
+        "Kişileri yalnızca çalışma çizelgeleriniz için gerektiği kadar kaydedin, tercihen iş adreslerini.",
         "Bir ekip için çalışma çizelgesi tutuyorsanız, orada iş arkadaşlarınızın adları ve çalışma süreleri yer alır. Buna izniniz olup olmadığını önceden şirketinizle netleştirin ve çizelgeyi yalnızca ilgili yere verin.",
         "Kimsenin izinsiz fotoğrafını çekmeyin ve müşteri belgeleri ya da fotoğraf çekmenin yasak olduğu alanlar gibi gizli şeyleri fotoğraflamayın.",
         "Hastalar, bakım evi sakinleri veya müşteriler hakkında çalışma çizelgesine ait olmayan bilgiler girmeyin."
@@ -117,16 +122,19 @@
       "titel": "Bir şey paylaştığınızda, yazdırdığınızda veya yedeklediğinizde",
       "absaetze": [
         "Paylaşırken uygulama hazır PDF’yi seçtiğiniz uygulamaya verir, örneğin bir e-posta programına veya WhatsApp’a. Yazdırırken PDF cihazınızın yazdırma hizmetine gider. O andan itibaren ilgili sağlayıcının ve alıcının kuralları geçerlidir.",
+        "E-postayla gönderirken uygulama, e-posta programınızı alıcı, konu, metin ve PDF ile açar. Göndermeyi kendiniz yaparsınız. Uygulamanın posta kutunuza erişimi yoktur ve hiçbir e-postayı okumaz.",
         "Çalışma yeri nüshasında iş yolu, evden uzakta geçen süre, personel numarası, araç plakası, masraflar ve fotoğraflar bulunmaz. Şirket nüshasında bunlar vardır. Çizelgede bir ekip varsa iki nüsha da ekiptekilerin adlarını ve çalışma sürelerini içerir.",
-        "“Verileri yedekle” ile tüm girdileri, imzaları ve fotoğrafları içeren bir dosya oluşturursunuz. Bu dosya şifrelenmemiştir. Onu güvendiğiniz bir yerde saklayın."
+        "“Verileri yedekle” ile tüm girdileri, imzaları ve fotoğrafları içeren bir dosya oluşturursunuz. Bu dosya şifrelenmemiştir. Onu güvendiğiniz bir yerde saklayın. Yalnızca yedekleme sırasında bir parola belirlerseniz korunur."
       ]
     },
     {
       "titel": "İzinler ve bildirimler",
       "absaetze": [
-        "Uygulama bildirim iznini ancak bir hatırlatmayı açtığınızda ister. Hatırlatmaları sunucu olmadan cihazınız kendisi planlar. Bildirimde çalışma yerinin adı yazar. Cihazınızın ayarına göre bu ad kilit ekranında görülebilir.",
-        "Uygulama kamerayı ve fotoğrafları yalnızca bir fotoğraf eklediğinizde kullanır. Cihaza göre bu sırada kamera izni istenir. Uygulama konuma, mikrofona ve kişilere erişmez.",
-        "Bunu açarsanız uygulama yalnızca Face ID, Touch ID, parmak izi veya cihazınızın koduyla açılır. Kontrolü işletim sistemi yapar. Uygulama yalnızca kontrolün başarılı olup olmadığını öğrenir, yüz veya parmak izi verisi almaz."
+        "Uygulama bildirim iznini ancak bir hatırlatmayı açtığınızda ister. Hatırlatmaları sunucu olmadan cihazınız kendisi planlar. Bildirimde vardiya, saat, çalışma yeri ve işveren yazabilir. Cihazınızın ayarına göre bunlar kilit ekranında görülebilir.",
+        "Uygulama kamerayı ve fotoğrafları yalnızca bir fotoğraf eklediğinizde kullanır. Cihaza göre bu sırada kamera izni istenir. Uygulama konuma, mikrofona ve cihazınızın adres defterine erişmez.",
+        "Bunu açarsanız uygulama yalnızca Face ID, Touch ID, parmak izi veya cihazınızın koduyla açılır. Kontrolü işletim sistemi yapar. Uygulama yalnızca kontrolün başarılı olup olmadığını öğrenir, yüz veya parmak izi verisi almaz.",
+        "Takvim: Uygulama takviminize erişim iznini yalnızca siz bunu açarsanız ister. Vardiyalarınızı oraya girer ve yalnızca kendi oluşturduğu etkinlikleri değiştirir veya siler. Çalışma yeri ve izin yalnızca siz seçerseniz eklenir. Diğer etkinlikleri değerlendirmez ve hiçbir yere aktarmaz. Takvim bir hesaba aitse, örneğin Apple, Google veya şirketinizdeki bir hesaba, cihazınız vardiyaları oraya da aktarır. Bu takvimi gören herkes onları da görür.",
+        "Widget: Ana ekranınıza yerleştirirseniz sonraki vardiyanız, haftanın saatleri ve işleyen süre kaydı, uygulama kilitli olsa bile orada açıkça görünür. Çalışma yerini yalnızca siz açarsanız gösterir."
       ]
     },
     {
@@ -140,7 +148,8 @@
       "absaetze": [
         "Uygulamayı Apple’ın App Store’undan veya Google Play’den alırsınız. İndirme, ödeme ve güncelleme sırasında ilgili işletmeci hesabınız, ödeme bilgileri ve zaman gibi verileri işler. Bundan kendisi sorumludur. Apple’ın (apple.com/legal/privacy) ve Google’ın (policies.google.com/privacy) gizlilik kuralları geçerlidir.",
         "İşletmecilerden satış raporları alırız ve tek tek siparişlerde, örneğin bir iade için, sipariş numarası, zaman, tutar ve ülke gibi bilgileri görebiliriz. Hesap veya kart numarası gibi ödeme bilgilerini almayız. Hukuki dayanaklar GDPR md. 6 fıkra 1 bent b (sözleşme) ve bent c’dir (vergi yükümlülükleri).",
-        "Cihazınızda tanılama verilerinin uygulama geliştiricileriyle paylaşılmasına izin verdiyseniz Apple ve Google bize çökme raporları sunar. Bunlar cihaz modeli ve işletim sistemi sürümü gibi teknik bilgiler içerir, çalışma çizelgesi içermez. Hukuki dayanak, hatasız bir uygulamaya yönelik meşru menfaatimizdir (GDPR md. 6 fıkra 1 bent f). Bunu cihazınızın ayarlarından dilediğiniz zaman kapatabilirsiniz."
+        "Cihazınızda tanılama verilerinin uygulama geliştiricileriyle paylaşılmasına izin verdiyseniz Apple ve Google bize çökme raporları sunar. Bunlar cihaz modeli ve işletim sistemi sürümü gibi teknik bilgiler içerir, çalışma çizelgesi içermez. Hukuki dayanak, hatasız bir uygulamaya yönelik meşru menfaatimizdir (GDPR md. 6 fıkra 1 bent f). Bunu cihazınızın ayarlarından dilediğiniz zaman kapatabilirsiniz.",
+        "Uygulamayı değerlendirirseniz yorumunuzu Apple’a veya Google’a verirsiniz. Bunun penceresi, imzalı bir çalışma çizelgesi paylaştıktan sonra kendiliğinden çıkabilir. Uygulama, pencereyi doldurup doldurmadığınızı öğrenmez. Yayımlanan yorumları herkes gibi okuyabilir ve yanıtlayabiliriz."
       ]
     },
     {
@@ -154,6 +163,7 @@
       "titel": "Bize yazdığınızda",
       "absaetze": [
         "Bize e-posta yazarsanız size yanıt vermek için adresinizi ve içeriği işleriz. Hukuki dayanak, konu satın almanızsa GDPR md. 6 fıkra 1 bent b, diğer durumlarda GDPR md. 6 fıkra 1 bent f’dir. Meşru menfaatimiz soruları yanıtlamak ve uygulamayı geliştirmektir.",
+        "E-postayı uygulamanın içinden açarsanız uygulama sürümü, cihaz modeli, işletim sistemi ve dil içinde yazılıdır. Bir satın almadan cayarsanız bunların yerine adınızı ve belirtirseniz sipariş numarasını içerir. Her şeyi önceden görür ve e-postayı kendiniz gönderirsiniz.",
         "E-posta kutumuz Google’dadır (Gmail). Bu sırada veriler ABD’ye aktarılabilir. Ayrıntılar Google’ın gizlilik politikasındadır (policies.google.com/privacy).",
         "Mesajları, artık gerek duymadığımızda ve yasal bir saklama süresi engel olmadığında sileriz. Lütfen bize doldurulmuş çalışma çizelgesi göndermeyin."
       ]
@@ -162,7 +172,7 @@
       "titel": "Verilerin saklanma süresi",
       "absaetze": [
         "Girdileriniz siz silene kadar cihazda kalır. Çalışma çizelgelerini, çalışma yerlerini ve vardiyaları tek tek veya “Ayarlar” bölümünden tüm verileri bir kerede silebilirsiniz. Uygulamayı kaldırdığınızda da uygulamanın verileri cihazdan silinir.",
-        "Daha önce oluşturduğunuz kopyalar bunun dışındadır: paylaşılan PDF’ler, yedek dosyaları ve cihaz yedekleri."
+        "Daha önce oluşturduğunuz kopyalar bunun dışındadır: paylaşılan PDF’ler, gönderilen e-postalar, yedek dosyaları ve cihaz yedekleri. Uygulamada takvimi kapatırsanız veya tüm verileri silerseniz uygulama vardiyaları telefonunuzun takviminden siler. Yalnızca uygulamayı kaldırırsanız takvimde kalırlar."
       ]
     },
     {

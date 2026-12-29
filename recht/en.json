@@ -72,6 +72,10 @@
         "Profile: name, job title, company, phone number, staff number and vehicle registration.",
         "Workplaces: name, address, phone number, department or cost centre, contact person and position, time zone and distance.",
         "Timesheets: date, start, end and breaks, name of the shift, notes and the fields you switch on, such as travel distance, travel time, on-call time, job, work done and materials.",
+        "Shift plan and leave: planned shifts with times and workplace, days off, holidays, time off in lieu, your own types of absence, your holiday entitlement and your notes on them.",
+        "Sick days only if you enter them. These are details about your health. They serve only your own overview and appear neither in the PDF nor in the widget, in notifications or in your phone's calendar.",
+        "Contacts: name, role, phone number and email address of employers, contact persons and recipients, plus departments and submission deadlines.",
+        "Time recording and sending: start and breaks of a running recording, and when you sent which timesheet to which address.",
         "Expenses and photos: date, purpose, amount and currency of an expense, photos of receipts, of your work and of paper timesheets, and your captions.",
         "Team: names and working hours of the people you put on a shared timesheet.",
         "Contract details: target hours, extra pay and public holidays, if you enter them. The app uses them only to calculate your own overview. They do not appear in the PDF.",
@@ -108,6 +112,7 @@
       "titel": "Details about other people",
       "absaetze": [
         "A timesheet may contain details about others, such as the name, role and signature of the person who confirms your hours. Only enter what the timesheet needs. You are responsible for these details, and for professional use possibly your company as well.",
+        "Only save contacts you need for your timesheets, ideally business addresses.",
         "If you keep a timesheet for a team, it contains the names and working hours of your colleagues. Check with your company beforehand that you may do this, and only pass the timesheet on to those it is meant for.",
         "Do not photograph anyone without their consent or anything confidential, such as customer documents or areas where photography is prohibited.",
         "Do not enter details about patients, residents or customers that do not belong on a timesheet."
@@ -117,16 +122,19 @@
       "titel": "When you share, print or back up",
       "absaetze": [
         "When you share, the app hands the finished PDF to the app you choose, for example an email app or WhatsApp. When you print, it goes to your device's print service. From then on the terms of that provider and of the recipient apply.",
+        "When you send by email, the app opens your email program with recipient, subject, text and PDF. You have to send it yourself. The app has no access to your mailbox and does not read any emails.",
         "The copy for the workplace contains no travel distance, time away, staff number, vehicle registration, expenses or photos. The copy for your company includes them. If there is a team on the timesheet, both copies contain its names and working hours.",
-        "“Back up data” creates a file with all entries, signatures and photos. It is not encrypted. Keep it in a place you trust."
+        "“Back up data” creates a file with all entries, signatures and photos. It is not encrypted. Keep it in a place you trust. It is only protected if you set a password when backing up."
       ]
     },
     {
       "titel": "Permissions and notifications",
       "absaetze": [
-        "The app asks for permission to send notifications only when you switch on a reminder. Your device schedules the reminders itself, without a server. The notification shows the name of the workplace. Depending on your device settings it is visible on the lock screen.",
-        "The app uses the camera and photos only when you add a photo. Depending on your device, you will be asked for permission to use the camera. The app does not access your location, microphone or contacts.",
-        "If you turn this on, the app only opens with Face ID, Touch ID, a fingerprint or your device passcode. The operating system carries out the check. The app only learns whether it was passed and does not receive any face or fingerprint data."
+        "The app asks for permission to send notifications only when you switch on a reminder. Your device schedules the reminders itself, without a server. The notification can show the shift, the time, the workplace and the employer. Depending on your device settings this is visible on the lock screen.",
+        "The app uses the camera and photos only when you add a photo. Depending on your device, you will be asked for permission to use the camera. The app does not access your location, your microphone or your device's address book.",
+        "If you turn this on, the app only opens with Face ID, Touch ID, a fingerprint or your device passcode. The operating system carries out the check. The app only learns whether it was passed and does not receive any face or fingerprint data.",
+        "Calendar: the app asks for access to your calendar only if you switch this on. It enters your shifts there and changes or deletes only events it created itself. Workplace and holidays are added only if you choose so. It does not evaluate other events or send them anywhere. If the calendar belongs to an account, for example with Apple, Google or your company, your device transfers the shifts there as well. Anyone who can see that calendar can then see them too.",
+        "Widget: if you put it on your home screen, your next shift, the hours of the week and a running time recording are openly visible there, even when the app is locked. It shows the workplace only if you switch this on."
       ]
     },
     {
@@ -140,7 +148,8 @@
       "absaetze": [
         "You get the app from Apple's App Store or from Google Play. When you download, pay and update, the store operator processes data such as your customer account, payment details and time. The operator is responsible for this. The privacy policies of Apple (apple.com/legal/privacy) and Google (policies.google.com/privacy) apply.",
         "The operators give us sales reports, and we can see details of individual orders such as order number, time, amount and country, for example to handle a refund. We do not receive payment details such as account or card numbers. The legal bases are Art. 6 (1) (b) GDPR (contract) and (c) GDPR (tax obligations).",
-        "If you have allowed your device to share diagnostic data with app developers, Apple and Google provide us with crash reports. They contain technical details such as device model and operating system version, but no timesheets. The legal basis is our legitimate interest in an app that works properly (Art. 6 (1) (f) GDPR). You can switch this off in your device settings at any time."
+        "If you have allowed your device to share diagnostic data with app developers, Apple and Google provide us with crash reports. They contain technical details such as device model and operating system version, but no timesheets. The legal basis is our legitimate interest in an app that works properly (Art. 6 (1) (f) GDPR). You can switch this off in your device settings at any time.",
+        "If you rate the app, you submit your review to Apple or Google. The window for this may appear by itself after you share a signed timesheet. The app does not learn whether you completed it. We can read and answer published reviews like everyone else."
       ]
     },
     {
@@ -154,6 +163,7 @@
       "titel": "When you write to us",
       "absaetze": [
         "If you send us an email, we process your address and the content in order to reply. The legal basis is Art. 6 (1) (b) GDPR if it concerns your purchase, otherwise Art. 6 (1) (f) GDPR. Our legitimate interest is to answer enquiries and improve the app.",
+        "If you open the email from within the app, the app version, device model, operating system and language are already filled in. If you withdraw from a purchase, it contains your name instead and, if you provide it, the order number. You see everything beforehand and send the email yourself.",
         "Our mailbox is hosted by Google (Gmail). Data may be transferred to the USA. Details are in Google's privacy policy (policies.google.com/privacy).",
         "We delete messages as soon as we no longer need them and no statutory retention period applies. Please do not send us completed timesheets."
       ]
@@ -162,7 +172,7 @@
       "titel": "How long the data is kept",
       "absaetze": [
         "Your entries stay on the device until you delete them. You can delete individual timesheets, workplaces and shifts, or all data at once under “Settings”. If you remove the app, its data is deleted from the device as well.",
-        "This does not affect copies you made earlier: shared PDFs, backup files and device backups."
+        "This does not affect copies you made earlier: shared PDFs, sent emails, backup files and device backups. The app deletes shifts from your phone's calendar when you switch off the calendar in the app or delete all data. If you only remove the app, they stay in the calendar."
       ]
     },
     {

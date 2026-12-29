@@ -72,6 +72,10 @@
         "Profilo: nome, mansione, azienda, numero di telefono, matricola e targa.",
         "Luoghi di lavoro: nome, indirizzo, numero di telefono, reparto o centro di costo, persona di riferimento con la sua posizione, fuso orario e distanza.",
         "Fogli ore: data, inizio, fine e pause, nome del turno, note e i campi che attivi, per esempio tragitto, tempo di viaggio, reperibilità, commessa, lavori svolti e materiale.",
+        "Piano turni e ferie: turni programmati con orari e luogo di lavoro, giorni liberi, ferie, riposo compensativo, assenze di tipo personale, le ferie che ti spettano e le tue note.",
+        "Giorni di malattia, solo se li inserisci. Sono dati sulla tua salute. Servono soltanto al tuo riepilogo personale e non compaiono nel PDF, nel widget, nelle notifiche o nel calendario del telefono.",
+        "Contatti: nome, funzione, numero di telefono e indirizzo e-mail di aziende, referenti e destinatari, oltre a reparti e scadenze di consegna.",
+        "Registrazione del tempo e invio: inizio e pause di una registrazione in corso e quando hai inviato quale foglio ore a quale indirizzo.",
         "Spese e foto: data, motivo, importo e valuta di una spesa, foto di ricevute, del lavoro finito e di fogli ore cartacei, con le tue didascalie.",
         "Squadra: nomi e orari di lavoro delle persone che inserisci in un foglio ore comune.",
         "Dati del contratto: ore previste, maggiorazioni e festività, se li inserisci. L’app li usa solo per calcolare il tuo riepilogo personale. Nel PDF non compaiono.",
@@ -108,6 +112,7 @@
       "titel": "Dati di altre persone",
       "absaetze": [
         "Su un foglio ore possono esserci dati di altre persone, per esempio nome, funzione e firma di chi conferma i tuoi orari. Inserisci solo ciò che serve per il foglio ore. Di questi dati sei responsabile tu e, in caso di uso professionale, eventualmente anche la tua azienda.",
+        "Salva i contatti solo se ti servono per i tuoi fogli ore, preferibilmente indirizzi di lavoro.",
         "Se compili un foglio ore per una squadra, vi compaiono nomi e orari di lavoro di colleghe e colleghi. Chiarisci prima con la tua azienda se puoi farlo e consegna il foglio solo a chi è destinato.",
         "Non fotografare nessuno senza consenso né cose riservate, per esempio documenti dei clienti o aree in cui è vietato fotografare.",
         "Non inserire dati di pazienti, ospiti di strutture o clienti che non devono comparire su un foglio ore."
@@ -117,16 +122,19 @@
       "titel": "Quando condividi, stampi o fai un backup",
       "absaetze": [
         "Quando condividi, l’app passa il PDF pronto all’app che scegli, per esempio un programma di posta o WhatsApp. Quando stampi, il PDF va al servizio di stampa del dispositivo. Da quel momento valgono le regole del rispettivo fornitore e del destinatario.",
+        "Se invii per e-mail, l’app apre il tuo programma di posta con destinatario, oggetto, testo e PDF. L’invio devi farlo tu. L’app non ha accesso alla tua casella di posta e non legge nessuna e-mail.",
         "La copia per il luogo di lavoro non contiene tragitto, assenza da casa, matricola e targa, né spese e foto. La copia per l’azienda li contiene. Se sul foglio c’è una squadra, entrambe le copie ne contengono i nomi e gli orari di lavoro.",
-        "Con “Esegui backup” crei un file con tutti i dati, le firme e le foto. Il file non è cifrato. Conservalo in un luogo di cui ti fidi."
+        "Con “Esegui backup” crei un file con tutti i dati, le firme e le foto. Il file non è cifrato. Conservalo in un luogo di cui ti fidi. È protetto solo se imposti una password durante il backup."
       ]
     },
     {
       "titel": "Autorizzazioni e notifiche",
       "absaetze": [
-        "L’app chiede il permesso per le notifiche solo quando attivi un promemoria. I promemoria li programma il tuo dispositivo, senza server. Nella notifica compare il nome del luogo di lavoro. A seconda delle impostazioni del dispositivo, può essere visibile sulla schermata di blocco.",
-        "L’app usa fotocamera e foto solo quando aggiungi una foto. A seconda del dispositivo, ti viene chiesto il permesso per la fotocamera. L’app non accede a posizione, microfono e contatti.",
-        "Se lo attivi, l’app si apre solo con Face ID, Touch ID, impronta digitale o il codice del dispositivo. La verifica la fa il sistema operativo. L’app viene a sapere solo se è riuscita e non riceve dati del volto né delle impronte."
+        "L’app chiede il permesso per le notifiche solo quando attivi un promemoria. I promemoria li programma il tuo dispositivo, senza server. Nella notifica possono comparire turno, ora, luogo di lavoro e azienda. A seconda delle impostazioni del dispositivo, questi dati possono essere visibili sulla schermata di blocco.",
+        "L’app usa fotocamera e foto solo quando aggiungi una foto. A seconda del dispositivo, ti viene chiesto il permesso per la fotocamera. L’app non accede a posizione, microfono e rubrica del dispositivo.",
+        "Se lo attivi, l’app si apre solo con Face ID, Touch ID, impronta digitale o il codice del dispositivo. La verifica la fa il sistema operativo. L’app viene a sapere solo se è riuscita e non riceve dati del volto né delle impronte.",
+        "Calendario: l’app chiede l’accesso al tuo calendario solo se attivi questa funzione. Vi inserisce i tuoi turni e modifica o elimina solo gli eventi che ha creato lei. Il luogo di lavoro e le ferie si aggiungono solo se lo scegli tu. Non analizza gli altri eventi e non li trasmette da nessuna parte. Se il calendario appartiene a un account, per esempio di Apple, di Google o della tua azienda, il tuo dispositivo trasmette i turni anche lì. Chi vede quel calendario vede quindi anche i turni.",
+        "Widget: se lo metti nella schermata Home, mostra in modo visibile a tutti il tuo prossimo turno, le ore della settimana e una registrazione del tempo in corso, anche quando l’app è bloccata. Mostra il luogo di lavoro solo se attivi questa opzione."
       ]
     },
     {
@@ -140,7 +148,8 @@
       "absaetze": [
         "Ricevi l’app tramite l’App Store di Apple o Google Play. Durante il download, il pagamento e l’aggiornamento il rispettivo gestore tratta dati, per esempio il tuo account, i dati di pagamento e l’orario. Ne è responsabile il gestore stesso. Valgono le norme sulla privacy di Apple (apple.com/legal/privacy) e di Google (policies.google.com/privacy).",
         "Dai gestori riceviamo rapporti di vendita e per i singoli ordini possiamo vedere dati come numero d’ordine, orario, importo e paese, per esempio per un rimborso. Non riceviamo dati di pagamento come numeri di conto o di carta. Le basi giuridiche sono l’art. 6, par. 1, lett. b) GDPR (contratto) e lett. c) GDPR (obblighi fiscali).",
-        "Se sul tuo dispositivo hai consentito di condividere i dati di diagnostica con gli sviluppatori, Apple e Google ci mettono a disposizione i rapporti sugli arresti anomali. Contengono dati tecnici come il modello del dispositivo e la versione del sistema operativo, ma nessun foglio ore. La base giuridica è il nostro legittimo interesse a un’app senza errori (art. 6, par. 1, lett. f) GDPR). Puoi disattivarlo in qualsiasi momento nelle impostazioni del dispositivo."
+        "Se sul tuo dispositivo hai consentito di condividere i dati di diagnostica con gli sviluppatori, Apple e Google ci mettono a disposizione i rapporti sugli arresti anomali. Contengono dati tecnici come il modello del dispositivo e la versione del sistema operativo, ma nessun foglio ore. La base giuridica è il nostro legittimo interesse a un’app senza errori (art. 6, par. 1, lett. f) GDPR). Puoi disattivarlo in qualsiasi momento nelle impostazioni del dispositivo.",
+        "Se valuti l’app, consegni la recensione ad Apple o a Google. La finestra può comparire da sola dopo che hai condiviso un foglio ore firmato. L’app non viene a sapere se l’hai compilata. Possiamo leggere le recensioni pubblicate e rispondere, come chiunque altro."
       ]
     },
     {
@@ -154,6 +163,7 @@
       "titel": "Quando ci scrivi",
       "absaetze": [
         "Se ci scrivi un’e-mail, trattiamo il tuo indirizzo e il contenuto per risponderti. La base giuridica è l’art. 6, par. 1, lett. b) GDPR se si tratta del tuo acquisto, altrimenti l’art. 6, par. 1, lett. f) GDPR. Il nostro legittimo interesse è rispondere alle richieste e migliorare l’app.",
+        "Se apri l’e-mail dall’app, la versione dell’app, il modello del dispositivo, il sistema operativo e la lingua sono già indicati. Se recedi da un acquisto, contiene invece il tuo nome e, se lo indichi, il numero d’ordine. Vedi tutto prima e invii tu l’e-mail.",
         "La nostra casella di posta è presso Google (Gmail). In questo caso i dati possono essere trasferiti negli Stati Uniti. Maggiori informazioni sono nelle norme sulla privacy di Google (policies.google.com/privacy).",
         "Eliminiamo i messaggi appena non ci servono più e se nessun obbligo di conservazione previsto dalla legge lo impedisce. Non inviarci fogli ore compilati."
       ]
@@ -162,7 +172,7 @@
       "titel": "Per quanto tempo restano i dati",
       "absaetze": [
         "I tuoi dati restano sul dispositivo finché non li elimini. Puoi eliminare singoli fogli ore, luoghi di lavoro e turni oppure, in “Impostazioni”, tutti i dati in una volta. Anche quando rimuovi l’app, i suoi dati vengono eliminati dal dispositivo.",
-        "Fanno eccezione le copie che hai creato prima: PDF condivisi, file di backup e backup del dispositivo."
+        "Fanno eccezione le copie che hai creato prima: PDF condivisi, e-mail inviate, file di backup e backup del dispositivo. L’app elimina i turni dal calendario del telefono se disattivi il calendario nell’app o se elimini tutti i dati. Se rimuovi soltanto l’app, i turni restano nel calendario."
       ]
     },
     {
