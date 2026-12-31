@@ -1,0 +1,366 @@
+{
+  "name": "Suomi",
+  "ort": "fi_FI",
+  "untertitel": "Tuntilistat, allekirjoitus paikan päällä",
+  "zumInhalt": "Siirry sisältöön",
+  "sprache": "Kieli",
+  "menue": "Sivut",
+  "nav": {
+    "start": "Etusivu",
+    "support": "Tuki",
+    "datenschutz": "Tietosuoja",
+    "impressum": "Julkaisijan tiedot",
+    "agb": "Käyttöehdot"
+  },
+  "start": {
+    "titel": "HourNote: täytä tuntilista, hanki allekirjoitus ja lähetä PDF",
+    "beschreibung": "HourNote on tuntilistasovellus kaikille, jotka työskentelevät vaihtuvissa työkohteissa. Merkitse työaika, hanki allekirjoitus paikan päällä ja jaa PDF. 9,99 € kerran, ei tilausta.",
+    "h1": "Tuntilistasi, allekirjoitettuna saman tien paikan päällä",
+    "lead": "Merkitse aikasi, hanki allekirjoitus puhelimella ja lähetä valmis tuntilista PDF-tiedostona. Kaikille, jotka työskentelevät vaihtuvissa työkohteissa.",
+    "kurz": [
+      "9,99 € kerran, ei tilausta",
+      "Ensimmäinen tuntilista ilmaiseksi",
+      "Tiedot puhelimessasi, ilman tiliä"
+    ],
+    "bilder": {
+      "start": "Etusivu, jolla näkyvät viikon tunnit",
+      "zettel": "Tuntilista, jossa näkyvät päivät ja viikon summa",
+      "unterschrift": "Allekirjoitus sormella",
+      "vorschau": "Valmiin PDF-tiedoston esikatselu"
+    },
+    "bilderHinweis": "Kuvat ovat sovelluksesta. Kaikki nimet ja ajat ovat keksittyjä.",
+    "wegTitel": "Näin se toimii",
+    "weg": [
+      [
+        "Merkitse",
+        "Alku, loppu ja tauko riittävät. Samanlaiset päivät täytät kerralla, ja sovellus laskee tunnit yhteen, myös yövuoroissa. ”Tarkista viikko” näyttää ennen allekirjoitusta, mitä vielä puuttuu."
+      ],
+      [
+        "Hanki allekirjoitus",
+        "Sinä ja työkohde allekirjoitatte sormella puhelimella. Sen jälkeen tuntilista on lukittu."
+      ],
+      [
+        "Lähetä eteenpäin",
+        "Lähetä PDF sähköpostilla tai WhatsAppilla tai tulosta se. Oma tuntilistasi jää arkistoon."
+      ]
+    ],
+    "kannTitel": "Mitä HourNote osaa",
+    "kann": [
+      [
+        "orte",
+        "Useita työkohteita",
+        "Lisää ne kerran ja käytä aina uudelleen. Viikko useassa kohteessa mahtuu yhteiseen tuntilistaan tai erillisiin."
+      ],
+      [
+        "felder",
+        "Kaikille toimialoille",
+        "Hoiva, rakentaminen, tekniikka, siivous, vartiointi ja muut: otat käyttöön vain tarvitsemasi kentät, kuten tilauksen, materiaalit tai ajoajan."
+      ],
+      [
+        "zwei",
+        "Kaksi kappaletta",
+        "Yritys saa kaikki tiedot. Työkohde saa tuntilistan ilman työmatkaa, henkilöstönumeroa, rekisterinumeroa, kuluja ja kuvia."
+      ],
+      [
+        "belege",
+        "Kulut ja kuvat",
+        "Kulut, joista on kuitin kuva, ja kuvat työn tuloksesta tulevat liitteiksi yrityksesi PDF-tiedostoon."
+      ],
+      [
+        "team",
+        "Tiimin tuntilista",
+        "Yksi tuntilista usealle henkilölle samassa työkohteessa, esimerkiksi rakennustyömaalla."
+      ],
+      [
+        "ueber",
+        "Ylityöt ja lisät",
+        "Merkitse sovittu työaika ja lisät sopimuksestasi. Sovellus laskee sen jälkeen ylityösi ja lisiin oikeuttavat tunnit."
+      ],
+      [
+        "monat",
+        "Kuukausi ja vuosi",
+        "Sovittu työaika, ylityöt sekä yö-, sunnuntai- ja pyhätunnit kaavioineen. Näin vertaat helposti palkkalaskelmaan."
+      ],
+      [
+        "glocke",
+        "Muistutukset",
+        "Halutessasi puhelimesi muistuttaa seuraavasta työvuorosta, puuttuvista ajoista ja allekirjoituksista sekä palautuksen määräajoista."
+      ],
+      [
+        "papier",
+        "Myös paperilla",
+        "Tulosta tyhjä tuntilista ja täytä se käsin. Valmiin paperisen tuntilistan tallennat kuvana."
+      ]
+    ],
+    "planTitel": "Suunnittele, kirjaa, seuraa",
+    "plan": [
+      [
+        "zeit",
+        "Kirjaa työaika",
+        "Alku, tauko ja loppu yhdellä napautuksella. Käynnissä oleva kirjaus säilyy, vaikka sulkisit sovelluksen."
+      ],
+      [
+        "plan",
+        "Työvuorolista",
+        "Omat työvuorot väreineen ja lyhenteineen. Kopioit päiviä ja kokonaisia viikkoja esikatselun kautta, ja työvuorolista esitäyttää uudet tuntilistat. Tavallisen viikon tallennat malliksi ja käytät myöhemmin uudelleen."
+      ],
+      [
+        "urlaub",
+        "Loma ja ylityövapaa",
+        "Lomaoikeus, siirretyt päivät ja jäljellä oleva loma yhdellä silmäyksellä. Lisäksi ylityövapaa ja omat poissaolotyypit."
+      ],
+      [
+        "kalender",
+        "Kalenterissa",
+        "Halutessasi työvuorosi näkyvät myös puhelimesi kalenterissa. Kun muutat vuoroa, merkintä muuttuu mukana."
+      ],
+      [
+        "widget",
+        "Aloitusnäytöllä",
+        "Widget näyttää seuraavan työvuorosi, viikon tunnit ja paljonko sovitusta työajasta vielä puuttuu."
+      ],
+      [
+        "versand",
+        "Lähetetty hetkessä",
+        "Vastaanottaja, aihe ja teksti ovat tallessa. Näet PDF-tiedoston ja vastaanottajan vielä kerran ja vahvistat jokaisen lähetyksen itse."
+      ]
+    ],
+    "datenTitel": "Tietosi ovat puhelimessasi",
+    "datenText": "Ei tiliä, ei omaa palvelinta meillä, ei mainoksia, ei seurantaa. Emme näe merkintöjäsi. Eteenpäin menee vain se, minkä itse jaat, tulostat tai varmuuskopioit.",
+    "datenLink": "Lue tietosuojaseloste",
+    "preisTitel": "9,99 € kerran, ei tilausta",
+    "frei": "Ilmainen",
+    "freiPunkte": [
+      "Ensimmäinen tuntilistasi allekirjoituksineen ja PDF-tiedostoineen",
+      "Yksi tyhjä tuntilista tulostettavaksi",
+      "Työvuorolista, tilastot ja varmuuskopio",
+      "Merkintöjesi katselu, muuttaminen, jakaminen ja poistaminen"
+    ],
+    "voll": "Täysversio",
+    "preis": "9,99 €",
+    "einmalig": "kertamaksu",
+    "vollPunkte": [
+      "Niin monta tuntilistaa kuin haluat",
+      "Niin monta työkohdetta viikossa kuin haluat",
+      "Niin monta tyhjää tuntilistaa tulostettavaksi kuin haluat",
+      "Maksat kerran, ei tilausta"
+    ],
+    "preisFuss": "Hinta Saksassa. Muissa maissa se voi olla eri. Kauppa näyttää tarkan hinnan ennen ostoa.",
+    "mehr": "Usein kysyttyä ja yhteystiedot"
+  },
+  "support": {
+    "titel": "HourNoten tuki",
+    "beschreibung": "Apua HourNoten käyttöön: usein kysyttyä ostamisesta, käytöstä ja varmuuskopiosta sekä yhteystiedot.",
+    "h1": "Tuki",
+    "lead": "Täältä löydät vastauksia usein kysyttyihin kysymyksiin. Jos omaasi ei ole, kirjoita meille.",
+    "rolle": "Perustaja · Sanus Consult",
+    "motivation": "Olen itse kokenut, miten ikävää on olla yritysten paperisten tuntilistojen varassa. Välillä lista puuttui, välillä se piti ensin metsästää jostakin. Tunnen siis heikkoudet omasta kokemuksesta. Siksi päätin kehittää HourNoten.",
+    "email": "Sähköposti",
+    "telefon": "Puhelin",
+    "land": "Saksa",
+    "hinweis": "Virhetilanteessa meitä auttavat laitteesi malli, käyttöjärjestelmän versio ja lyhyt kuvaus siitä, milloin virhe ilmenee. Älä lähetä meille täytettyjä tuntilistoja.",
+    "faqTitel": "Usein kysyttyä",
+    "faq": [
+      [
+        "Ostaminen ja hinta",
+        [
+          [
+            "Mitä HourNote maksaa?",
+            "HourNote maksaa 9,99 € kerran. Maksat yhden kerran ja käytät täysversiota sen jälkeen ilman lisäkuluja; tilausta ei ole. Sitä ennen voit kokeilla sovellusta ilmaiseksi. Hinta koskee Saksaa. Muissa maissa se voi olla eri, ja kauppa näyttää sen ennen ostoa."
+          ],
+          [
+            "Mikä on ilmaista?",
+            "Lataaminen, ensimmäinen tuntilistasi ja yksi tyhjä tuntilista tulostettavaksi. Ensimmäinen tuntilista kattaa yhden viikon yhdessä työkohteessa, allekirjoituksineen ja PDF-tiedostoineen."
+          ],
+          [
+            "Mitä voin käyttää jatkossakin ostamatta?",
+            "Kaikkea merkitsemääsi voit aina katsoa, muuttaa, jakaa, varmuuskopioida ja poistaa. Myös työvuorolista, loma, tilastot, muistutukset, kalenteri ja widget pysyvät ilmaisina. Täysversion tarvitset jokaista uutta tuntilistaa varten, myös toista työkohdetta varten samalla viikolla, sekä uusia tulostettavia tyhjiä tuntilistoja varten."
+          ],
+          [
+            "Sain uuden puhelimen. Pitääkö minun ostaa uudelleen?",
+            "Ei, kunhan käytät samaa tiliä samassa kaupassa. Avaa ”Asetukset” › ”Täysversio” ja napauta ”Palauta ostos”. Ostosta ei voi siirtää Applen ja Googlen välillä."
+          ],
+          [
+            "Miten saan rahani takaisin?",
+            "Kauppa käsittelee oston. Siksi pyydät hyvitystä Applelta osoitteessa reportaproblem.apple.com tai Google Play -tililläsi. Jos se ei onnistu, kirjoita meille."
+          ]
+        ]
+      ],
+      [
+        "Tuntilista ja allekirjoitus",
+        [
+          [
+            "Miten työkohde allekirjoittaa?",
+            "Anna puhelimesi hetkeksi toiselle. Henkilö kirjoittaa nimensä ja allekirjoittaa sormella. Jos teillä käy vain paperi, tulosta tuntilista ja siirrä se sitten arkistoon valitsemalla ”Allekirjoitettu paperilla”."
+          ],
+          [
+            "Hyväksyykö yritykseni puhelimella tehdyn allekirjoituksen?",
+            "Siitä päättää yrityksesi. Kysy asiasta mieluiten ennen ensimmäistä työvuoroa. Jos yritys vaatii allekirjoituksen paperilla, voit tulostaa jokaisen tuntilistan."
+          ],
+          [
+            "Voinko vielä muuttaa allekirjoitettua tuntilistaa?",
+            "Kyllä, valitsemalla ”Muuta”. Allekirjoitettu versio säilyy. Aloitat uuden version, joka molempien osapuolten on allekirjoitettava uudelleen. Näin allekirjoitus vastaa aina tuntilistan aikoja."
+          ],
+          [
+            "Miten sovellus laskee yövuorot ja tauot?",
+            "Jos loppu on ennen alkua, työvuoro jatkuu yli puolenyön. Se lasketaan sille päivälle, jona se alkoi. Tauot merkitset kestona tai kellonaikoina, ja ne vähennetään."
+          ],
+          [
+            "Laskeeko sovellus ylityöt ja lisät?",
+            "Kyllä, niillä arvoilla, jotka itse merkitset työsopimuksestasi tai työehtosopimuksestasi. Sovellus ei ehdota suuruuksia eikä tarkista niitä. Se laskee tunteja, ei rahaa. Tästä ei näy mitään PDF-tiedostossa, yhteenveto on vain sinulle."
+          ],
+          [
+            "Voinko kuvata paperisen tuntilistan?",
+            "Kyllä. Tallennat kuvan oikean viikon ja työkohteen kohdalle. Sovellus ei lue siitä tietoja. Merkitse tunnit itse, jotta summa ja kuukausikatsaus pitävät paikkansa."
+          ],
+          [
+            "Miten lähetän tuntilistoja sähköpostilla?",
+            "Kohdassa ”Viikko” › ”Lähetä sähköpostilla”. Valitset tuntilistat ja vastaanottajan ja näet ennen lähettämistä, mitä kenellekin menee. Sitten sähköpostiohjelmasi avautuu, ja lähetät viestin itse. Vastaanottajat tallennat kohdassa ”Asetukset” › ”Yhteystiedot ja suosikit”."
+          ],
+          [
+            "Pitääkö kaikki merkitä uudelleen joka viikko?",
+            "Ei. Sovellus ehdottaa usein käyttämiäsi työkohteita, työvuoroja ja taukoja. Mitään ei merkitä ennen kuin napautat sitä. Usein tarvitsemasi merkitset tähdellä kohdassa ”Yhteystiedot ja suosikit”, ja se on jokaisessa valinnassa ensimmäisenä."
+          ],
+          [
+            "Mihin ammatteihin sovellus on tarkoitettu?",
+            "Kaikille, jotka vahvistuttavat tuntinsa vaihtuvissa työkohteissa. Kohdassa ”Asetukset” valitset toimialasi, ja sopivat kentät ovat käytössä. Jokaista kenttää voi muuttaa erikseen."
+          ],
+          [
+            "Voinko tallentaa tavallisen viikon?",
+            "Kyllä. Avaa tuntilista ja napauta ”Tallenna malliviikoksi”. Mukaan tulevat vain ajat, tauot ja työkohteet, eivät koskaan allekirjoitukset tai kuitit. Kohdassa ”Työvuorolista” › ”Malliviikot” lisäät viikon uudelleen. Ajat lasketaan tehdyiksi vasta, kun olet tarkistanut ne."
+          ],
+          [
+            "Mistä huomaan, puuttuuko tuntilistasta jotakin?",
+            "Napauta tuntilistassa ”Tarkista viikko”. Siellä näkyvät puuttuvat tiedot, päällekkäiset ajat ja poikkeamat suunnitelmasta. Yrityksesi vaatimat tiedot merkitset kohtaan ”Asetukset” › ”Yhteystiedot ja suosikit” työnantajan tietoihin."
+          ]
+        ]
+      ],
+      [
+        "Työvuorolista ja työajan kirjaus",
+        [
+          [
+            "Miten työvuorolista toimii?",
+            "Avaa aloitussivulla ”Työvuorolista” ja merkitse työvuorosi. Valitsemalla ”Kopioi päiviä” siirrät päiviä, viikkoja tai koko vuorokierron, myös useita kertoja. Sovellus esitäyttää niistä uudet tuntilistat. Jos jokin päivä oli erilainen, muutat vain sitä."
+          ],
+          [
+            "Voinko antaa työajan juosta?",
+            "Kyllä, valitsemalla aloitussivulla ”Kirjaa työaika”. Napautat alussa, tauolla ja lopussa. Aika jatkuu, vaikka sulkisit sovelluksen tai käynnistäisit puhelimen uudelleen. Lopuksi tarkistat kaiken ja merkitset sen tuntilistaan."
+          ],
+          [
+            "Miten seuraan lomaani?",
+            "Avaa kohdassa ”Työvuorolista” sivu ”Loma ja ylityövapaa” ja merkitse, kuinka monta päivää sinulle kuuluu. Sovellus laskee, mitä on jäljellä. Määrän löydät sopimuksestasi, sovellus ei ehdota sitä."
+          ],
+          [
+            "Kuka näkee, jos merkitsen sairauspäiviä?",
+            "Vain sinä. Tieto on vapaaehtoinen, eikä se näy PDF-tiedostossa, widgetissä eikä kalenterissa."
+          ],
+          [
+            "Miten työvuoroni saa puhelimen kalenteriin?",
+            "Kohdassa ”Asetukset” › ”Puhelimesi kalenteri” otat sen käyttöön ja valitset kalenterin. Jos muutat työvuoroa sovelluksessa, myös tapahtuma muuttuu. Kalenterissa tehdyt muutokset eivät siirry sovellukseen. Jos kalenterisi synkronoituu tilin kanssa, esimerkiksi Applen tai Googlen, työvuorot näkyvät myös siellä."
+          ],
+          [
+            "Onko widgetiä?",
+            "Kyllä, sekä iPhonelle että Androidille. Pidä sormea kotinäytöllä ja valitse widgeteistä HourNote. Se näyttää seuraavan työvuorosi ja viikon tunnit. Myös kotinäyttöäsi katsova näkee ne. Widget näyttää työkohteen vain, jos otat sen käyttöön."
+          ],
+          [
+            "Saanko tuntini taulukkona?",
+            "Kyllä. Avaa ”Tilastot” ja napauta ”Jaa taulukkona”. Taulukko avautuu Excelissä tai Numbersissa ja sisältää jokaisen työvuoron."
+          ]
+        ]
+      ],
+      [
+        "Tiedot ja varmuuskopio",
+        [
+          [
+            "Pysyvätkö tietoni puhelimessa?",
+            "Kyllä. Merkintäsi tallennetaan puhelimeesi, eikä niitä siirretä meille. Tiliä ei ole eikä meillä ole palvelinta, joten emme näe niitä. Eteenpäin annetaan vain se, minkä itse jaat, tulostat tai varmuuskopioit. Jos puhelimessasi on käytössä Applen tai Googlen laitevarmuuskopiointi, merkinnät voivat sisältyä siihen."
+          ],
+          [
+            "Voinko lukita sovelluksen?",
+            "Kyllä. Kohdassa ”Asetukset” otat käyttöön Face ID:n, Touch ID:n, sormenjäljen tai laitteesi pääsykoodin. Sovellus kysyy sitä silloin avattaessa ja tauon jälkeen."
+          ],
+          [
+            "Miten varmuuskopioin tuntilistani?",
+            "Napauta kohdassa ”Asetukset” valintaa ”Varmuuskopioi tiedot” ja säilytä tiedosto paikassa, johon luotat. Tiedostoa ei ole salattu, ja se sisältää myös allekirjoitukset ja valokuvat. Se on suojattu vain, jos annat varmuuskopioidessasi salasanan."
+          ],
+          [
+            "Miten siirryn uuteen puhelimeen?",
+            "Varmuuskopioi tietosi vanhalla laitteella, siirrä tiedosto uudelle ja napauta siellä kohdassa ”Asetukset” valintaa ”Palauta varmuuskopio”. Jos sinulla on täysversio, palauta siellä ensin ostoksesi. Muuten vain ilmainen tuntilista palautuu."
+          ],
+          [
+            "Mitä tapahtuu, jos poistan sovelluksen?",
+            "Silloin myös merkintäsi poistetaan laitteelta. Tee ensin varmuuskopio."
+          ]
+        ]
+      ],
+      [
+        "Laitteet ja kielet",
+        [
+          [
+            "Millä laitteilla HourNote toimii?",
+            "iPhonessa ja iPadissa käyttöjärjestelmän versiosta 16 alkaen ja Android-laitteissa versiosta Android 8 alkaen."
+          ],
+          [
+            "Voinko suurentaa tekstiä?",
+            "Kyllä, laitteesi asetuksissa kohdassa näyttö tai esteettömyys. Sovellus käyttää samaa kokoa."
+          ],
+          [
+            "En saa muistutuksia. Mistä se johtuu?",
+            "Ota ne käyttöön kohdassa ”Asetukset” › ”Muistutukset” ja salli sovelluksen ilmoitukset laitteesi asetuksissa. Virransäästötila voi viivästyttää niitä."
+          ],
+          [
+            "Millä kielillä HourNote on saatavilla?",
+            "45 kielellä, samoilla kuin tämä sivusto. PDF-tiedoston kielen valitset erikseen sovelluksen kielestä."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Mihin ammatteihin sovellus on tarkoitettu?",
+      "Kaikille, jotka vahvistuttavat tuntinsa vaihtuvissa työkohteissa. Kohdassa ”Asetukset” valitset toimialasi, ja sopivat kentät ovat käytössä. Jokaista kenttää voi muuttaa erikseen."
+    ],
+    "krank": [
+      "Kuka näkee, jos merkitsen sairauspäiviä?",
+      "Vain sinä. Tieto on vapaaehtoinen, eikä se näy PDF-tiedostossa, widgetissä eikä kalenterissa."
+    ],
+    "widgetOrt": "Widget näyttää työkohteen vain, jos otat sen käyttöön."
+  },
+  "datenschutz": {
+    "titel": "HourNoten tietosuojaseloste",
+    "beschreibung": "HourNote-sovelluksen ja tämän sivuston tietosuojaseloste.",
+    "h1": "Tietosuojaseloste",
+    "lead": "Se koskee HourNote-sovellusta ja tätä sivustoa."
+  },
+  "impressum": {
+    "titel": "HourNoten julkaisijan tiedot",
+    "beschreibung": "HourNote-sovelluksen ja tämän sivuston julkaisijan tiedot.",
+    "h1": "Julkaisijan tiedot",
+    "lead": "Ne koskevat HourNote-sovellusta ja tätä sivustoa."
+  },
+  "agb": {
+    "titel": "HourNote: Käyttöehdot",
+    "beschreibung": "HourNote: Ilmainen käyttö ja täysversio, Ostaminen ja maksaminen, Peruuttamisohje, Peruuttamislomakkeen malli.",
+    "h1": "Käyttöehdot"
+  },
+  "webDatenschutz": {
+    "titel": "Tämä sivusto",
+    "absaetze": [
+      "Sivusto sijaitsee GitHub Pages -palvelussa, jonka tarjoaa GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Yhdysvallat. Kun avaat sivun, GitHub käsittelee lokeissa teknisesti välttämättömiä tietoja, kuten IP-osoitteesi, ajankohdan, avatun sivun, selaimen ja käyttöjärjestelmän.",
+      "Tämä on tarpeen sivuston näyttämiseksi ja turvalliseksi ylläpitämiseksi. Oikeusperusteena on oikeutettu etumme (yleisen tietosuoja-asetuksen 6 artiklan 1 kohdan f alakohta). Emme voi vaikuttaa lokien laajuuteen emmekä säilytysaikaan. Tällöin tietoja voi siirtyä Yhdysvaltoihin. Lisätietoja on GitHubin tietosuojaselosteessa (docs.github.com/site-policy).",
+      "Sivusto ei aseta evästeitä, ei mittaa käyntejä eikä lataa fontteja, kuvia tai skriptejä muilta palveluntarjoajilta. Vasta kun napautat linkkiä vieraalle sivulle, sovelletaan sen ehtoja."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Linkit",
+    "absaetze": [
+      "Tällä sivustolla on linkkejä muiden palveluntarjoajien sivuille. Niiden sisällöstä vastaavat kyseiset palveluntarjoajat. Kun lisäsimme linkit, lainvastaisuuksia ei ollut havaittavissa. Jos saamme tietää sellaisesta, poistamme linkin."
+    ]
+  },
+  "fehlt": {
+    "titel": "Sivua ei löytynyt",
+    "text": "Tätä sivua ei (enää) ole.",
+    "link": "Etusivulle"
+  },
+  "storeApple": "Lataa HourNote App Storesta",
+  "storeGoogle": "Lataa HourNote Google Playsta"
+}

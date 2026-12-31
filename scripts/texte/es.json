@@ -33,7 +33,7 @@
     "weg": [
       [
         "Anotar",
-        "Bastan el inicio, el fin y la pausa. Los días iguales los rellenas de una vez y la app suma las horas, también en turnos de noche."
+        "Bastan el inicio, el fin y la pausa. Los días iguales los rellenas de una vez y la app suma las horas, también en turnos de noche. Con «Revisar la semana» ves antes de firmar qué falta todavía."
       ],
       [
         "Pedir la firma",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Plan de turnos",
-        "Tus propios turnos con color y abreviatura. Copias días y semanas enteras con vista previa, y el plan rellena las nuevas hojas de horas."
+        "Tus propios turnos con color y abreviatura. Copias días y semanas enteras con vista previa, y el plan rellena las nuevas hojas de horas. Guardas una semana típica como modelo y la vuelves a aplicar más adelante."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "¿En qué idiomas está disponible HourNote?",
-            "En 25 idiomas, los mismos que esta web. El idioma del PDF se elige por separado del idioma de la app."
+            "En 45 idiomas, los mismos que esta web. El idioma del PDF se elige por separado del idioma de la app."
           ]
         ]
       ]

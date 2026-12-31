@@ -33,7 +33,7 @@
     "weg": [
       [
         "Zapsat",
-        "Stačí začátek, konec a přestávka. Stejné dny vyplníte najednou. Hodiny sečte aplikace, i u nočních směn."
+        "Stačí začátek, konec a přestávka. Stejné dny vyplníte najednou. Hodiny sečte aplikace, i u nočních směn. „Zkontrolovat týden“ vám před podpisem ukáže, co ještě chybí."
       ],
       [
         "Nechat podepsat",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Plán směn",
-        "Vlastní směny s barvou a zkratkou. Dny i celé týdny kopírujete s náhledem a plán předvyplní nové výkazy práce."
+        "Vlastní směny s barvou a zkratkou. Dny i celé týdny kopírujete s náhledem a plán předvyplní nové výkazy práce. Typický týden si uložíte jako vzor a později ho znovu použijete."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "V jakých jazycích HourNote je?",
-            "Ve 25 jazycích, stejných jako tento web. Jazyk PDF volíte nezávisle na jazyku aplikace."
+            "Ve 45 jazycích, stejných jako tento web. Jazyk PDF volíte nezávisle na jazyku aplikace."
           ]
         ]
       ]

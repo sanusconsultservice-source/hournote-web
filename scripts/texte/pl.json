@@ -33,7 +33,7 @@
     "weg": [
       [
         "Wpisz",
-        "Wystarczą początek, koniec i przerwa. Takie same dni wypełnisz za jednym razem. Aplikacja sumuje godziny, także przy nocnych zmianach."
+        "Wystarczą początek, koniec i przerwa. Takie same dni wypełnisz za jednym razem. Aplikacja sumuje godziny, także przy nocnych zmianach. „Sprawdź tydzień” pokazuje przed podpisem, czego jeszcze brakuje."
       ],
       [
         "Zbierz podpis",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Grafik",
-        "Własne zmiany z kolorem i skrótem. Dni i całe tygodnie kopiujesz z podglądem, a grafik wypełnia nowe karty pracy."
+        "Własne zmiany z kolorem i skrótem. Dni i całe tygodnie kopiujesz z podglądem, a grafik wypełnia nowe karty pracy. Typowy tydzień zapisujesz jako wzór i później wpisujesz go ponownie."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "W jakich językach jest HourNote?",
-            "W 25 językach, tych samych co ta strona. Język pliku PDF wybierasz niezależnie od języka aplikacji."
+            "W 45 językach, tych samych co ta strona. Język pliku PDF wybierasz niezależnie od języka aplikacji."
           ]
         ]
       ]

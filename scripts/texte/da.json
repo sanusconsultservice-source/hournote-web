@@ -1,0 +1,366 @@
+{
+  "name": "Dansk",
+  "ort": "da_DK",
+  "untertitel": "Timesedler, underskrevet på stedet",
+  "zumInhalt": "Gå til indhold",
+  "sprache": "Sprog",
+  "menue": "Sider",
+  "nav": {
+    "start": "Start",
+    "support": "Support",
+    "datenschutz": "Privatliv",
+    "impressum": "Udgiveroplysninger",
+    "agb": "Vilkår og betingelser"
+  },
+  "start": {
+    "titel": "HourNote: udfyld, få underskrevet og send din timeseddel som PDF",
+    "beschreibung": "HourNote er appen til timesedler for alle, der arbejder skiftende steder. Indtast din arbejdstid, få den underskrevet på stedet, og del den som PDF. 9,99 € én gang, intet abonnement.",
+    "h1": "Din timeseddel, underskrevet med det samme på stedet",
+    "lead": "Indtast dine tider, få dem underskrevet på telefonen, og send den færdige timeseddel som PDF. For alle, der arbejder skiftende steder.",
+    "kurz": [
+      "9,99 € én gang, intet abonnement",
+      "Første timeseddel er gratis",
+      "Data på din telefon, uden konto"
+    ],
+    "bilder": {
+      "start": "Startside med ugens timer",
+      "zettel": "Timeseddel med dage og ugens sum",
+      "unterschrift": "Underskrift med fingeren",
+      "vorschau": "Forhåndsvisning af den færdige PDF"
+    },
+    "bilderHinweis": "Billeder fra appen. Alle navne og tider er opdigtede.",
+    "wegTitel": "Sådan gør du",
+    "weg": [
+      [
+        "Indtast",
+        "Start, slut og pause er nok. Ens dage udfylder du på én gang, og appen lægger timerne sammen, også ved nattevagter. “Tjek ugen” viser dig før underskriften, hvad der stadig mangler."
+      ],
+      [
+        "Få den underskrevet",
+        "Du og arbejdsstedet skriver under med fingeren på telefonen. Derefter er timesedlen låst."
+      ],
+      [
+        "Send videre",
+        "Send PDF’en via e-mail eller WhatsApp, eller udskriv den. Din egen timeseddel bliver i arkivet."
+      ]
+    ],
+    "kannTitel": "Det kan HourNote",
+    "kann": [
+      [
+        "orte",
+        "Flere arbejdssteder",
+        "Opret dem én gang, og brug dem igen og igen. En uge med flere steder kan stå på én fælles timeseddel eller på hver sin."
+      ],
+      [
+        "felder",
+        "Til alle brancher",
+        "Pleje, byggeri, teknik, rengøring, sikkerhed og mere: Du slår kun de felter til, du har brug for, f.eks. ordre, materiale eller køretid."
+      ],
+      [
+        "zwei",
+        "To udgaver",
+        "Din virksomhed får alle oplysninger. Arbejdsstedet får timesedlen uden vej til arbejde, medarbejdernummer, nummerplade, udlæg og fotos."
+      ],
+      [
+        "belege",
+        "Udlæg og fotos",
+        "Udlæg med fotograferet bilag og billeder af det færdige arbejde kommer med som bilag i PDF’en til din virksomhed."
+      ],
+      [
+        "team",
+        "Timeseddel til teamet",
+        "Én timeseddel til flere personer på samme arbejdssted, for eksempel på en byggeplads."
+      ],
+      [
+        "ueber",
+        "Overarbejde og tillæg",
+        "Indtast normtimer og tillæg fra din kontrakt. Så tæller appen dit overarbejde og dine timer med tillæg."
+      ],
+      [
+        "monat",
+        "Måned og år",
+        "Normtimer, overarbejde, nat-, søndags- og helligdagstimer med diagrammer. Så er det let at sammenligne med lønsedlen."
+      ],
+      [
+        "glocke",
+        "Påmindelser",
+        "Hvis du vil, minder din telefon dig om næste vagt, manglende tider og underskrifter og om afleveringsfrister."
+      ],
+      [
+        "papier",
+        "Også på papir",
+        "Udskriv en tom timeseddel, og udfyld den i hånden. En udfyldt papirseddel gemmer du som foto."
+      ]
+    ],
+    "planTitel": "Planlæg, registrer, få overblik",
+    "plan": [
+      [
+        "zeit",
+        "Registrer tid",
+        "Start, pause og slut med et tryk. En igangværende registrering bliver bevaret, også når du lukker appen."
+      ],
+      [
+        "plan",
+        "Vagtplan",
+        "Egne vagter med farve og forkortelse. Dage og hele uger kopierer du med forhåndsvisning, og planen udfylder nye timesedler på forhånd. En typisk uge gemmer du som standarduge og indsætter den igen senere."
+      ],
+      [
+        "urlaub",
+        "Ferie og afspadsering",
+        "Ferieret, overførte dage og resterende ferie på et øjeblik. Dertil afspadsering og egne typer fravær."
+      ],
+      [
+        "kalender",
+        "I kalenderen",
+        "Hvis du vil, står dine vagter også i telefonens kalender. Ændrer du en vagt, ændres aftalen også."
+      ],
+      [
+        "widget",
+        "På startskærmen",
+        "Widgetten viser din næste vagt, ugens timer og hvad der mangler til normen."
+      ],
+      [
+        "versand",
+        "Hurtigt sendt",
+        "Modtager, emne og tekst er gemt. Du ser PDF og modtager en gang til og bekræfter selv hver afsendelse."
+      ]
+    ],
+    "datenTitel": "Dine data ligger på din telefon",
+    "datenText": "Ingen konto, ingen server hos os, ingen reklamer, ingen sporing. Vi kan ikke se dine indtastninger. Kun det, du selv deler, udskriver eller sikkerhedskopierer, gives videre.",
+    "datenLink": "Læs privatlivspolitikken",
+    "preisTitel": "9,99 € én gang, intet abonnement",
+    "frei": "Gratis",
+    "freiPunkte": [
+      "Din første timeseddel, med underskrifter og PDF",
+      "Én tom timeseddel til udskrift",
+      "Vagtplan, statistik og sikkerhedskopi",
+      "Se, ændre, dele og slette det, du har indtastet"
+    ],
+    "voll": "Fuld version",
+    "preis": "9,99 €",
+    "einmalig": "én gang",
+    "vollPunkte": [
+      "Så mange timesedler, du vil",
+      "Så mange arbejdssteder om ugen, du vil",
+      "Så mange tomme timesedler til udskrift, du vil",
+      "Betal én gang, intet abonnement"
+    ],
+    "preisFuss": "Pris i Tyskland. I andre lande kan den være anderledes. Butikken viser dig den nøjagtige pris, før du køber.",
+    "mehr": "Ofte stillede spørgsmål og kontakt"
+  },
+  "support": {
+    "titel": "Support til HourNote",
+    "beschreibung": "Hjælp til HourNote: ofte stillede spørgsmål om køb, brug og sikkerhedskopi samt kontakt.",
+    "h1": "Support",
+    "lead": "Her finder du svar på ofte stillede spørgsmål. Er dit ikke med, så skriv til os.",
+    "rolle": "Grundlægger · Sanus Consult",
+    "motivation": "Jeg har selv oplevet, hvor ubehageligt det er at være afhængig af virksomhedernes papirsedler. Nogle gange manglede sedlen, andre gange måtte jeg først finde en. Jeg kender altså svaghederne af egen erfaring. Derfor besluttede jeg at udvikle HourNote.",
+    "email": "E-mail",
+    "telefon": "Telefon",
+    "land": "Tyskland",
+    "hinweis": "Ved en fejl hjælper det os at kende din telefonmodel, styresystemets version og en kort beskrivelse af, hvornår fejlen opstår. Send os venligst ikke udfyldte timesedler.",
+    "faqTitel": "Ofte stillede spørgsmål",
+    "faq": [
+      [
+        "Køb og pris",
+        [
+          [
+            "Hvad koster HourNote?",
+            "HourNote koster 9,99 € én gang. Du betaler én gang og bruger derefter den fulde version uden flere udgifter; der er intet abonnement. Inden da kan du prøve appen gratis. Prisen gælder for Tyskland. I andre lande kan den være anderledes, og butikken viser den, før du køber."
+          ],
+          [
+            "Hvad er gratis?",
+            "Download af appen, din første timeseddel og én tom timeseddel til udskrift. Den første timeseddel dækker én uge på ét arbejdssted, med underskrifter og PDF."
+          ],
+          [
+            "Hvad kan jeg fortsat bruge uden at købe?",
+            "Alt det, du har indtastet, kan du altid se, ændre, dele, sikkerhedskopiere og slette. Også vagtplan, ferie, statistik, påmindelser, kalender og widget er fortsat gratis. Du skal bruge den fulde version til hver yderligere timeseddel, også til et andet arbejdssted i samme uge, og til flere tomme timesedler til udskrift."
+          ],
+          [
+            "Jeg har fået ny telefon. Skal jeg købe igen?",
+            "Nej, så længe du bruger samme konto i samme butik. Åbn “Indstillinger” › “Fuld version”, og tryk på “Gendan køb”. Købet kan ikke overføres mellem Apple og Google."
+          ],
+          [
+            "Hvordan får jeg mine penge tilbage?",
+            "Butikken håndterer købet. Derfor søger du om refusion hos Apple på reportaproblem.apple.com eller i din Google Play-konto. Virker det ikke, så skriv til os."
+          ]
+        ]
+      ],
+      [
+        "Timeseddel og underskrift",
+        [
+          [
+            "Hvordan skriver arbejdsstedet under?",
+            "Giv kort din telefon videre. Personen indtaster sit navn og skriver under med fingeren. Kan det kun gøres på papir hos jer, så udskriv timesedlen, og læg den derefter i arkivet med “Underskrevet på papir”."
+          ],
+          [
+            "Accepterer mit firma en underskrift på telefonen?",
+            "Det bestemmer dit firma. Spørg helst før den første opgave. Kræver firmaet en underskrift på papir, kan du udskrive alle timesedler."
+          ],
+          [
+            "Kan jeg stadig ændre en underskrevet timeseddel?",
+            "Ja, med “Ret”. Den underskrevne version bliver gemt. Du begynder på en ny, som begge parter skal skrive under på igen. Så passer underskriften altid til tiderne på timesedlen."
+          ],
+          [
+            "Hvordan beregner appen nattevagter og pauser?",
+            "Ligger slut før start, går vagten over midnat. Den tæller med på den dag, den begyndte. Pauser indtaster du som varighed eller med klokkeslæt, og de trækkes fra."
+          ],
+          [
+            "Beregner appen overarbejde og tillæg?",
+            "Ja, med de værdier, du selv indtaster fra din kontrakt eller overenskomst. Appen foreslår ingen satser og kontrollerer dem ikke. Den tæller timer, ikke penge. Det står ikke i PDF-filen, oversigten er kun til dig."
+          ],
+          [
+            "Kan jeg tage et foto af en papirtimeseddel?",
+            "Ja. Du gemmer fotoet ved den rigtige uge og det rigtige arbejdssted. Appen aflæser det ikke. Indtast selv timerne, så totalen og månedsoversigten passer."
+          ],
+          [
+            "Hvordan sender jeg timesedler via e-mail?",
+            "Under “Uge” › “Send via e-mail”. Du vælger timesedler og modtager og ser, hvad der sendes til hvem, før du sender. Derefter åbnes dit mailprogram, og du skal selv sende e-mailen. Modtagere gemmer du under “Indstillinger” › “Kontakter og favoritter”."
+          ],
+          [
+            "Skal jeg indtaste alt på ny hver uge?",
+            "Nej. Appen foreslår arbejdssteder, vagter og pauser, du bruger ofte. Intet bliver indsat, før du trykker på det. Det, du tit har brug for, markerer du med stjernen under “Kontakter og favoritter”, så står det forrest i alle valg."
+          ],
+          [
+            "Hvilke fag er appen til?",
+            "Til alle, der får deres timer bekræftet skiftende steder. Under “Indstillinger” vælger du din branche, så er de rigtige felter slået til. Hvert felt kan ændres enkeltvis."
+          ],
+          [
+            "Kan jeg gemme en typisk uge?",
+            "Ja. Åbn en timeseddel, og tryk på “Gem som standarduge”. Kun tider, pauser og arbejdssteder tages med, aldrig underskrifter eller bilag. Under “Vagtplan” › “Standarduger” indsætter du ugen igen. Tiderne tæller først som arbejdet, når du har tjekket dem."
+          ],
+          [
+            "Hvordan ser jeg, om der mangler noget på timesedlen?",
+            "Tryk på “Tjek ugen” i timesedlen. Her står manglende oplysninger, dobbelte tider og afvigelser fra planen. Det, din virksomhed kræver, indtaster du under “Indstillinger” › “Kontakter og favoritter” hos arbejdsgiveren."
+          ]
+        ]
+      ],
+      [
+        "Vagtplan og tidsregistrering",
+        [
+          [
+            "Hvordan fungerer vagtplanen?",
+            "På startsiden åbner du “Vagtplan” og indtaster dine vagter. Med “Kopiér dage” overfører du dage, uger eller en hel turnus, også flere gange. Appen bruger dem til at udfylde nye timesedler på forhånd. Var en dag anderledes, ændrer du den bare."
+          ],
+          [
+            "Kan jeg lade tiden løbe, mens jeg arbejder?",
+            "Ja, med “Registrer tid” på startsiden. Du trykker ved start, pause og slut. Tiden løber videre, også når du lukker appen eller genstarter telefonen. Til sidst tjekker du det hele og overfører det til timesedlen."
+          ],
+          [
+            "Hvordan holder jeg styr på min ferie?",
+            "I “Vagtplan” åbner du “Ferie og afspadsering” og indtaster, hvor mange feriedage du har ret til. Appen beregner, hvad der er tilbage. Du finder antallet i din kontrakt, appen foreslår ikke noget."
+          ],
+          [
+            "Hvem kan se det, hvis jeg indtaster sygedage?",
+            "Kun du. Oplysningen er frivillig og står hverken i PDF’en, i widgetten eller i kalenderen."
+          ],
+          [
+            "Hvordan kommer mine vagter i telefonens kalender?",
+            "Det slår du til under “Indstillinger” › “Telefonens kalender”, hvor du også vælger en kalender. Ændrer du en vagt i appen, ændres begivenheden også. Ændringer i kalenderen kommer ikke tilbage til appen. Hvis din kalender synkroniseres med en konto, for eksempel hos Apple eller Google, står vagterne også dér."
+          ],
+          [
+            "Findes der en widget?",
+            "Ja, til iPhone og Android. Hold fingeren på hjemmeskærmen, og vælg HourNote blandt widgetterne. Den viser din næste vagt og ugens timer. Den, der ser på din hjemmeskærm, kan også se det. Widgetten viser kun arbejdsstedet, hvis du slår det til."
+          ],
+          [
+            "Kan jeg få mine timer som regneark?",
+            "Ja. Åbn “Statistik”, og tryk på “Del som regneark”. Regnearket kan åbnes med Excel eller Numbers og indeholder hver vagt."
+          ]
+        ]
+      ],
+      [
+        "Data og sikkerhedskopi",
+        [
+          [
+            "Bliver mine data på telefonen?",
+            "Ja. Dine indtastninger gemmes på din telefon og overføres ikke til os. Der er ingen konto og ingen server fra os, og vi kan ikke se dem. Kun det, du selv deler, udskriver eller sikkerhedskopierer, gives videre. Er Apples eller Googles sikkerhedskopiering af enheden slået til på din telefon, kan indtastningerne indgå i den."
+          ],
+          [
+            "Kan jeg låse appen?",
+            "Ja. Under “Indstillinger” slår du Face ID, Touch ID, fingeraftryk eller enhedens kode til. Så beder appen om det, når den åbnes og efter en pause."
+          ],
+          [
+            "Hvordan sikkerhedskopierer jeg mine timesedler?",
+            "Tryk på “Sikkerhedskopiér data” under “Indstillinger”, og opbevar filen et sted, du har tillid til. Filen er ikke krypteret og indeholder også underskrifter og fotos. Den er kun beskyttet, hvis du angiver en adgangskode, når du sikkerhedskopierer."
+          ],
+          [
+            "Hvordan flytter jeg til en ny telefon?",
+            "Sikkerhedskopiér dine data på den gamle enhed, overfør filen til den nye, og tryk dér på “Gendan sikkerhedskopi” under “Indstillinger”. Har du den fulde version, så gendan først dit køb der. Ellers får du kun den gratis timeseddel tilbage."
+          ],
+          [
+            "Hvad sker der, hvis jeg sletter appen?",
+            "Så slettes dine indtastninger også fra enheden. Tag en sikkerhedskopi først."
+          ]
+        ]
+      ],
+      [
+        "Enheder og sprog",
+        [
+          [
+            "Hvilke enheder kører HourNote på?",
+            "På iPhones og iPads fra version 16 af styresystemet og på Android-enheder fra Android 8."
+          ],
+          [
+            "Kan jeg gøre skriften større?",
+            "Ja, i enhedens indstillinger under skærm eller tilgængelighed. Appen følger størrelsen."
+          ],
+          [
+            "Jeg får ingen påmindelse. Hvorfor?",
+            "Slå dem til under “Indstillinger” › “Påmindelser”, og tillad notifikationer for appen i enhedens indstillinger. En strømsparetilstand kan forsinke dem."
+          ],
+          [
+            "Hvilke sprog findes HourNote på?",
+            "På 45 sprog, de samme som dette websted. Sproget i PDF’en vælger du uafhængigt af appens sprog."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Hvilke fag er appen til?",
+      "Til alle, der får deres timer bekræftet skiftende steder. Under “Indstillinger” vælger du din branche, så er de rigtige felter slået til. Hvert felt kan ændres enkeltvis."
+    ],
+    "krank": [
+      "Hvem kan se det, hvis jeg indtaster sygedage?",
+      "Kun du. Oplysningen er frivillig og står hverken i PDF’en, i widgetten eller i kalenderen."
+    ],
+    "widgetOrt": "Widgetten viser kun arbejdsstedet, hvis du slår det til."
+  },
+  "datenschutz": {
+    "titel": "Privatlivspolitik for HourNote",
+    "beschreibung": "Privatlivspolitik for appen HourNote og dette websted.",
+    "h1": "Privatlivspolitik",
+    "lead": "Den gælder for appen HourNote og for dette websted."
+  },
+  "impressum": {
+    "titel": "Udgiveroplysninger for HourNote",
+    "beschreibung": "Udgiveroplysninger for appen HourNote og dette websted.",
+    "h1": "Udgiveroplysninger",
+    "lead": "De gælder for appen HourNote og for dette websted."
+  },
+  "agb": {
+    "titel": "HourNote: Vilkår og betingelser",
+    "beschreibung": "HourNote: Gratis og fuld version, Køb og betaling, Oplysninger om fortrydelsesret, Standardfortrydelsesformular.",
+    "h1": "Vilkår og betingelser"
+  },
+  "webDatenschutz": {
+    "titel": "Dette websted",
+    "absaetze": [
+      "Webstedet ligger hos GitHub Pages, en tjeneste fra GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Når du åbner en side, behandler GitHub teknisk nødvendige data i logfiler, herunder din IP-adresse, tidspunkt, den åbnede side, browser og styresystem.",
+      "Det er nødvendigt for at kunne vise webstedet og drive det sikkert. Retsgrundlaget er vores legitime interesse heri (artikel 6, stk. 1, litra f, i databeskyttelsesforordningen). Vi har ingen indflydelse på logfilernes omfang og opbevaringstid. Data kan i den forbindelse blive overført til USA. Du kan læse mere i GitHubs privatlivserklæring (docs.github.com/site-policy).",
+      "Webstedet sætter ingen cookies, måler ikke besøg og indlæser ingen skrifttyper, billeder eller scripts fra andre udbydere. Først når du trykker på et link til en fremmed side, gælder den sides bestemmelser."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "Dette websted indeholder links til andre udbyderes sider. De pågældende udbydere er ansvarlige for deres indhold. Da vi satte linkene ind, var der ingen synlige lovovertrædelser. Får vi kendskab til en, fjerner vi linket."
+    ]
+  },
+  "fehlt": {
+    "titel": "Siden blev ikke fundet",
+    "text": "Denne side findes ikke (længere).",
+    "link": "Til startsiden"
+  },
+  "storeApple": "Hent HourNote i App Store",
+  "storeGoogle": "Hent HourNote på Google Play"
+}

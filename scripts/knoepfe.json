@@ -1,27 +1,227 @@
 {
-  "de": {"einstellungen": "Einstellungen", "widerruf": "Vertrag widerrufen", "sichern": "Daten sichern"},
-  "en": {"einstellungen": "Settings", "widerruf": "Withdraw from contract", "sichern": "Back up data"},
-  "es": {"einstellungen": "Ajustes", "widerruf": "Desistir del contrato", "sichern": "Hacer copia de seguridad"},
-  "fr": {"einstellungen": "Réglages", "widerruf": "Se rétracter du contrat", "sichern": "Sauvegarder les données"},
-  "pt": {"einstellungen": "Ajustes", "widerruf": "Desistir do contrato", "sichern": "Fazer backup"},
-  "it": {"einstellungen": "Impostazioni", "widerruf": "Recedi dal contratto", "sichern": "Esegui backup"},
-  "nl": {"einstellungen": "Instellingen", "widerruf": "Overeenkomst herroepen", "sichern": "Reservekopie maken"},
-  "pl": {"einstellungen": "Ustawienia", "widerruf": "Odstąp od umowy", "sichern": "Utwórz kopię zapasową"},
-  "cs": {"einstellungen": "Nastavení", "widerruf": "Odstoupit od smlouvy", "sichern": "Zálohovat data"},
-  "hu": {"einstellungen": "Beállítások", "widerruf": "Elállás a szerződéstől", "sichern": "Biztonsági mentés"},
-  "ro": {"einstellungen": "Setări", "widerruf": "Retrage-te din contract", "sichern": "Creează copie de siguranță"},
-  "tr": {"einstellungen": "Ayarlar", "widerruf": "Sözleşmeden cay", "sichern": "Verileri yedekle"},
-  "ru": {"einstellungen": "Настройки", "widerruf": "Отказаться от договора", "sichern": "Сохранить копию данных"},
-  "uk": {"einstellungen": "Параметри", "widerruf": "Відмовитися від договору", "sichern": "Створити резервну копію"},
-  "ar": {"einstellungen": "الإعدادات", "widerruf": "الرجوع عن العقد", "sichern": "نسخ البيانات احتياطيًا"},
-  "fa": {"einstellungen": "تنظیمات", "widerruf": "انصراف از قرارداد", "sichern": "پشتیبان‌گیری از داده‌ها"},
-  "ur": {"einstellungen": "ترتیبات", "widerruf": "معاہدہ منسوخ کریں", "sichern": "ڈیٹا کا بیک اپ لیں"},
-  "hi": {"einstellungen": "सेटिंग", "widerruf": "अनुबंध वापस लें", "sichern": "डेटा का बैकअप लें"},
-  "bn": {"einstellungen": "সেটিংস", "widerruf": "চুক্তি প্রত্যাহার করুন", "sichern": "ডেটা ব্যাকআপ করুন"},
-  "th": {"einstellungen": "ตั้งค่า", "widerruf": "ยกเลิกสัญญา", "sichern": "สำรองข้อมูล"},
-  "vi": {"einstellungen": "Cài đặt", "widerruf": "Rút khỏi hợp đồng", "sichern": "Sao lưu dữ liệu"},
-  "id": {"einstellungen": "Setelan", "widerruf": "Batalkan kontrak", "sichern": "Cadangkan data"},
-  "zh": {"einstellungen": "设置", "widerruf": "撤回合同", "sichern": "备份数据"},
-  "ja": {"einstellungen": "設定", "widerruf": "契約を撤回", "sichern": "データをバックアップ"},
-  "ko": {"einstellungen": "설정", "widerruf": "계약 철회", "sichern": "데이터 백업"}
+  "de": {
+    "einstellungen": "Einstellungen",
+    "widerruf": "Vertrag widerrufen",
+    "sichern": "Daten sichern"
+  },
+  "en": {
+    "einstellungen": "Settings",
+    "widerruf": "Withdraw from contract",
+    "sichern": "Back up data"
+  },
+  "es": {
+    "einstellungen": "Ajustes",
+    "widerruf": "Desistir del contrato",
+    "sichern": "Hacer copia de seguridad"
+  },
+  "fr": {
+    "einstellungen": "Réglages",
+    "widerruf": "Se rétracter du contrat",
+    "sichern": "Sauvegarder les données"
+  },
+  "pt": {
+    "einstellungen": "Ajustes",
+    "widerruf": "Desistir do contrato",
+    "sichern": "Fazer backup"
+  },
+  "it": {
+    "einstellungen": "Impostazioni",
+    "widerruf": "Recedi dal contratto",
+    "sichern": "Esegui backup"
+  },
+  "nl": {
+    "einstellungen": "Instellingen",
+    "widerruf": "Overeenkomst herroepen",
+    "sichern": "Reservekopie maken"
+  },
+  "pl": {
+    "einstellungen": "Ustawienia",
+    "widerruf": "Odstąp od umowy",
+    "sichern": "Utwórz kopię zapasową"
+  },
+  "cs": {
+    "einstellungen": "Nastavení",
+    "widerruf": "Odstoupit od smlouvy",
+    "sichern": "Zálohovat data"
+  },
+  "hu": {
+    "einstellungen": "Beállítások",
+    "widerruf": "Elállás a szerződéstől",
+    "sichern": "Biztonsági mentés"
+  },
+  "ro": {
+    "einstellungen": "Setări",
+    "widerruf": "Retrage-te din contract",
+    "sichern": "Creează copie de siguranță"
+  },
+  "tr": {
+    "einstellungen": "Ayarlar",
+    "widerruf": "Sözleşmeden cay",
+    "sichern": "Verileri yedekle"
+  },
+  "ru": {
+    "einstellungen": "Настройки",
+    "widerruf": "Отказаться от договора",
+    "sichern": "Сохранить копию данных"
+  },
+  "uk": {
+    "einstellungen": "Параметри",
+    "widerruf": "Відмовитися від договору",
+    "sichern": "Створити резервну копію"
+  },
+  "ar": {
+    "einstellungen": "الإعدادات",
+    "widerruf": "الرجوع عن العقد",
+    "sichern": "نسخ البيانات احتياطيًا"
+  },
+  "fa": {
+    "einstellungen": "تنظیمات",
+    "widerruf": "انصراف از قرارداد",
+    "sichern": "پشتیبان‌گیری از داده‌ها"
+  },
+  "ur": {
+    "einstellungen": "ترتیبات",
+    "widerruf": "معاہدہ منسوخ کریں",
+    "sichern": "ڈیٹا کا بیک اپ لیں"
+  },
+  "hi": {
+    "einstellungen": "सेटिंग",
+    "widerruf": "अनुबंध वापस लें",
+    "sichern": "डेटा का बैकअप लें"
+  },
+  "bn": {
+    "einstellungen": "সেটিংস",
+    "widerruf": "চুক্তি প্রত্যাহার করুন",
+    "sichern": "ডেটা ব্যাকআপ করুন"
+  },
+  "th": {
+    "einstellungen": "ตั้งค่า",
+    "widerruf": "ยกเลิกสัญญา",
+    "sichern": "สำรองข้อมูล"
+  },
+  "vi": {
+    "einstellungen": "Cài đặt",
+    "widerruf": "Rút khỏi hợp đồng",
+    "sichern": "Sao lưu dữ liệu"
+  },
+  "id": {
+    "einstellungen": "Setelan",
+    "widerruf": "Batalkan kontrak",
+    "sichern": "Cadangkan data"
+  },
+  "zh": {
+    "einstellungen": "设置",
+    "widerruf": "撤回合同",
+    "sichern": "备份数据"
+  },
+  "ja": {
+    "einstellungen": "設定",
+    "widerruf": "契約を撤回",
+    "sichern": "データをバックアップ"
+  },
+  "ko": {
+    "einstellungen": "설정",
+    "widerruf": "계약 철회",
+    "sichern": "데이터 백업"
+  },
+  "ca": {
+    "einstellungen": "Configuració",
+    "widerruf": "Desistir del contracte",
+    "sichern": "Fes una còpia de seguretat"
+  },
+  "da": {
+    "einstellungen": "Indstillinger",
+    "widerruf": "Fortryd købet",
+    "sichern": "Sikkerhedskopiér data"
+  },
+  "el": {
+    "einstellungen": "Ρυθμίσεις",
+    "widerruf": "Υπαναχώρηση από τη σύμβαση",
+    "sichern": "Αντίγραφο ασφαλείας"
+  },
+  "fi": {
+    "einstellungen": "Asetukset",
+    "widerruf": "Peruuta sopimus",
+    "sichern": "Varmuuskopioi tiedot"
+  },
+  "hr": {
+    "einstellungen": "Postavke",
+    "widerruf": "Jednostrani raskid ugovora",
+    "sichern": "Izradi sigurnosnu kopiju"
+  },
+  "ms": {
+    "einstellungen": "Tetapan",
+    "widerruf": "Tarik balik kontrak",
+    "sichern": "Sandarkan data"
+  },
+  "nb": {
+    "einstellungen": "Innstillinger",
+    "widerruf": "Angre kjøpet",
+    "sichern": "Sikkerhetskopier data"
+  },
+  "sk": {
+    "einstellungen": "Nastavenia",
+    "widerruf": "Odstúpiť od zmluvy",
+    "sichern": "Zálohovať údaje"
+  },
+  "sl": {
+    "einstellungen": "Nastavitve",
+    "widerruf": "Odstop od pogodbe",
+    "sichern": "Varnostno kopiraj podatke"
+  },
+  "sv": {
+    "einstellungen": "Inställningar",
+    "widerruf": "Ångra köpet",
+    "sichern": "Säkerhetskopiera data"
+  },
+  "he": {
+    "einstellungen": "הגדרות",
+    "widerruf": "ביטול החוזה",
+    "sichern": "גיבוי הנתונים"
+  },
+  "gu": {
+    "einstellungen": "સેટિંગ્સ",
+    "widerruf": "કરાર પાછો ખેંચો",
+    "sichern": "ડેટાનો બૅકઅપ લો"
+  },
+  "kn": {
+    "einstellungen": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "widerruf": "ಒಪ್ಪಂದ ಹಿಂಪಡೆಯಿರಿ",
+    "sichern": "ಡೇಟಾ ಬ್ಯಾಕಪ್ ಮಾಡಿ"
+  },
+  "ml": {
+    "einstellungen": "ക്രമീകരണങ്ങൾ",
+    "widerruf": "കരാറിൽ നിന്ന് പിന്മാറുക",
+    "sichern": "ഡാറ്റ ബാക്കപ്പ് ചെയ്യുക"
+  },
+  "mr": {
+    "einstellungen": "सेटिंग्ज",
+    "widerruf": "करार मागे घ्या",
+    "sichern": "डेटाचा बॅकअप घ्या"
+  },
+  "or": {
+    "einstellungen": "ସେଟିଂସ୍",
+    "widerruf": "ଚୁକ୍ତି ପ୍ରତ୍ୟାହାର କରନ୍ତୁ",
+    "sichern": "ଡାଟା ବ୍ୟାକଅପ୍ କରନ୍ତୁ"
+  },
+  "pa": {
+    "einstellungen": "ਸੈਟਿੰਗਾਂ",
+    "widerruf": "ਇਕਰਾਰ ਵਾਪਸ ਲਓ",
+    "sichern": "ਡਾਟੇ ਦਾ ਬੈਕਅੱਪ ਲਓ"
+  },
+  "ta": {
+    "einstellungen": "அமைப்புகள்",
+    "widerruf": "ஒப்பந்தத்தைத் திரும்பப் பெறு",
+    "sichern": "தரவைக் காப்புப் பிரதி எடு"
+  },
+  "te": {
+    "einstellungen": "సెట్టింగ్‌లు",
+    "widerruf": "ఒప్పందాన్ని ఉపసంహరించుకోండి",
+    "sichern": "డేటాను బ్యాకప్ చేయండి"
+  },
+  "zh-Hant": {
+    "einstellungen": "設定",
+    "widerruf": "撤回合約",
+    "sichern": "備份資料"
+  }
 }

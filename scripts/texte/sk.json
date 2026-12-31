@@ -1,0 +1,366 @@
+{
+  "name": "Slovenčina",
+  "ort": "sk_SK",
+  "untertitel": "Výkazy hodín podpísané na mieste",
+  "zumInhalt": "Prejsť na obsah",
+  "sprache": "Jazyk",
+  "menue": "Stránky",
+  "nav": {
+    "start": "Úvod",
+    "support": "Podpora",
+    "datenschutz": "Súkromie",
+    "impressum": "Údaje o prevádzkovateľovi",
+    "agb": "Podmienky používania"
+  },
+  "start": {
+    "titel": "HourNote: vyplň výkaz hodín, nechaj ho podpísať a pošli ako PDF",
+    "beschreibung": "HourNote je aplikácia na výkazy hodín pre všetkých, ktorí pracujú na rôznych pracoviskách. Zapíš pracovný čas, nechaj ho podpísať na mieste a zdieľaj PDF. 9,99 € jednorazovo, bez predplatného.",
+    "h1": "Tvoj výkaz hodín, podpísaný hneď na mieste",
+    "lead": "Zapíš svoje časy, nechaj ich podpísať na telefóne a hotový výkaz pošli ako PDF. Pre všetkých, ktorí pracujú na rôznych pracoviskách.",
+    "kurz": [
+      "9,99 € jednorazovo, bez predplatného",
+      "Prvý výkaz hodín zadarmo",
+      "Údaje v tvojom telefóne, bez účtu"
+    ],
+    "bilder": {
+      "start": "Úvodná stránka s hodinami za týždeň",
+      "zettel": "Výkaz hodín s dňami a súčtom za týždeň",
+      "unterschrift": "Podpis prstom",
+      "vorschau": "Náhľad hotového PDF"
+    },
+    "bilderHinweis": "Obrázky z aplikácie. Všetky mená a časy sú vymyslené.",
+    "wegTitel": "Ako to funguje",
+    "weg": [
+      [
+        "Zapísať",
+        "Stačí začiatok, koniec a prestávka. Rovnaké dni vyplníš naraz a aplikácia hodiny spočíta, aj pri nočných zmenách. „Skontrolovať týždeň“ ti pred podpisom ukáže, čo ešte chýba."
+      ],
+      [
+        "Nechať podpísať",
+        "Ty a pracovisko sa podpíšete prstom na telefóne. Potom je výkaz uzamknutý."
+      ],
+      [
+        "Odovzdať",
+        "Pošli PDF e-mailom alebo cez WhatsApp, prípadne ho vytlač. Tvoj výkaz zostane v archíve."
+      ]
+    ],
+    "kannTitel": "Čo HourNote dokáže",
+    "kann": [
+      [
+        "orte",
+        "Viac pracovísk",
+        "Zadáš ich raz a používaš stále znova. Týždeň na viacerých pracoviskách sa zmestí do jedného spoločného výkazu alebo do samostatných."
+      ],
+      [
+        "felder",
+        "Pre každé odvetvie",
+        "Opatrovanie, stavebníctvo, technika, upratovanie, ochrana a ďalšie: zapneš iba polia, ktoré potrebuješ, napríklad zákazku, materiál alebo čas jazdy."
+      ],
+      [
+        "zwei",
+        "Dve vyhotovenia",
+        "Firma dostane všetky údaje. Pracovisko dostane výkaz bez cesty do práce, osobného čísla, evidenčného čísla vozidla, výdavkov a fotografií."
+      ],
+      [
+        "belege",
+        "Výdavky a fotografie",
+        "Výdavky s odfoteným dokladom a obrázky hotovej práce sa priložia k PDF pre tvoju firmu."
+      ],
+      [
+        "team",
+        "Tímový výkaz",
+        "Jeden výkaz pre viac osôb na tom istom pracovisku, napríklad na stavbe."
+      ],
+      [
+        "ueber",
+        "Nadčasy a príplatky",
+        "Zadaj dohodnuté hodiny a príplatky zo svojej zmluvy. Aplikácia potom počíta tvoje nadčasy a hodiny s príplatkom."
+      ],
+      [
+        "monat",
+        "Mesiac a rok",
+        "Dohodnuté hodiny, nadčasy, nočné, nedeľné a sviatočné hodiny s grafmi. Ľahko ich tak porovnáš s výplatnou páskou."
+      ],
+      [
+        "glocke",
+        "Pripomenutia",
+        "Ak chceš, telefón ti pripomenie ďalšiu zmenu, chýbajúce časy a podpisy aj termíny odovzdania."
+      ],
+      [
+        "papier",
+        "Aj na papieri",
+        "Vytlač prázdny výkaz a vyplň ho rukou. Hotový papierový výkaz si uložíš ako fotografiu."
+      ]
+    ],
+    "planTitel": "Plánovať, merať, vyhodnocovať",
+    "plan": [
+      [
+        "zeit",
+        "Merať čas",
+        "Začiatok, prestávka a koniec jedným ťuknutím. Prebiehajúce meranie zostane zachované, aj keď aplikáciu zavrieš."
+      ],
+      [
+        "plan",
+        "Rozpis zmien",
+        "Vlastné zmeny s farbou a skratkou. Dni a celé týždne kopíruješ s náhľadom a rozpis vopred vypĺňa nové výkazy. Typický týždeň si uložíš ako vzor a neskôr ho znova zapíšeš."
+      ],
+      [
+        "urlaub",
+        "Dovolenka a voľno",
+        "Nárok, prenesené dni a zostatok dovolenky na jeden pohľad. K tomu náhradné voľno a vlastné druhy neprítomnosti."
+      ],
+      [
+        "kalender",
+        "V kalendári",
+        "Ak chceš, tvoje zmeny sú aj v kalendári telefónu. Keď zmenu upravíš, upraví sa aj záznam."
+      ],
+      [
+        "widget",
+        "Na ploche telefónu",
+        "Widget ukazuje tvoju ďalšiu zmenu, hodiny za týždeň a koľko ešte chýba do dohodnutých hodín."
+      ],
+      [
+        "versand",
+        "Rýchlo odoslané",
+        "Príjemca, predmet a text sú uložené. PDF a príjemcu ešte raz uvidíš a každé odoslanie potvrdzuješ ty."
+      ]
+    ],
+    "datenTitel": "Tvoje údaje sú v tvojom telefóne",
+    "datenText": "Žiadny účet, žiadny náš server, žiadna reklama, žiadne sledovanie. Tvoje záznamy nevidíme. Ďalej ide iba to, čo zdieľaš, vytlačíš alebo zálohuješ.",
+    "datenLink": "Prečítať zásady ochrany osobných údajov",
+    "preisTitel": "9,99 € jednorazovo, bez predplatného",
+    "frei": "Zadarmo",
+    "freiPunkte": [
+      "Tvoj prvý výkaz hodín, s podpismi a PDF",
+      "Jeden prázdny výkaz na tlač",
+      "Rozpis zmien, štatistika a záloha",
+      "Zobraziť, zmeniť, zdieľať a vymazať všetko, čo zapíšeš"
+    ],
+    "voll": "Plná verzia",
+    "preis": "9,99 €",
+    "einmalig": "jednorazovo",
+    "vollPunkte": [
+      "Ľubovoľný počet výkazov hodín",
+      "Ľubovoľný počet pracovísk za týždeň",
+      "Ľubovoľný počet prázdnych výkazov na tlač",
+      "Zaplatíš raz, bez predplatného"
+    ],
+    "preisFuss": "Cena v Nemecku. V iných krajinách sa môže líšiť. Obchod ti pred nákupom ukáže presnú cenu.",
+    "mehr": "Časté otázky a kontakt"
+  },
+  "support": {
+    "titel": "Podpora pre HourNote",
+    "beschreibung": "Pomoc k aplikácii HourNote: časté otázky o nákupe, ovládaní a zálohe a kontakt.",
+    "h1": "Podpora",
+    "lead": "Tu nájdeš odpovede na časté otázky. Ak medzi nimi tá tvoja nie je, napíš nám.",
+    "rolle": "Zakladateľ · Sanus Consult",
+    "motivation": "Na vlastnej koži som zažil, aké nepríjemné je spoliehať sa na papierové výkazy firiem. Raz výkaz chýbal, inokedy som ho musel najprv zohnať. Slabé miesta teda poznám z vlastnej skúsenosti. Preto som sa rozhodol vyvinúť HourNote.",
+    "email": "E-mail",
+    "telefon": "Telefón",
+    "land": "Nemecko",
+    "hinweis": "Pri chybe nám pomôže model zariadenia, verzia operačného systému a krátky opis, kedy sa vyskytuje. Vyplnené výkazy hodín nám, prosím, neposielaj.",
+    "faqTitel": "Časté otázky",
+    "faq": [
+      [
+        "Nákup a cena",
+        [
+          [
+            "Koľko stojí HourNote?",
+            "HourNote stojí jednorazovo 9,99 €. Zaplatíš raz a plnú verziu potom používaš bez ďalších nákladov, predplatné neexistuje. Predtým si môžeš aplikáciu vyskúšať zadarmo. Cena platí pre Nemecko. V iných krajinách sa môže líšiť a obchod ti ju ukáže pred nákupom."
+          ],
+          [
+            "Čo je zadarmo?",
+            "Stiahnutie, tvoj prvý výkaz hodín a jeden prázdny výkaz na tlač. Prvý výkaz platí na jeden týždeň na jednom pracovisku, s podpismi a PDF."
+          ],
+          [
+            "Čo môžem používať ďalej bez nákupu?",
+            "Všetko zapísané môžeš vždy prezerať, meniť, zdieľať, zálohovať a mazať. Zadarmo zostáva aj rozpis zmien, dovolenka, štatistika, pripomenutia, kalendár a widget. Plnú verziu potrebuješ na každý nový výkaz, aj na druhé pracovisko v tom istom týždni, a na ďalšie prázdne výkazy na tlač."
+          ],
+          [
+            "Mám nový telefón. Musím kupovať znova?",
+            "Nie, ak používaš rovnaký účet v rovnakom obchode. Otvor „Nastavenia“ › „Plná verzia“ a ťukni na „Obnoviť nákup“. Medzi Apple a Google sa nákup nedá preniesť."
+          ],
+          [
+            "Ako dostanem peniaze späť?",
+            "Nákup vybavuje obchod. O vrátenie peňazí preto požiadaj v Apple na reportaproblem.apple.com alebo vo svojom účte Google Play. Ak sa to nepodarí, napíš nám."
+          ]
+        ]
+      ],
+      [
+        "Výkaz hodín a podpis",
+        [
+          [
+            "Ako sa podpíše pracovisko?",
+            "Na chvíľu podáš svoj telefón. Osoba zadá svoje meno a podpíše sa prstom. Ak u vás platí len papier, výkaz vytlač a potom ho archivuj cez „Podpísaný na papieri“."
+          ],
+          [
+            "Uzná moja firma podpis v telefóne?",
+            "O tom rozhoduje tvoja firma. Najlepšie je opýtať sa pred prvou zmenou. Ak žiada podpis na papieri, môžeš každý výkaz vytlačiť."
+          ],
+          [
+            "Môžem podpísaný výkaz ešte zmeniť?",
+            "Áno, cez „Zmeniť“. Podpísaná verzia zostane zachovaná. Začneš novú verziu, ktorú musia obe strany podpísať znova. Podpis tak vždy zodpovedá časom na výkaze."
+          ],
+          [
+            "Ako aplikácia počíta nočné zmeny a prestávky?",
+            "Ak je koniec pred začiatkom, zmena trvá cez polnoc. Počíta sa ku dňu, v ktorom sa začala. Prestávky zapíšeš ako trvanie alebo s časmi a odpočítajú sa."
+          ],
+          [
+            "Počíta aplikácia nadčasy a príplatky?",
+            "Áno, s hodnotami, ktoré zapíšeš zo svojej pracovnej alebo kolektívnej zmluvy. Aplikácia sadzby nenavrhuje ani nekontroluje. Počíta hodiny, nie peniaze. Nič z toho nie je v PDF, prehľad je len pre teba."
+          ],
+          [
+            "Môžem odfotiť papierový výkaz?",
+            "Áno. Fotku uložíš k správnemu týždňu a pracovisku. Aplikácia z nej nečíta žiadne údaje. Hodiny zapíš ručne, aby súčet a mesačný prehľad sedeli."
+          ],
+          [
+            "Ako pošlem výkazy e-mailom?",
+            "V časti „Týždeň“ › „Odoslať e-mailom“. Vyberieš výkazy a príjemcu a pred odoslaním vidíš, čo komu pôjde. Potom sa otvorí tvoj e-mailový program a odošleš ho ty. Príjemcov uložíš v časti „Nastavenia“ › „Kontakty a obľúbené“."
+          ],
+          [
+            "Musím každý týždeň všetko zapisovať odznova?",
+            "Nie. Aplikácia ti navrhuje časté pracoviská, zmeny a prestávky. Nič sa neprevezme, kým na to neťukneš. Čo často potrebuješ, označíš hviezdičkou v časti „Kontakty a obľúbené“ a bude v každom výbere prvé."
+          ],
+          [
+            "Pre aké povolania je aplikácia určená?",
+            "Pre všetkých, ktorým sa hodiny potvrdzujú na rôznych pracoviskách. V časti „Nastavenia“ vyberieš svoje odvetvie a zapnú sa vhodné polia. Každé pole sa dá zmeniť samostatne."
+          ],
+          [
+            "Môžem si uložiť typický týždeň?",
+            "Áno. Otvor výkaz hodín a ťukni na „Uložiť ako vzorový týždeň“. Prevezmú sa iba časy, prestávky a pracoviská, nikdy nie podpisy ani doklady. V časti „Rozpis zmien“ › „Vzorové týždne“ týždeň znova zapíšeš. Časy sa počítajú za odpracované, až keď ich skontroluješ."
+          ],
+          [
+            "Ako zistím, či vo výkaze niečo chýba?",
+            "Vo výkaze hodín ťukni na „Skontrolovať týždeň“. Uvidíš tam chýbajúce údaje, dvojité časy a odchýlky od plánu. Čo tvoja firma vyžaduje, zapíšeš v časti „Nastavenia“ › „Kontakty a obľúbené“ pri zamestnávateľovi."
+          ]
+        ]
+      ],
+      [
+        "Rozpis zmien a meranie času",
+        [
+          [
+            "Ako funguje rozpis zmien?",
+            "Na úvodnej stránke otvor „Rozpis zmien“ a zapíš svoje zmeny. Cez „Kopírovať dni“ prenesieš dni, týždne alebo celý cyklus zmien, aj viackrát. Aplikácia z toho predvyplní nové výkazy. Ak bol niektorý deň iný, zmeníš len ten."
+          ],
+          [
+            "Môže aplikácia merať pracovný čas?",
+            "Áno, na úvodnej stránke cez „Merať pracovný čas“. Ťukneš na začiatku, pri prestávke a na konci. Čas beží ďalej, aj keď zavrieš aplikáciu alebo reštartuješ telefón. Nakoniec všetko skontroluješ a zapíšeš do výkazu."
+          ],
+          [
+            "Ako si vediem dovolenku?",
+            "V časti „Rozpis zmien“ otvor stránku „Dovolenka a voľno“ a zapíš, koľko dní ti patrí. Aplikácia vypočíta, koľko ešte zostáva. Číslo je v tvojej zmluve, aplikácia ho nenavrhuje."
+          ],
+          [
+            "Kto uvidí, ak zapíšem dni choroby?",
+            "Iba ty. Údaj je dobrovoľný a nie je v PDF, vo widgete ani v kalendári."
+          ],
+          [
+            "Ako sa moje zmeny dostanú do kalendára telefónu?",
+            "V časti „Nastavenia“ › „Kalendár telefónu“ to zapneš a vyberieš kalendár. Keď zmeníš zmenu v aplikácii, zmení sa aj udalosť. Zmeny v kalendári sa do aplikácie neprenášajú. Ak sa tvoj kalendár synchronizuje s účtom, napríklad u spoločnosti Apple alebo Google, zmeny sú aj tam."
+          ],
+          [
+            "Existuje widget?",
+            "Áno, pre iPhone aj Android. Podrž prst na ploche a medzi widgetmi vyber HourNote. Ukazuje tvoju ďalšiu zmenu a hodiny za týždeň. Kto sa pozrie na tvoju plochu, uvidí ich tiež. Pracovisko ukazuje widget iba vtedy, keď to zapneš."
+          ],
+          [
+            "Môžem dostať svoje hodiny ako tabuľku?",
+            "Áno. Otvor „Štatistika“ a ťukni na „Zdieľať ako tabuľku“. Tabuľka sa dá otvoriť v Exceli alebo Numbers a obsahuje každú zmenu."
+          ]
+        ]
+      ],
+      [
+        "Údaje a záloha",
+        [
+          [
+            "Zostávajú moje údaje v telefóne?",
+            "Áno. Tvoje záznamy sa ukladajú v tvojom telefóne a neprenášajú sa nám. Neexistuje žiadny účet ani náš server, nevidíme ich. Ďalej sa dostane len to, čo zdieľaš, vytlačíš alebo zálohuješ. Ak je v telefóne zapnuté zálohovanie zariadenia od Apple alebo Google, môže záznamy zahŕňať."
+          ],
+          [
+            "Môžem aplikáciu zamknúť?",
+            "Áno. V časti „Nastavenia“ zapneš Face ID, Touch ID, odtlačok prsta alebo kód zariadenia. Aplikácia si ich potom vyžiada pri otvorení a po pauze."
+          ],
+          [
+            "Ako si zálohujem výkazy?",
+            "V časti „Nastavenia“ ťukni na „Zálohovať údaje“ a súbor ulož na miesto, ktorému dôveruješ. Súbor nie je šifrovaný a obsahuje aj podpisy a fotky. Chránený je len vtedy, ak pri zálohovaní nastavíš heslo."
+          ],
+          [
+            "Ako prejdem na nový telefón?",
+            "Zálohuj v starom zariadení, prenes súbor do nového a tam v časti „Nastavenia“ ťukni na „Obnoviť zálohu“. Ak máš plnú verziu, najprv tam obnov nákup. Inak sa vráti len bezplatný výkaz."
+          ],
+          [
+            "Čo sa stane, keď aplikáciu odinštalujem?",
+            "Zo zariadenia sa vymažú aj tvoje záznamy. Najprv si urob zálohu."
+          ]
+        ]
+      ],
+      [
+        "Zariadenia a jazyky",
+        [
+          [
+            "Na akých zariadeniach HourNote funguje?",
+            "Na iPhone a iPade od verzie 16 a na zariadeniach s Androidom od verzie Android 8."
+          ],
+          [
+            "Môžem zväčšiť písmo?",
+            "Áno, v nastaveniach zariadenia v časti displej alebo prístupnosť. Aplikácia túto veľkosť prevezme."
+          ],
+          [
+            "Nedostávam pripomenutia. Prečo?",
+            "Zapni ich v časti „Nastavenia“ › „Pripomenutia“ a povoľ upozornenia aplikácie v nastaveniach zariadenia. Režim šetrenia energie ich môže oneskoriť."
+          ],
+          [
+            "V akých jazykoch je HourNote?",
+            "Počet jazykov: 45, rovnaké ako na tejto webovej stránke. Jazyk PDF si vyberáš nezávisle od jazyka aplikácie."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Pre aké povolania je aplikácia určená?",
+      "Pre všetkých, ktorým sa hodiny potvrdzujú na rôznych pracoviskách. V časti „Nastavenia“ vyberieš svoje odvetvie a zapnú sa vhodné polia. Každé pole sa dá zmeniť samostatne."
+    ],
+    "krank": [
+      "Kto uvidí, ak zapíšem dni choroby?",
+      "Iba ty. Údaj je dobrovoľný a nie je v PDF, vo widgete ani v kalendári."
+    ],
+    "widgetOrt": "Pracovisko ukazuje widget iba vtedy, keď to zapneš."
+  },
+  "datenschutz": {
+    "titel": "Ochrana osobných údajov v aplikácii HourNote",
+    "beschreibung": "Zásady ochrany osobných údajov pre aplikáciu HourNote a túto webovú stránku.",
+    "h1": "Ochrana osobných údajov",
+    "lead": "Platia pre aplikáciu HourNote a pre túto webovú stránku."
+  },
+  "impressum": {
+    "titel": "Údaje o prevádzkovateľovi aplikácie HourNote",
+    "beschreibung": "Údaje o prevádzkovateľovi aplikácie HourNote a tejto webovej stránky.",
+    "h1": "Údaje o prevádzkovateľovi",
+    "lead": "Platia pre aplikáciu HourNote a pre túto webovú stránku."
+  },
+  "agb": {
+    "titel": "HourNote: Podmienky používania",
+    "beschreibung": "HourNote: Bezplatné používanie a plná verzia, Nákup a platba, Poučenie o práve na odstúpenie od zmluvy, Vzorový formulár na odstúpenie od zmluvy.",
+    "h1": "Podmienky používania"
+  },
+  "webDatenschutz": {
+    "titel": "Táto webová stránka",
+    "absaetze": [
+      "Webová stránka je umiestnená na GitHub Pages, službe spoločnosti GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Keď otvoríš stránku, GitHub spracúva v protokoloch technicky potrebné údaje, okrem iného tvoju IP adresu, čas, otvorenú stránku, prehliadač a operačný systém.",
+      "Je to potrebné na zobrazenie webovej stránky a jej bezpečnú prevádzku. Právnym základom je náš oprávnený záujem (čl. 6 ods. 1 písm. f) GDPR). Rozsah ani dobu uchovávania protokolov nevieme ovplyvniť. Údaje sa pritom môžu preniesť do USA. Viac sa dočítaš vo vyhlásení o ochrane súkromia spoločnosti GitHub (docs.github.com/site-policy).",
+      "Webová stránka neukladá súbory cookie, nemeria návštevy a nenačítava písma, obrázky ani skripty od iných poskytovateľov. Až keď ťukneš na odkaz na cudziu stránku, platia jej podmienky."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Odkazy",
+    "absaetze": [
+      "Táto webová stránka obsahuje odkazy na stránky iných poskytovateľov. Za ich obsah zodpovedajú títo poskytovatelia. V čase vloženia odkazov nebolo vidieť žiadne porušenie práva. Ak sa o nejakom dozvieme, odkaz odstránime."
+    ]
+  },
+  "fehlt": {
+    "titel": "Stránka sa nenašla",
+    "text": "Táto stránka (už) neexistuje.",
+    "link": "Na úvodnú stránku"
+  },
+  "storeApple": "Stiahnuť HourNote z App Store",
+  "storeGoogle": "Stiahnuť HourNote z Google Play"
+}

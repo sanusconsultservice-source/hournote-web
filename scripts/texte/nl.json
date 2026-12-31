@@ -33,7 +33,7 @@
     "weg": [
       [
         "Invullen",
-        "Begin, einde en pauze zijn genoeg. Gelijke dagen vul je in één keer in. De app telt de uren op, ook bij nachtdiensten."
+        "Begin, einde en pauze zijn genoeg. Gelijke dagen vul je in één keer in. De app telt de uren op, ook bij nachtdiensten. ‘Week controleren’ laat je vóór de handtekening zien wat er nog ontbreekt."
       ],
       [
         "Laten ondertekenen",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Rooster",
-        "Eigen diensten met kleur en afkorting. Dagen en hele weken kopieer je met een voorbeeld, en het rooster vult nieuwe urenbriefjes vooraf in."
+        "Eigen diensten met kleur en afkorting. Dagen en hele weken kopieer je met een voorbeeld, en het rooster vult nieuwe urenbriefjes vooraf in. Een typische week bewaar je als voorbeeld en vul je later opnieuw in."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "In welke talen is HourNote er?",
-            "In 25 talen, dezelfde als deze website. De taal van de pdf kies je los van de taal van de app."
+            "In 45 talen, dezelfde als deze website. De taal van de pdf kies je los van de taal van de app."
           ]
         ]
       ]

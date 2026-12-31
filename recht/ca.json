@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Informació segons l’article 5 de la Llei alemanya de serveis digitals (DDG)",
+      "absaetze": [
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemanya"
+      ]
+    },
+    {
+      "titel": "Contacte",
+      "absaetze": [
+        "Telèfon: {telefon}\nCorreu electrònic: {email}"
+      ]
+    },
+    {
+      "titel": "Impost sobre el valor afegit",
+      "absaetze": [
+        "Número d’identificació a efectes de l’IVA segons l’article 27 a de la Llei alemanya de l’IVA: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable del contingut segons l’article 18, apartat 2, del Tractat estatal alemany de mitjans (MStV)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Resolució de litigis de consum",
+      "absaetze": [
+        "No estem obligats a participar en un procediment de resolució de litigis davant d’una entitat de resolució de litigis de consum, ni hi participem."
+      ]
+    },
+    {
+      "titel": "Responsabilitat pel contingut",
+      "absaetze": [
+        "El contingut d’aquesta aplicació s’ha elaborat amb cura. No obstant això, no podem garantir que estigui lliure d’errors, que sigui complet ni que estigui actualitzat.",
+        "{app} t’ajuda a anotar i sumar hores de treball. No substitueix l’assessorament jurídic ni fiscal. Revisa les teves dades abans de signar un full d’hores o de lliurar-lo."
+      ]
+    },
+    {
+      "titel": "Drets d’autor",
+      "absaetze": [
+        "Els textos, les imatges i les parts del programa d’aquesta aplicació estan protegits pel dret d’autor alemany. Copiar-los, modificar-los i difondre’ls fora dels límits del dret d’autor requereix el consentiment per escrit del proveïdor. Els teus propis fulls d’hores són teus i els pots fer servir lliurement."
+      ]
+    },
+    {
+      "titel": "Data",
+      "absaetze": [
+        "Desembre de 2026. Si les versions lingüístiques difereixen, val la versió alemanya, llevat que el dret imperatiu disposi una altra cosa."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "En poques paraules",
+      "absaetze": [
+        "{app} desa els teus fulls d’hores al teu propi dispositiu. No hi ha cap compte ni cap servidor nostre. No veiem les teves entrades.",
+        "Només es transmet el que tu mateix comparteixes, imprimeixes o deses en una còpia de seguretat. L’aplicació no conté publicitat ni serveis d’anàlisi."
+      ]
+    },
+    {
+      "titel": "Responsable",
+      "absaetze": [
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemanya\nTelèfon: {telefon}\nCorreu electrònic: {email}",
+        "Som responsables dels tractaments que fem nosaltres mateixos, per exemple quan ens escrius un correu. Les entrades de l’aplicació només les tens tu."
+      ]
+    },
+    {
+      "titel": "Quines dades hi ha a l’aplicació",
+      "absaetze": [
+        "L’aplicació només desa el que tu hi introdueixes. Totes les dades són opcionals. Per a un full d’hores calen almenys el nom, el lloc de treball i el temps de treball.",
+        "Perfil: nom, professió, empresa, número de telèfon, número d’empleat i matrícula.",
+        "Llocs de treball: nom, adreça, número de telèfon, departament o centre de cost, persona de contacte i el seu càrrec, zona horària i distància.",
+        "Fulls d’hores: data, inici, final i pauses, nom del torn, observacions i els camps que activis, com ara trajecte a la feina, temps de desplaçament, guàrdia, encàrrec, feines fetes i material.",
+        "Quadrant i vacances: torns previstos amb hores i lloc de treball, dies lliures, vacances, descans per hores extres, tipus propis d’absència, els dies de vacances que et corresponen i les teves notes. Això inclou també les setmanes model desades.",
+        "Dies de malaltia, només si els introdueixes. Són dades sobre la teva salut. Serveixen exclusivament per al teu propi control i no surten ni al PDF, ni al widget, ni a les notificacions, ni al calendari del telèfon.",
+        "Contactes: nom, càrrec, número de telèfon i adreça electrònica d’empreses, persones de contacte i destinataris, a més de departaments i terminis de lliurament. En el cas de les empreses, també el teu número d’empleat, el departament, l’encàrrec i les dades que demanen al full.",
+        "Registre del temps i enviament: inici i pauses d’un registre en marxa, i quan has enviat quin full a quina adreça.",
+        "Despeses i fotos: data, concepte, import i moneda d’una despesa, imatges de rebuts, de la teva feina i de fulls en paper, i els teus peus de foto.",
+        "Equip: noms i hores de treball de les persones que introdueixes en un full conjunt.",
+        "Dades del contracte: hores pactades, complements i festius, si els introdueixes. L’aplicació només en calcula el teu propi resum. No surten al PDF.",
+        "Signatures, amb el nom, el càrrec i la data corresponents.",
+        "Resum mensual: les hores que introdueixes a partir de la teva nòmina.",
+        "Configuració: per exemple, idioma, aspecte, sector, torns i hora dels recordatoris."
+      ]
+    },
+    {
+      "titel": "Emmagatzematge al teu dispositiu",
+      "absaetze": [
+        "Totes les entrades són a l’àrea protegida de l’aplicació al teu dispositiu. L’aplicació no ens les transmet, ni a nosaltres ni a tercers. Funciona sense internet i només necessita connexió per a la compra.",
+        "L’accés a aquest espai d’emmagatzematge és necessari perquè l’aplicació faci el que tu li demanes (article 25, apartat 2, número 2, de la llei alemanya TDDDG).",
+        "Si fas servir la còpia de seguretat del teu sistema operatiu, com ara la còpia d’iCloud d’Apple o la còpia al teu compte de Google, pot incloure les dades d’aquesta aplicació igual que les d’altres aplicacions. A la configuració del dispositiu decideixes si està activada. Hi valen les condicions d’Apple o de Google. Nosaltres no hi tenim accés.",
+        "L’aplicació no té contrasenya pròpia. Per això, protegeix el teu dispositiu amb un bloqueig de pantalla."
+      ]
+    },
+    {
+      "titel": "Signatures",
+      "absaetze": [
+        "Les signatures es desen com a línies dibuixades perquè surtin al full d’hores. No es desen ni la pressió ni la velocitat del traç. L’aplicació no compara signatures ni hi reconeix ningú.",
+        "Cada signatura pertany exactament a un full d’hores. L’aplicació no l’ofereix per a cap altre."
+      ]
+    },
+    {
+      "titel": "Càmera i fotos",
+      "absaetze": [
+        "Una foto només entra a l’aplicació si tu la fas o la tries. Aleshores l’aplicació obre la càmera o el selector d’imatges del teu dispositiu. No examina les teves fotos i només veu la imatge que has triat.",
+        "Abans de desar la imatge, l’aplicació la redueix i la torna a crear. Amb això s’eliminen el lloc on s’ha fet i altres dades addicionals de la càmera. L’aplicació no llegeix res de la imatge, ni hores ni imports, i no reconeix persones.",
+        "Les imatges són a l’àrea de l’aplicació. Si elimines una foto, una despesa o un full d’hores, l’aplicació també n’elimina la imatge. L’original de la teva col·lecció de fotos no canvia."
+      ]
+    },
+    {
+      "titel": "Dades d’altres persones",
+      "absaetze": [
+        "En un full d’hores hi pot haver dades d’altres persones, per exemple el nom, el càrrec i la signatura de qui confirma el teu temps de treball. Introdueix només el que sigui necessari per al full. D’aquestes dades n’ets responsable tu i, si en fas un ús professional, potser també la teva empresa.",
+        "Desa contactes només en la mesura que els necessitis per als teus fulls d’hores, preferiblement adreces professionals.",
+        "Si portes un full per a un equip, hi consten els noms i les hores de treball dels teus companys. Aclareix abans amb la teva empresa que ho pots fer i dona el full només a qui vagi destinat.",
+        "No fotografiïs ningú sense el seu consentiment ni res confidencial, com ara documents de clients o zones on estan prohibides les fotos.",
+        "Sobre pacients, residents o clients, no introdueixis dades que no hagin de constar en un full d’hores."
+      ]
+    },
+    {
+      "titel": "Quan comparteixes, imprimeixes o fas una còpia",
+      "absaetze": [
+        "En compartir, l’aplicació passa el PDF acabat a l’aplicació que tu triïs, per exemple el teu programa de correu o WhatsApp. En imprimir, passa al servei d’impressió del teu dispositiu. A partir d’aquí valen les regles del proveïdor corresponent i de qui el rep.",
+        "Quan envies per correu, l’aplicació obre el teu programa de correu amb el destinatari, l’assumpte, el text i el PDF. L’has d’enviar tu. L’aplicació no té accés a la teva bústia i no llegeix cap correu.",
+        "La còpia per al lloc de treball no conté el trajecte a la feina, l’absència del domicili, el número d’empleat, la matrícula, les despeses ni les fotos. A la còpia per a la teva empresa sí que hi són. Si hi ha un equip al full, totes dues còpies contenen els seus noms i hores de treball.",
+        "Amb «Fes una còpia de seguretat» crees un fitxer amb totes les entrades, signatures i fotos. No està xifrat. Guarda’l en un lloc de confiança. El fitxer només està protegit si estableixes una contrasenya en fer la còpia.",
+        "Amb «Exporta les hores per a {lohnApp}» crees un fitxer per a la nostra aplicació de revisió de nòmines. Conté, per a cada torn, la data, les hores, les pauses, el nom del torn, el lloc de treball, la zona horària i l’empresa, i també un identificador de caràcters sense significat amb què l’altra aplicació reconeix el torn. No hi ha el teu nom, ni signatures, ni fotos, ni observacions, ni dades de l’equip. Aquest fitxer tampoc no està xifrat. Tu decideixes a qui el dones."
+      ]
+    },
+    {
+      "titel": "Permisos i notificacions",
+      "absaetze": [
+        "L’aplicació demana permís per a les notificacions només quan actives un recordatori. El teu dispositiu programa els recordatoris per si mateix, sense servidor. En una notificació hi poden sortir el torn, l’hora, el lloc de treball i l’empresa. Segons la configuració del teu dispositiu, això es veu a la pantalla de bloqueig.",
+        "L’aplicació només fa servir la càmera i les fotos quan afegeixes una foto. Segons el dispositiu, aleshores se’t demana permís per a la càmera. L’aplicació no fa servir la ubicació, el micròfon ni l’agenda de contactes del teu dispositiu.",
+        "Si ho actives, l’aplicació només s’obre amb Face ID, Touch ID, l’empremta o el codi del dispositiu. La comprovació la fa el sistema operatiu. L’aplicació només sap si ha anat bé i no rep dades de la cara ni de les empremtes.",
+        "Calendari: l’aplicació només demana accés al teu calendari si ho actives. Hi introdueix els teus torns i només canvia o treu els seus propis esdeveniments. El lloc de treball i les vacances només s’hi inclouen si ho tries. No analitza ni transmet altres esdeveniments. Si el calendari pertany a un compte, per exemple d’Apple, de Google o de la teva empresa, el teu dispositiu també hi transmet els torns. Qui vegi aquest calendari, aleshores també els veurà.",
+        "Widget: si l’afegeixes a la pantalla d’inici, mostra obertament el teu proper torn, les hores de la setmana i un registre en marxa, també quan l’aplicació està bloquejada. El lloc de treball només el mostra si ho actives."
+      ]
+    },
+    {
+      "titel": "Sense publicitat ni seguiment",
+      "absaetze": [
+        "L’aplicació no conté publicitat, ni serveis d’anàlisi, ni identificadors per reconèixer-te. No creem perfils i no prenem decisions automatitzades."
+      ]
+    },
+    {
+      "titel": "App Store i Google Play",
+      "absaetze": [
+        "Obtens l’aplicació a l’App Store d’Apple o a Google Play. En descarregar, pagar i actualitzar, la botiga corresponent tracta dades, com ara el teu compte de client, les dades de pagament i el moment. D’això n’és responsable la botiga. Hi valen les polítiques de privadesa d’Apple (apple.com/legal/privacy) i de Google (policies.google.com/privacy).",
+        "De les botigues rebem informes de vendes i podem veure dades de comandes concretes, com ara el número de comanda, el moment, l’import i el país, per exemple per a un reemborsament. No rebem dades de pagament, com ara números de compte o de targeta. Les bases jurídiques són l’article 6, apartat 1, lletra b (contracte), i lletra c (obligacions fiscals), del Reglament general de protecció de dades (RGPD).",
+        "Si al teu dispositiu has acceptat compartir dades de diagnòstic amb els desenvolupadors d’aplicacions, Apple i Google ens faciliten informes d’errors. Contenen dades tècniques, com ara el model del dispositiu i la versió del sistema, però cap full d’hores. La base jurídica és el nostre interès legítim en una aplicació sense errors (article 6, apartat 1, lletra f, RGPD). Ho pots desactivar quan vulguis a la configuració del dispositiu.",
+        "Quan valores l’aplicació, envies la valoració a Apple o a Google. La finestra de valoració es pot obrir sola una vegada, quan més endavant obris l’arxiu. Ho pots desactivar a la configuració. L’aplicació no sap si l’has omplert. Les valoracions publicades les podem llegir com tothom i hi podem respondre."
+      ]
+    },
+    {
+      "titel": "Compra dins de l’aplicació",
+      "absaetze": [
+        "El primer full d’hores a l’aplicació i un full en blanc per imprimir són gratuïts. La versió completa la compres a l’App Store o a Google Play. L’aplicació hi consulta el preu i si has comprat la versió completa. La consulta es fa entre el teu dispositiu i Apple o Google, no a través d’un servidor nostre. No s’hi transmeten els teus fulls d’hores.",
+        "Al teu dispositiu, l’aplicació recorda si has comprat la versió completa i si ja s’han gastat el full d’hores gratuït i el full en blanc gratuït. Això es conserva també quan elimines totes les dades, perquè no perdis la compra. L’anotació de la compra desapareix quan elimines l’aplicació. El fet que els fulls gratuïts ja s’han gastat es queda al dispositiu també després d’eliminar l’aplicació: a l’iPhone, al clauer; a l’Android, als serveis de Google Play. Si no, tornarien a estar disponibles després de cada reinstal·lació. L’anotació no conté dades sobre tu i nosaltres no la rebem. L’accés a aquesta anotació és necessari perquè l’aplicació faci el que tu li demanes (article 25, apartat 2, número 2, de la llei alemanya TDDDG)."
+      ]
+    },
+    {
+      "titel": "Quan ens escrius",
+      "absaetze": [
+        "Si ens escrius un correu, tractem la teva adreça i el contingut del missatge per respondre’t. La base jurídica és l’article 6, apartat 1, lletra b, RGPD quan es tracta de la teva compra i, en els altres casos, l’article 6, apartat 1, lletra f, RGPD. El nostre interès legítim és respondre consultes i millorar l’aplicació.",
+        "Si obres el correu des de l’aplicació, ja hi ha la versió de l’aplicació, el model del dispositiu, el sistema operatiu i l’idioma. Si desisteixes de la compra, en lloc d’això hi ha el teu nom i, si l’indiques, el número de comanda. Ho veus tot abans i envies tu mateix el correu.",
+        "La nostra bústia és a Google (Gmail). Per això es poden transmetre dades als Estats Units. Trobaràs més informació a la política de privadesa de Google (policies.google.com/privacy).",
+        "Eliminem els missatges tan bon punt ja no els necessitem i cap termini legal de conservació no ho impedeix. No ens enviïs fulls d’hores omplerts."
+      ]
+    },
+    {
+      "titel": "Quant de temps es conserven les dades",
+      "absaetze": [
+        "Les teves entrades es queden al dispositiu fins que les elimines. Pots eliminar fulls d’hores, llocs de treball i torns un per un, o totes les dades de cop, a «Configuració». Quan elimines l’aplicació, també s’eliminen del dispositiu les dades de l’aplicació. Només es conserva l’anotació dels fulls gratuïts, vegeu «Compra dins de l’aplicació».",
+        "Això no afecta les còpies que hagis fet abans: PDF compartits, correus enviats, fitxers de còpia de seguretat i còpies del dispositiu. Els torns del calendari del telèfon els treu l’aplicació quan hi desactives el calendari o elimines totes les dades. Si només elimines l’aplicació, es queden al calendari."
+      ]
+    },
+    {
+      "titel": "Els teus drets",
+      "absaetze": [
+        "Tens dret d’accés (article 15 RGPD), de rectificació (article 16), de supressió (article 17), de limitació del tractament (article 18) i a la portabilitat de les dades (article 20).",
+        "Pel que fa a les entrades de l’aplicació, exerceixes aquests drets tu mateix: les veus, les canvies, en fas còpies i les elimines al teu dispositiu. Nosaltres no hi podem ajudar perquè no tenim les dades. Per a tota la resta n’hi ha prou amb un missatge informal a {email}."
+      ]
+    },
+    {
+      "titel": "Dret d’oposició",
+      "absaetze": [
+        "Si tractem dades sobre la base d’un interès legítim (article 6, apartat 1, lletra f, RGPD), t’hi pots oposar en qualsevol moment per motius relacionats amb la teva situació particular (article 21 RGPD). N’hi ha prou amb un missatge informal a {email}."
+      ]
+    },
+    {
+      "titel": "Dret de reclamació",
+      "absaetze": [
+        "Pots presentar una reclamació davant d’una autoritat de protecció de dades, per exemple on vius o treballes. L’autoritat competent per a nosaltres és el comissionat de protecció de dades de l’estat federat de Renània-Palatinat (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz)."
+      ]
+    },
+    {
+      "titel": "Canvis",
+      "absaetze": [
+        "Adaptem aquesta política quan canvia l’aplicació o la legislació. Trobaràs sempre la versió vigent aquí, a l’aplicació.",
+        "Data: desembre de 2026. Si les versions lingüístiques difereixen, val la versió alemanya, llevat que el dret imperatiu disposi una altra cosa."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Àmbit d’aplicació i proveïdor",
+      "absaetze": [
+        "Aquestes condicions valen per a l’aplicació {app} i per a la compra de la versió completa. El proveïdor és:",
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemanya\nTelèfon: {telefon}\nCorreu electrònic: {email}",
+        "Descarregues l’aplicació de l’App Store d’Apple o de Google Play. També hi valen les condicions de la botiga i, a l’App Store, a més, l’acord de llicència estàndard d’Apple per a aplicacions. Els drets que la llei et reconeix com a consumidor es conserven en qualsevol cas."
+      ]
+    },
+    {
+      "titel": "Què fa l’aplicació",
+      "absaetze": [
+        "Amb {app} anotes hores de treball, les fas confirmar i les lliures en PDF. L’aplicació calcula amb el que tu introdueixes. Revisa les teves dades abans de signar un full d’hores o de lliurar-lo.",
+        "La teva empresa i el teu lloc de treball decideixen si accepten una signatura al telèfon. L’aplicació no substitueix l’assessorament jurídic ni fiscal."
+      ]
+    },
+    {
+      "titel": "Ús gratuït i versió completa",
+      "absaetze": [
+        "Són gratuïts un full d’hores, és a dir, una setmana en un lloc de treball, i un full en blanc per imprimir. Les teves entrades les pots veure, canviar, compartir, desar en una còpia i eliminar sempre.",
+        "La versió completa és una compra única, no una subscripció. Amb ella crees tants fulls d’hores com vulguis i imprimeixes tants fulls en blanc com vulguis. Val per al compte de la botiga amb què l’has comprat. No es pot traspassar entre Apple i Google."
+      ]
+    },
+    {
+      "titel": "Compra i pagament",
+      "absaetze": [
+        "La botiga et mostra el preu, impostos inclosos, abans de la compra. El contracte es formalitza quan confirmes la compra a la botiga i aquesta l’accepta. Pagues amb el teu compte de la botiga i també en reps el rebut.",
+        "A l’App Store, Apple fa d’intermediària en la compra. Si compres a Google Play dins de l’Espai Econòmic Europeu, segons les condicions de Google subscrius el contracte de compra amb Google Commerce Limited.",
+        "La versió completa es desbloqueja immediatament després de la compra."
+      ]
+    },
+    {
+      "titel": "Informació sobre el desistiment",
+      "absaetze": [
+        "Dret de desistiment",
+        "Vostè té dret a desistir d’aquest contracte en un termini de 14 dies naturals sense necessitat de justificació. El termini de desistiment expira al cap de 14 dies naturals del dia de la formalització del contracte.",
+        "Per exercir el dret de desistiment, ens ha de notificar ({firma}, {inhaber}, {strasse}, {ort}, Alemanya, telèfon: {telefon}, correu electrònic: {email}) la seva decisió de desistir del contracte mitjançant una declaració inequívoca (per exemple, una carta enviada per correu postal o un correu electrònic). Pot fer servir el model de formulari de desistiment que figura a continuació, tot i que no és obligatori.",
+        "També pot exercir el seu dret de desistiment en línia, a l’aplicació, a «{einstellungen}» › «{widerruf}». Si fa servir aquesta funció en línia, li enviarem sense demora, en un suport durador (per exemple, per correu electrònic), un justificant de recepció que inclourà el contingut de la declaració de desistiment i la data i l’hora en què s’ha rebut.",
+        "Per complir el termini de desistiment, n’hi ha prou que la comunicació relativa a l’exercici d’aquest dret s’enviï abans que venci el termini corresponent.",
+        "Conseqüències del desistiment",
+        "En cas de desistiment, li retornarem tots els pagaments que n’hàgim rebut sense cap demora indeguda i, en qualsevol cas, com a molt tard 14 dies naturals a partir de la data en què se’ns informi de la seva decisió de desistir d’aquest contracte. Efectuarem el reemborsament amb el mateix mitjà de pagament que vostè hagi fet servir per a la transacció inicial, tret que vostè hagi disposat expressament el contrari; en tot cas, no incorrerà en cap despesa com a conseqüència del reemborsament."
+      ]
+    },
+    {
+      "titel": "Desistiment amb Apple i Google",
+      "absaetze": [
+        "Has pagat a través de la botiga, de manera que el reemborsament també hi passa. El més ràpid és que el demanis també allà: a Apple, a reportaproblem.apple.com; a Google, al teu compte de Google Play. Si no funciona, escriu-nos i ho resoldrem."
+      ]
+    },
+    {
+      "titel": "Model de formulari de desistiment",
+      "absaetze": [
+        "Només ha d’omplir i enviar aquest formulari si vol desistir del contracte.",
+        "A l’atenció de {firma}, {inhaber}, {strasse}, {ort}, Alemanya, correu electrònic: {email}\nPer la present li comunico/comuniquem (*) que desisteixo/desistim (*) del meu/nostre (*) contracte de venda del bé següent (*)/de prestació del servei següent (*)\nDemanat el (*)/rebut el (*)\nNom del consumidor o dels consumidors\nAdreça del consumidor o dels consumidors\nSignatura del consumidor o dels consumidors (només si el formulari es presenta en paper)\nData",
+        "(*) Ratlleu el que no escaigui."
+      ]
+    },
+    {
+      "titel": "Dret d’ús",
+      "absaetze": [
+        "Pots fer servir l’aplicació als teus dispositius per a ús privat i professional. Copiar-la, modificar-la o revendre-la només està permès en la mesura que ho autoritzi la llei. Els teus fulls d’hores són teus."
+      ]
+    },
+    {
+      "titel": "Actualitzacions i errors",
+      "absaetze": [
+        "Oferim les actualitzacions necessàries perquè l’aplicació funcioni tal com s’ha acordat i continuï sent segura. Instal·la-les tan bon punt surtin a la botiga. Si l’aplicació té un defecte, tens els drets que et reconeix la llei. En aquest cas, escriu-nos a {email}."
+      ]
+    },
+    {
+      "titel": "Les teves dades",
+      "absaetze": [
+        "Les teves entrades són al teu dispositiu, no les tenim nosaltres. Per això no les podem recuperar. Fes-ne còpies periòdicament amb «{sichern}» i guarda els teus fulls d’hores tot el temps que els necessitis."
+      ]
+    },
+    {
+      "titel": "Responsabilitat",
+      "absaetze": [
+        "Responem sense limitació en cas de dol i negligència greu, pels danys a la vida, a la integritat física o a la salut, segons la llei alemanya de responsabilitat per productes defectuosos (Produkthaftungsgesetz) i en la mesura que hàgim assumit una garantia.",
+        "En cas de negligència lleu, només responem si incomplim una obligació sense la qual el contracte no es pot complir i en el compliment de la qual tens dret a confiar. Aleshores la responsabilitat es limita al dany típic i previsible en contractes d’aquest tipus. En la resta de casos no responem per negligència lleu."
+      ]
+    },
+    {
+      "titel": "Canvis",
+      "absaetze": [
+        "Si canviem aquestes condicions, la versió nova val per a les compres posteriors. Per a una compra que ja has fet continuen valent les condicions d’aleshores."
+      ]
+    },
+    {
+      "titel": "Dret aplicable i litigis",
+      "absaetze": [
+        "S’aplica el dret alemany, amb exclusió de la Convenció de les Nacions Unides sobre els contractes de compravenda internacional de mercaderies. Si vius en un altre país, conserves la protecció que t’ofereixen les normes imperatives d’aquell país.",
+        "No estem obligats a participar en un procediment de resolució de litigis davant d’una entitat de resolució de litigis de consum, ni hi participem."
+      ]
+    },
+    {
+      "titel": "Data",
+      "absaetze": [
+        "Desembre de 2026. Si les versions lingüístiques difereixen, val la versió alemanya, llevat que el dret imperatiu disposi una altra cosa."
+      ]
+    }
+  ]
+}

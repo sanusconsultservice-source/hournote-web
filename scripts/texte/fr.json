@@ -33,7 +33,7 @@
     "weg": [
       [
         "Saisir",
-        "Le début, la fin et la pause suffisent. Remplissez les jours identiques en une seule fois : l’app additionne les heures, même de nuit."
+        "Le début, la fin et la pause suffisent. Remplissez les jours identiques en une seule fois : l’app additionne les heures, même de nuit. « Vérifier la semaine » vous montre avant la signature ce qui manque encore."
       ],
       [
         "Faire signer",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Planning",
-        "Vos propres services avec couleur et abréviation. Vous copiez des jours et des semaines entières avec aperçu, et le planning préremplit les nouvelles feuilles d’heures."
+        "Vos propres services avec couleur et abréviation. Vous copiez des jours et des semaines entières avec aperçu, et le planning préremplit les nouvelles feuilles d’heures. Vous enregistrez une semaine courante comme modèle et la réutilisez plus tard."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "En quelles langues HourNote est-elle disponible ?",
-            "En 25 langues, les mêmes que ce site. La langue du PDF se choisit indépendamment de celle de l’app."
+            "En 45 langues, les mêmes que ce site. La langue du PDF se choisit indépendamment de celle de l’app."
           ]
         ]
       ]

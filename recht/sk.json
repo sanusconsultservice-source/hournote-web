@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Údaje podľa § 5 nemeckého zákona o digitálnych službách (DDG)",
+      "absaetze": [
+        "{firma}\nMajiteľ: {inhaber}\n{strasse}\n{ort}\nNemecko"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefón: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "Daň z pridanej hodnoty",
+      "absaetze": [
+        "Identifikačné číslo pre DPH podľa § 27 a nemeckého zákona o dani z obratu: {ustId}"
+      ]
+    },
+    {
+      "titel": "Zodpovedný za obsah podľa § 18 ods. 2 nemeckej štátnej zmluvy o médiách (MStV)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Riešenie spotrebiteľských sporov",
+      "absaetze": [
+        "Nie sme povinní zúčastňovať sa na konaní o riešení sporov pred orgánom alternatívneho riešenia spotrebiteľských sporov a ani sa na ňom nezúčastňujeme."
+      ]
+    },
+    {
+      "titel": "Zodpovednosť za obsah",
+      "absaetze": [
+        "Obsah tejto aplikácie bol vypracovaný starostlivo. Nemôžeme však zaručiť, že je bezchybný, úplný a aktuálny.",
+        "{app} ti pomáha zapisovať a spočítavať pracovný čas. Nenahrádza právne ani daňové poradenstvo. Skontroluj svoje údaje predtým, než výkaz hodín podpíšeš alebo odovzdáš."
+      ]
+    },
+    {
+      "titel": "Autorské právo",
+      "absaetze": [
+        "Texty, obrázky a časti programu tejto aplikácie chráni nemecké autorské právo. Ich rozmnožovanie, úprava a šírenie mimo hraníc autorského práva si vyžaduje písomný súhlas poskytovateľa. Tvoje vlastné výkazy hodín patria tebe a môžeš ich voľne používať."
+      ]
+    },
+    {
+      "titel": "Stav",
+      "absaetze": [
+        "December 2026. Ak sa jazykové verzie líšia, platí nemecká verzia, pokiaľ kogentné právo neustanovuje inak."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Stručne",
+      "absaetze": [
+        "{app} ukladá tvoje výkazy hodín v tvojom vlastnom zariadení. Neexistuje žiadny účet ani náš server. Tvoje záznamy nevidíme.",
+        "Ďalej sa dostane len to, čo zdieľaš, vytlačíš alebo zálohuješ. Aplikácia neobsahuje reklamu ani analytické služby."
+      ]
+    },
+    {
+      "titel": "Prevádzkovateľ",
+      "absaetze": [
+        "{firma}\nMajiteľ: {inhaber}\n{strasse}\n{ort}\nNemecko\nTelefón: {telefon}\nE-mail: {email}",
+        "Zodpovedáme za spracúvanie, ktoré vykonávame my, napríklad keď nám pošleš e-mail. Záznamy v aplikácii máš len ty."
+      ]
+    },
+    {
+      "titel": "Aké údaje sú v aplikácii",
+      "absaetze": [
+        "Aplikácia ukladá len to, čo zapíšeš. Všetky údaje sú dobrovoľné. Na výkaz hodín treba aspoň meno, pracovisko a pracovný čas.",
+        "Profil: meno, povolanie, firma, telefónne číslo, osobné číslo a evidenčné číslo vozidla.",
+        "Pracoviská: názov, adresa, telefónne číslo, oddelenie alebo nákladové stredisko, kontaktná osoba a jej pozícia, časové pásmo a vzdialenosť.",
+        "Výkazy hodín: dátum, začiatok, koniec a prestávky, názov zmeny, poznámky a polia, ktoré zapneš, napríklad cesta do práce, čas jazdy, pohotovosť, zákazka, vykonané práce a materiál.",
+        "Rozpis zmien a dovolenka: naplánované zmeny s časmi a pracoviskom, voľné dni, dovolenka, náhradné voľno, vlastné druhy neprítomnosti, tvoj nárok na dovolenku a tvoje poznámky k tomu. Patria sem aj uložené vzorové týždne.",
+        "Dni práceneschopnosti len vtedy, ak ich zapíšeš. Sú to údaje o tvojom zdraví. Slúžia výlučne na tvoj vlastný prehľad a nie sú v PDF, vo widgete, v upozorneniach ani v kalendári tvojho telefónu.",
+        "Kontakty: meno, funkcia, telefónne číslo a e-mailová adresa zamestnávateľov, kontaktných osôb a príjemcov, ako aj oddelenia a termíny odovzdania. Pri zamestnávateľoch aj tvoje osobné číslo, oddelenie, zákazka a údaje, ktoré vo výkaze vyžadujú.",
+        "Meranie času a odosielanie: začiatok a prestávky bežiaceho merania a tiež to, kedy bol ktorý výkaz odoslaný na ktorú adresu.",
+        "Výdavky a fotky: dátum, účel, suma a mena výdavku, obrázky dokladov, tvojej práce a papierových výkazov a tvoje popisy k nim.",
+        "Tím: mená a pracovný čas osôb, ktoré zapíšeš na spoločný výkaz.",
+        "Zmluvné údaje: dohodnuté hodiny, príplatky a sviatky, ak ich zapíšeš. Aplikácia z nich počíta len tvoj vlastný prehľad. V PDF nie sú.",
+        "Podpisy a k nim meno, funkcia a dátum.",
+        "Mesačný prehľad: hodiny, ktoré zapíšeš zo svojej výplatnej pásky.",
+        "Nastavenia: napríklad jazyk, vzhľad, odvetvie, zmeny a čas pripomenutí."
+      ]
+    },
+    {
+      "titel": "Uloženie v tvojom zariadení",
+      "absaetze": [
+        "Všetky záznamy sú v chránenej oblasti aplikácie v tvojom zariadení. Aplikácia ich neprenáša nám ani tretím stranám. Funguje bez internetu a spojenie potrebuje len na nákup.",
+        "Prístup k tomuto úložisku je potrebný, aby aplikácia robila to, čo od nej chceš (§ 25 ods. 2 bod 2 nemeckého zákona TDDDG).",
+        "Ak používaš zálohovanie zariadenia svojho operačného systému, napríklad zálohu iCloud od Apple alebo zálohu v účte Google, môže zahŕňať údaje tejto aplikácie rovnako ako údaje iných aplikácií. V nastaveniach zariadenia určuješ, či je zapnuté. Platia preň podmienky Apple alebo Google. My k nemu nemáme prístup.",
+        "Aplikácia nemá vlastné heslo. Chráň preto svoje zariadenie zámkom obrazovky."
+      ]
+    },
+    {
+      "titel": "Podpisy",
+      "absaetze": [
+        "Podpisy sa ukladajú ako nakreslené čiary, aby boli na výkaze hodín. Tlak ani rýchlosť písania sa neukladajú. Aplikácia podpisy neporovnáva a nikoho podľa nich nerozpoznáva.",
+        "Každý podpis patrí presne k jednému výkazu. Aplikácia ho neponúka pre žiadny iný."
+      ]
+    },
+    {
+      "titel": "Fotoaparát a fotky",
+      "absaetze": [
+        "Fotka sa do aplikácie dostane len vtedy, keď ju odfotíš alebo vyberieš. Aplikácia vtedy otvorí fotoaparát alebo výber obrázkov tvojho zariadenia. Tvoje fotky neprehľadáva a vidí len vybraný obrázok.",
+        "Pred uložením aplikácia obrázok zmenší a vytvorí nanovo. Tým sa odstráni miesto nasnímania a ďalšie doplnkové údaje fotoaparátu. Z obrázka nič nečíta, ani časy či sumy, a nerozpoznáva osoby.",
+        "Obrázky sú v oblasti aplikácie. Keď vymažeš fotku, výdavok alebo výkaz, aplikácia vymaže aj príslušný obrázok. Originál v tvojej zbierke fotiek zostane nezmenený."
+      ]
+    },
+    {
+      "titel": "Údaje o iných osobách",
+      "absaetze": [
+        "Na výkaze môžu byť údaje o iných, napríklad meno, funkcia a podpis osoby, ktorá potvrdzuje tvoj pracovný čas. Zapíš len to, čo je na výkaz potrebné. Za tieto údaje zodpovedáš ty, pri služobnom použití prípadne aj tvoja firma.",
+        "Kontakty ukladaj len vtedy, keď ich potrebuješ na svoje výkazy, najlepšie služobné adresy.",
+        "Ak vedieš výkaz za tím, sú na ňom mená a pracovný čas tvojich kolegov. Najprv si s firmou vyjasni, či to smieš, a výkaz daj len tomu, komu je určený.",
+        "Nefoť nikoho bez súhlasu ani nič dôverné, napríklad dokumenty zákazníkov alebo priestory, kde je fotenie zakázané.",
+        "O pacientoch, obyvateľoch zariadení alebo klientoch nezapisuj údaje, ktoré na výkaz hodín nepatria."
+      ]
+    },
+    {
+      "titel": "Keď zdieľaš, tlačíš alebo zálohuješ",
+      "absaetze": [
+        "Pri zdieľaní aplikácia odovzdá hotové PDF aplikácii, ktorú vyberieš, napríklad e-mailovému programu alebo WhatsAppu. Pri tlači ide do tlačovej služby tvojho zariadenia. Odtiaľ platia pravidlá príslušného poskytovateľa a príjemcu.",
+        "Ak odosielaš e-mailom, aplikácia otvorí tvoj e-mailový program s príjemcom, predmetom, textom a PDF. Odoslať ho musíš ty. Aplikácia nemá prístup k tvojej schránke a e-maily nečíta.",
+        "Kópia pre pracovisko neobsahuje cestu do práce, neprítomnosť v mieste bydliska, osobné číslo, evidenčné číslo vozidla, výdavky ani fotky. V kópii pre tvoju firmu sú zahrnuté. Ak je na výkaze tím, obe kópie obsahujú mená a pracovný čas jeho členov.",
+        "Cez „Zálohovať údaje“ vytvoríš súbor so všetkými záznamami, podpismi a fotkami. Nie je šifrovaný. Ulož ho na miesto, ktorému dôveruješ. Súbor je chránený len vtedy, ak pri zálohovaní nastavíš heslo.",
+        "Cez „Exportovať hodiny pre {lohnApp}“ vytvoríš súbor pre našu aplikáciu na kontrolu mzdy. Pri každej zmene obsahuje dátum, časy, prestávky, názov zmeny, pracovisko, časové pásmo a firmu a k tomu označenie zo znakov bez významu, podľa ktorého druhá aplikácia zmenu spozná. Tvoje meno, podpisy, fotky, poznámky a údaje o tíme v ňom nie sú. Ani tento súbor nie je šifrovaný. Ty rozhoduješ, komu ho dáš."
+      ]
+    },
+    {
+      "titel": "Povolenia a upozornenia",
+      "absaetze": [
+        "O povolenie na upozornenia aplikácia požiada až vtedy, keď zapneš pripomenutie. Pripomenutia plánuje samotné zariadenie, bez servera. V upozornení môže byť zmena, čas, pracovisko a zamestnávateľ. Podľa nastavenia zariadenia je to vidieť na zamknutej obrazovke.",
+        "Fotoaparát a fotky aplikácia používa len vtedy, keď pridávaš fotku. Podľa zariadenia si vtedy vyžiada povolenie na fotoaparát. Polohu, mikrofón ani adresár tvojho zariadenia nepoužíva.",
+        "Ak to zapneš, aplikácia sa otvorí len cez Face ID, Touch ID, odtlačok prsta alebo kód zariadenia. Kontrolu robí operačný systém. Aplikácia sa dozvie len to, či prebehla úspešne, a nedostane žiadne údaje o tvári ani odtlačkoch.",
+        "Kalendár: o prístup ku kalendáru aplikácia požiada, len ak to zapneš. Zapíše doň tvoje zmeny a mení alebo odstraňuje len svoje vlastné udalosti. Pracovisko a dovolenka sa pridajú, len ak si to vyberieš. Iné udalosti nevyhodnocuje a neposiela ďalej. Ak kalendár patrí k účtu, napríklad u Apple, Google alebo tvojej firmy, tvoje zariadenie prenesie zmeny aj tam. Kto tento kalendár vidí, uvidí potom aj ich.",
+        "Widget: ak si ho pridáš na plochu, otvorene ukazuje tvoju ďalšiu zmenu, hodiny za týždeň a bežiace meranie, aj keď je aplikácia zamknutá. Pracovisko ukáže, len ak to zapneš."
+      ]
+    },
+    {
+      "titel": "Bez reklamy, bez sledovania",
+      "absaetze": [
+        "Aplikácia neobsahuje reklamu, analytické služby ani identifikátory na tvoje opätovné rozpoznanie. Nevytvárame profily a nerobíme automatizované rozhodnutia."
+      ]
+    },
+    {
+      "titel": "App Store a Google Play",
+      "absaetze": [
+        "Aplikáciu získavaš z App Store od Apple alebo z Google Play. Pri sťahovaní, platení a aktualizácii spracúva príslušný obchod údaje, napríklad tvoj zákaznícky účet, platobné údaje a čas. Zodpovedá za to sám. Platia zásady ochrany osobných údajov Apple (apple.com/legal/privacy) a Google (policies.google.com/privacy).",
+        "Od obchodov dostávame prehľady predaja a môžeme vidieť údaje o jednotlivých objednávkach, napríklad číslo objednávky, čas, sumu a krajinu, napríklad pri vrátení peňazí. Platobné údaje, ako sú čísla účtov alebo kariet, nedostávame. Právnym základom je článok 6 ods. 1 písm. b) (zmluva) a písm. c) (daňové povinnosti) všeobecného nariadenia o ochrane údajov (GDPR).",
+        "Ak je v tvojom zariadení povolené zdieľanie diagnostických údajov s vývojármi aplikácií, Apple a Google nám poskytujú správy o pádoch. Obsahujú technické údaje, ako je model zariadenia a verzia systému, ale žiadne výkazy hodín. Právnym základom je náš oprávnený záujem na bezchybnej aplikácii (článok 6 ods. 1 písm. f) GDPR). Môžeš to kedykoľvek vypnúť v nastaveniach zariadenia.",
+        "Keď aplikáciu hodnotíš, hodnotenie odovzdávaš Apple alebo Google. Okno na hodnotenie sa môže raz otvoriť samo, keď neskôr otvoríš archív. V nastaveniach to môžeš vypnúť. Aplikácia sa nedozvie, či je vyplnené. Zverejnené hodnotenia môžeme čítať ako všetci ostatní a môžeme na ne odpovedať."
+      ]
+    },
+    {
+      "titel": "Nákup v aplikácii",
+      "absaetze": [
+        "Prvý výkaz hodín v aplikácii a jeden prázdny výkaz na tlač sú zadarmo. Plnú verziu kúpiš v App Store alebo Google Play. Aplikácia tam zisťuje cenu a to, či je plná verzia kúpená. Dopyt prebieha medzi tvojím zariadením a Apple alebo Google, nie cez náš server. Tvoje výkazy sa pritom neprenášajú.",
+        "V tvojom zariadení si aplikácia pamätá, či je plná verzia kúpená a či sú bezplatný výkaz a bezplatný prázdny výkaz použité. Zostane to aj po vymazaní všetkých údajov, aby sa tvoj nákup nestratil. Záznam o nákupe zmizne, keď aplikáciu odinštaluješ. To, že bezplatné výkazy sú použité, zostane v zariadení aj po odinštalovaní aplikácie: v iPhone v kľúčenke, v Androide v službách Google Play. Inak by boli znova k dispozícii po každej novej inštalácii. Záznam neobsahuje údaje o tebe a nedostávame ho. Prístup k nemu je potrebný, aby aplikácia robila to, čo od nej chceš (§ 25 ods. 2 bod 2 nemeckého zákona TDDDG)."
+      ]
+    },
+    {
+      "titel": "Keď nám píšeš",
+      "absaetze": [
+        "Ak nám napíšeš e-mail, spracujeme tvoju adresu a obsah správy, aby sme ti odpovedali. Právnym základom je článok 6 ods. 1 písm. b) GDPR, ak ide o tvoj nákup, inak článok 6 ods. 1 písm. f) GDPR. Naším oprávneným záujmom je odpovedať na otázky a zlepšovať aplikáciu.",
+        "Ak e-mail otvoríš z aplikácie, je v ňom už verzia aplikácie, model zariadenia, operačný systém a jazyk. Ak odstupuješ od nákupu, je tam namiesto toho tvoje meno a číslo objednávky, ak ho uvedieš. Všetko vidíš vopred a e-mail odosielaš ty.",
+        "Naša schránka je u Google (Gmail). Údaje sa pritom môžu preniesť do USA. Viac je v zásadách ochrany osobných údajov Google (policies.google.com/privacy).",
+        "Správy vymažeme, len čo ich už nepotrebujeme a nebráni tomu zákonná lehota na uchovávanie. Neposielaj nám vyplnené výkazy hodín."
+      ]
+    },
+    {
+      "titel": "Ako dlho údaje zostávajú",
+      "absaetze": [
+        "Tvoje záznamy zostávajú v zariadení, kým ich nevymažeš. Jednotlivé výkazy, pracoviská a zmeny alebo všetky údaje naraz môžeš vymazať v časti „Nastavenia“. Aj keď aplikáciu odinštaluješ, jej údaje sa zo zariadenia odstránia. Zostane len záznam o bezplatných výkazoch, pozri „Nákup v aplikácii“.",
+        "Netýka sa to kópií, ktoré vznikli predtým: zdieľaných PDF, odoslaných e-mailov, záložných súborov a záloh zariadenia. Zmeny v kalendári telefónu aplikácia odstráni, keď v nej kalendár vypneš alebo vymažeš všetky údaje. Ak len odinštaluješ aplikáciu, v kalendári zostanú."
+      ]
+    },
+    {
+      "titel": "Tvoje práva",
+      "absaetze": [
+        "Máš právo na prístup k údajom (článok 15 GDPR), na opravu (článok 16), na vymazanie (článok 17), na obmedzenie spracúvania (článok 18) a na prenosnosť údajov (článok 20).",
+        "Pri záznamoch v aplikácii tieto práva uplatňuješ priamo: vo svojom zariadení ich vidíš, meníš, zálohuješ a mažeš. My s tým pomôcť nemôžeme, lebo údaje nemáme. Na všetko ostatné stačí neformálna správa na {email}."
+      ]
+    },
+    {
+      "titel": "Právo namietať",
+      "absaetze": [
+        "Ak údaje spracúvame na základe oprávneného záujmu (článok 6 ods. 1 písm. f) GDPR), môžeš kedykoľvek namietať z dôvodov týkajúcich sa tvojej konkrétnej situácie (článok 21 GDPR). Stačí neformálna správa na {email}."
+      ]
+    },
+    {
+      "titel": "Právo podať sťažnosť",
+      "absaetze": [
+        "Sťažnosť môžeš podať na dozornom orgáne pre ochranu údajov, napríklad tam, kde bývaš alebo pracuješ. Pre nás je príslušný krajinský komisár pre ochranu údajov spolkovej krajiny Porýnie-Falcko (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz)."
+      ]
+    },
+    {
+      "titel": "Zmeny",
+      "absaetze": [
+        "Toto vyhlásenie upravíme, keď sa zmení aplikácia alebo právny stav. Platnú verziu nájdeš vždy tu v aplikácii.",
+        "Stav: december 2026. Ak sa jazykové verzie líšia, platí nemecká verzia, pokiaľ kogentné právo neustanovuje inak."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Rozsah platnosti a poskytovateľ",
+      "absaetze": [
+        "Tieto podmienky platia pre aplikáciu {app} a nákup plnej verzie. Poskytovateľom je:",
+        "{firma}\nMajiteľ: {inhaber}\n{strasse}\n{ort}\nNemecko\nTelefón: {telefon}\nE-mail: {email}",
+        "Aplikáciu sťahuješ z App Store od Apple alebo z Google Play. Navyše preto platia podmienky obchodu, v App Store aj štandardná licenčná zmluva Apple pre aplikácie. Tvoje zákonné práva spotrebiteľa zostávajú v každom prípade zachované."
+      ]
+    },
+    {
+      "titel": "Čo aplikácia robí",
+      "absaetze": [
+        "S {app} zapisuješ pracovný čas, dáš si ho potvrdiť a odovzdáš ako PDF. Aplikácia počíta s tým, čo zapíšeš. Skontroluj svoje údaje predtým, než výkaz podpíšeš alebo odovzdáš.",
+        "Či tvoja firma a pracovisko uznajú podpis v telefóne, rozhodujú ony. Aplikácia nenahrádza právne ani daňové poradenstvo."
+      ]
+    },
+    {
+      "titel": "Bezplatné používanie a plná verzia",
+      "absaetze": [
+        "Zadarmo je jeden výkaz hodín, teda jeden týždeň na jednom pracovisku, a jeden prázdny výkaz na tlač. Svoje záznamy môžeš vždy prezerať, meniť, zdieľať, zálohovať a mazať.",
+        "Plná verzia je jednorazový nákup, nie predplatné. Umožňuje vytvárať neobmedzený počet výkazov a tlačiť neobmedzený počet prázdnych výkazov. Platí pre účet v obchode, cez ktorý bola kúpená. Medzi Apple a Google sa nedá preniesť."
+      ]
+    },
+    {
+      "titel": "Nákup a platba",
+      "absaetze": [
+        "Obchod ti pred nákupom ukáže cenu vrátane daní. Zmluva vzniká, keď nákup v obchode potvrdíš a obchod ho prijme. Platíš cez svoj účet v obchode a odtiaľ dostaneš aj doklad.",
+        "V App Store nákup sprostredkúva Apple. Ak kupuješ v Google Play v Európskom hospodárskom priestore, kúpnu zmluvu podľa podmienok Google uzatváraš so spoločnosťou Google Commerce Limited.",
+        "Plná verzia sa odomkne hneď po nákupe."
+      ]
+    },
+    {
+      "titel": "Poučenie o práve na odstúpenie od zmluvy",
+      "absaetze": [
+        "Právo na odstúpenie od zmluvy",
+        "Máte právo odstúpiť od tejto zmluvy bez uvedenia dôvodu v lehote 14 dní. Lehota na odstúpenie od zmluvy uplynie 14 dní odo dňa uzavretia zmluvy.",
+        "Pri uplatnení práva na odstúpenie od zmluvy nás informujte o svojom rozhodnutí odstúpiť od tejto zmluvy jednoznačným vyhlásením (napríklad listom zaslaným poštou alebo e-mailom) na adrese: {firma}, {inhaber}, {strasse}, {ort}, Nemecko, telefón: {telefon}, e-mail: {email}. Na tento účel môžete použiť vzorový formulár na odstúpenie od zmluvy, ktorý je uvedený nižšie, jeho použitie však nie je povinné.",
+        "Právo na odstúpenie od zmluvy môžete uplatniť aj online, v aplikácii v časti „{einstellungen}“ › „{widerruf}“. Ak použijete túto online funkciu, bezodkladne Vám na trvalom nosiči (napríklad e-mailom) zašleme potvrdenie o prijatí, ktoré obsahuje obsah vyhlásenia o odstúpení a dátum a čas jeho prijatia.",
+        "Lehota na odstúpenie od zmluvy je zachovaná, ak zašlete oznámenie o uplatnení práva na odstúpenie od zmluvy pred tým, ako uplynie lehota na odstúpenie od zmluvy.",
+        "Dôsledky odstúpenia od zmluvy",
+        "V prípade odstúpenia od tejto zmluvy Vám vrátime všetky platby, ktoré sme od Vás prijali, bez zbytočného odkladu a v každom prípade najneskôr do 14 dní odo dňa, keď nám bude doručené Vaše oznámenie o odstúpení od tejto zmluvy. Ich úhrada bude uskutočnená rovnakým spôsobom, aký ste použili pri Vašej platbe, ak ste výslovne nesúhlasili s iným spôsobom platby, a to bez účtovania akýchkoľvek ďalších poplatkov."
+      ]
+    },
+    {
+      "titel": "Odstúpenie pri nákupe cez Apple a Google",
+      "absaetze": [
+        "Platba prebehla cez obchod, preto ním prejde aj vrátenie peňazí. Najrýchlejšie to pôjde, ak oň požiadaš aj tam: v Apple na reportaproblem.apple.com, v Google vo svojom účte Google Play. Ak sa to nepodarí, napíš nám a vyriešime to."
+      ]
+    },
+    {
+      "titel": "Vzorový formulár na odstúpenie od zmluvy",
+      "absaetze": [
+        "Vyplňte a zašlite tento formulár len v prípade, že si želáte odstúpiť od zmluvy.",
+        "Komu {firma}, {inhaber}, {strasse}, {ort}, Nemecko, e-mail: {email}\nTýmto oznamujem/oznamujeme (*), že odstupujem/odstupujeme (*) od zmluvy na tento tovar (*)/od zmluvy o poskytnutí tejto služby (*)\nDátum objednania (*)/dátum prijatia (*)\nMeno a priezvisko spotrebiteľa/spotrebiteľov\nAdresa spotrebiteľa/spotrebiteľov\nPodpis spotrebiteľa/spotrebiteľov (iba ak sa tento formulár podáva v listinnej podobe)\nDátum",
+        "(*) Nehodiace sa prečiarknite."
+      ]
+    },
+    {
+      "titel": "Právo používať aplikáciu",
+      "absaetze": [
+        "Aplikáciu smieš používať vo svojich zariadeniach súkromne aj pracovne. Kopírovať, meniť alebo ďalej predávať ju smieš len v rozsahu, ktorý dovoľuje zákon. Tvoje výkazy hodín patria tebe."
+      ]
+    },
+    {
+      "titel": "Aktualizácie a chyby",
+      "absaetze": [
+        "Poskytujeme aktualizácie potrebné na to, aby aplikácia fungovala podľa dohody a zostala bezpečná. Nainštaluj si ich, len čo sa objavia v obchode. Ak má aplikácia vadu, patria ti zákonné práva. Napíš nám potom na {email}."
+      ]
+    },
+    {
+      "titel": "Tvoje údaje",
+      "absaetze": [
+        "Tvoje záznamy sú v tvojom zariadení, nie u nás. Preto ich nevieme obnoviť. Pravidelne ich zálohuj cez „{sichern}“ a uchovávaj svoje výkazy tak dlho, ako ich potrebuješ."
+      ]
+    },
+    {
+      "titel": "Zodpovednosť",
+      "absaetze": [
+        "Neobmedzene zodpovedáme za úmysel a hrubú nedbanlivosť, za ujmu na živote, tele alebo zdraví, podľa nemeckého zákona o zodpovednosti za výrobky (Produkthaftungsgesetz) a v rozsahu, v akom sme prevzali záruku.",
+        "Pri ľahkej nedbanlivosti zodpovedáme len vtedy, ak porušíme povinnosť, bez ktorej sa zmluva nedá splniť a na ktorej dodržanie sa smieš spoliehať. Zodpovednosť je potom obmedzená na škodu, ktorá je pri zmluvách tohto druhu typická a predvídateľná. Inak za ľahkú nedbanlivosť nezodpovedáme."
+      ]
+    },
+    {
+      "titel": "Zmeny",
+      "absaetze": [
+        "Ak tieto podmienky zmeníme, nová verzia platí pre neskoršie nákupy. Pre nákup, ktorý už prebehol, naďalej platia vtedajšie podmienky."
+      ]
+    },
+    {
+      "titel": "Právo a spory",
+      "absaetze": [
+        "Platí nemecké právo s vylúčením Dohovoru OSN o zmluvách o medzinárodnej kúpe tovaru. Ak bývaš v inej krajine, zachovávaš si ochranu, ktorú ti poskytujú kogentné predpisy tejto krajiny.",
+        "Nie sme povinní zúčastňovať sa na konaní o riešení sporov pred orgánom alternatívneho riešenia spotrebiteľských sporov a ani sa na ňom nezúčastňujeme."
+      ]
+    },
+    {
+      "titel": "Stav",
+      "absaetze": [
+        "December 2026. Ak sa jazykové verzie líšia, platí nemecká verzia, pokiaľ kogentné právo neustanovuje inak."
+      ]
+    }
+  ]
+}

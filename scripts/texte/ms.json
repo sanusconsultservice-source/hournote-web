@@ -1,0 +1,366 @@
+{
+  "name": "Bahasa Melayu",
+  "ort": "ms_MY",
+  "untertitel": "Helaian masa, ditandatangani di tempat kerja",
+  "zumInhalt": "Langkau ke kandungan",
+  "sprache": "Bahasa",
+  "menue": "Halaman",
+  "nav": {
+    "start": "Laman utama",
+    "support": "Sokongan",
+    "datenschutz": "Privasi",
+    "impressum": "Maklumat penyedia",
+    "agb": "Syarat penggunaan"
+  },
+  "start": {
+    "titel": "HourNote: isi, tandatangani dan hantar helaian masa anda sebagai PDF",
+    "beschreibung": "HourNote ialah aplikasi helaian masa untuk semua yang bekerja di tempat yang berbeza-beza. Masukkan masa bekerja, dapatkan tandatangan di tempat dan kongsi PDF. €9.99 sekali bayar, tanpa langganan.",
+    "h1": "Helaian masa anda, terus ditandatangani di tempat kerja",
+    "lead": "Masukkan masa anda, dapatkan tandatangan pada telefon dan hantar helaian yang siap sebagai PDF. Untuk semua yang bekerja di tempat yang berbeza-beza.",
+    "kurz": [
+      "€9.99 sekali bayar, tanpa langganan",
+      "Helaian masa pertama percuma",
+      "Data pada telefon anda, tanpa akaun"
+    ],
+    "bilder": {
+      "start": "Skrin utama dengan jam minggu ini",
+      "zettel": "Helaian masa dengan hari dan jumlah mingguan",
+      "unterschrift": "Tandatangan dengan jari",
+      "vorschau": "Pratonton PDF yang siap"
+    },
+    "bilderHinweis": "Gambar daripada aplikasi. Semua nama dan masa adalah rekaan.",
+    "wegTitel": "Cara ia berfungsi",
+    "weg": [
+      [
+        "Masukkan",
+        "Masa mula, tamat dan rehat sudah memadai. Hari yang sama diisi sekali gus, dan aplikasi menjumlahkan jam, termasuk syif malam. “Semak minggu” menunjukkan apa yang masih tiada sebelum anda menandatangani."
+      ],
+      [
+        "Dapatkan tandatangan",
+        "Anda dan tempat kerja menandatangani dengan jari pada telefon. Selepas itu helaian masa dikunci."
+      ],
+      [
+        "Hantar",
+        "Hantar PDF melalui e-mel atau WhatsApp, atau cetak. Helaian anda kekal dalam arkib."
+      ]
+    ],
+    "kannTitel": "Apa yang HourNote boleh lakukan",
+    "kann": [
+      [
+        "orte",
+        "Beberapa tempat kerja",
+        "Tambah sekali, guna berulang kali. Minggu dengan beberapa tempat muat pada satu helaian bersama atau pada helaian berasingan."
+      ],
+      [
+        "felder",
+        "Untuk setiap bidang",
+        "Penjagaan, pembinaan, teknikal, pembersihan, keselamatan dan lain-lain: hidupkan hanya medan yang anda perlukan, contohnya pesanan kerja, bahan atau masa memandu."
+      ],
+      [
+        "zwei",
+        "Dua salinan",
+        "Syarikat menerima semua maklumat. Tempat kerja menerima helaian tanpa perjalanan, nombor pekerja, nombor pendaftaran kenderaan, perbelanjaan dan foto."
+      ],
+      [
+        "belege",
+        "Perbelanjaan dan foto",
+        "Perbelanjaan dengan foto resit dan gambar hasil kerja dilampirkan pada PDF untuk syarikat anda."
+      ],
+      [
+        "team",
+        "Helaian masa pasukan",
+        "Satu helaian untuk beberapa orang di tempat kerja yang sama, contohnya di tapak pembinaan."
+      ],
+      [
+        "ueber",
+        "Kerja lebih masa dan elaun",
+        "Masukkan jam kontrak dan elaun tambahan daripada kontrak anda. Aplikasi kemudian mengira kerja lebih masa dan jam berelaun."
+      ],
+      [
+        "monat",
+        "Bulan dan tahun",
+        "Jam kontrak, kerja lebih masa, jam malam, Ahad dan cuti umum dengan carta. Mudah untuk dibandingkan dengan slip gaji."
+      ],
+      [
+        "glocke",
+        "Peringatan",
+        "Jika mahu, telefon mengingatkan anda tentang syif seterusnya, masa dan tandatangan yang tiada serta tarikh akhir penyerahan."
+      ],
+      [
+        "papier",
+        "Pada kertas juga",
+        "Cetak helaian masa kosong dan isi dengan tangan. Helaian kertas yang siap disimpan sebagai foto."
+      ]
+    ],
+    "planTitel": "Rancang, rakam, semak",
+    "plan": [
+      [
+        "zeit",
+        "Rakam masa",
+        "Mula, rehat dan tamat dengan satu ketikan. Rakaman yang sedang berjalan kekal walaupun anda menutup aplikasi."
+      ],
+      [
+        "plan",
+        "Jadual tugas",
+        "Syif sendiri dengan warna dan kod ringkas. Salin hari dan seluruh minggu dengan pratonton, dan jadual mengisi helaian masa baharu terlebih dahulu. Minggu biasa disimpan sebagai contoh dan dimasukkan semula kemudian."
+      ],
+      [
+        "urlaub",
+        "Cuti dan cuti gantian",
+        "Kelayakan, baki dibawa ke hadapan dan baki cuti sepintas lalu. Juga cuti gantian dan jenis ketidakhadiran anda sendiri."
+      ],
+      [
+        "kalender",
+        "Dalam kalendar",
+        "Jika mahu, syif anda juga dipaparkan dalam kalendar telefon. Apabila anda mengubah syif, catatan turut berubah."
+      ],
+      [
+        "widget",
+        "Pada skrin utama",
+        "Widget memaparkan syif seterusnya, jam minggu ini dan baki jam untuk mencapai jam kontrak."
+      ],
+      [
+        "versand",
+        "Cepat dihantar",
+        "Penerima, subjek dan teks telah disimpan. Anda melihat PDF dan penerima sekali lagi dan mengesahkan setiap penghantaran sendiri."
+      ]
+    ],
+    "datenTitel": "Data anda berada pada telefon anda",
+    "datenText": "Tiada akaun, tiada pelayan kami, tiada iklan, tiada penjejakan. Kami tidak dapat melihat catatan anda. Hanya yang anda kongsi, cetak atau sandarkan sendiri diserahkan kepada pihak lain.",
+    "datenLink": "Baca dasar privasi",
+    "preisTitel": "€9.99 sekali bayar, tanpa langganan",
+    "frei": "Percuma",
+    "freiPunkte": [
+      "Helaian masa pertama anda, dengan tandatangan dan PDF",
+      "Satu helaian masa kosong untuk dicetak",
+      "Jadual tugas, statistik dan sandaran",
+      "Lihat, ubah, kongsi dan padam apa yang anda masukkan"
+    ],
+    "voll": "Versi penuh",
+    "preis": "€9.99",
+    "einmalig": "sekali bayar",
+    "vollPunkte": [
+      "Helaian masa tanpa had",
+      "Tempat kerja setiap minggu tanpa had",
+      "Helaian kosong untuk dicetak tanpa had",
+      "Bayar sekali, tanpa langganan"
+    ],
+    "preisFuss": "Harga di Jerman. Di negara lain harga mungkin berbeza. Gedung memaparkan harga tepat sebelum anda membeli.",
+    "mehr": "Soalan lazim dan hubungi kami"
+  },
+  "support": {
+    "titel": "Sokongan untuk HourNote",
+    "beschreibung": "Bantuan untuk HourNote: soalan lazim tentang pembelian, penggunaan dan sandaran serta maklumat hubungan.",
+    "h1": "Sokongan",
+    "lead": "Di sini terdapat jawapan kepada soalan lazim. Jika soalan anda tiada, tulis kepada kami.",
+    "rolle": "Pengasas · Sanus Consult",
+    "motivation": "Saya sendiri pernah mengalami betapa tidak selesanya bergantung pada helaian kertas syarikat. Kadang-kadang helaian tiada, kadang-kadang saya perlu mencarinya dahulu. Jadi saya tahu kelemahannya daripada pengalaman sendiri. Sebab itulah saya memutuskan untuk membangunkan HourNote.",
+    "email": "E-mel",
+    "telefon": "Telefon",
+    "land": "Jerman",
+    "hinweis": "Jika berlaku ralat, model peranti anda, versi sistem pengendalian dan penerangan ringkas tentang bila ia berlaku akan membantu kami. Jangan hantar helaian masa yang telah diisi kepada kami.",
+    "faqTitel": "Soalan lazim",
+    "faq": [
+      [
+        "Pembelian dan harga",
+        [
+          [
+            "Berapakah harga HourNote?",
+            "HourNote berharga €9.99, sekali bayar. Anda membayar sekali dan menggunakan versi penuh selepas itu tanpa kos tambahan; tiada langganan. Sebelum itu anda boleh mencuba aplikasi secara percuma. Harga ini untuk Jerman. Di negara lain harga mungkin berbeza, dan gedung memaparkannya sebelum anda membeli."
+          ],
+          [
+            "Apa yang percuma?",
+            "Muat turun, helaian masa pertama anda dan satu helaian masa kosong untuk dicetak. Helaian masa pertama merangkumi satu minggu di satu tempat kerja, dengan tandatangan dan PDF."
+          ],
+          [
+            "Apa yang boleh terus saya gunakan tanpa membeli?",
+            "Semua yang anda catat sentiasa boleh dilihat, diubah, dikongsi, disandarkan dan dipadamkan. Jadual tugas, cuti, statistik, peringatan, kalendar dan widget juga kekal percuma. Versi penuh diperlukan untuk setiap helaian masa baharu, termasuk untuk tempat kerja kedua dalam minggu yang sama, serta untuk helaian masa kosong tambahan bagi cetakan."
+          ],
+          [
+            "Saya ada telefon baharu. Perlukah saya membeli lagi?",
+            "Tidak, asalkan anda menggunakan akaun yang sama di gedung yang sama. Buka “Tetapan” › “Versi penuh” dan ketik “Pulihkan pembelian”. Pembelian tidak boleh dipindahkan antara Apple dan Google."
+          ],
+          [
+            "Bagaimana saya mendapatkan wang saya kembali?",
+            "Pembelian diuruskan oleh gedung. Oleh itu, minta bayaran balik di Apple melalui reportaproblem.apple.com atau dalam akaun Google Play anda. Jika tidak berjaya, tulis kepada kami."
+          ]
+        ]
+      ],
+      [
+        "Helaian masa dan tandatangan",
+        [
+          [
+            "Bagaimana tempat kerja menandatangani?",
+            "Serahkan telefon anda sebentar. Orang itu memasukkan namanya dan menandatangani dengan jari. Jika hanya kertas diterima di tempat anda, cetak helaian masa dan kemudian arkibkan dengan “Ditandatangani di atas kertas”."
+          ],
+          [
+            "Adakah syarikat saya menerima tandatangan pada telefon?",
+            "Itu ditentukan oleh syarikat anda. Sebaiknya tanya sebelum syif pertama. Jika syarikat meminta tandatangan di atas kertas, anda boleh mencetak setiap helaian masa."
+          ],
+          [
+            "Bolehkah saya mengubah helaian masa yang sudah ditandatangani?",
+            "Ya, melalui “Ubah”. Versi yang ditandatangani tetap disimpan. Anda memulakan versi baharu yang perlu ditandatangani semula oleh kedua-dua pihak. Dengan ini tandatangan sentiasa sepadan dengan masa pada helaian."
+          ],
+          [
+            "Bagaimana aplikasi mengira syif malam dan rehat?",
+            "Jika masa tamat lebih awal daripada masa mula, syif itu melepasi tengah malam. Ia dikira pada hari ia bermula. Rehat dimasukkan sebagai tempoh atau dengan masa, dan ditolak."
+          ],
+          [
+            "Adakah aplikasi mengira kerja lebih masa dan elaun tambahan?",
+            "Ya, dengan nilai yang anda sendiri masukkan daripada kontrak kerja atau perjanjian kolektif anda. Aplikasi tidak mencadangkan kadar dan tidak menyemaknya. Aplikasi mengira jam, bukan wang. Tiada satu pun daripadanya dipaparkan dalam PDF, ringkasan itu untuk anda sahaja."
+          ],
+          [
+            "Bolehkah saya mengambil gambar helaian masa kertas?",
+            "Ya. Simpan gambar itu pada minggu dan tempat kerja yang betul. Aplikasi tidak membaca butiran daripadanya. Masukkan jam sendiri supaya jumlah dan ringkasan bulan adalah betul."
+          ],
+          [
+            "Bagaimana saya menghantar helaian masa melalui e-mel?",
+            "Di “Minggu” › “Hantar melalui e-mel”. Pilih helaian masa dan penerima, dan sebelum menghantar anda akan melihat apa yang dihantar kepada siapa. Kemudian program e-mel anda dibuka dan anda sendiri menghantarnya. Penerima disimpan di “Tetapan” › “Kenalan dan kegemaran”."
+          ],
+          [
+            "Adakah saya perlu memasukkan semuanya semula setiap minggu?",
+            "Tidak. Aplikasi mencadangkan tempat kerja, syif dan rehat yang kerap digunakan. Tiada apa-apa dimasukkan sehingga anda mengetiknya. Tandakan yang kerap anda perlukan dengan bintang di “Kenalan dan kegemaran” supaya ia muncul dahulu dalam setiap pilihan."
+          ],
+          [
+            "Untuk pekerjaan apakah aplikasi ini?",
+            "Untuk semua yang memerlukan pengesahan jam kerja di tempat yang berbeza-beza. Di “Tetapan” anda memilih bidang anda, dan medan yang sesuai dihidupkan. Setiap medan boleh diubah satu per satu."
+          ],
+          [
+            "Bolehkah saya menyimpan minggu biasa?",
+            "Ya. Buka helaian masa dan ketik “Simpan sebagai minggu contoh”. Hanya masa, rehat dan tempat kerja diambil, tidak sekali-kali tandatangan atau resit. Di “Jadual tugas” › “Minggu contoh”, anda memasukkan minggu itu semula. Masa hanya dikira sebagai telah dikerjakan selepas anda menyemaknya."
+          ],
+          [
+            "Bagaimana saya tahu jika ada yang tertinggal pada helaian masa?",
+            "Dalam helaian masa, ketik “Semak minggu”. Di situ terdapat maklumat yang tiada, masa bertindih dan perbezaan daripada rancangan. Perkara yang diperlukan syarikat anda dimasukkan di “Tetapan” › “Kenalan dan kegemaran” pada majikan berkenaan."
+          ]
+        ]
+      ],
+      [
+        "Jadual tugas dan rakaman masa",
+        [
+          [
+            "Bagaimana jadual tugas berfungsi?",
+            "Pada halaman utama, buka “Jadual tugas” dan masukkan syif anda. Dengan “Salin hari”, anda menyalin hari, minggu atau seluruh kitaran syif, juga beberapa kali. Aplikasi menggunakannya untuk mengisi helaian masa baharu terlebih dahulu. Jika ada hari yang berbeza, ubah hari itu sahaja."
+          ],
+          [
+            "Bolehkah saya merakam masa bekerja secara langsung?",
+            "Ya, pada halaman utama dengan “Rakam masa bekerja”. Ketik semasa mula, rehat dan tamat. Masa terus berjalan walaupun anda menutup aplikasi atau memulakan semula telefon. Akhirnya semak semuanya dan masukkan ke dalam helaian masa."
+          ],
+          [
+            "Bagaimana saya mengurus cuti saya?",
+            "Dalam “Jadual tugas”, buka halaman “Cuti dan cuti gantian” dan masukkan bilangan hari cuti yang anda layak. Aplikasi mengira bakinya. Bilangan itu ada dalam kontrak anda, aplikasi tidak mencadangkannya."
+          ],
+          [
+            "Siapa yang dapat melihat jika saya memasukkan hari sakit?",
+            "Hanya anda. Maklumat ini tidak wajib dan tidak muncul dalam PDF, widget atau kalendar."
+          ],
+          [
+            "Bagaimana syif saya masuk ke dalam kalendar telefon?",
+            "Di “Tetapan” › “Kalendar telefon anda”, hidupkannya dan pilih kalendar. Jika anda mengubah syif dalam aplikasi, acara itu turut berubah. Perubahan dalam kalendar tidak masuk ke dalam aplikasi. Jika kalendar anda disegerakkan dengan akaun, contohnya Apple atau Google, syif turut muncul di sana."
+          ],
+          [
+            "Adakah terdapat widget?",
+            "Ya, untuk iPhone dan Android. Tekan lama pada skrin utama dan pilih HourNote dalam senarai widget. Widget menunjukkan syif anda yang seterusnya dan jam minggu ini. Sesiapa yang melihat skrin utama anda juga akan melihatnya. Widget hanya memaparkan tempat kerja jika anda menghidupkannya."
+          ],
+          [
+            "Bolehkah saya mendapatkan jam saya sebagai jadual?",
+            "Ya. Buka “Statistik” dan ketik “Kongsi sebagai jadual”. Jadual itu boleh dibuka dengan Excel atau Numbers dan mengandungi setiap syif."
+          ]
+        ]
+      ],
+      [
+        "Data dan sandaran",
+        [
+          [
+            "Adakah data saya kekal pada telefon?",
+            "Ya. Catatan anda disimpan pada telefon anda dan tidak dihantar kepada kami. Tiada akaun dan tiada pelayan milik kami, kami tidak dapat melihatnya. Yang diserahkan hanyalah apa yang anda sendiri kongsi, cetak atau sandarkan. Jika sandaran peranti Apple atau Google dihidupkan pada telefon anda, ia mungkin merangkumi catatan itu."
+          ],
+          [
+            "Bolehkah saya mengunci aplikasi?",
+            "Ya. Di “Tetapan”, hidupkan Face ID, Touch ID, cap jari atau kod peranti anda. Aplikasi akan memintanya semasa dibuka dan selepas berhenti seketika."
+          ],
+          [
+            "Bagaimana saya menyandarkan helaian masa saya?",
+            "Di “Tetapan”, ketik “Sandarkan data” dan simpan fail di tempat yang anda percayai. Fail itu tidak disulitkan dan turut mengandungi tandatangan dan foto. Ia hanya dilindungi jika anda menetapkan kata laluan semasa membuat sandaran."
+          ],
+          [
+            "Bagaimana saya berpindah ke telefon baharu?",
+            "Buat sandaran pada peranti lama, pindahkan fail ke peranti baharu dan di sana ketik “Pulihkan sandaran” di “Tetapan”. Jika anda mempunyai versi penuh, pulihkan pembelian anda di sana dahulu. Jika tidak, hanya helaian masa percuma yang dipulihkan."
+          ],
+          [
+            "Apa yang berlaku jika saya memadamkan aplikasi?",
+            "Catatan anda turut dipadamkan daripada peranti. Buat sandaran dahulu."
+          ]
+        ]
+      ],
+      [
+        "Peranti dan bahasa",
+        [
+          [
+            "Pada peranti apakah HourNote berfungsi?",
+            "Pada iPhone dan iPad mulai versi 16 dan pada peranti Android mulai Android 8."
+          ],
+          [
+            "Bolehkah saya membesarkan tulisan?",
+            "Ya, dalam tetapan peranti anda di bahagian paparan atau kebolehcapaian. Aplikasi mengikut saiz itu."
+          ],
+          [
+            "Saya tidak menerima peringatan. Mengapa?",
+            "Hidupkannya di “Tetapan” › “Peringatan” dan benarkan pemberitahuan aplikasi dalam tetapan peranti anda. Mod penjimatan tenaga boleh melewatkannya."
+          ],
+          [
+            "Dalam bahasa apakah HourNote tersedia?",
+            "Dalam 45 bahasa, sama seperti laman web ini. Bahasa PDF dipilih berasingan daripada bahasa aplikasi."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Untuk pekerjaan apakah aplikasi ini?",
+      "Untuk semua yang memerlukan pengesahan jam kerja di tempat yang berbeza-beza. Di “Tetapan” anda memilih bidang anda, dan medan yang sesuai dihidupkan. Setiap medan boleh diubah satu per satu."
+    ],
+    "krank": [
+      "Siapa yang dapat melihat jika saya memasukkan hari sakit?",
+      "Hanya anda. Maklumat ini tidak wajib dan tidak muncul dalam PDF, widget atau kalendar."
+    ],
+    "widgetOrt": "Widget hanya memaparkan tempat kerja jika anda menghidupkannya."
+  },
+  "datenschutz": {
+    "titel": "Dasar privasi HourNote",
+    "beschreibung": "Dasar privasi untuk aplikasi HourNote dan laman web ini.",
+    "h1": "Dasar privasi",
+    "lead": "Dasar ini terpakai untuk aplikasi HourNote dan laman web ini."
+  },
+  "impressum": {
+    "titel": "Maklumat penyedia HourNote",
+    "beschreibung": "Maklumat penyedia untuk aplikasi HourNote dan laman web ini.",
+    "h1": "Maklumat penyedia",
+    "lead": "Maklumat ini terpakai untuk aplikasi HourNote dan laman web ini."
+  },
+  "agb": {
+    "titel": "HourNote: Syarat penggunaan",
+    "beschreibung": "HourNote: Penggunaan percuma dan versi penuh, Pembelian dan pembayaran, Maklumat tentang hak penarikan balik, Contoh borang penarikan balik.",
+    "h1": "Syarat penggunaan"
+  },
+  "webDatenschutz": {
+    "titel": "Laman web ini",
+    "absaetze": [
+      "Laman web ini dihoskan di GitHub Pages, perkhidmatan GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Amerika Syarikat. Apabila anda membuka halaman, GitHub memproses data yang perlu dari segi teknikal dalam log, termasuk alamat IP anda, masa, halaman yang dibuka, pelayar dan sistem pengendalian.",
+      "Ini perlu untuk memaparkan laman web dan mengendalikannya dengan selamat. Asas undang-undang ialah kepentingan sah kami (Perkara 6(1)(f) GDPR). Kami tidak mempunyai pengaruh terhadap skop dan tempoh penyimpanan log. Data mungkin dipindahkan ke Amerika Syarikat. Maklumat lanjut terdapat dalam kenyataan privasi GitHub (docs.github.com/site-policy).",
+      "Laman web ini tidak menetapkan kuki, tidak mengukur lawatan dan tidak memuatkan fon, gambar atau skrip daripada penyedia lain. Hanya apabila anda mengetik pautan ke halaman luar, syarat halaman itu terpakai."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Pautan",
+    "absaetze": [
+      "Laman web ini mengandungi pautan ke halaman penyedia lain. Penyedia tersebut bertanggungjawab atas kandungannya. Ketika kami meletakkan pautan itu, tiada pelanggaran undang-undang yang dapat dikesan. Jika kami mengetahui ada pelanggaran, kami membuang pautan itu."
+    ]
+  },
+  "fehlt": {
+    "titel": "Halaman tidak ditemui",
+    "text": "Halaman ini tidak (lagi) wujud.",
+    "link": "Ke laman utama"
+  },
+  "storeApple": "Muat turun HourNote di App Store",
+  "storeGoogle": "Muat turun HourNote di Google Play"
+}

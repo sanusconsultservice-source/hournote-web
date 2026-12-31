@@ -1,16 +1,17 @@
 /** Erzeugt alle Seiten aus texte/*.json, angaben.mjs und recht/*.json (Kopien aus der App): `node scripts/bauen.mjs`. Braucht keine Pakete. */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { ADRESSE, ANBIETER, APP_NAME, STORES } from './angaben.mjs';
+import { ADRESSE, ANBIETER, APP_NAME, LOHN_APP, STORES } from './angaben.mjs';
 
 /** Reihenfolge in der Sprachauswahl. Neue Sprache: texte/<kürzel>.json, recht/<kürzel>.json und die Bilder dazulegen, hier eintragen. */
 const SPRACHEN = [
-  'de', 'en', 'es', 'fr', 'pt', 'it', 'nl', 'pl', 'cs', 'hu', 'ro', 'tr', 'ru', 'uk', 'ar', 'fa', 'ur', 'hi', 'bn', 'th', 'vi', 'id', 'zh', 'ja', 'ko',
+  'de', 'en', 'es', 'ca', 'fr', 'pt', 'it', 'nl', 'da', 'sv', 'nb', 'fi', 'pl', 'cs', 'sk', 'sl', 'hr', 'hu', 'ro', 'el', 'tr', 'ru', 'uk', 'ar', 'he', 'fa', 'ur',
+  'hi', 'bn', 'gu', 'pa', 'mr', 'or', 'ta', 'te', 'kn', 'ml', 'th', 'vi', 'id', 'ms', 'zh', 'zh-Hant', 'ja', 'ko',
 ];
 /** Kennung im HTML, wo sie vom Kürzel abweicht. */
 const KENNUNG = { pt: 'pt-BR', zh: 'zh-Hans' };
-const RECHTS_NACH_LINKS = ['ar', 'fa', 'ur'];
+const RECHTS_NACH_LINKS = ['ar', 'fa', 'ur', 'he'];
 /** Fraunces kann nur Latein. Dort stehen auch Überschriften in der Textschrift (siehe style.css). */
-const OHNE_FRAUNCES = ['ru', 'uk', 'ar', 'fa', 'ur', 'hi', 'bn', 'th', 'zh', 'ja', 'ko'];
+const OHNE_FRAUNCES = ['ru', 'uk', 'el', 'ar', 'fa', 'ur', 'he', 'hi', 'bn', 'gu', 'pa', 'mr', 'or', 'ta', 'te', 'kn', 'ml', 'th', 'zh', 'zh-Hant', 'ja', 'ko'];
 const DATEI = { start: 'index.html', support: 'support.html', datenschutz: 'privacy.html', impressum: 'legal-notice.html', agb: 'terms.html' };
 const DATEI_DE = { ...DATEI, datenschutz: 'datenschutz.html', impressum: 'impressum.html', agb: 'agb.html' };
 
@@ -27,13 +28,13 @@ const SEITEN = ['start', 'support', 'datenschutz', 'impressum', 'agb'];
 const h = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const oeffentlich = (pfad) => ADRESSE + pfad.replace(/(^|\/)index\.html$/, '$1');
 
-/** Macht Adressen im Text antippbar. rtl: Zeilen ohne arabische Schrift behalten ihre Richtung, sonst stünde die Postleitzahl hinter dem Ort. */
+/** Macht Adressen im Text antippbar. rtl: Zeilen ohne arabische oder hebräische Schrift behalten ihre Richtung, sonst stünde die Postleitzahl hinter dem Ort. */
 const LINKS = ['apple.com/legal/privacy', 'policies.google.com/privacy', 'docs.github.com/site-policy', 'reportaproblem.apple.com'];
 const verlinkt = (s, rtl = false) => {
   let t = h(s).replaceAll(ANBIETER.email, `<a dir="ltr" href="mailto:${ANBIETER.email}">${ANBIETER.email}</a>`);
   t = t.replaceAll(ANBIETER.telefon, `<a dir="ltr" href="tel:${ANBIETER.telefon.replace(/ /g, '')}">${ANBIETER.telefon}</a>`);
   for (const l of LINKS) t = t.replaceAll(l, `<a dir="ltr" href="https://${l}" rel="noopener">${l}</a>`);
-  return t.split('\n').map((z) => (rtl && !/\p{Script=Arabic}/u.test(z) ? `<bdi dir="ltr">${z}</bdi>` : z)).join('<br>');
+  return t.split('\n').map((z) => (rtl && !/[\p{Script=Arabic}\p{Script=Hebrew}]/u.test(z) ? `<bdi dir="ltr">${z}</bdi>` : z)).join('<br>');
 };
 
 const SYMBOLE = {
@@ -200,7 +201,7 @@ const support = (t, w) => {
 ${s.faq.map(([gruppe, fragen], g) => `<h3>${gruppe}</h3>\n<div class="fragen">${fragen.map(([f, a], i) => `<details${g + i === 0 ? ' open' : ''}><summary>${f}</summary><p>${verlinkt(a)}</p></details>`).join('\n')}</div>`).join('\n')}`;
 };
 
-const einsetzen = (s, sprache) => s.replace(/\{(\w+)\}/g, (ganz, k) => ({ app: APP_NAME, ...ANBIETER, ...KNOEPFE[sprache] })[k] ?? ganz);
+const einsetzen = (s, sprache) => s.replace(/\{(\w+)\}/g, (ganz, k) => ({ app: APP_NAME, lohnApp: LOHN_APP, ...ANBIETER, ...KNOEPFE[sprache] })[k] ?? ganz);
 /** Die beiden Zwischentitel im Abschnitt „Widerrufsbelehrung“ der AGB: Abschnitt und Absätze */
 const istZwischentitel = (id, abschnitt, absatz) => id === 'agb' && abschnitt === 4 && (absatz === 0 || absatz === 5);
 

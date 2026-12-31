@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Maklumat menurut seksyen 5 Akta Perkhidmatan Digital Jerman (DDG)",
+      "absaetze": [
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman"
+      ]
+    },
+    {
+      "titel": "Hubungan",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mel: {email}"
+      ]
+    },
+    {
+      "titel": "Cukai nilai tambah",
+      "absaetze": [
+        "Nombor pengenalan cukai nilai tambah menurut seksyen 27 a Akta Cukai Jualan Jerman: {ustId}"
+      ]
+    },
+    {
+      "titel": "Bertanggungjawab atas kandungan menurut seksyen 18 perenggan 2 Perjanjian Media Negeri-negeri Jerman (MStV)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Penyelesaian pertikaian pengguna",
+      "absaetze": [
+        "Kami tidak diwajibkan untuk menyertai prosiding penyelesaian pertikaian di hadapan badan penimbang tara pengguna dan kami juga tidak menyertainya."
+      ]
+    },
+    {
+      "titel": "Liabiliti atas kandungan",
+      "absaetze": [
+        "Kandungan aplikasi ini disediakan dengan teliti. Walau bagaimanapun, kami tidak dapat menjamin bahawa ia bebas daripada kesilapan, lengkap dan terkini.",
+        "{app} membantu anda mencatat dan menjumlahkan masa bekerja. Ia tidak menggantikan nasihat undang-undang atau cukai. Semak butiran anda sebelum menandatangani atau menyerahkan helaian masa."
+      ]
+    },
+    {
+      "titel": "Hak cipta",
+      "absaetze": [
+        "Teks, gambar dan bahagian program aplikasi ini dilindungi oleh undang-undang hak cipta Jerman. Menyalin, mengubah suai dan menyebarkannya di luar batas undang-undang hak cipta memerlukan persetujuan bertulis penyedia. Helaian masa anda sendiri adalah milik anda dan bebas digunakan."
+      ]
+    },
+    {
+      "titel": "Tarikh",
+      "absaetze": [
+        "Disember 2026. Jika versi bahasa berbeza antara satu sama lain, versi bahasa Jerman terpakai, melainkan undang-undang mandatori menetapkan sebaliknya."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Secara ringkas",
+      "absaetze": [
+        "{app} menyimpan helaian masa anda pada peranti anda sendiri. Tiada akaun dan tiada pelayan milik kami. Kami tidak melihat catatan anda.",
+        "Yang diserahkan hanyalah apa yang anda sendiri kongsi, cetak atau sandarkan. Aplikasi ini tidak mengandungi iklan atau perkhidmatan analisis."
+      ]
+    },
+    {
+      "titel": "Pihak yang bertanggungjawab",
+      "absaetze": [
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman\nTelefon: {telefon}\nE-mel: {email}",
+        "Kami bertanggungjawab atas pemprosesan yang kami lakukan sendiri, contohnya apabila anda menulis e-mel kepada kami. Catatan dalam aplikasi hanya berada pada anda."
+      ]
+    },
+    {
+      "titel": "Data yang ada dalam aplikasi",
+      "absaetze": [
+        "Aplikasi hanya menyimpan apa yang anda sendiri masukkan. Semua butiran adalah pilihan. Untuk helaian masa, sekurang-kurangnya nama, tempat kerja dan masa bekerja diperlukan.",
+        "Profil: nama, pekerjaan, syarikat, nombor telefon, nombor pekerja dan nombor pendaftaran kenderaan.",
+        "Tempat kerja: nama, alamat, nombor telefon, jabatan atau pusat kos, orang untuk dihubungi dan jawatannya, zon waktu dan jarak.",
+        "Helaian masa: tarikh, masa mula, tamat dan rehat, nama syif, catatan dan ruangan yang anda hidupkan, seperti perjalanan ke tempat kerja, masa perjalanan, tugas panggilan, tugasan, kerja yang dilakukan dan bahan.",
+        "Jadual tugas dan cuti: syif yang dirancang dengan masa dan tempat kerja, hari tidak bekerja, cuti, cuti gantian, jenis ketidakhadiran anda sendiri, kelayakan cuti anda serta nota anda tentangnya. Ini termasuk juga minggu contoh yang disimpan.",
+        "Hari sakit hanya jika anda memasukkannya. Ini ialah data tentang kesihatan anda. Data ini semata-mata untuk rujukan anda sendiri dan tidak dipaparkan dalam PDF, widget, pemberitahuan atau kalendar telefon anda.",
+        "Kenalan: nama, jawatan, nombor telefon dan alamat e-mel majikan, orang untuk dihubungi dan penerima, serta jabatan dan tarikh akhir penyerahan. Bagi majikan, juga nombor pekerja anda, jabatan, pesanan kerja dan maklumat yang mereka perlukan pada helaian masa.",
+        "Rakaman masa dan penghantaran: masa mula dan rehat bagi rakaman yang sedang berjalan, serta bila anda menghantar helaian masa yang mana ke alamat yang mana.",
+        "Perbelanjaan dan foto: tarikh, tujuan, jumlah dan mata wang perbelanjaan, gambar resit, kerja anda dan helaian masa kertas, serta kapsyen anda.",
+        "Pasukan: nama dan masa bekerja orang yang anda masukkan dalam helaian masa bersama.",
+        "Butiran kontrak: jam kontrak, elaun tambahan dan cuti umum, jika anda memasukkannya. Daripadanya aplikasi hanya mengira ringkasan anda sendiri. Butiran ini tidak dipaparkan dalam PDF.",
+        "Tandatangan serta nama, jawatan dan tarikh yang berkaitan.",
+        "Ringkasan bulan: jam yang anda masukkan daripada slip gaji anda.",
+        "Tetapan: contohnya bahasa, paparan, bidang, syif dan masa peringatan."
+      ]
+    },
+    {
+      "titel": "Penyimpanan pada peranti anda",
+      "absaetze": [
+        "Semua catatan berada dalam ruang aplikasi yang dilindungi pada peranti anda. Aplikasi tidak menghantarnya kepada kami atau pihak ketiga. Aplikasi berfungsi tanpa internet dan hanya memerlukan sambungan untuk pembelian.",
+        "Akses kepada ruang simpanan ini diperlukan supaya aplikasi melakukan apa yang anda mahukan daripadanya (seksyen 25 perenggan 2 nombor 2 undang-undang Jerman TDDDG).",
+        "Jika anda menggunakan sandaran peranti sistem pengendalian anda, seperti sandaran iCloud daripada Apple atau sandaran dalam akaun Google anda, ia mungkin merangkumi data aplikasi ini sama seperti aplikasi lain. Anda menentukan dalam tetapan peranti sama ada ia dihidupkan. Syarat Apple atau Google terpakai untuknya. Kami tidak mempunyai akses kepadanya.",
+        "Aplikasi ini tidak mempunyai kata laluan sendiri. Oleh itu, lindungi peranti anda dengan kunci skrin."
+      ]
+    },
+    {
+      "titel": "Tandatangan",
+      "absaetze": [
+        "Tandatangan disimpan sebagai garisan yang dilukis supaya tertera pada helaian masa. Tekanan atau kelajuan menulis tidak disimpan. Aplikasi tidak membandingkan tandatangan dan tidak mengenal pasti sesiapa daripadanya.",
+        "Setiap tandatangan hanya milik satu helaian masa. Aplikasi tidak menawarkannya untuk helaian yang lain."
+      ]
+    },
+    {
+      "titel": "Kamera dan foto",
+      "absaetze": [
+        "Foto hanya masuk ke dalam aplikasi jika anda sendiri mengambil atau memilihnya. Ketika itu aplikasi membuka kamera atau pemilih gambar peranti anda. Aplikasi tidak menyelongkar foto anda dan hanya melihat gambar yang dipilih.",
+        "Sebelum menyimpan, aplikasi mengecilkan gambar dan membuatnya semula. Dengan itu lokasi gambar dan butiran tambahan lain daripada kamera dibuang. Aplikasi tidak membaca apa-apa daripada gambar, termasuk masa atau jumlah, dan tidak mengenal pasti orang.",
+        "Gambar disimpan dalam ruang aplikasi. Jika anda memadamkan foto, perbelanjaan atau helaian masa, aplikasi turut memadamkan gambar yang berkaitan. Gambar asal dalam koleksi foto anda tidak berubah."
+      ]
+    },
+    {
+      "titel": "Butiran tentang orang lain",
+      "absaetze": [
+        "Helaian masa boleh mengandungi butiran tentang orang lain, contohnya nama, jawatan dan tandatangan orang yang mengesahkan masa bekerja anda. Masukkan hanya apa yang diperlukan untuk helaian masa. Anda bertanggungjawab atas butiran ini dan, bagi kegunaan kerja, mungkin juga syarikat anda.",
+        "Simpan kenalan hanya setakat yang anda perlukan untuk helaian masa anda, sebaik-baiknya alamat pejabat.",
+        "Jika anda menyimpan helaian masa untuk pasukan, ia mengandungi nama dan masa bekerja rakan sekerja anda. Pastikan dahulu dengan syarikat anda bahawa anda dibenarkan berbuat demikian, dan serahkan helaian masa hanya kepada orang yang berkenaan.",
+        "Jangan ambil gambar sesiapa tanpa persetujuan dan jangan ambil gambar perkara sulit, seperti dokumen pelanggan atau kawasan yang melarang penggambaran.",
+        "Tentang pesakit, penghuni atau pelanggan, jangan masukkan butiran yang tidak sepatutnya ada pada helaian masa."
+      ]
+    },
+    {
+      "titel": "Apabila anda berkongsi, mencetak atau membuat sandaran",
+      "absaetze": [
+        "Semasa berkongsi, aplikasi menyerahkan PDF yang siap kepada aplikasi yang anda pilih, contohnya program e-mel anda atau WhatsApp. Semasa mencetak, PDF dihantar ke perkhidmatan cetak peranti anda. Selepas itu, peraturan penyedia dan penerima berkenaan terpakai.",
+        "Jika anda menghantar melalui e-mel, aplikasi membuka program e-mel anda dengan penerima, subjek, teks dan PDF. Anda sendiri perlu menghantarnya. Aplikasi tidak mempunyai akses kepada peti mel anda dan tidak membaca e-mel.",
+        "Salinan untuk tempat kerja tidak mengandungi perjalanan ke tempat kerja, masa berada jauh dari tempat tinggal, nombor pekerja, nombor pendaftaran kenderaan, perbelanjaan dan foto. Semua itu disertakan dalam salinan untuk syarikat anda. Jika ada pasukan pada helaian masa, kedua-dua salinan mengandungi nama dan masa bekerja mereka.",
+        "Dengan “Sandarkan data”, anda membuat fail yang mengandungi semua catatan, tandatangan dan foto. Fail itu tidak disulitkan. Simpan di tempat yang anda percayai. Fail itu hanya dilindungi jika anda menetapkan kata laluan semasa membuat sandaran.",
+        "Dengan “Eksport jam untuk {lohnApp}”, anda membuat fail untuk aplikasi kami yang menyemak gaji. Bagi setiap syif, fail itu mengandungi tarikh, masa, rehat, nama syif, tempat kerja, zon waktu dan syarikat, serta pengecam daripada aksara tanpa makna yang digunakan oleh aplikasi itu untuk mengenali syif. Nama anda, tandatangan, foto, catatan dan butiran pasukan tidak disertakan. Fail ini juga tidak disulitkan. Anda sendiri menentukan ke mana ia diberikan."
+      ]
+    },
+    {
+      "titel": "Kebenaran dan pemberitahuan",
+      "absaetze": [
+        "Aplikasi hanya meminta kebenaran pemberitahuan apabila anda menghidupkan peringatan. Peringatan dijadualkan oleh peranti anda sendiri, tanpa pelayan. Pemberitahuan boleh mengandungi syif, masa, tempat kerja dan majikan. Bergantung pada tetapan peranti anda, ini boleh dilihat pada skrin kunci.",
+        "Aplikasi menggunakan kamera dan foto hanya apabila anda menambah foto. Bergantung pada peranti, anda akan diminta memberikan kebenaran kamera ketika itu. Aplikasi tidak menggunakan lokasi, mikrofon atau buku alamat peranti anda.",
+        "Jika anda menghidupkannya, aplikasi hanya dibuka dengan Face ID, Touch ID, cap jari atau kod peranti anda. Semakan dibuat oleh sistem pengendalian. Aplikasi hanya mengetahui sama ada semakan berjaya dan tidak menerima data wajah atau cap jari.",
+        "Kalendar: aplikasi hanya meminta akses kepada kalendar anda jika anda menghidupkannya. Aplikasi memasukkan syif anda di sana dan hanya mengubah atau membuang acaranya sendiri. Tempat kerja dan cuti disertakan hanya jika anda memilihnya. Acara lain tidak dianalisis dan tidak dikongsi. Jika kalendar itu milik sesuatu akaun, contohnya di Apple, Google atau syarikat anda, peranti anda turut menghantar syif ke sana. Sesiapa yang melihat kalendar ini akan melihatnya juga.",
+        "Widget: jika anda menambahnya pada skrin utama, widget menunjukkan secara terbuka syif anda yang seterusnya, jam minggu ini dan rakaman yang sedang berjalan, walaupun aplikasi dikunci. Tempat kerja hanya ditunjukkan jika anda menghidupkannya."
+      ]
+    },
+    {
+      "titel": "Tiada iklan, tiada penjejakan",
+      "absaetze": [
+        "Aplikasi ini tidak mengandungi iklan, perkhidmatan analisis atau pengecam untuk mengenali anda semula. Kami tidak membuat profil dan tidak membuat keputusan secara automatik."
+      ]
+    },
+    {
+      "titel": "App Store dan Google Play",
+      "absaetze": [
+        "Anda mendapatkan aplikasi ini dari App Store milik Apple atau dari Google Play. Semasa memuat turun, membayar dan mengemas kini, gedung berkenaan memproses data, seperti akaun pelanggan anda, butiran pembayaran dan masa. Gedung itu sendiri bertanggungjawab atasnya. Dasar privasi Apple (apple.com/legal/privacy) dan Google (policies.google.com/privacy) terpakai.",
+        "Daripada gedung, kami menerima laporan jualan dan boleh melihat butiran pesanan tertentu, seperti nombor pesanan, masa, jumlah dan negara, contohnya untuk bayaran balik. Kami tidak menerima data pembayaran seperti nombor akaun atau kad. Asas undang-undangnya ialah Artikel 6 perenggan 1 huruf b (kontrak) dan huruf c (kewajipan cukai) Peraturan Perlindungan Data Am (GDPR).",
+        "Jika anda telah bersetuju pada peranti anda untuk berkongsi data diagnostik dengan pembangun aplikasi, Apple dan Google memberikan laporan ranap kepada kami. Laporan itu mengandungi butiran teknikal seperti model peranti dan versi sistem, tetapi tiada helaian masa. Asas undang-undangnya ialah kepentingan sah kami untuk aplikasi yang bebas ralat (Artikel 6 perenggan 1 huruf f GDPR). Anda boleh mematikannya pada bila-bila masa dalam tetapan peranti anda.",
+        "Apabila anda menilai aplikasi, anda memberikan penilaian kepada Apple atau Google. Tetingkap untuknya mungkin muncul dengan sendirinya sekali, apabila anda membuka arkib kemudian. Anda boleh mematikannya dalam tetapan. Aplikasi tidak mengetahui sama ada anda mengisinya. Penilaian yang diterbitkan boleh kami baca dan jawab seperti orang lain."
+      ]
+    },
+    {
+      "titel": "Pembelian dalam aplikasi",
+      "absaetze": [
+        "Helaian masa pertama dalam aplikasi dan satu helaian masa kosong untuk dicetak adalah percuma. Versi penuh dibeli melalui App Store atau Google Play. Di sana aplikasi menanyakan harga dan sama ada anda telah membeli versi penuh. Pertanyaan itu berlaku antara peranti anda dengan Apple atau Google, bukan melalui pelayan kami. Helaian masa anda tidak dihantar semasa itu.",
+        "Pada peranti anda, aplikasi mengingati sama ada versi penuh telah dibeli serta sama ada helaian masa percuma dan helaian masa kosong percuma telah digunakan. Ini dikekalkan walaupun anda memadamkan semua data, supaya pembelian anda tidak hilang. Catatan pembelian hilang apabila anda memadamkan aplikasi. Hakikat bahawa helaian percuma telah digunakan kekal pada peranti walaupun selepas aplikasi dipadamkan: pada iPhone dalam rantai kunci, pada Android dalam perkhidmatan Google Play. Jika tidak, helaian itu akan tersedia semula setiap kali aplikasi dipasang semula. Catatan itu tidak mengandungi butiran tentang anda dan kami tidak menerimanya. Akses kepadanya diperlukan supaya aplikasi melakukan apa yang anda mahukan daripadanya (seksyen 25 perenggan 2 nombor 2 undang-undang Jerman TDDDG)."
+      ]
+    },
+    {
+      "titel": "Apabila anda menulis kepada kami",
+      "absaetze": [
+        "Jika anda menulis e-mel kepada kami, kami memproses alamat anda dan kandungan mesej untuk menjawab anda. Asas undang-undangnya ialah Artikel 6 perenggan 1 huruf b GDPR jika berkenaan pembelian anda, dan selain itu Artikel 6 perenggan 1 huruf f GDPR. Kepentingan sah kami ialah menjawab pertanyaan dan menambah baik aplikasi.",
+        "Jika anda membuka e-mel dari aplikasi, versi aplikasi, model peranti, sistem pengendalian dan bahasa sudah diisi. Jika anda menarik balik pembelian anda, yang diisi ialah nama anda dan, jika anda memberikannya, nombor pesanan. Anda melihat semuanya terlebih dahulu dan menghantar e-mel itu sendiri.",
+        "Peti mel kami berada di Google (Gmail). Data mungkin dipindahkan ke Amerika Syarikat. Maklumat lanjut ada dalam dasar privasi Google (policies.google.com/privacy).",
+        "Kami memadamkan mesej sebaik sahaja kami tidak lagi memerlukannya dan tiada tempoh penyimpanan di sisi undang-undang yang menghalangnya. Jangan hantar helaian masa yang telah diisi kepada kami."
+      ]
+    },
+    {
+      "titel": "Berapa lama data disimpan",
+      "absaetze": [
+        "Catatan anda kekal pada peranti sehingga anda memadamkannya. Anda boleh memadamkan helaian masa, tempat kerja dan syif satu demi satu, atau semua data sekali gus di “Tetapan”. Apabila anda memadamkan aplikasi, data aplikasi turut dibuang daripada peranti. Hanya catatan tentang helaian percuma dikekalkan, lihat “Pembelian dalam aplikasi”.",
+        "Ini tidak termasuk salinan yang anda buat sebelumnya: PDF yang dikongsi, e-mel yang dihantar, fail sandaran dan sandaran peranti. Syif dalam kalendar telefon anda dibuang oleh aplikasi apabila anda mematikan kalendar di sana atau memadamkan semua data. Jika anda hanya memadamkan aplikasi, syif itu kekal dalam kalendar."
+      ]
+    },
+    {
+      "titel": "Hak anda",
+      "absaetze": [
+        "Anda mempunyai hak untuk mengakses (Artikel 15 GDPR), membetulkan (Artikel 16), memadamkan (Artikel 17), menyekat pemprosesan (Artikel 18) dan memindahkan data (Artikel 20).",
+        "Bagi catatan dalam aplikasi, anda melaksanakan hak ini sendiri: anda melihat, mengubah, menyandarkan dan memadamkannya pada peranti anda. Kami tidak dapat membantu kerana kami tidak memiliki data itu. Untuk perkara lain, mesej tidak formal kepada {email} sudah memadai."
+      ]
+    },
+    {
+      "titel": "Hak membantah",
+      "absaetze": [
+        "Jika kami memproses data atas asas kepentingan sah (Artikel 6 perenggan 1 huruf f GDPR), anda boleh membantahnya pada bila-bila masa atas sebab yang timbul daripada keadaan khusus anda (Artikel 21 GDPR). Mesej tidak formal kepada {email} sudah memadai."
+      ]
+    },
+    {
+      "titel": "Hak membuat aduan",
+      "absaetze": [
+        "Anda boleh membuat aduan kepada pihak berkuasa perlindungan data, contohnya di tempat anda tinggal atau bekerja. Pihak yang berkuasa ke atas kami ialah Pesuruhjaya Perlindungan Data Negeri Rhineland-Palatinate (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz)."
+      ]
+    },
+    {
+      "titel": "Perubahan",
+      "absaetze": [
+        "Kami menyesuaikan dasar ini apabila aplikasi atau keadaan undang-undang berubah. Versi yang berkuat kuasa sentiasa ada di sini dalam aplikasi.",
+        "Tarikh: Disember 2026. Jika versi bahasa berbeza antara satu sama lain, versi bahasa Jerman terpakai, melainkan undang-undang mandatori menetapkan sebaliknya."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Skop dan penyedia",
+      "absaetze": [
+        "Syarat ini terpakai untuk aplikasi {app} dan pembelian versi penuh. Penyedianya ialah:",
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman\nTelefon: {telefon}\nE-mel: {email}",
+        "Anda memuat turun aplikasi ini dari App Store milik Apple atau dari Google Play. Untuk itu, syarat gedung juga terpakai, dan di App Store turut terpakai perjanjian lesen standard Apple untuk aplikasi. Hak anda sebagai pengguna di sisi undang-undang tetap terpelihara dalam apa jua keadaan."
+      ]
+    },
+    {
+      "titel": "Apa yang dilakukan oleh aplikasi",
+      "absaetze": [
+        "Dengan {app}, anda mencatat masa bekerja, mendapatkan pengesahannya dan menyerahkannya dalam PDF. Aplikasi mengira berdasarkan apa yang anda masukkan. Semak butiran anda sebelum menandatangani atau menyerahkan helaian masa.",
+        "Sama ada syarikat dan tempat kerja anda menerima tandatangan pada telefon, mereka sendiri yang menentukan. Aplikasi ini tidak menggantikan nasihat undang-undang atau cukai."
+      ]
+    },
+    {
+      "titel": "Penggunaan percuma dan versi penuh",
+      "absaetze": [
+        "Yang percuma ialah satu helaian masa, iaitu satu minggu di satu tempat kerja, dan satu helaian masa kosong untuk dicetak. Anda sentiasa boleh melihat, mengubah, berkongsi, menyandarkan dan memadamkan catatan anda.",
+        "Versi penuh ialah pembelian sekali sahaja, bukan langganan. Dengannya anda boleh membuat helaian masa tanpa had dan mencetak helaian masa kosong tanpa had. Ia sah untuk akaun gedung yang anda gunakan semasa membeli. Ia tidak boleh dipindahkan antara Apple dan Google."
+      ]
+    },
+    {
+      "titel": "Pembelian dan pembayaran",
+      "absaetze": [
+        "Gedung menunjukkan harga termasuk cukai sebelum pembelian. Kontrak terbentuk apabila anda mengesahkan pembelian di gedung dan gedung menerimanya. Anda membayar melalui akaun gedung anda dan juga menerima resit dari sana.",
+        "Di App Store, Apple menjadi perantara pembelian. Jika anda membeli di Google Play dalam Kawasan Ekonomi Eropah, menurut syarat Google anda membuat kontrak pembelian dengan Google Commerce Limited.",
+        "Versi penuh dibuka serta-merta selepas pembelian."
+      ]
+    },
+    {
+      "titel": "Maklumat tentang hak penarikan balik",
+      "absaetze": [
+        "Hak penarikan balik",
+        "Anda berhak menarik balik kontrak ini dalam tempoh 14 hari tanpa memberi sebab. Tempoh penarikan balik tamat selepas 14 hari dari hari kontrak dibuat.",
+        "Untuk melaksanakan hak penarikan balik, anda mesti memaklumkan kepada kami ({firma}, {inhaber}, {strasse}, {ort}, Jerman, telefon: {telefon}, e-mel: {email}) tentang keputusan anda untuk menarik balik kontrak ini melalui pernyataan yang jelas (contohnya surat yang dihantar melalui pos atau e-mel). Anda boleh menggunakan contoh borang penarikan balik yang dilampirkan, tetapi ia tidak diwajibkan.",
+        "Anda juga boleh melaksanakan hak penarikan balik dalam talian, dalam aplikasi di “{einstellungen}” › “{widerruf}”. Jika anda menggunakan fungsi dalam talian ini, kami akan segera menghantar pengesahan penerimaan kepada anda pada medium yang tahan lama (contohnya melalui e-mel), yang mengandungi kandungan pernyataan penarikan balik serta tarikh dan masa penerimaannya.",
+        "Untuk memenuhi tempoh penarikan balik, memadai jika anda menghantar makluman tentang pelaksanaan hak penarikan balik sebelum tempoh itu tamat.",
+        "Kesan penarikan balik",
+        "Jika anda menarik balik kontrak ini, kami akan membayar balik semua bayaran yang kami terima daripada anda tanpa kelewatan yang tidak wajar dan dalam apa jua keadaan selewat-lewatnya 14 hari dari hari kami dimaklumkan tentang keputusan anda untuk menarik balik kontrak ini. Kami akan membuat bayaran balik dengan cara pembayaran yang sama seperti yang anda gunakan untuk transaksi asal, melainkan anda telah bersetuju dengan jelas kepada cara lain; dalam apa jua keadaan, anda tidak akan dikenakan sebarang bayaran akibat bayaran balik tersebut."
+      ]
+    },
+    {
+      "titel": "Penarikan balik di Apple dan Google",
+      "absaetze": [
+        "Anda telah membayar melalui gedung, jadi bayaran balik juga dibuat melaluinya. Cara paling cepat ialah memintanya di sana juga: di Apple melalui reportaproblem.apple.com, di Google melalui akaun Google Play anda. Jika tidak berjaya, tulis kepada kami dan kami akan menguruskannya."
+      ]
+    },
+    {
+      "titel": "Contoh borang penarikan balik",
+      "absaetze": [
+        "Isi dan kembalikan borang ini hanya jika anda ingin menarik balik kontrak.",
+        "Kepada {firma}, {inhaber}, {strasse}, {ort}, Jerman, e-mel: {email}\nSaya/Kami (*) dengan ini memaklumkan bahawa saya/kami (*) menarik balik kontrak jualan saya/kami (*) bagi barangan berikut (*)/bagi penyediaan perkhidmatan berikut (*)\nDipesan pada (*)/diterima pada (*)\nNama pengguna\nAlamat pengguna\nTandatangan pengguna (hanya jika borang ini dihantar di atas kertas)\nTarikh",
+        "(*) Potong yang tidak berkenaan."
+      ]
+    },
+    {
+      "titel": "Hak penggunaan",
+      "absaetze": [
+        "Anda boleh menggunakan aplikasi ini pada peranti anda untuk kegunaan peribadi dan kerja. Anda hanya boleh menyalin, mengubah atau menjualnya semula setakat yang dibenarkan oleh undang-undang. Helaian masa anda adalah milik anda."
+      ]
+    },
+    {
+      "titel": "Kemas kini dan kecacatan",
+      "absaetze": [
+        "Kami menyediakan kemas kini yang diperlukan supaya aplikasi berfungsi seperti yang dipersetujui dan kekal selamat. Pasang sebaik sahaja ia ada di gedung. Jika aplikasi mempunyai kecacatan, anda mempunyai hak di sisi undang-undang. Jika demikian, tulis kepada kami di {email}."
+      ]
+    },
+    {
+      "titel": "Data anda",
+      "absaetze": [
+        "Catatan anda berada pada peranti anda, bukan pada kami. Oleh itu kami tidak dapat memulihkannya. Sandarkan dengan kerap melalui “{sichern}” dan simpan helaian masa anda selama yang anda perlukan."
+      ]
+    },
+    {
+      "titel": "Liabiliti",
+      "absaetze": [
+        "Kami bertanggungjawab tanpa had atas niat sengaja dan kecuaian melampau, atas kecederaan nyawa, tubuh atau kesihatan, menurut Akta Liabiliti Produk Jerman (Produkthaftungsgesetz) dan setakat jaminan yang telah kami berikan.",
+        "Bagi kecuaian ringan, kami hanya bertanggungjawab jika kami melanggar kewajipan yang tanpanya kontrak tidak dapat dipenuhi dan yang pematuhannya boleh anda harapkan. Dalam hal itu, liabiliti terhad kepada kerugian yang lazim dan boleh dijangka bagi kontrak seumpama ini. Selain itu, kami tidak bertanggungjawab atas kecuaian ringan."
+      ]
+    },
+    {
+      "titel": "Perubahan",
+      "absaetze": [
+        "Jika kami mengubah syarat ini, versi baharu terpakai untuk pembelian selepas itu. Bagi pembelian yang telah anda buat, syarat ketika itu terus terpakai."
+      ]
+    },
+    {
+      "titel": "Undang-undang dan pertikaian",
+      "absaetze": [
+        "Undang-undang Jerman terpakai, dengan mengecualikan Konvensyen Bangsa-Bangsa Bersatu tentang kontrak jualan barangan antarabangsa. Jika anda tinggal di negara lain, anda mengekalkan perlindungan yang diberikan oleh peruntukan mandatori negara itu.",
+        "Kami tidak diwajibkan untuk menyertai prosiding penyelesaian pertikaian di hadapan badan penimbang tara pengguna dan kami juga tidak menyertainya."
+      ]
+    },
+    {
+      "titel": "Tarikh",
+      "absaetze": [
+        "Disember 2026. Jika versi bahasa berbeza antara satu sama lain, versi bahasa Jerman terpakai, melainkan undang-undang mandatori menetapkan sebaliknya."
+      ]
+    }
+  ]
+}

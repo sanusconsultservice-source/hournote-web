@@ -33,7 +33,7 @@
     "weg": [
       [
         "Nhập giờ",
-        "Chỉ cần giờ bắt đầu, kết thúc và giải lao. Những ngày giống nhau có thể điền cùng lúc. Ứng dụng cộng số giờ, kể cả ca đêm."
+        "Chỉ cần giờ bắt đầu, kết thúc và giải lao. Những ngày giống nhau có thể điền cùng lúc. Ứng dụng cộng số giờ, kể cả ca đêm. “Kiểm tra tuần” cho bạn thấy còn thiếu gì trước khi ký."
       ],
       [
         "Lấy chữ ký",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Lịch ca",
-        "Ca của riêng bạn với màu và ký hiệu. Bạn sao chép từng ngày hoặc cả tuần có xem trước, và lịch điền sẵn bảng chấm công mới."
+        "Ca của riêng bạn với màu và ký hiệu. Bạn sao chép từng ngày hoặc cả tuần có xem trước, và lịch điền sẵn bảng chấm công mới. Bạn lưu một tuần thường gặp làm mẫu và nhập lại sau này."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "HourNote có những ngôn ngữ nào?",
-            "25 ngôn ngữ, giống như trang web này. Ngôn ngữ của PDF được chọn riêng với ngôn ngữ của ứng dụng."
+            "45 ngôn ngữ, giống như trang web này. Ngôn ngữ của PDF được chọn riêng với ngôn ngữ của ứng dụng."
           ]
         ]
       ]

@@ -1,5 +1,7 @@
 /** Die Angaben, die sich ändern: Adresse der Website, Store-Links, Anbieter. */
 export const APP_NAME = 'HourNote';
+/** Die Schwester-App, die der Datenschutztext nennt. */
+export const LOHN_APP = 'Earnings Control';
 
 /** Adresse der Website, mit / am Ende. */
 export const ADRESSE = 'https://sanusconsultservice-source.github.io/hournote-web/';

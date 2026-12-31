@@ -33,7 +33,7 @@
     "weg": [
       [
         "Inserire",
-        "Bastano inizio, fine e pausa. I giorni uguali li compili in una volta sola. L’app somma le ore, anche nei turni di notte."
+        "Bastano inizio, fine e pausa. I giorni uguali li compili in una volta sola. L’app somma le ore, anche nei turni di notte. «Controlla la settimana» ti mostra prima della firma che cosa manca ancora."
       ],
       [
         "Far firmare",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Piano turni",
-        "I tuoi turni con colore e sigla. Copi giorni e settimane intere con anteprima, e il piano precompila i nuovi fogli ore."
+        "I tuoi turni con colore e sigla. Copi giorni e settimane intere con anteprima, e il piano precompila i nuovi fogli ore. Salvi una settimana tipica come modello e la reinserisci in seguito."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "In quali lingue è disponibile HourNote?",
-            "In 25 lingue, le stesse di questo sito. La lingua del PDF si sceglie separatamente da quella dell’app."
+            "In 45 lingue, le stesse di questo sito. La lingua del PDF si sceglie separatamente da quella dell’app."
           ]
         ]
       ]

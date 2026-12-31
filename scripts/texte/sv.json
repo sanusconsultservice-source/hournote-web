@@ -1,0 +1,366 @@
+{
+  "name": "Svenska",
+  "ort": "sv_SE",
+  "untertitel": "Tidrapporter, underskrivna på plats",
+  "zumInhalt": "Till innehållet",
+  "sprache": "Språk",
+  "menue": "Sidor",
+  "nav": {
+    "start": "Start",
+    "support": "Support",
+    "datenschutz": "Integritet",
+    "impressum": "Utgivaruppgifter",
+    "agb": "Allmänna villkor"
+  },
+  "start": {
+    "titel": "HourNote: fyll i, få underskrift och skicka tidrapporten som PDF",
+    "beschreibung": "HourNote är tidrapportappen för alla som arbetar på olika platser. För in arbetstiden, få den underskriven på plats och dela den som PDF. 9,99 € en gång, inget abonnemang.",
+    "h1": "Din tidrapport, underskriven direkt på plats",
+    "lead": "För in dina tider, få dem underskrivna på telefonen och skicka den färdiga tidrapporten som PDF. För alla som arbetar på olika platser.",
+    "kurz": [
+      "9,99 € en gång, inget abonnemang",
+      "Första tidrapporten gratis",
+      "Data på din telefon, utan konto"
+    ],
+    "bilder": {
+      "start": "Startsida med veckans timmar",
+      "zettel": "Tidrapport med dagar och veckosumma",
+      "unterschrift": "Underskrift med fingret",
+      "vorschau": "Förhandsvisning av den färdiga PDF:en"
+    },
+    "bilderHinweis": "Bilder från appen. Alla namn och tider är påhittade.",
+    "wegTitel": "Så går det till",
+    "weg": [
+      [
+        "För in",
+        "Start, slut och rast räcker. Lika dagar fyller du i på en gång, och appen räknar ihop timmarna, även vid nattpass. ”Kontrollera veckan” visar före underskriften vad som fortfarande saknas."
+      ],
+      [
+        "Få underskrift",
+        "Du och arbetsplatsen skriver under med fingret på telefonen. Därefter är tidrapporten låst."
+      ],
+      [
+        "Skicka vidare",
+        "Skicka PDF:en via e-post eller WhatsApp, eller skriv ut den. Din egen tidrapport stannar i arkivet."
+      ]
+    ],
+    "kannTitel": "Det här kan HourNote",
+    "kann": [
+      [
+        "orte",
+        "Flera arbetsplatser",
+        "Lägg upp dem en gång och använd dem om och om igen. En vecka med flera platser får plats på en gemensam tidrapport eller på var sin."
+      ],
+      [
+        "felder",
+        "För alla branscher",
+        "Vård, bygg, teknik, städning, bevakning och mer: Du slår bara på de fält du behöver, till exempel uppdrag, material eller körtid."
+      ],
+      [
+        "zwei",
+        "Två exemplar",
+        "Företaget får alla uppgifter. Arbetsplatsen får tidrapporten utan resväg, anställningsnummer, registreringsnummer, utlägg och foton."
+      ],
+      [
+        "belege",
+        "Utlägg och foton",
+        "Utlägg med fotograferat kvitto och bilder på det färdiga arbetet följer med som bilagor i PDF:en till ditt företag."
+      ],
+      [
+        "team",
+        "Tidrapport för teamet",
+        "En tidrapport för flera personer på samma arbetsplats, till exempel på ett bygge."
+      ],
+      [
+        "ueber",
+        "Övertid och tillägg",
+        "För in avtalad tid och tillägg från ditt avtal. Sedan räknar appen din övertid och dina timmar med tillägg."
+      ],
+      [
+        "monat",
+        "Månad och år",
+        "Avtalad tid, övertid samt natt-, söndags- och helgdagstimmar med diagram. Då är det lätt att jämföra med lönebeskedet."
+      ],
+      [
+        "glocke",
+        "Påminnelser",
+        "Om du vill påminner telefonen dig om nästa pass, om tider och underskrifter som saknas och om sista inlämningsdag."
+      ],
+      [
+        "papier",
+        "Även på papper",
+        "Skriv ut en tom tidrapport och fyll i den för hand. En ifylld papperslapp sparar du som foto."
+      ]
+    ],
+    "planTitel": "Planera, registrera, följ upp",
+    "plan": [
+      [
+        "zeit",
+        "Registrera tid",
+        "Start, rast och slut med ett tryck. En pågående registrering finns kvar även om du stänger appen."
+      ],
+      [
+        "plan",
+        "Schema",
+        "Egna pass med färg och förkortning. Dagar och hela veckor kopierar du med förhandsvisning, och schemat fyller i nya tidrapporter i förväg. En typisk vecka sparar du som mall och för in igen senare."
+      ],
+      [
+        "urlaub",
+        "Semester och kompledighet",
+        "Semesterrätt, sparade dagar och kvarvarande semester med en blick. Dessutom kompledighet och egna typer av frånvaro."
+      ],
+      [
+        "kalender",
+        "I kalendern",
+        "Om du vill finns dina pass även i telefonens kalender. Ändrar du ett pass ändras posten också."
+      ],
+      [
+        "widget",
+        "På hemskärmen",
+        "Widgeten visar ditt nästa pass, veckans timmar och hur mycket som är kvar till avtalad tid."
+      ],
+      [
+        "versand",
+        "Snabbt skickat",
+        "Mottagare, ämne och text är sparade. Du ser PDF:en och mottagaren en gång till och bekräftar varje utskick själv."
+      ]
+    ],
+    "datenTitel": "Dina uppgifter ligger på din telefon",
+    "datenText": "Inget konto, ingen server hos oss, ingen reklam, ingen spårning. Vi kan inte se det du för in. Bara det du själv delar, skriver ut eller säkerhetskopierar lämnas vidare.",
+    "datenLink": "Läs integritetspolicyn",
+    "preisTitel": "9,99 € en gång, inget abonnemang",
+    "frei": "Gratis",
+    "freiPunkte": [
+      "Din första tidrapport, med underskrifter och PDF",
+      "En tom tidrapport att skriva ut",
+      "Schema, statistik och säkerhetskopia",
+      "Se, ändra, dela och radera det du har fört in"
+    ],
+    "voll": "Fullversion",
+    "preis": "9,99 €",
+    "einmalig": "en gång",
+    "vollPunkte": [
+      "Så många tidrapporter du vill",
+      "Så många arbetsplatser per vecka du vill",
+      "Så många tomma tidrapporter att skriva ut du vill",
+      "Betala en gång, inget abonnemang"
+    ],
+    "preisFuss": "Pris i Tyskland. I andra länder kan det avvika. Butiken visar det exakta priset innan du köper.",
+    "mehr": "Vanliga frågor och kontakt"
+  },
+  "support": {
+    "titel": "Support för HourNote",
+    "beschreibung": "Hjälp till HourNote: vanliga frågor om köp, användning och säkerhetskopia samt kontakt.",
+    "h1": "Support",
+    "lead": "Här hittar du svar på vanliga frågor. Om din inte finns med, skriv till oss.",
+    "rolle": "Grundare · Sanus Consult",
+    "motivation": "Jag har själv upplevt hur obekvämt det är att vara beroende av företagens papperslappar. Ibland saknades lappen, ibland fick jag leta reda på en först. Jag känner alltså till svagheterna av egen erfarenhet. Därför bestämde jag mig för att utveckla HourNote.",
+    "email": "E-post",
+    "telefon": "Telefon",
+    "land": "Tyskland",
+    "hinweis": "Vid ett fel hjälper det oss att veta din telefonmodell, operativsystemets version och kort när felet uppstår. Skicka inga ifyllda tidrapporter till oss.",
+    "faqTitel": "Vanliga frågor",
+    "faq": [
+      [
+        "Köp och pris",
+        [
+          [
+            "Vad kostar HourNote?",
+            "HourNote kostar 9,99 € en gång. Du betalar en gång och använder sedan fullversionen utan fler kostnader; det finns inget abonnemang. Innan dess kan du prova appen gratis. Priset gäller för Tyskland. I andra länder kan det avvika, och butiken visar det innan du köper."
+          ],
+          [
+            "Vad är gratis?",
+            "Nedladdningen, din första tidrapport och en tom tidrapport att skriva ut. Den första tidrapporten omfattar en vecka på en arbetsplats, med underskrifter och PDF."
+          ],
+          [
+            "Vad kan jag fortsätta att använda utan köp?",
+            "Allt du har fyllt i kan du alltid visa, ändra, dela, säkerhetskopiera och radera. Även schema, semester, statistik, påminnelser, kalender och widget är fortsatt gratis. Fullversionen behöver du för varje ytterligare tidrapport, även för en andra arbetsplats samma vecka, och för fler tomma tidrapporter att skriva ut."
+          ],
+          [
+            "Jag har en ny telefon. Måste jag köpa en gång till?",
+            "Nej, så länge du använder samma konto i samma butik. Öppna ”Inställningar” › ”Fullversion” och tryck på ”Återställ köp”. Köpet kan inte överföras mellan Apple och Google."
+          ],
+          [
+            "Hur får jag pengarna tillbaka?",
+            "Butiken sköter köpet. Därför begär du återbetalning hos Apple på reportaproblem.apple.com eller i ditt Google Play-konto. Fungerar det inte skriver du till oss."
+          ]
+        ]
+      ],
+      [
+        "Tidrapport och underskrift",
+        [
+          [
+            "Hur skriver arbetsplatsen under?",
+            "Lämna över telefonen en stund. Personen skriver sitt namn och skriver under med fingret. Går det bara på papper hos er skriver du ut tidrapporten och lägger den sedan i arkivet med ”Underskriven på papper”."
+          ],
+          [
+            "Godtar mitt företag en underskrift på telefonen?",
+            "Det bestämmer ditt företag. Fråga helst före det första uppdraget. Kräver företaget en underskrift på papper kan du skriva ut varje tidrapport."
+          ],
+          [
+            "Kan jag ändra en underskriven tidrapport?",
+            "Ja, med ”Ändra”. Den underskrivna versionen sparas. Du påbörjar en ny som båda parter måste skriva under på nytt. På så sätt stämmer underskriften alltid med tiderna på tidrapporten."
+          ],
+          [
+            "Hur räknar appen nattpass och raster?",
+            "Ligger slutet före starten går passet över midnatt. Det räknas till den dag då det började. Raster anger du som längd eller med klockslag, och de dras av."
+          ],
+          [
+            "Räknar appen ut övertid och tillägg?",
+            "Ja, med de värden som du själv fyller i från ditt anställningsavtal eller kollektivavtal. Appen föreslår inga nivåer och kontrollerar dem inte. Den räknar timmar, inte pengar. Inget av detta står i PDF-filen, översikten är bara för dig."
+          ],
+          [
+            "Kan jag fotografera en tidrapport på papper?",
+            "Ja. Du sparar fotot vid rätt vecka och arbetsplats. Appen läser inte av det. Fyll själv i timmarna så att summan och månadsöversikten stämmer."
+          ],
+          [
+            "Hur skickar jag tidrapporter via mejl?",
+            "Under ”Vecka” › ”Skicka via mejl”. Du väljer tidrapporter och mottagare och ser vad som går till vem innan du skickar. Sedan öppnas ditt mejlprogram, och du måste själv skicka mejlet. Mottagare sparar du under ”Inställningar” › ”Kontakter och favoriter”."
+          ],
+          [
+            "Måste jag föra in allt på nytt varje vecka?",
+            "Nej. Appen föreslår arbetsplatser, pass och raster som du ofta använder. Inget förs in förrän du trycker på det. Det du ofta behöver markerar du med stjärnan under ”Kontakter och favoriter”, så står det först i varje val."
+          ],
+          [
+            "Vilka yrken är appen till för?",
+            "För alla som får sina timmar bekräftade på olika platser. Under ”Inställningar” väljer du din bransch, så är rätt fält påslagna. Varje fält kan ändras för sig."
+          ],
+          [
+            "Kan jag spara en typisk vecka?",
+            "Ja. Öppna en tidrapport och tryck på ”Spara som mallvecka”. Bara tider, raster och arbetsplatser tas med, aldrig underskrifter eller kvitton. Under ”Schema” › ”Mallveckor” för du in veckan igen. Tiderna räknas som arbetade först när du har kontrollerat dem."
+          ],
+          [
+            "Hur märker jag om något saknas på tidrapporten?",
+            "Tryck på ”Kontrollera veckan” i tidrapporten. Där står uppgifter som saknas, dubbla tider och avvikelser från planen. Det ditt företag kräver för du in under ”Inställningar” › ”Kontakter och favoriter” hos arbetsgivaren."
+          ]
+        ]
+      ],
+      [
+        "Schema och tidsregistrering",
+        [
+          [
+            "Hur fungerar schemat?",
+            "På startsidan öppnar du ”Schema” och fyller i dina pass. Med ”Kopiera dagar” för du över dagar, veckor eller en hel rotation, även flera gånger. Appen förifyller nya tidrapporter från schemat. Var en dag annorlunda ändrar du den bara."
+          ],
+          [
+            "Kan jag låta tiden gå medan jag arbetar?",
+            "Ja, med ”Registrera tid” på startsidan. Du trycker vid start, rast och slut. Tiden fortsätter att gå även om du stänger appen eller startar om telefonen. Till sist kontrollerar du allt och för in det i tidrapporten."
+          ],
+          [
+            "Hur håller jag koll på min semester?",
+            "I ”Schema” öppnar du ”Semester och kompledighet” och fyller i hur många dagar du har rätt till. Appen räknar ut hur många som är kvar. Antalet hittar du i ditt avtal, appen föreslår inget."
+          ],
+          [
+            "Vem ser det om jag för in sjukdagar?",
+            "Bara du. Uppgiften är frivillig och står varken i PDF:en, i widgeten eller i kalendern."
+          ],
+          [
+            "Hur kommer mina pass in i telefonens kalender?",
+            "Du slår på det under ”Inställningar” › ”Telefonens kalender” och väljer en kalender. Ändrar du ett pass i appen ändras även händelsen. Ändringar i kalendern kommer inte tillbaka till appen. Om din kalender synkroniseras med ett konto, till exempel hos Apple eller Google, finns passen även där."
+          ],
+          [
+            "Finns det en widget?",
+            "Ja, för iPhone och Android. Håll fingret på hemskärmen och välj HourNote bland widgetarna. Den visar ditt nästa pass och veckans timmar. Den som tittar på din hemskärm ser det också. Widgeten visar arbetsplatsen bara om du slår på det."
+          ],
+          [
+            "Kan jag få mina timmar som kalkylblad?",
+            "Ja. Öppna ”Statistik” och tryck på ”Dela som kalkylblad”. Kalkylbladet går att öppna i Excel eller Numbers och innehåller varje pass."
+          ]
+        ]
+      ],
+      [
+        "Data och säkerhetskopia",
+        [
+          [
+            "Stannar mina data på telefonen?",
+            "Ja. Det du fyller i sparas på din telefon och överförs inte till oss. Det finns inget konto och ingen server från oss, vi kan inte se dina uppgifter. Bara det du själv delar, skriver ut eller säkerhetskopierar lämnas vidare. Är Apples eller Googles säkerhetskopiering av enheten på i din telefon kan uppgifterna ingå där."
+          ],
+          [
+            "Kan jag låsa appen?",
+            "Ja. Under ”Inställningar” slår du på Face ID, Touch ID, fingeravtryck eller enhetens kod. Appen frågar då när den öppnas och efter en paus."
+          ],
+          [
+            "Hur säkerhetskopierar jag mina tidrapporter?",
+            "Tryck på ”Säkerhetskopiera data” under ”Inställningar” och förvara filen på en plats som du litar på. Filen är inte krypterad och innehåller även underskrifter och foton. Den är bara skyddad om du anger ett lösenord när du säkerhetskopierar."
+          ],
+          [
+            "Hur flyttar jag till en ny telefon?",
+            "Säkerhetskopiera dina data på den gamla enheten, för över filen till den nya och tryck där på ”Återställ säkerhetskopia” under ”Inställningar”. Har du fullversionen återställer du först ditt köp där. Annars får du bara tillbaka den kostnadsfria tidrapporten."
+          ],
+          [
+            "Vad händer om jag raderar appen?",
+            "Då raderas även det du har fyllt i från enheten. Gör en säkerhetskopia först."
+          ]
+        ]
+      ],
+      [
+        "Enheter och språk",
+        [
+          [
+            "På vilka enheter fungerar HourNote?",
+            "På iPhone och iPad från version 16 av operativsystemet och på Android-enheter från Android 8."
+          ],
+          [
+            "Kan jag göra texten större?",
+            "Ja, i enhetens inställningar under skärm eller hjälpmedel. Appen följer storleken."
+          ],
+          [
+            "Jag får ingen påminnelse. Vad beror det på?",
+            "Slå på påminnelser under ”Inställningar” › ”Påminnelser” och tillåt notiser för appen i enhetens inställningar. Ett energisparläge kan fördröja dem."
+          ],
+          [
+            "Vilka språk finns HourNote på?",
+            "På 45 språk, samma som den här webbplatsen. Språket i PDF:en väljer du separat från språket i appen."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Vilka yrken är appen till för?",
+      "För alla som får sina timmar bekräftade på olika platser. Under ”Inställningar” väljer du din bransch, så är rätt fält påslagna. Varje fält kan ändras för sig."
+    ],
+    "krank": [
+      "Vem ser det om jag för in sjukdagar?",
+      "Bara du. Uppgiften är frivillig och står varken i PDF:en, i widgeten eller i kalendern."
+    ],
+    "widgetOrt": "Widgeten visar arbetsplatsen bara om du slår på det."
+  },
+  "datenschutz": {
+    "titel": "Integritetspolicy för HourNote",
+    "beschreibung": "Integritetspolicy för appen HourNote och den här webbplatsen.",
+    "h1": "Integritetspolicy",
+    "lead": "Den gäller för appen HourNote och för den här webbplatsen."
+  },
+  "impressum": {
+    "titel": "Utgivaruppgifter för HourNote",
+    "beschreibung": "Utgivaruppgifter för appen HourNote och den här webbplatsen.",
+    "h1": "Utgivaruppgifter",
+    "lead": "De gäller för appen HourNote och för den här webbplatsen."
+  },
+  "agb": {
+    "titel": "HourNote: Allmänna villkor",
+    "beschreibung": "HourNote: Gratis och fullversion, Köp och betalning, Information om utövande av ångerrätt, Standardblankett för utövande av ångerrätt.",
+    "h1": "Allmänna villkor"
+  },
+  "webDatenschutz": {
+    "titel": "Den här webbplatsen",
+    "absaetze": [
+      "Webbplatsen ligger hos GitHub Pages, en tjänst från GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. När du öppnar en sida behandlar GitHub tekniskt nödvändiga uppgifter i loggar, bland annat din IP-adress, tidpunkt, öppnad sida, webbläsare och operativsystem.",
+      "Det behövs för att visa webbplatsen och driva den säkert. Den rättsliga grunden är vårt berättigade intresse av detta (artikel 6.1 f i dataskyddsförordningen). Vi kan inte påverka loggarnas omfattning eller hur länge de sparas. Uppgifter kan då överföras till USA. Mer finns i GitHubs integritetspolicy (docs.github.com/site-policy).",
+      "Webbplatsen använder inga kakor, mäter inga besök och hämtar inga typsnitt, bilder eller skript från andra leverantörer. Först när du trycker på en länk till en extern sida gäller den sidans villkor."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Länkar",
+    "absaetze": [
+      "Den här webbplatsen innehåller länkar till andra leverantörers sidor. Dessa leverantörer ansvarar för sitt innehåll. När vi lade in länkarna fanns inga synliga lagöverträdelser. Får vi veta om någon tar vi bort länken."
+    ]
+  },
+  "fehlt": {
+    "titel": "Sidan hittades inte",
+    "text": "Den här sidan finns inte (längre).",
+    "link": "Till startsidan"
+  },
+  "storeApple": "Hämta HourNote i App Store",
+  "storeGoogle": "Hämta HourNote på Google Play"
+}

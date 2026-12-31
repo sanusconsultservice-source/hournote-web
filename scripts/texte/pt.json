@@ -33,7 +33,7 @@
     "weg": [
       [
         "Registrar",
-        "Bastam o início, o fim e o intervalo. Dias iguais você preenche de uma vez, e o app soma as horas, inclusive em turnos da noite."
+        "Bastam o início, o fim e o intervalo. Dias iguais você preenche de uma vez, e o app soma as horas, inclusive em turnos da noite. “Conferir a semana” mostra, antes da assinatura, o que ainda falta."
       ],
       [
         "Colher a assinatura",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Escala",
-        "Seus próprios turnos com cor e sigla. Você copia dias e semanas inteiras com prévia, e a escala preenche as novas folhas de ponto."
+        "Seus próprios turnos com cor e sigla. Você copia dias e semanas inteiras com prévia, e a escala preenche as novas folhas de ponto. Você salva uma semana típica como modelo e a insere de novo mais tarde."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "Em quais idiomas o HourNote está disponível?",
-            "Em 25 idiomas, os mesmos deste site. O idioma do PDF é escolhido separadamente do idioma do app."
+            "Em 45 idiomas, os mesmos deste site. O idioma do PDF é escolhido separadamente do idioma do app."
           ]
         ]
       ]

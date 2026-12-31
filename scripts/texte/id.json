@@ -33,7 +33,7 @@
     "weg": [
       [
         "Isi",
-        "Cukup waktu mulai, selesai, dan istirahat. Hari yang sama bisa diisi sekaligus. Aplikasi menjumlahkan jamnya, termasuk untuk shift malam."
+        "Cukup waktu mulai, selesai, dan istirahat. Hari yang sama bisa diisi sekaligus. Aplikasi menjumlahkan jamnya, termasuk untuk shift malam. “Periksa minggu ini” menunjukkan apa yang masih kurang sebelum tanda tangan."
       ],
       [
         "Minta tanda tangan",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Jadwal shift",
-        "Shift Anda sendiri dengan warna dan singkatan. Salin hari dan minggu penuh dengan pratinjau, dan jadwal mengisi lembar jam kerja baru."
+        "Shift Anda sendiri dengan warna dan singkatan. Salin hari dan minggu penuh dengan pratinjau, dan jadwal mengisi lembar jam kerja baru. Simpan minggu yang biasa sebagai contoh dan masukkan lagi nanti."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "HourNote tersedia dalam bahasa apa saja?",
-            "Dalam 25 bahasa, sama seperti situs web ini. Bahasa PDF dipilih terpisah dari bahasa aplikasi."
+            "Dalam 45 bahasa, sama seperti situs web ini. Bahasa PDF dipilih terpisah dari bahasa aplikasi."
           ]
         ]
       ]

@@ -33,7 +33,7 @@
     "weg": [
       [
         "Beírás",
-        "Elég a kezdés, a befejezés és a szünet. Az egyforma napokat egyszerre töltheti ki. Az órákat az alkalmazás adja össze, éjszakai műszaknál is."
+        "Elég a kezdés, a befejezés és a szünet. Az egyforma napokat egyszerre töltheti ki. Az órákat az alkalmazás adja össze, éjszakai műszaknál is. A „Hét ellenőrzése” aláírás előtt megmutatja, mi hiányzik még."
       ],
       [
         "Aláíratás",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Műszakbeosztás",
-        "Saját műszakok színnel és rövidítéssel. Napokat és egész heteket másolhat előnézettel, a beosztás pedig előre kitölti az új munkaidőlapokat."
+        "Saját műszakok színnel és rövidítéssel. Napokat és egész heteket másolhat előnézettel, a beosztás pedig előre kitölti az új munkaidőlapokat. Egy szokásos hetet mintaként menthet, és később újra beírhatja."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "Milyen nyelveken érhető el a HourNote?",
-            "25 nyelven, ugyanazokon, mint ez a weboldal. A PDF nyelve az alkalmazás nyelvétől külön választható."
+            "45 nyelven, ugyanazokon, mint ez a weboldal. A PDF nyelve az alkalmazás nyelvétől külön választható."
           ]
         ]
       ]

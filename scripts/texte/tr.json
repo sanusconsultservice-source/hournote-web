@@ -33,7 +33,7 @@
     "weg": [
       [
         "Girin",
-        "Başlangıç, bitiş ve mola yeterlidir. Aynı olan günleri tek seferde doldurursunuz. Uygulama saatleri toplar, gece vardiyalarında da."
+        "Başlangıç, bitiş ve mola yeterlidir. Aynı olan günleri tek seferde doldurursunuz. Uygulama saatleri toplar, gece vardiyalarında da. “Haftayı kontrol et” imzadan önce nelerin eksik olduğunu gösterir."
       ],
       [
         "İmzalatın",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Vardiya planı",
-        "Renkli ve kısaltmalı kendi vardiyalarınız. Günleri ve tüm haftaları önizlemeyle kopyalarsınız, plan yeni çalışma çizelgelerini önceden doldurur."
+        "Renkli ve kısaltmalı kendi vardiyalarınız. Günleri ve tüm haftaları önizlemeyle kopyalarsınız, plan yeni çalışma çizelgelerini önceden doldurur. Tipik bir haftayı örnek olarak kaydeder, daha sonra yeniden girersiniz."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "HourNote hangi dillerde var?",
-            "25 dilde, bu web sitesiyle aynı dillerde. PDF’nin dilini uygulamanın dilinden ayrı seçersiniz."
+            "45 dilde, bu web sitesiyle aynı dillerde. PDF’nin dilini uygulamanın dilinden ayrı seçersiniz."
           ]
         ]
       ]

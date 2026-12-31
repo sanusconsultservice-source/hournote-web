@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Oplysninger i henhold til § 5 i den tyske lov om digitale tjenester (DDG)",
+      "absaetze": [
+        "{firma}\nIndehaver: {inhaber}\n{strasse}\n{ort}\nTyskland"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "Moms",
+      "absaetze": [
+        "Momsregistreringsnummer i henhold til § 27 a i den tyske momslov: {ustId}"
+      ]
+    },
+    {
+      "titel": "Ansvarlig for indholdet i henhold til § 18, stk. 2, i den tyske medietraktat (MStV)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Tvistbilæggelse for forbrugere",
+      "absaetze": [
+        "Vi er ikke forpligtet til at deltage i en tvistbilæggelsesprocedure ved et forbrugerklagenævn og deltager heller ikke i en sådan."
+      ]
+    },
+    {
+      "titel": "Ansvar for indhold",
+      "absaetze": [
+        "Indholdet i denne app er udarbejdet med omhu. Vi kan dog ikke garantere, at det er korrekt, fuldstændigt og opdateret.",
+        "{app} hjælper dig med at registrere arbejdstider og regne dem sammen. Appen erstatter ikke juridisk rådgivning eller skatterådgivning. Kontrollér dine oplysninger, før du skriver under på en timeseddel eller giver den videre."
+      ]
+    },
+    {
+      "titel": "Ophavsret",
+      "absaetze": [
+        "Tekster, billeder og programdele i denne app er beskyttet af tysk ophavsret. Kopiering, bearbejdning og udbredelse ud over ophavsrettens grænser kræver skriftligt samtykke fra udbyderen. Dine egne timesedler tilhører dig, og du må bruge dem, som du vil."
+      ]
+    },
+    {
+      "titel": "Seneste opdatering",
+      "absaetze": [
+        "December 2026. Hvis sprogversionerne afviger fra hinanden, gælder den tyske version, medmindre ufravigelig lovgivning bestemmer andet."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Kort fortalt",
+      "absaetze": [
+        "{app} gemmer dine timesedler på din enhed. Der er ingen konto og ingen server fra os. Vi kan ikke se dine indtastninger.",
+        "Kun det, du selv deler, udskriver eller sikkerhedskopierer, gives videre. Appen indeholder ingen reklamer og ingen analysetjenester."
+      ]
+    },
+    {
+      "titel": "Dataansvarlig",
+      "absaetze": [
+        "{firma}\nIndehaver: {inhaber}\n{strasse}\n{ort}\nTyskland\nTelefon: {telefon}\nE-mail: {email}",
+        "Vi er ansvarlige for den behandling, vi selv foretager, for eksempel når du skriver en e-mail til os. Indtastningerne i appen findes kun hos dig."
+      ]
+    },
+    {
+      "titel": "Hvilke data der står i appen",
+      "absaetze": [
+        "Appen gemmer kun det, du selv indtaster. Alle oplysninger er frivillige. Til en timeseddel skal du mindst bruge et navn, et arbejdssted og en arbejdstid.",
+        "Profil: navn, stillingsbetegnelse, firma, telefonnummer, medarbejdernummer og bilens registreringsnummer.",
+        "Arbejdssteder: navn, adresse, telefonnummer, afdeling eller omkostningssted, kontaktperson med stilling, tidszone og afstand.",
+        "Timesedler: dato, start, slut og pauser, vagtens navn, bemærkninger og de felter, du slår til, for eksempel vej til arbejde, køretid, rådighedsvagt, opgave, udført arbejde og materialer.",
+        "Vagtplan og ferie: planlagte vagter med tider og arbejdssted, fridage, ferie, afspadsering, egne typer fravær, din ferieret og dine noter hertil. Det omfatter også gemte standarduger.",
+        "Sygedage kun, hvis du indtaster dem. Det er oplysninger om dit helbred. De bruges udelukkende til dit eget overblik og står hverken i PDF-filen, i widgetten, i notifikationer eller i telefonens kalender.",
+        "Kontakter: navn, funktion, telefonnummer og e-mailadresse på arbejdsgivere, kontaktpersoner og modtagere samt afdelinger og afleveringsfrister. For arbejdsgivere også dit medarbejdernummer, afdeling, ordre og de oplysninger, de kræver på timesedlen.",
+        "Tidsregistrering og afsendelse: start og pauser i en igangværende registrering, og hvornår du har sendt hvilken timeseddel til hvilken adresse.",
+        "Udlæg og fotos: dato, formål, beløb og valuta for en udgift, fotos af bilag, af det udførte arbejde og af papirtimesedler samt dine billedtekster.",
+        "Team: navne og arbejdstider på de personer, du skriver på en fælles timeseddel.",
+        "Kontraktoplysninger: normtimer, tillæg og helligdage, hvis du indtaster dem. Ud fra dem beregner appen kun dit eget overblik. De står ikke i PDF-filen.",
+        "Underskrifter med navn, funktion og dato.",
+        "Månedsoversigt: de timer, du indtaster fra din lønseddel.",
+        "Indstillinger: for eksempel sprog, udseende, branche, vagter og klokkeslæt for påmindelser."
+      ]
+    },
+    {
+      "titel": "Lagring på enheden",
+      "absaetze": [
+        "Alle indtastninger ligger i appens beskyttede lagerområde på din enhed. Appen overfører dem hverken til os eller til tredjeparter. Den fungerer uden internet og skal kun bruge en forbindelse til købet.",
+        "Adgangen til dette lager er nødvendig, for at appen kan gøre det, du ønsker af den (§ 25, stk. 2, nr. 2, i den tyske TDDDG).",
+        "Bruger du styresystemets sikkerhedskopiering af enheden, for eksempel iCloud-sikkerhedskopiering fra Apple eller sikkerhedskopiering til din Google-konto, kan appens data indgå i den ligesom andre appers data. Du bestemmer i enhedens indstillinger, om denne sikkerhedskopiering er slået til. Apples eller Googles vilkår gælder. Vi har ikke adgang til den.",
+        "Appen har ikke sin egen adgangskode. Beskyt derfor din enhed med en skærmlås."
+      ]
+    },
+    {
+      "titel": "Underskrifter",
+      "absaetze": [
+        "Underskrifter gemmes som tegnede linjer, så de kan vises på timesedlen. Appen registrerer hverken tryk eller hastighed, mens der skrives. Den sammenligner ikke underskrifter og genkender ingen ud fra dem.",
+        "Hver underskrift hører til præcis én timeseddel. Appen tilbyder den ikke til nogen anden."
+      ]
+    },
+    {
+      "titel": "Kamera og fotos",
+      "absaetze": [
+        "Et foto kommer kun ind i appen, hvis du selv tager eller vælger det. Til det åbner appen enhedens kamera eller billedvælger. Den gennemsøger ikke dine fotos og ser kun det billede, du vælger.",
+        "Før billedet gemmes, formindsker appen det og opretter det på ny. Derved fjernes stedet, hvor det er taget, og andre ekstra oplysninger fra kameraet. Appen aflæser intet fra billedet, heller ikke klokkeslæt eller beløb, og genkender ingen personer.",
+        "Fotos ligger i appens lagerområde. Sletter du et foto, en udgift eller timesedlen, sletter appen også det tilhørende billede. Originalen i din fotosamling berøres ikke af det."
+      ]
+    },
+    {
+      "titel": "Oplysninger om andre personer",
+      "absaetze": [
+        "På en timeseddel kan der stå oplysninger om andre, for eksempel navn, funktion og underskrift på den person, der bekræfter dine tider. Indtast kun det, der er nødvendigt for timesedlen. Du er ansvarlig for disse oplysninger, og ved erhvervsmæssig brug er dit firma det eventuelt også.",
+        "Gem kun kontakter, i det omfang du har brug for dem til dine timesedler, og helst arbejdsadresser.",
+        "Fører du en timeseddel for et team, står dine kollegers navne og arbejdstider der. Afklar først med dit firma, at du må det, og giv kun timesedlen til det sted, den er beregnet til.",
+        "Tag ikke fotos af nogen uden samtykke og ikke af noget fortroligt, for eksempel kunders dokumenter eller områder, hvor fotografering er forbudt.",
+        "Indtast ikke oplysninger om patienter, beboere eller kunder, som ikke hører hjemme på en timeseddel."
+      ]
+    },
+    {
+      "titel": "Når du deler, udskriver eller sikkerhedskopierer",
+      "absaetze": [
+        "Når du deler, giver appen den færdige PDF til den app, du vælger, for eksempel et mailprogram eller WhatsApp. Når du udskriver, sendes den til enhedens udskriftstjeneste. Derefter gælder den pågældende udbyders og modtagerens regler.",
+        "Sender du via e-mail, åbner appen dit mailprogram med modtager, emne, tekst og PDF. Du skal selv sende e-mailen. Appen har ikke adgang til din postkasse og læser ingen e-mails.",
+        "Eksemplaret til arbejdsstedet indeholder hverken vej til arbejde, tid væk fra bopælen, medarbejdernummer og registreringsnummer eller udlæg og fotos. De er med i eksemplaret til firmaet. Står der et team på timesedlen, indeholder begge eksemplarer teamets navne og arbejdstider.",
+        "Med “Sikkerhedskopiér data” opretter du en fil med alle indtastninger, underskrifter og fotos. Den er ikke krypteret. Opbevar den et sted, du har tillid til. Filen er kun beskyttet, hvis du angiver en adgangskode, når du sikkerhedskopierer.",
+        "Med “Eksportér timer til {lohnApp}” opretter du en fil til vores app til lønkontrol. For hver vagt indeholder den dato, tider, pauser, vagtens navn, arbejdssted, tidszone og firma samt en kode af tegn uden betydning, som den anden app genkender vagten på. Dit navn, underskrifter, fotos, bemærkninger og oplysninger om teamet er ikke med. Denne fil er heller ikke krypteret. Du bestemmer selv, hvem der får den."
+      ]
+    },
+    {
+      "titel": "Tilladelser og notifikationer",
+      "absaetze": [
+        "Appen beder først om tilladelse til notifikationer, når du slår en påmindelse til. Din enhed planlægger selv påmindelserne, uden server. Notifikationen kan indeholde vagt, klokkeslæt, arbejdssted og arbejdsgiver. Afhængigt af enhedens indstillinger kan det ses på låseskærmen.",
+        "Appen bruger kun kamera og fotos, når du tilføjer et foto. Afhængigt af enheden bliver du i den forbindelse bedt om tilladelse til kameraet. Appen har ikke adgang til placering, mikrofon og enhedens adressebog.",
+        "Hvis du slår det til, åbnes appen kun med Face ID, Touch ID, fingeraftryk eller enhedens kode. Kontrollen foretages af styresystemet. Appen får kun at vide, om den er bestået, og modtager hverken ansigtsdata eller fingeraftryk.",
+        "Kalender: Kun hvis du slår det til, beder appen om adgang til din kalender. Den indtaster dine vagter der og ændrer eller sletter kun begivenheder, den selv har oprettet. Arbejdssted og ferie kommer kun med, hvis du vælger det. Appen analyserer ikke andre begivenheder og overfører dem ikke til nogen. Hører kalenderen til en konto, for eksempel hos Apple, Google eller dit firma, overfører din enhed også vagterne dertil. Den, der kan se denne kalender, kan så også se dem.",
+        "Widget: Lægger du den på hjemmeskærmen, står din næste vagt, ugens timer og en igangværende tidsregistrering synligt der, også når appen er låst. Arbejdsstedet vises kun, hvis du slår det til."
+      ]
+    },
+    {
+      "titel": "Ingen reklamer, ingen sporing",
+      "absaetze": [
+        "Appen indeholder ingen reklamer, ingen analysetjenester og ingen identifikatorer, som man kan genkende dig med. Vi opretter ingen profiler og træffer ingen automatiserede afgørelser."
+      ]
+    },
+    {
+      "titel": "App Store og Google Play",
+      "absaetze": [
+        "Du får appen via Apples App Store eller via Google Play. Når du henter, betaler for og opdaterer appen, behandler den pågældende udbyder data, for eksempel din kundekonto, betalingsoplysninger og tidspunkt. Udbyderen er selv ansvarlig for det. Privatlivspolitikkerne fra Apple (apple.com/legal/privacy) og Google (policies.google.com/privacy) gælder.",
+        "Vi modtager salgsrapporter fra udbyderne og kan se oplysninger om enkelte ordrer som ordrenummer, tidspunkt, beløb og land, for eksempel i forbindelse med en refusion. Vi modtager ikke betalingsoplysninger som konto- eller kortnumre. Retsgrundlaget er GDPR artikel 6, stk. 1, litra b (kontrakt) og litra c (skattemæssige forpligtelser).",
+        "Har du på din enhed tilladt, at diagnosedata deles med appudviklere, stiller Apple og Google nedbrudsrapporter til rådighed for os. De indeholder tekniske oplysninger som enhedens model og styresystemets version, men ingen timesedler. Retsgrundlaget er vores legitime interesse i en app uden fejl (GDPR artikel 6, stk. 1, litra f). Du kan til enhver tid slå det fra i enhedens indstillinger.",
+        "Når du bedømmer appen, afgiver du bedømmelsen hos Apple eller Google. Vinduet til det kan komme frem af sig selv én gang, når du senere åbner arkivet. Du kan slå det fra i indstillingerne. Appen får ikke at vide, om du har udfyldt det. Offentliggjorte bedømmelser kan vi læse og besvare ligesom alle andre."
+      ]
+    },
+    {
+      "titel": "Køb i appen",
+      "absaetze": [
+        "Den første timeseddel i appen og én tom timeseddel til udskrift er gratis. Du køber den fulde version via App Store eller Google Play. Appen spørger dér efter prisen, og om du har købt den fulde version. Denne forespørgsel foregår mellem din enhed og Apple eller Google, ikke via en server fra os. Dine timesedler overføres ikke i den forbindelse.",
+        "Appen husker på din enhed, om den fulde version er købt, og om den gratis timeseddel og den gratis tomme timeseddel er brugt. Det bevares også, når du sletter alle data, så dit køb ikke går tabt. Markeringen om købet forsvinder, når du fjerner appen. At de gratis timesedler er brugt, forbliver gemt på enheden, også når du fjerner appen: på iPhone i nøgleringen, på Android i Google Play-tjenester. Ellers ville man få dem igen efter hver ny installation. Denne markering indeholder ingen oplysninger om dig, og vi modtager den ikke. Adgangen til den er nødvendig, for at appen kan gøre det, du ønsker af den (§ 25, stk. 2, nr. 2, i den tyske TDDDG)."
+      ]
+    },
+    {
+      "titel": "Når du skriver til os",
+      "absaetze": [
+        "Skriver du en e-mail til os, behandler vi din adresse og indholdet for at kunne svare dig. Retsgrundlaget er GDPR artikel 6, stk. 1, litra b, hvis det handler om dit køb, og ellers GDPR artikel 6, stk. 1, litra f. Vores legitime interesse er at besvare henvendelser og forbedre appen.",
+        "Åbner du e-mailen fra appen, står appens version, enhedens model, styresystem og sprog der allerede. Fortryder du et køb, indeholder den i stedet dit navn og, hvis du angiver det, ordrenummeret. Du ser det hele først og sender selv e-mailen.",
+        "Vores postkasse ligger hos Google (Gmail). Data kan i den forbindelse overføres til USA. Læs mere i Googles privatlivspolitik (policies.google.com/privacy).",
+        "Vi sletter beskeder, så snart vi ikke længere har brug for dem, og ingen lovbestemt opbevaringsfrist er til hinder for det. Send os venligst ikke udfyldte timesedler."
+      ]
+    },
+    {
+      "titel": "Hvor længe data bevares",
+      "absaetze": [
+        "Dine indtastninger bliver på enheden, indtil du sletter dem. Du kan slette enkelte timesedler, arbejdssteder og vagter eller alle data på én gang under “Indstillinger”. Appens data slettes også fra enheden, når du fjerner appen. Kun markeringen om de gratis timesedler bliver, se “Køb i appen”.",
+        "Det gælder ikke kopier, du har oprettet tidligere: delte PDF-filer, sendte e-mails, sikkerhedskopifiler og sikkerhedskopier af enheden. Vagter i telefonens kalender sletter appen, når du slår kalenderen fra i appen eller sletter alle data. Fjerner du kun appen, bliver de stående i kalenderen."
+      ]
+    },
+    {
+      "titel": "Dine rettigheder",
+      "absaetze": [
+        "Du har ret til indsigt (GDPR artikel 15), berigtigelse (artikel 16), sletning (artikel 17), begrænsning af behandling (artikel 18) og dataportabilitet (artikel 20).",
+        "For indtastningerne i appen udøver du selv disse rettigheder direkte: Du ser, ændrer, sikkerhedskopierer og sletter dem på din enhed. Vi kan ikke hjælpe med det, fordi vi ikke har dem. I alle andre tilfælde er en uformel besked til {email} nok."
+      ]
+    },
+    {
+      "titel": "Ret til indsigelse",
+      "absaetze": [
+        "Behandler vi data på grundlag af en legitim interesse (GDPR artikel 6, stk. 1, litra f), kan du til enhver tid gøre indsigelse af grunde, der vedrører din særlige situation (GDPR artikel 21). En uformel besked til {email} er nok."
+      ]
+    },
+    {
+      "titel": "Ret til at klage",
+      "absaetze": [
+        "Du kan klage til en databeskyttelsesmyndighed, for eksempel dér, hvor du bor eller arbejder. Den myndighed, der er ansvarlig for os, er delstaten Rheinland-Pfalz’ databeskyttelsesmyndighed (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz)."
+      ]
+    },
+    {
+      "titel": "Ændringer",
+      "absaetze": [
+        "Vi tilpasser denne politik, når appen eller lovgivningen ændres. Du finder altid den aktuelle version her i appen.",
+        "Seneste opdatering: december 2026. Hvis sprogversionerne afviger fra hinanden, gælder den tyske version, medmindre ufravigelig lovgivning bestemmer andet."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Anvendelsesområde og udbyder",
+      "absaetze": [
+        "Disse vilkår gælder for appen {app} og købet af den fulde version. Udbyderen er:",
+        "{firma}\nIndehaver: {inhaber}\n{strasse}\n{ort}\nTyskland\nTelefon: {telefon}\nE-mail: {email}",
+        "Du henter appen i Apples App Store eller på Google Play. Her gælder desuden butikkens vilkår og for App Store også Apples standardlicensaftale for apps. Dine lovbestemte rettigheder som forbruger bevares i alle tilfælde."
+      ]
+    },
+    {
+      "titel": "Hvad appen gør",
+      "absaetze": [
+        "Med {app} registrerer du arbejdstider, får dem bekræftet og giver dem videre som PDF. Appen regner med det, du indtaster. Kontrollér dine oplysninger, før du skriver under på en timeseddel eller giver den videre.",
+        "Dit firma og dit arbejdssted afgør selv, om de accepterer en underskrift på telefonen. Appen erstatter ikke juridisk rådgivning eller skatterådgivning."
+      ]
+    },
+    {
+      "titel": "Gratis og fuld version",
+      "absaetze": [
+        "Én timeseddel, altså én uge på ét arbejdssted, og én tom timeseddel til udskrift er gratis. Det, du har indtastet, kan du altid se, ændre, dele, sikkerhedskopiere og slette.",
+        "Den fulde version er et engangskøb og ikke et abonnement. Med den opretter du så mange timesedler og udskriver så mange tomme timesedler, du vil. Den gælder for den butikskonto, du har købt den med. Den kan ikke overføres mellem Apple og Google."
+      ]
+    },
+    {
+      "titel": "Køb og betaling",
+      "absaetze": [
+        "Butikken viser dig prisen inklusive afgifter, før du køber. Aftalen er indgået, når du bekræfter købet i butikken, og butikken accepterer det. Du betaler via din konto i butikken og får også kvitteringen derfra.",
+        "I App Store formidler Apple købet. Køber du på Google Play i Det Europæiske Økonomiske Samarbejdsområde, indgår du ifølge Googles vilkår købsaftalen med Google Commerce Limited.",
+        "Den fulde version låses op straks efter købet."
+      ]
+    },
+    {
+      "titel": "Oplysninger om fortrydelsesret",
+      "absaetze": [
+        "Fortrydelsesret",
+        "Du har ret til at træde tilbage fra denne aftale uden begrundelse inden for 14 dage. Fortrydelsesfristen udløber 14 dage efter den dag, hvor aftalen blev indgået.",
+        "For at udøve fortrydelsesretten skal du meddele os ({firma}, {inhaber}, {strasse}, {ort}, Tyskland, telefon: {telefon}, e-mail: {email}) din beslutning om at træde tilbage fra denne aftale i en utvetydig erklæring (f.eks. ved postbesørget brev eller e-mail). Du kan benytte vedhæftede standardfortrydelsesformular, men det er ikke obligatorisk.",
+        "Du kan også udøve din fortrydelsesret online i appen under “{einstellungen}” › “{widerruf}”. Hvis du benytter denne onlinefunktion, sender vi dig uden unødig forsinkelse en kvittering for modtagelsen på et varigt medium (f.eks. pr. e-mail) med oplysninger om fortrydelseserklæringens indhold samt dato og klokkeslæt for modtagelsen.",
+        "Fortrydelsesfristen er overholdt, hvis du sender din meddelelse om udøvelse af fortrydelsesretten, inden fortrydelsesfristen er udløbet.",
+        "Følger af fortrydelsen",
+        "Hvis du udøver din fortrydelsesret i forbindelse med denne aftale, refunderer vi alle betalinger modtaget fra dig uden unødig forsinkelse og under alle omstændigheder senest 14 dage fra den dato, hvor vi har modtaget meddelelse om din beslutning om at træde tilbage fra denne aftale. Vi gennemfører en sådan tilbagebetaling med samme betalingsmiddel, som du benyttede ved den oprindelige transaktion, medmindre du udtrykkeligt har indvilget i noget andet. Under alle omstændigheder pålægges du ikke nogen form for gebyr som følge af tilbagebetalingen."
+      ]
+    },
+    {
+      "titel": "Fortrydelse hos Apple og Google",
+      "absaetze": [
+        "Du har betalt via butikken, og derfor sker tilbagebetalingen også via den. Det går hurtigst, hvis du også søger om refusion dér: hos Apple på reportaproblem.apple.com, hos Google i din Google Play-konto. Virker det ikke, så skriv til os, og så tager vi os af det."
+      ]
+    },
+    {
+      "titel": "Standardfortrydelsesformular",
+      "absaetze": [
+        "Denne formular udfyldes og returneres kun, hvis fortrydelsesretten gøres gældende.",
+        "Til {firma}, {inhaber}, {strasse}, {ort}, Tyskland, e-mail: {email}\nJeg/vi (*) meddeler herved, at jeg/vi (*) ønsker at gøre fortrydelsesretten gældende i forbindelse med min/vores (*) købsaftale om følgende varer (*)/levering af følgende tjenesteydelser (*)\nBestilt den (*)/modtaget den (*)\nForbrugerens navn (forbrugernes navne)\nForbrugerens adresse (forbrugernes adresser)\nForbrugerens underskrift (forbrugernes underskrifter) (kun hvis formularens indhold meddeles på papir)\nDato",
+        "(*) Det ikke gældende udstreges."
+      ]
+    },
+    {
+      "titel": "Brugsret",
+      "absaetze": [
+        "Du må bruge appen på dine enheder privat og i dit arbejde. Du må kun kopiere, ændre eller videresælge den, i det omfang loven tillader det. Dine timesedler tilhører dig."
+      ]
+    },
+    {
+      "titel": "Opdateringer og mangler",
+      "absaetze": [
+        "Vi leverer de opdateringer, der er nødvendige, for at appen fungerer som aftalt og forbliver sikker. Installér dem, så snart de er i butikken. Har appen en mangel, gælder dine lovbestemte rettigheder. Skriv i så fald til os på {email}."
+      ]
+    },
+    {
+      "titel": "Dine data",
+      "absaetze": [
+        "Dine indtastninger ligger på din enhed, ikke hos os. Derfor kan vi ikke gendanne dem. Tag regelmæssigt en sikkerhedskopi med “{sichern}”, og opbevar dine timesedler, så længe du har brug for dem."
+      ]
+    },
+    {
+      "titel": "Ansvar",
+      "absaetze": [
+        "Vi hæfter ubegrænset ved forsæt og grov uagtsomhed, ved skade på liv, legeme eller helbred, efter den tyske produktansvarslov (Produkthaftungsgesetz), og i det omfang vi har påtaget os en garanti.",
+        "Ved simpel uagtsomhed hæfter vi kun, hvis vi tilsidesætter en forpligtelse, som er en forudsætning for, at aftalen kan opfyldes, og som du har ret til at stole på. Ansvaret er i så fald begrænset til den skade, der er typisk og forudsigelig for aftaler af denne art. I øvrigt hæfter vi ikke ved simpel uagtsomhed."
+      ]
+    },
+    {
+      "titel": "Ændringer",
+      "absaetze": [
+        "Hvis vi ændrer disse vilkår, gælder den nye version for senere køb. For et køb, du allerede har foretaget, gælder de daværende vilkår fortsat."
+      ]
+    },
+    {
+      "titel": "Lovvalg og tvister",
+      "absaetze": [
+        "Tysk ret gælder med undtagelse af FN’s konvention om internationale køb. Bor du i et andet land, bevarer du den beskyttelse, som landets ufravigelige regler giver dig.",
+        "Vi er ikke forpligtet til at deltage i en tvistbilæggelsesprocedure ved et forbrugerklagenævn og deltager heller ikke i en sådan."
+      ]
+    },
+    {
+      "titel": "Seneste opdatering",
+      "absaetze": [
+        "December 2026. Hvis sprogversionerne afviger fra hinanden, gælder den tyske version, medmindre ufravigelig lovgivning bestemmer andet."
+      ]
+    }
+  ]
+}

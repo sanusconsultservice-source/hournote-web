@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Uppgifter enligt 5 § i den tyska lagen om digitala tjänster (DDG)",
+      "absaetze": [
+        "{firma}\nInnehavare: {inhaber}\n{strasse}\n{ort}\nTyskland"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-post: {email}"
+      ]
+    },
+    {
+      "titel": "Moms",
+      "absaetze": [
+        "Momsregistreringsnummer enligt 27 a § i den tyska mervärdesskattelagen: {ustId}"
+      ]
+    },
+    {
+      "titel": "Ansvarig för innehållet enligt 18 § 2 stycket i det tyska mediefördraget (MStV)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Tvistlösning för konsumenter",
+      "absaetze": [
+        "Vi är inte skyldiga att delta i ett tvistlösningsförfarande vid en konsumenttvistnämnd och deltar inte heller i något sådant."
+      ]
+    },
+    {
+      "titel": "Ansvar för innehåll",
+      "absaetze": [
+        "Innehållet i den här appen har tagits fram med omsorg. Vi kan dock inte garantera att det är korrekt, fullständigt och aktuellt.",
+        "{app} hjälper dig att registrera arbetstider och räkna ihop dem. Appen ersätter inte juridisk rådgivning eller skatterådgivning. Kontrollera dina uppgifter innan du skriver under en tidrapport eller lämnar den vidare."
+      ]
+    },
+    {
+      "titel": "Upphovsrätt",
+      "absaetze": [
+        "Texterna, bilderna och programdelarna i den här appen skyddas av tysk upphovsrätt. Kopiering, bearbetning och spridning utöver vad upphovsrätten tillåter kräver skriftligt medgivande från leverantören. Dina egna tidrapporter tillhör dig och får användas som du vill."
+      ]
+    },
+    {
+      "titel": "Senast uppdaterad",
+      "absaetze": [
+        "December 2026. Om språkversionerna skiljer sig åt gäller den tyska versionen, om inte tvingande lag säger något annat."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "I korthet",
+      "absaetze": [
+        "{app} sparar dina tidrapporter på din enhet. Det finns inget konto och ingen server från oss. Vi kan inte se det du fyller i.",
+        "Bara det du själv delar, skriver ut eller säkerhetskopierar lämnas vidare. Appen innehåller ingen reklam och inga analystjänster."
+      ]
+    },
+    {
+      "titel": "Personuppgiftsansvarig",
+      "absaetze": [
+        "{firma}\nInnehavare: {inhaber}\n{strasse}\n{ort}\nTyskland\nTelefon: {telefon}\nE-post: {email}",
+        "Vi ansvarar för den behandling som vi själva utför, till exempel när du skriver ett mejl till oss. Det du fyller i appen finns bara hos dig."
+      ]
+    },
+    {
+      "titel": "Vilka uppgifter som finns i appen",
+      "absaetze": [
+        "Appen sparar bara det du själv fyller i. Alla uppgifter är frivilliga. För en tidrapport behövs minst ett namn, en arbetsplats och en arbetstid.",
+        "Profil: namn, yrke, företag, telefonnummer, anställningsnummer och bilens registreringsnummer.",
+        "Arbetsplatser: namn, adress, telefonnummer, avdelning eller kostnadsställe, kontaktperson med befattning, tidszon och avstånd.",
+        "Tidrapporter: datum, start, slut och raster, passets namn, anmärkningar och de fält som du slår på, till exempel resväg, restid, jour, uppdrag, utfört arbete och material.",
+        "Schema och semester: planerade pass med tider och arbetsplats, lediga dagar, semester, kompledighet, egna typer av frånvaro, din semesterrätt och dina anteckningar om detta. Hit hör även sparade mallveckor.",
+        "Sjukdagar bara om du fyller i dem. Det är uppgifter om din hälsa. De är enbart till för din egen översikt och finns varken i PDF-filen, i widgeten, i notiser eller i telefonens kalender.",
+        "Kontakter: namn, befattning, telefonnummer och e-postadress till arbetsgivare, kontaktpersoner och mottagare samt avdelningar och sista inlämningsdagar. För arbetsgivare även ditt anställningsnummer, avdelning, uppdrag och vilka uppgifter de kräver på tidrapporten.",
+        "Tidsregistrering och utskick: start och raster för en pågående registrering samt när du har skickat vilken tidrapport till vilken adress.",
+        "Utlägg och foton: datum, ändamål, belopp och valuta för en utgift, foton av kvitton, av det utförda arbetet och av tidrapporter på papper samt dina bildtexter.",
+        "Team: namn och arbetstider för de personer som du skriver på en gemensam tidrapport.",
+        "Avtalsuppgifter: avtalad tid, tillägg och helgdagar, om du fyller i dem. Appen använder dem bara för att räkna fram din egen översikt. De finns inte i PDF-filen.",
+        "Underskrifter med namn, befattning och datum.",
+        "Månadsöversikt: de timmar som du fyller i från ditt lönebesked.",
+        "Inställningar: till exempel språk, utseende, bransch, pass och klockslag för påminnelser."
+      ]
+    },
+    {
+      "titel": "Lagring på enheten",
+      "absaetze": [
+        "Allt du fyller i finns i appens skyddade lagringsutrymme på din enhet. Appen överför det varken till oss eller till tredje part. Den fungerar utan internet och behöver bara en anslutning för köpet.",
+        "Åtkomsten till det här lagringsutrymmet är nödvändig för att appen ska göra det du vill att den ska göra (25 § 2 stycket 2 i den tyska TDDDG).",
+        "Använder du operativsystemets säkerhetskopiering av enheten, till exempel iCloud-säkerhetskopiering från Apple eller säkerhetskopiering till ditt Google-konto, kan appens data ingå där precis som andra appars data. Om säkerhetskopieringen är på bestämmer du i enhetens inställningar. Apples eller Googles villkor gäller. Vi har ingen åtkomst till den.",
+        "Appen har inget eget lösenord. Skydda därför din enhet med ett skärmlås."
+      ]
+    },
+    {
+      "titel": "Underskrifter",
+      "absaetze": [
+        "Underskrifter sparas som ritade linjer så att de kan visas på tidrapporten. Appen registrerar varken tryck eller hastighet när någon skriver. Den jämför inte underskrifter och identifierar ingen utifrån dem.",
+        "Varje underskrift hör till exakt en tidrapport. Appen erbjuder den inte för någon annan."
+      ]
+    },
+    {
+      "titel": "Kamera och foton",
+      "absaetze": [
+        "Ett foto hamnar bara i appen om du själv tar eller väljer det. Appen öppnar då enhetens kamera eller bildväljare. Den söker inte igenom dina foton och ser bara den bild du väljer.",
+        "Innan bilden sparas förminskar appen den och skapar den på nytt. Då försvinner platsen där den togs och andra tilläggsuppgifter från kameran. Appen läser inte av något i bilden, inte heller klockslag eller belopp, och identifierar inga personer.",
+        "Fotona finns i appens lagringsutrymme. Raderar du ett foto, en utgift eller tidrapporten raderar appen även den tillhörande bilden. Originalet i din fotosamling påverkas inte."
+      ]
+    },
+    {
+      "titel": "Uppgifter om andra personer",
+      "absaetze": [
+        "På en tidrapport kan det finnas uppgifter om andra, till exempel namn, befattning och underskrift för den som bekräftar dina tider. Fyll bara i det som behövs för tidrapporten. Du ansvarar för dessa uppgifter, och vid användning i arbetet gör i förekommande fall även ditt företag det.",
+        "Spara bara kontakter som du behöver för dina tidrapporter, helst arbetsadresser.",
+        "För du en tidrapport för ett team står dina kollegors namn och arbetstider där. Stäm först av med ditt företag att du får göra det, och lämna bara tidrapporten till den som den är avsedd för.",
+        "Fotografera ingen utan samtycke och inget konfidentiellt, till exempel kunders handlingar eller områden där det är förbjudet att fotografera.",
+        "Fyll inte i uppgifter om patienter, boende eller kunder som inte hör hemma på en tidrapport."
+      ]
+    },
+    {
+      "titel": "När du delar, skriver ut eller säkerhetskopierar",
+      "absaetze": [
+        "När du delar lämnar appen den färdiga PDF-filen till den app du väljer, till exempel ett mejlprogram eller WhatsApp. När du skriver ut skickas den till enhetens utskriftstjänst. Därefter gäller den leverantörens och mottagarens regler.",
+        "Skickar du via mejl öppnar appen ditt mejlprogram med mottagare, ämne, text och PDF. Du måste själv skicka mejlet. Appen har ingen åtkomst till din brevlåda och läser inga mejl.",
+        "Exemplaret till arbetsplatsen innehåller varken resväg, tid borta från bostadsorten, anställningsnummer och registreringsnummer eller utlägg och foton. I exemplaret till företaget finns de med. Står det ett team på tidrapporten innehåller båda exemplaren teamets namn och arbetstider.",
+        "Med ”Säkerhetskopiera data” skapar du en fil med alla uppgifter, underskrifter och foton. Den är inte krypterad. Förvara den på en plats som du litar på. Filen är bara skyddad om du anger ett lösenord när du säkerhetskopierar.",
+        "Med ”Exportera timmar till {lohnApp}” skapar du en fil för vår app för lönekontroll. För varje pass innehåller den datum, tider, raster, passets namn, arbetsplats, tidszon och företag samt en beteckning av tecken utan betydelse som den andra appen känner igen passet på. Ditt namn, underskrifter, foton, anmärkningar och uppgifter om teamet ingår inte. Inte heller den här filen är krypterad. Du bestämmer själv vem som får den."
+      ]
+    },
+    {
+      "titel": "Behörigheter och notiser",
+      "absaetze": [
+        "Appen ber om tillåtelse för notiser först när du slår på en påminnelse. Din enhet planerar själv påminnelserna, utan server. Notisen kan innehålla pass, klockslag, arbetsplats och arbetsgivare. Beroende på enhetens inställningar syns det på låsskärmen.",
+        "Appen använder kamera och foton bara när du lägger till ett foto. Beroende på enhet får du då en fråga om tillåtelse för kameran. Appen har ingen åtkomst till plats, mikrofon och enhetens adressbok.",
+        "Om du slår på det öppnas appen bara med Face ID, Touch ID, fingeravtryck eller enhetens kod. Kontrollen görs av operativsystemet. Appen får bara veta om den lyckades och tar varken emot ansiktsdata eller fingeravtryck.",
+        "Kalender: Bara om du slår på det ber appen om åtkomst till din kalender. Den lägger in dina pass där och ändrar eller raderar bara händelser som den själv har skapat. Arbetsplats och semester tas bara med om du väljer det. Andra händelser analyserar den inte och överför dem inte någonstans. Hör kalendern till ett konto, till exempel hos Apple, Google eller ditt företag, överför din enhet passen även dit. Den som ser den kalendern ser då också dem.",
+        "Widget: Lägger du den på hemskärmen visas ditt nästa pass, veckans timmar och en pågående tidsregistrering öppet där, även när appen är låst. Arbetsplatsen visas bara om du slår på det."
+      ]
+    },
+    {
+      "titel": "Ingen reklam, ingen spårning",
+      "absaetze": [
+        "Appen innehåller ingen reklam, inga analystjänster och inga identifierare som gör att man kan känna igen dig. Vi skapar inga profiler och fattar inga automatiserade beslut."
+      ]
+    },
+    {
+      "titel": "App Store och Google Play",
+      "absaetze": [
+        "Du får appen via Apples App Store eller via Google Play. När du hämtar, betalar för och uppdaterar appen behandlar respektive butik uppgifter, till exempel ditt kundkonto, betalningsuppgifter och tidpunkt. Butiken ansvarar själv för detta. Integritetspolicyerna från Apple (apple.com/legal/privacy) och Google (policies.google.com/privacy) gäller.",
+        "Vi får försäljningsrapporter från butikerna och kan se uppgifter om enskilda beställningar, till exempel ordernummer, tidpunkt, belopp och land, bland annat vid en återbetalning. Vi får inga betalningsuppgifter som konto- eller kortnummer. Rättsliga grunder är artikel 6.1 b GDPR (avtal) och artikel 6.1 c GDPR (skatterättsliga skyldigheter).",
+        "Har du på din enhet tillåtit att diagnostikdata delas med apputvecklare ger Apple och Google oss tillgång till kraschrapporter. De innehåller tekniska uppgifter som enhetens modell och operativsystemets version, men inga tidrapporter. Rättslig grund är vårt berättigade intresse av en app utan fel (artikel 6.1 f GDPR). Du kan när som helst stänga av det i enhetens inställningar.",
+        "När du betygsätter appen lämnar du omdömet hos Apple eller Google. Fönstret för det kan visas av sig självt en gång, när du senare öppnar arkivet. Du kan stänga av det i inställningarna. Appen får inte veta om du har fyllt i det. Publicerade omdömen kan vi läsa och besvara precis som alla andra."
+      ]
+    },
+    {
+      "titel": "Köp i appen",
+      "absaetze": [
+        "Den första tidrapporten i appen och en tom tidrapport att skriva ut är gratis. Fullversionen köper du via App Store eller Google Play. Appen frågar där efter priset och om du har köpt fullversionen. Den frågan går mellan din enhet och Apple eller Google, inte via någon server från oss. Dina tidrapporter överförs inte i samband med detta.",
+        "På din enhet kommer appen ihåg om fullversionen är köpt och om den kostnadsfria tidrapporten och den kostnadsfria tomma tidrapporten är använda. Det finns kvar även om du raderar alla data, så att ditt köp inte går förlorat. Noteringen om köpet försvinner när du tar bort appen. Att de kostnadsfria tidrapporterna är använda förblir sparat på enheten även om du tar bort appen: på iPhone i nyckelringen, på Android hos Google Play-tjänsterna. Annars skulle man få dem på nytt efter varje ominstallation. Noteringen innehåller inga uppgifter om dig och vi får den inte. Åtkomsten till den är nödvändig för att appen ska göra det du vill att den ska göra (25 § 2 stycket 2 i den tyska TDDDG)."
+      ]
+    },
+    {
+      "titel": "När du skriver till oss",
+      "absaetze": [
+        "Skriver du ett mejl till oss behandlar vi din adress och innehållet för att kunna svara dig. Rättslig grund är artikel 6.1 b GDPR när det gäller ditt köp, annars artikel 6.1 f GDPR. Vårt berättigade intresse är att besvara frågor och förbättra appen.",
+        "Öppnar du mejlet från appen är appens version, enhetens modell, operativsystem och språk redan ifyllda. Ångrar du ett köp innehåller det i stället ditt namn och, om du anger det, ordernumret. Du ser allt i förväg och skickar själv mejlet.",
+        "Vår brevlåda finns hos Google (Gmail). Uppgifter kan då överföras till USA. Mer information finns i Googles integritetspolicy (policies.google.com/privacy).",
+        "Vi raderar meddelanden så snart vi inte längre behöver dem och ingen lagstadgad lagringstid hindrar det. Skicka inga ifyllda tidrapporter till oss."
+      ]
+    },
+    {
+      "titel": "Hur länge uppgifterna finns kvar",
+      "absaetze": [
+        "Det du fyller i finns kvar på enheten tills du raderar det. Du kan radera enskilda tidrapporter, arbetsplatser och pass eller alla data på en gång under ”Inställningar”. Även när du tar bort appen raderas appens data från enheten. Bara noteringen om de kostnadsfria tidrapporterna finns kvar, se ”Köp i appen”.",
+        "Det gäller inte kopior som du har skapat tidigare: delade PDF-filer, skickade mejl, säkerhetskopior i filer och säkerhetskopior av enheten. Pass i telefonens kalender raderar appen när du stänger av kalendern i appen eller raderar alla data. Tar du bara bort appen finns de kvar i kalendern."
+      ]
+    },
+    {
+      "titel": "Dina rättigheter",
+      "absaetze": [
+        "Du har rätt till tillgång (artikel 15 GDPR), rättelse (artikel 16), radering (artikel 17), begränsning av behandling (artikel 18) och dataportabilitet (artikel 20).",
+        "För det du fyller i appen utövar du själv dessa rättigheter direkt: Du ser, ändrar, säkerhetskopierar och raderar uppgifterna på din enhet. Vi kan inte hjälpa till med det eftersom vi inte har dem. För allt annat räcker det med ett formlöst meddelande till {email}."
+      ]
+    },
+    {
+      "titel": "Rätt att göra invändningar",
+      "absaetze": [
+        "Behandlar vi uppgifter på grund av ett berättigat intresse (artikel 6.1 f GDPR) kan du när som helst invända mot det av skäl som hänför sig till din specifika situation (artikel 21 GDPR). Ett formlöst meddelande till {email} räcker."
+      ]
+    },
+    {
+      "titel": "Rätt att klaga",
+      "absaetze": [
+        "Du kan lämna in ett klagomål till en dataskyddsmyndighet, till exempel där du bor eller arbetar. Ansvarig myndighet för oss är dataskyddsmyndigheten i delstaten Rheinland-Pfalz (Landesbeauftragter für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz)."
+      ]
+    },
+    {
+      "titel": "Ändringar",
+      "absaetze": [
+        "Vi anpassar den här policyn när appen eller lagstiftningen ändras. Den aktuella versionen hittar du alltid här i appen.",
+        "Senast uppdaterad: december 2026. Om språkversionerna skiljer sig åt gäller den tyska versionen, om inte tvingande lag säger något annat."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Omfattning och leverantör",
+      "absaetze": [
+        "De här villkoren gäller för appen {app} och köpet av fullversionen. Leverantör är:",
+        "{firma}\nInnehavare: {inhaber}\n{strasse}\n{ort}\nTyskland\nTelefon: {telefon}\nE-post: {email}",
+        "Du hämtar appen i Apples App Store eller på Google Play. För detta gäller dessutom butikens villkor och för App Store även Apples standardlicensavtal för appar. Dina lagstadgade rättigheter som konsument gäller i samtliga fall."
+      ]
+    },
+    {
+      "titel": "Vad appen gör",
+      "absaetze": [
+        "Med {app} registrerar du arbetstider, får dem bekräftade och lämnar dem vidare som PDF. Appen räknar med det du fyller i. Kontrollera dina uppgifter innan du skriver under en tidrapport eller lämnar den vidare.",
+        "Ditt företag och din arbetsplats avgör själva om de godtar en underskrift på telefonen. Appen ersätter inte juridisk rådgivning eller skatterådgivning."
+      ]
+    },
+    {
+      "titel": "Gratis och fullversion",
+      "absaetze": [
+        "En tidrapport, det vill säga en vecka på en arbetsplats, och en tom tidrapport att skriva ut är gratis. Det du har fyllt i kan du alltid visa, ändra, dela, säkerhetskopiera och radera.",
+        "Fullversionen är ett engångsköp, ingen prenumeration. Med den skapar du så många tidrapporter och skriver ut så många tomma tidrapporter du vill. Den gäller för det butikskonto som du har köpt den med. Den kan inte överföras mellan Apple och Google."
+      ]
+    },
+    {
+      "titel": "Köp och betalning",
+      "absaetze": [
+        "Butiken visar priset inklusive skatt innan du köper. Avtalet ingås när du bekräftar köpet i butiken och butiken godkänner det. Du betalar via ditt konto i butiken och får även kvittot därifrån.",
+        "I App Store förmedlar Apple köpet. Köper du på Google Play inom Europeiska ekonomiska samarbetsområdet ingår du enligt Googles villkor köpeavtalet med Google Commerce Limited.",
+        "Fullversionen låses upp direkt efter köpet."
+      ]
+    },
+    {
+      "titel": "Information om utövande av ångerrätt",
+      "absaetze": [
+        "Ångerrätt",
+        "Du har rätt att frånträda avtalet utan att ange något skäl inom 14 dagar. Ångerfristen löper ut 14 dagar efter den dag då avtalet ingicks.",
+        "Om du vill utöva ångerrätten ska du till oss ({firma}, {inhaber}, {strasse}, {ort}, Tyskland, telefon: {telefon}, e-post: {email}) skicka ett klart och tydligt meddelande om ditt beslut att frånträda avtalet (t.ex. ett brev skickat per post eller e-post). Du kan använda den bifogade standardblanketten för utövande av ångerrätten, men det är inte obligatoriskt.",
+        "Du kan även utöva din ångerrätt online i appen under ”{einstellungen}” › ”{widerruf}”. Om du använder den här onlinefunktionen skickar vi utan onödigt dröjsmål en mottagningsbekräftelse till dig på ett varaktigt medium (t.ex. per e-post) med uppgifter om ångermeddelandets innehåll samt datum och klockslag då det togs emot.",
+        "För att du ska hinna utöva din ångerrätt i tid räcker det med att du sänder in ditt meddelande om att du kommer att utöva ångerrätten innan ångerfristen löpt ut.",
+        "Verkan av utövad ångerrätt",
+        "Om du frånträder detta avtal kommer vi att betala tillbaka alla betalningar vi fått från dig utan onödigt dröjsmål och i vilket fall som helst senast 14 dagar från och med den dag då vi underrättades om ditt beslut att frånträda avtalet. Vi kommer att använda samma betalningsmedel för återbetalningen som du själv har använt för den inledande affärshändelsen, om du inte uttryckligen kommit överens med oss om något annat. I vilket fall som helst kommer återbetalningen inte att kosta dig något."
+      ]
+    },
+    {
+      "titel": "Ånger hos Apple och Google",
+      "absaetze": [
+        "Du har betalat via butiken och därför sker även återbetalningen via den. Det går snabbast om du också begär återbetalning där: hos Apple på reportaproblem.apple.com, hos Google i ditt Google Play-konto. Fungerar det inte skriver du till oss, så tar vi hand om det."
+      ]
+    },
+    {
+      "titel": "Standardblankett för utövande av ångerrätt",
+      "absaetze": [
+        "Fyll i och återsänd denna blankett endast om du vill frånträda avtalet.",
+        "Till {firma}, {inhaber}, {strasse}, {ort}, Tyskland, e-post: {email}\nJag/Vi (*) meddelar härmed att jag/vi (*) frånträder mitt/vårt (*) köpeavtal avseende följande varor (*)/avtal om tillhandahållande av följande tjänst (*)\nBeställdes den (*)/mottogs den (*)\nKonsumentens/konsumenternas namn\nKonsumentens/konsumenternas adress\nKonsumentens/konsumenternas namnteckning (endast om blanketten ges in i pappersform)\nDatum",
+        "(*) Stryk det som inte är tillämpligt."
+      ]
+    },
+    {
+      "titel": "Nyttjanderätt",
+      "absaetze": [
+        "Du får använda appen på dina enheter privat och i arbetet. Du får bara kopiera, ändra eller sälja den vidare i den mån lagen tillåter det. Dina tidrapporter tillhör dig."
+      ]
+    },
+    {
+      "titel": "Uppdateringar och fel",
+      "absaetze": [
+        "Vi tillhandahåller de uppdateringar som behövs för att appen ska fungera enligt avtalet och förbli säker. Installera dem så snart de finns i butiken. Har appen ett fel gäller dina lagstadgade rättigheter. Skriv i så fall till oss på {email}."
+      ]
+    },
+    {
+      "titel": "Dina data",
+      "absaetze": [
+        "Det du fyller i finns på din enhet, inte hos oss. Vi kan därför inte återställa det. Säkerhetskopiera regelbundet med ”{sichern}” och spara dina tidrapporter så länge du behöver dem."
+      ]
+    },
+    {
+      "titel": "Ansvar",
+      "absaetze": [
+        "Vi ansvarar utan begränsning vid uppsåt och grov vårdslöshet, vid skada på liv, kropp eller hälsa, enligt den tyska produktansvarslagen (Produkthaftungsgesetz) och i den mån vi har lämnat en garanti.",
+        "Vid enkel vårdslöshet ansvarar vi bara om vi bryter mot en skyldighet som är en förutsättning för att avtalet ska kunna fullgöras och som du har rätt att lita på. Ansvaret är då begränsat till den skada som är typisk och förutsebar för avtal av det här slaget. I övrigt ansvarar vi inte vid enkel vårdslöshet."
+      ]
+    },
+    {
+      "titel": "Ändringar",
+      "absaetze": [
+        "Om vi ändrar de här villkoren gäller den nya versionen för senare köp. För ett köp som du redan har gjort fortsätter de dåvarande villkoren att gälla."
+      ]
+    },
+    {
+      "titel": "Tillämplig lag och tvister",
+      "absaetze": [
+        "Tysk rätt gäller, med undantag för FN:s konvention om internationella köp av varor. Bor du i ett annat land behåller du det skydd som de tvingande reglerna i det landet ger dig.",
+        "Vi är inte skyldiga att delta i ett tvistlösningsförfarande vid en konsumenttvistnämnd och deltar inte heller i något sådant."
+      ]
+    },
+    {
+      "titel": "Senast uppdaterad",
+      "absaetze": [
+        "December 2026. Om språkversionerna skiljer sig åt gäller den tyska versionen, om inte tvingande lag säger något annat."
+      ]
+    }
+  ]
+}

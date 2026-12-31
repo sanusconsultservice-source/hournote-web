@@ -1,0 +1,366 @@
+{
+  "name": "Català",
+  "ort": "ca_ES",
+  "untertitel": "Fulls d’hores signats al lloc",
+  "zumInhalt": "Ves al contingut",
+  "sprache": "Idioma",
+  "menue": "Pàgines",
+  "nav": {
+    "start": "Inici",
+    "support": "Ajuda",
+    "datenschutz": "Privadesa",
+    "impressum": "Avís legal",
+    "agb": "Condicions d’ús"
+  },
+  "start": {
+    "titel": "HourNote: omple, signa i envia el full d’hores en PDF",
+    "beschreibung": "HourNote és l’aplicació de fulls d’hores per a qui treballa en llocs diferents. Introdueix les hores, fes-les signar al lloc i comparteix el PDF. 9,99 € una sola vegada, sense subscripció.",
+    "h1": "El teu full d’hores, signat al mateix lloc",
+    "lead": "Introdueix les hores, fes-les signar al telèfon i envia el full acabat en PDF. Per a tothom qui treballa en llocs diferents.",
+    "kurz": [
+      "9,99 € una sola vegada, sense subscripció",
+      "Primer full d’hores gratuït",
+      "Dades al teu telèfon, sense compte"
+    ],
+    "bilder": {
+      "start": "Pantalla d’inici amb les hores de la setmana",
+      "zettel": "Full d’hores amb els dies i el total setmanal",
+      "unterschrift": "Signatura amb el dit",
+      "vorschau": "Previsualització del PDF acabat"
+    },
+    "bilderHinweis": "Imatges de l’aplicació. Tots els noms i les hores són inventats.",
+    "wegTitel": "Com funciona",
+    "weg": [
+      [
+        "Introduir",
+        "N’hi ha prou amb l’inici, el final i la pausa. Els dies iguals s’omplen de cop i l’aplicació suma les hores, també en torns de nit. «Revisa la setmana» et mostra abans de signar què falta encara."
+      ],
+      [
+        "Fer signar",
+        "Tu i el teu lloc de treball signeu amb el dit al telèfon. Després, el full queda bloquejat."
+      ],
+      [
+        "Enviar",
+        "Envia el PDF per correu electrònic o WhatsApp, o imprimeix-lo. A l’arxiu et queda el teu full."
+      ]
+    ],
+    "kannTitel": "Què pot fer HourNote",
+    "kann": [
+      [
+        "orte",
+        "Diversos llocs de treball",
+        "Els crees una vegada i els fas servir sempre. Una setmana en diversos llocs cap en un full comú o en fulls separats."
+      ],
+      [
+        "felder",
+        "Per a tots els sectors",
+        "Cures, construcció, tècnica, neteja, seguretat i més: activa només els camps que necessites, com ara encàrrec, material o temps de viatge."
+      ],
+      [
+        "zwei",
+        "Dues còpies",
+        "L’empresa rep totes les dades. El lloc de treball rep el full sense trajecte, número d’empleat, matrícula, despeses ni fotos."
+      ],
+      [
+        "belege",
+        "Despeses i fotos",
+        "Les despeses amb la foto del justificant i les imatges de la feina feta s’adjunten al PDF per a la teva empresa."
+      ],
+      [
+        "team",
+        "Full d’equip",
+        "Un sol full per a diverses persones al mateix lloc, per exemple en una obra."
+      ],
+      [
+        "ueber",
+        "Hores extres i complements",
+        "Introdueix les hores pactades i els complements del teu contracte. L’aplicació compta després les hores extres i les hores amb complement."
+      ],
+      [
+        "monat",
+        "Mes i any",
+        "Hores pactades, extres, nocturnes, de diumenge i de festiu, amb gràfics. Així és fàcil comparar-ho amb la nòmina."
+      ],
+      [
+        "glocke",
+        "Recordatoris",
+        "Si vols, el telèfon et recorda el torn següent, les hores i signatures que falten i els terminis de lliurament."
+      ],
+      [
+        "papier",
+        "També en paper",
+        "Imprimeix un full en blanc i omple’l a mà. Un full en paper ja omplert el pots desar com a foto."
+      ]
+    ],
+    "planTitel": "Planificar, registrar, consultar",
+    "plan": [
+      [
+        "zeit",
+        "Registrar el temps",
+        "Inici, pausa i final amb un sol toc. Un registre en marxa es conserva encara que tanquis l’aplicació."
+      ],
+      [
+        "plan",
+        "Quadrant",
+        "Torns propis amb color i abreviatura. Pots copiar dies i setmanes senceres amb previsualització, i el quadrant omple per endavant els fulls nous. Una setmana típica la deses com a model i la tornes a introduir més endavant."
+      ],
+      [
+        "urlaub",
+        "Vacances i descans",
+        "Dies que et corresponen, dies acumulats i dies restants d’un cop d’ull. A més, descans per hores extres i tipus propis d’absència."
+      ],
+      [
+        "kalender",
+        "Al calendari",
+        "Si vols, els torns també apareixen al calendari del telèfon. Si canvies un torn, l’entrada canvia també."
+      ],
+      [
+        "widget",
+        "A la pantalla d’inici",
+        "El widget mostra el torn següent, les hores de la setmana i el que falta per arribar a les hores pactades."
+      ],
+      [
+        "versand",
+        "Enviat en un moment",
+        "El destinatari, l’assumpte i el text queden desats. Veus el PDF i el destinatari una vegada més i confirmes tu cada enviament."
+      ]
+    ],
+    "datenTitel": "Les teves dades són al teu telèfon",
+    "datenText": "Sense compte, sense cap servidor nostre, sense publicitat i sense seguiment. No podem veure les teves entrades. Només surt del telèfon el que tu comparteixes, imprimeixes o deses en una còpia.",
+    "datenLink": "Llegeix la política de privadesa",
+    "preisTitel": "9,99 € una sola vegada, sense subscripció",
+    "frei": "Gratuït",
+    "freiPunkte": [
+      "El teu primer full d’hores, amb signatures i PDF",
+      "Un full en blanc per imprimir",
+      "Quadrant, estadístiques i còpia de seguretat",
+      "Veure, canviar, compartir i eliminar el que has introduït"
+    ],
+    "voll": "Versió completa",
+    "preis": "9,99 €",
+    "einmalig": "pagament únic",
+    "vollPunkte": [
+      "Tants fulls d’hores com vulguis",
+      "Tants llocs de treball per setmana com vulguis",
+      "Tants fulls en blanc per imprimir com vulguis",
+      "Pagues una vegada, sense subscripció"
+    ],
+    "preisFuss": "Preu a Alemanya. En altres països pot ser diferent. La botiga et mostra el preu exacte abans de comprar.",
+    "mehr": "Preguntes freqüents i contacte"
+  },
+  "support": {
+    "titel": "Ajuda per a HourNote",
+    "beschreibung": "Ajuda per a HourNote: preguntes freqüents sobre la compra, l’ús i la còpia de seguretat, i dades de contacte.",
+    "h1": "Ajuda",
+    "lead": "Aquí trobaràs respostes a preguntes freqüents. Si no hi és la teva, escriu-nos.",
+    "rolle": "Fundador · Sanus Consult",
+    "motivation": "He viscut en primera persona com n’és, d’incòmode, dependre dels fulls en paper de les empreses. De vegades el full no hi era, de vegades n’havia de buscar un primer. Conec, doncs, els punts febles per experiència pròpia. Per això vaig decidir crear HourNote.",
+    "email": "Correu electrònic",
+    "telefon": "Telèfon",
+    "land": "Alemanya",
+    "hinweis": "Si hi ha un error, ens ajuda saber el model del dispositiu, la versió del sistema operatiu i una breu descripció de quan passa. No ens enviïs fulls d’hores omplerts.",
+    "faqTitel": "Preguntes freqüents",
+    "faq": [
+      [
+        "Compra i preu",
+        [
+          [
+            "Quant costa HourNote?",
+            "HourNote costa 9,99 € una sola vegada. Pagues un cop i després fas servir la versió completa sense més despeses; no hi ha subscripció. Abans pots provar l’aplicació gratis. El preu és vàlid per a Alemanya. En altres països pot ser diferent i la botiga te’l mostra abans de comprar."
+          ],
+          [
+            "Què és gratuït?",
+            "La descàrrega, el teu primer full d’hores i un full en blanc per imprimir. El primer full val per a una setmana en un lloc de treball, amb signatures i PDF."
+          ],
+          [
+            "Què puc continuar fent sense comprar?",
+            "Tot el que has introduït ho pots veure, canviar, compartir, desar en una còpia i eliminar sempre. També continuen sent gratuïts el quadrant, les vacances, les estadístiques, els recordatoris, el calendari i el widget. La versió completa et cal per a cada full d’hores nou, també per a un segon lloc de treball la mateixa setmana, i per a més fulls en blanc per imprimir."
+          ],
+          [
+            "Tinc un telèfon nou. He de tornar a comprar?",
+            "No, si fas servir el mateix compte a la mateixa botiga. Obre «Configuració» › «Versió completa» i toca «Restaura la compra». La compra no es pot traspassar entre Apple i Google."
+          ],
+          [
+            "Com puc recuperar els diners?",
+            "De la compra se n’encarrega la botiga. Per això has de demanar el reemborsament a Apple, a reportaproblem.apple.com, o al teu compte de Google Play. Si no funciona, escriu-nos."
+          ]
+        ]
+      ],
+      [
+        "Full d’hores i signatura",
+        [
+          [
+            "Com signa el lloc de treball?",
+            "Deixa el teu telèfon un moment. La persona introdueix el seu nom i signa amb el dit. Si al teu lloc només val el paper, imprimeix el full i després arxiva’l amb «Signat en paper»."
+          ],
+          [
+            "La meva empresa accepta la signatura al telèfon?",
+            "Ho decideix la teva empresa. Val més que ho preguntis abans del primer torn. Si demana una signatura en paper, pots imprimir tots els fulls."
+          ],
+          [
+            "Puc canviar un full ja signat?",
+            "Sí, amb «Canvia». La versió signada es conserva. Comences una versió nova que les dues parts han de tornar a signar. Així la signatura sempre correspon a les hores del full."
+          ],
+          [
+            "Com calcula l’aplicació els torns de nit i les pauses?",
+            "Si el final és abans de l’inici, el torn passa de mitjanit. Compta per al dia en què ha començat. Les pauses les introdueixes com a durada o amb hores, i es resten."
+          ],
+          [
+            "L’aplicació calcula hores extres i complements?",
+            "Sí, amb els valors que tu mateix introdueixes del teu contracte o conveni. L’aplicació no proposa percentatges ni els comprova. Calcula hores, no diners. Res d’això surt al PDF, el resum és només per a tu."
+          ],
+          [
+            "Puc fotografiar un full en paper?",
+            "Sí. Deses la foto a la setmana i al lloc de treball que toquen. L’aplicació no en llegeix cap dada. Introdueix les hores tu mateix perquè el total i el resum mensual siguin correctes."
+          ],
+          [
+            "Com envio fulls d’hores per correu?",
+            "A «Setmana» › «Envia per correu». Tries els fulls i el destinatari i, abans d’enviar, veus què rep cadascú. Després s’obre el teu programa de correu i l’envies tu. Els destinataris els deses a «Configuració» › «Contactes i preferits»."
+          ],
+          [
+            "He d’introduir-ho tot de nou cada setmana?",
+            "No. L’aplicació et proposa llocs de treball, torns i pauses habituals. No s’introdueix res fins que ho toques. El que fas servir sovint ho marques amb l’estrella a «Contactes i preferits» i surt primer a totes les seleccions."
+          ],
+          [
+            "Per a quines professions és l’aplicació?",
+            "Per a tothom qui es fa confirmar les hores en llocs diferents. A «Configuració» tries el teu sector i s’activen els camps adequats. Cada camp es pot canviar per separat."
+          ],
+          [
+            "Puc desar una setmana típica?",
+            "Sí. Obre un full d’hores i toca «Desa com a setmana model». Només es prenen les hores, les pauses i els llocs de treball, mai signatures ni justificants. A «Quadrant» › «Setmanes model» tornes a introduir la setmana. Les hores només compten com a treballades quan les revises."
+          ],
+          [
+            "Com sé si falta alguna cosa al full?",
+            "Al full d’hores, toca «Revisa la setmana». Hi veuràs les dades que falten, les hores repetides i les diferències respecte de la planificació. El que demana la teva empresa s’introdueix a «Configuració» › «Contactes i preferits», a la fitxa de l’empresa."
+          ]
+        ]
+      ],
+      [
+        "Quadrant i registre del temps",
+        [
+          [
+            "Com funciona el quadrant?",
+            "A la pàgina d’inici, obre «Quadrant» i introdueix els teus torns. Amb «Copia dies» copies dies, setmanes o tota una rotació de torns, també diverses vegades. A partir d’aquí, l’aplicació omple els fulls nous. Si un dia va ser diferent, només canvies aquell."
+          ],
+          [
+            "Puc deixar que es compti el temps de treball?",
+            "Sí, a la pàgina d’inici, amb «Registra el temps de treball». Toques a l’inici, a la pausa i al final. El temps continua, encara que tanquis l’aplicació o reiniciïs el telèfon. Al final ho revises tot i ho introdueixes al full."
+          ],
+          [
+            "Com controlo les meves vacances?",
+            "Dins de «Quadrant», obre la pàgina «Vacances i descans» i introdueix quants dies et corresponen. L’aplicació calcula els que queden. El número és al teu contracte, l’aplicació no el proposa."
+          ],
+          [
+            "Qui ho veu, si introdueixo dies de malaltia?",
+            "Només tu. És una dada voluntària i no apareix ni al PDF ni al widget ni al calendari."
+          ],
+          [
+            "Com passen els meus torns al calendari del telèfon?",
+            "A «Configuració» › «Calendari del telèfon» ho actives i tries el calendari. Si canvies un torn a l’aplicació, també canvia l’esdeveniment. Els canvis fets al calendari no passen a l’aplicació. Si el teu calendari se sincronitza amb un compte, per exemple d’Apple o Google, els torns també hi apareixen."
+          ],
+          [
+            "Hi ha un widget?",
+            "Sí, per a iPhone i Android. Mantén el dit a la pantalla d’inici i tria HourNote entre els widgets. Mostra el teu proper torn i les hores de la setmana. Qui miri la teva pantalla d’inici també ho veu. El lloc de treball només surt al widget si ho actives."
+          ],
+          [
+            "Puc obtenir les meves hores en una taula?",
+            "Sí. Obre «Estadístiques» i toca «Comparteix com a taula». La taula es pot obrir amb Excel o Numbers i conté tots els torns."
+          ]
+        ]
+      ],
+      [
+        "Dades i còpia de seguretat",
+        [
+          [
+            "Les meves dades es queden al telèfon?",
+            "Sí. Les teves entrades es desen al teu telèfon i no se’ns transmeten. No hi ha cap compte ni cap servidor nostre, no les podem veure. Només es transmet el que tu mateix comparteixes, imprimeixes o deses en una còpia. Si al teu telèfon hi ha activada la còpia de seguretat d’Apple o de Google, pot incloure les entrades."
+          ],
+          [
+            "Puc bloquejar l’aplicació?",
+            "Sí. A «Configuració» actives Face ID, Touch ID, l’empremta o el codi del dispositiu. Aleshores l’aplicació ho demana en obrir-se i després d’una pausa."
+          ],
+          [
+            "Com faig una còpia dels meus fulls d’hores?",
+            "A «Configuració», toca «Fes una còpia de seguretat» i guarda el fitxer en un lloc de confiança. El fitxer no està xifrat i també conté les signatures i les fotos. Només està protegit si estableixes una contrasenya en fer la còpia."
+          ],
+          [
+            "Com ho passo tot a un telèfon nou?",
+            "Fes una còpia al dispositiu antic, passa el fitxer al nou i, a «Configuració», toca «Restaura una còpia de seguretat». Si tens la versió completa, restaura-hi abans la compra. Si no, només es recupera el full gratuït."
+          ],
+          [
+            "Què passa si elimino l’aplicació?",
+            "Aleshores també s’eliminen del dispositiu les teves entrades. Fes-ne abans una còpia de seguretat."
+          ]
+        ]
+      ],
+      [
+        "Dispositius i idiomes",
+        [
+          [
+            "En quins dispositius funciona HourNote?",
+            "A l’iPhone i l’iPad a partir de la versió 16 i als dispositius Android a partir d’Android 8."
+          ],
+          [
+            "Puc fer la lletra més gran?",
+            "Sí, a la configuració del teu dispositiu, a l’apartat de pantalla o d’accessibilitat. L’aplicació s’adapta a aquesta mida."
+          ],
+          [
+            "No rebo recordatoris. Per què?",
+            "Activa’ls a «Configuració» › «Recordatoris» i permet les notificacions de l’aplicació a la configuració del dispositiu. Un mode d’estalvi d’energia les pot endarrerir."
+          ],
+          [
+            "En quins idiomes hi ha HourNote?",
+            "En 45 idiomes, els mateixos que aquest lloc web. L’idioma del PDF es tria a part de l’idioma de l’aplicació."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Per a quines professions és l’aplicació?",
+      "Per a tothom qui es fa confirmar les hores en llocs diferents. A «Configuració» tries el teu sector i s’activen els camps adequats. Cada camp es pot canviar per separat."
+    ],
+    "krank": [
+      "Qui ho veu, si introdueixo dies de malaltia?",
+      "Només tu. És una dada voluntària i no apareix ni al PDF ni al widget ni al calendari."
+    ],
+    "widgetOrt": "El lloc de treball només surt al widget si ho actives."
+  },
+  "datenschutz": {
+    "titel": "Política de privadesa de HourNote",
+    "beschreibung": "Política de privadesa de l’aplicació HourNote i d’aquest lloc web.",
+    "h1": "Política de privadesa",
+    "lead": "És vàlida per a l’aplicació HourNote i per a aquest lloc web."
+  },
+  "impressum": {
+    "titel": "Avís legal de HourNote",
+    "beschreibung": "Avís legal de l’aplicació HourNote i d’aquest lloc web.",
+    "h1": "Avís legal",
+    "lead": "És vàlid per a l’aplicació HourNote i per a aquest lloc web."
+  },
+  "agb": {
+    "titel": "HourNote: Condicions d’ús",
+    "beschreibung": "HourNote: Ús gratuït i versió completa, Compra i pagament, Informació sobre el desistiment, Model de formulari de desistiment.",
+    "h1": "Condicions d’ús"
+  },
+  "webDatenschutz": {
+    "titel": "Aquest lloc web",
+    "absaetze": [
+      "El lloc web està allotjat a GitHub Pages, un servei de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EUA. Quan obres una pàgina, GitHub tracta en registres les dades tècnicament necessàries, entre elles la teva adreça IP, el moment, la pàgina consultada, el navegador i el sistema operatiu.",
+      "Això és necessari per oferir el lloc web i fer-lo funcionar de manera segura. La base jurídica és el nostre interès legítim en aquest fi (art. 6, apt. 1, lletra f del RGPD). No tenim cap influència sobre l’abast ni la durada de conservació dels registres. En aquest procés es poden transmetre dades als EUA. Trobaràs més informació a la declaració de privadesa de GitHub (docs.github.com/site-policy).",
+      "El lloc web no posa galetes, no mesura les visites i no carrega tipus de lletra, imatges ni scripts d’altres proveïdors. Només quan toques un enllaç a una pàgina externa s’apliquen les condicions d’aquella pàgina."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Enllaços",
+    "absaetze": [
+      "Aquest lloc web conté enllaços a pàgines d’altres proveïdors, que són responsables dels seus continguts. Quan vam posar els enllaços no s’apreciava cap infracció legal. Si en sabem d’alguna, traurem l’enllaç."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pàgina no trobada",
+    "text": "Aquesta pàgina no existeix (o ja no existeix).",
+    "link": "Ves a l’inici"
+  },
+  "storeApple": "Baixa HourNote a l’App Store",
+  "storeGoogle": "Baixa HourNote a Google Play"
+}

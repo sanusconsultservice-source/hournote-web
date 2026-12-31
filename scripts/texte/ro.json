@@ -33,7 +33,7 @@
     "weg": [
       [
         "Introdu orele",
-        "Sunt suficiente începutul, sfârșitul și pauza. Zilele identice le completezi dintr-odată. Aplicația adună orele, și la turele de noapte."
+        "Sunt suficiente începutul, sfârșitul și pauza. Zilele identice le completezi dintr-odată. Aplicația adună orele, și la turele de noapte. „Verifică săptămâna” îți arată înainte de semnare ce mai lipsește."
       ],
       [
         "Obține semnătura",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Plan de ture",
-        "Turele tale, cu culoare și prescurtare. Copiezi zile și săptămâni întregi cu previzualizare, iar planul completează noile fișe de pontaj."
+        "Turele tale, cu culoare și prescurtare. Copiezi zile și săptămâni întregi cu previzualizare, iar planul completează noile fișe de pontaj. Salvezi o săptămână obișnuită ca model și o introduci din nou mai târziu."
       ],
       [
         "urlaub",
@@ -310,7 +310,7 @@
           ],
           [
             "În ce limbi este disponibil HourNote?",
-            "În 25 de limbi, aceleași ca pe acest site. Limba PDF-ului se alege separat de limba aplicației."
+            "În 45 de limbi, aceleași ca pe acest site. Limba PDF-ului se alege separat de limba aplicației."
           ]
         ]
       ]

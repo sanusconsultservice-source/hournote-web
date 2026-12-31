@@ -1,0 +1,366 @@
+{
+  "name": "Slovenščina",
+  "ort": "sl_SI",
+  "untertitel": "Evidenca ur s podpisom na kraju samem",
+  "zumInhalt": "Na vsebino",
+  "sprache": "Jezik",
+  "menue": "Strani",
+  "nav": {
+    "start": "Domov",
+    "support": "Podpora",
+    "datenschutz": "Zasebnost",
+    "impressum": "Podatki o ponudniku",
+    "agb": "Pogoji uporabe"
+  },
+  "start": {
+    "titel": "HourNote: izpolni evidenco ur, zberi podpis in jo pošlji kot PDF",
+    "beschreibung": "HourNote je aplikacija za evidenco ur za vse, ki delajo na različnih deloviščih. Vnesi delovni čas, zberi podpis na kraju samem in deli PDF. 9,99 € enkratno, brez naročnine.",
+    "h1": "Tvoja evidenca ur, podpisana kar na delovišču",
+    "lead": "Vnesi svoje ure, zberi podpis na telefonu in pošlji dokončano evidenco kot PDF. Za vse, ki delajo na različnih deloviščih.",
+    "kurz": [
+      "9,99 € enkratno, brez naročnine",
+      "Prva evidenca ur brezplačno",
+      "Podatki v tvojem telefonu, brez računa"
+    ],
+    "bilder": {
+      "start": "Domača stran z urami v tednu",
+      "zettel": "Evidenca ur z dnevi in tedensko vsoto",
+      "unterschrift": "Podpis s prstom",
+      "vorschau": "Predogled dokončanega PDF-ja"
+    },
+    "bilderHinweis": "Slike iz aplikacije. Vsa imena in časi so izmišljeni.",
+    "wegTitel": "Kako deluje",
+    "weg": [
+      [
+        "Vnos",
+        "Zadostujejo začetek, konec in odmor. Enake dni izpolniš naenkrat, aplikacija pa sešteje ure, tudi pri nočnih izmenah. »Preveri teden« ti pred podpisom pokaže, kaj še manjka."
+      ],
+      [
+        "Podpis",
+        "Ti in delovišče se podpišeta s prstom na telefonu. Potem je evidenca zaklenjena."
+      ],
+      [
+        "Pošiljanje",
+        "Pošlji PDF po e-pošti ali WhatsAppu ali ga natisni. Tvoja evidenca ostane v arhivu."
+      ]
+    ],
+    "kannTitel": "Kaj zna HourNote",
+    "kann": [
+      [
+        "orte",
+        "Več delovišč",
+        "Vneseš jih enkrat in jih uporabljaš znova in znova. Teden na več deloviščih gre v eno skupno evidenco ali v ločene."
+      ],
+      [
+        "felder",
+        "Za vsako panogo",
+        "Nega, gradbeništvo, tehnika, čiščenje, varovanje in drugo: vklopiš samo polja, ki jih potrebuješ, na primer naročilo, material ali čas vožnje."
+      ],
+      [
+        "zwei",
+        "Dva izvoda",
+        "Podjetje dobi vse podatke. Delovišče dobi evidenco brez poti na delo, številke zaposlenega, registrske oznake, stroškov in fotografij."
+      ],
+      [
+        "belege",
+        "Stroški in fotografije",
+        "Stroški s fotografiranim računom in slike opravljenega dela gredo kot priloga v PDF za tvoje podjetje."
+      ],
+      [
+        "team",
+        "Evidenca ekipe",
+        "Ena evidenca za več oseb na istem delovišču, na primer na gradbišču."
+      ],
+      [
+        "ueber",
+        "Nadure in dodatki",
+        "Vnesi dogovorjene ure in dodatke iz svoje pogodbe. Aplikacija nato šteje tvoje nadure in ure z dodatkom."
+      ],
+      [
+        "monat",
+        "Mesec in leto",
+        "Dogovorjene ure, nadure, nočne, nedeljske in praznične ure z grafi. Tako jih zlahka primerjaš s plačilno listo."
+      ],
+      [
+        "glocke",
+        "Opomniki",
+        "Če želiš, te telefon opomni na naslednjo izmeno, manjkajoče ure in podpise ter roke za oddajo."
+      ],
+      [
+        "papier",
+        "Tudi na papirju",
+        "Natisni prazen obrazec in ga izpolni na roko. Izpolnjeno papirno evidenco shraniš kot fotografijo."
+      ]
+    ],
+    "planTitel": "Načrtuj, meri, preglej",
+    "plan": [
+      [
+        "zeit",
+        "Meri čas",
+        "Začetek, odmor in konec z enim dotikom. Merjenje, ki teče, se ohrani, tudi če zapreš aplikacijo."
+      ],
+      [
+        "plan",
+        "Razpored",
+        "Lastne izmene z barvo in kratico. Dneve in cele tedne kopiraš s predogledom, razpored pa vnaprej izpolni nove evidence. Običajen teden shraniš kot vzorec in ga pozneje znova vneseš."
+      ],
+      [
+        "urlaub",
+        "Dopust in prosto",
+        "Pravica do dopusta, prenos in preostanek na prvi pogled. Poleg tega koriščenje nadur in lastne vrste odsotnosti."
+      ],
+      [
+        "kalender",
+        "V koledarju",
+        "Če želiš, so tvoje izmene tudi v koledarju telefona. Ko izmeno spremeniš, se spremeni tudi vnos."
+      ],
+      [
+        "widget",
+        "Na začetnem zaslonu",
+        "Gradnik kaže tvojo naslednjo izmeno, ure v tednu in koliko še manjka do dogovorjenih ur."
+      ],
+      [
+        "versand",
+        "Hitro poslano",
+        "Prejemnik, zadeva in besedilo so shranjeni. PDF in prejemnika vidiš še enkrat in vsako pošiljanje potrdiš ti."
+      ]
+    ],
+    "datenTitel": "Tvoji podatki so v tvojem telefonu",
+    "datenText": "Brez računa, brez našega strežnika, brez oglasov, brez sledenja. Tvojih vnosov ne moremo videti. Naprej gre samo tisto, kar deliš, natisneš ali varnostno kopiraš.",
+    "datenLink": "Preberi izjavo o varstvu podatkov",
+    "preisTitel": "9,99 € enkratno, brez naročnine",
+    "frei": "Brezplačno",
+    "freiPunkte": [
+      "Tvoja prva evidenca ur, s podpisi in PDF-jem",
+      "En prazen obrazec za tisk",
+      "Razpored, statistika in varnostna kopija",
+      "Ogled, spreminjanje, deljenje in brisanje vsega, kar vneseš"
+    ],
+    "voll": "Polna različica",
+    "preis": "9,99 €",
+    "einmalig": "enkratno",
+    "vollPunkte": [
+      "Poljubno število evidenc ur",
+      "Poljubno število delovišč na teden",
+      "Poljubno število praznih obrazcev za tisk",
+      "Plačaš enkrat, brez naročnine"
+    ],
+    "preisFuss": "Cena v Nemčiji. V drugih državah je lahko drugačna. Trgovina ti pred nakupom pokaže natančno ceno.",
+    "mehr": "Pogosta vprašanja in stik"
+  },
+  "support": {
+    "titel": "Podpora za HourNote",
+    "beschreibung": "Pomoč za HourNote: pogosta vprašanja o nakupu, uporabi in varnostni kopiji ter stik.",
+    "h1": "Podpora",
+    "lead": "Tukaj so odgovori na pogosta vprašanja. Če tvojega ni med njimi, nam piši.",
+    "rolle": "Ustanovitelj · Sanus Consult",
+    "motivation": "Na lastni koži sem občutil, kako neprijetno je biti odvisen od papirnih evidenc podjetij. Včasih evidence ni bilo, včasih sem jo moral šele najti. Slabosti torej poznam iz lastnih izkušenj. Zato sem se odločil razviti HourNote.",
+    "email": "E-pošta",
+    "telefon": "Telefon",
+    "land": "Nemčija",
+    "hinweis": "Ob napaki nam pomagajo model naprave, različica operacijskega sistema in kratek opis, kdaj se pojavi. Izpolnjenih evidenc ur nam ne pošiljaj.",
+    "faqTitel": "Pogosta vprašanja",
+    "faq": [
+      [
+        "Nakup in cena",
+        [
+          [
+            "Koliko stane HourNote?",
+            "HourNote stane 9,99 € enkratno. Plačaš enkrat in nato uporabljaš polno različico brez dodatnih stroškov; naročnine ni. Pred tem lahko aplikacijo preizkusiš brezplačno. Cena velja za Nemčijo. V drugih državah je lahko drugačna, trgovina ti jo pokaže pred nakupom."
+          ],
+          [
+            "Kaj je brezplačno?",
+            "Prenos, tvoja prva evidenca ur in en prazen obrazec za tisk. Prva evidenca velja za en teden na enem delovišču, s podpisi in PDF."
+          ],
+          [
+            "Kaj lahko uporabljam še naprej brez nakupa?",
+            "Vse vneseno lahko vedno gledaš, spreminjaš, deliš, varnostno kopiraš in brišeš. Brezplačni ostanejo tudi razpored, dopust, statistika, opomniki, koledar in gradnik. Polno različico potrebuješ za vsako novo evidenco, tudi za drugo delovišče v istem tednu, in za dodatne prazne obrazce za tisk."
+          ],
+          [
+            "Imam nov telefon. Moram znova kupiti?",
+            "Ne, če uporabljaš isti račun v isti trgovini. Odpri »Nastavitve« › »Polna različica« in tapni »Obnovi nakup«. Med Applom in Googlom nakupa ni mogoče prenesti."
+          ],
+          [
+            "Kako dobim denar nazaj?",
+            "Nakup ureja trgovina. Vračilo zato zahtevaj pri Applu na reportaproblem.apple.com ali v svojem računu Google Play. Če ne uspe, nam piši."
+          ]
+        ]
+      ],
+      [
+        "Evidenca ur in podpis",
+        [
+          [
+            "Kako podpiše delovišče?",
+            "Za trenutek daš svoj telefon naprej. Oseba vnese svoje ime in se podpiše s prstom. Če pri vas velja samo papir, evidenco natisni in jo nato arhiviraj s »Podpisano na papirju«."
+          ],
+          [
+            "Ali moje podjetje prizna podpis na telefonu?",
+            "O tem odloča tvoje podjetje. Najbolje je vprašati pred prvo izmeno. Če zahteva podpis na papirju, lahko natisneš vsako evidenco."
+          ],
+          [
+            "Ali lahko podpisano evidenco še spremenim?",
+            "Da, z »Spremeni«. Podpisana različica ostane ohranjena. Začneš novo različico, ki jo morata obe strani znova podpisati. Tako podpis vedno ustreza časom na evidenci."
+          ],
+          [
+            "Kako aplikacija računa nočne izmene in odmore?",
+            "Če je konec pred začetkom, izmena traja čez polnoč. Šteje k dnevu, ko se je začela. Odmore vneseš kot trajanje ali z urami in se odštejejo."
+          ],
+          [
+            "Ali aplikacija računa nadure in dodatke?",
+            "Da, z vrednostmi, ki jih vneseš iz svoje pogodbe o zaposlitvi ali kolektivne pogodbe. Aplikacija odstotkov ne predlaga in jih ne preverja. Računa ure, ne denarja. V PDF ni ničesar od tega, pregled je samo zate."
+          ],
+          [
+            "Ali lahko fotografiram papirno evidenco?",
+            "Da. Fotografijo shraniš k pravemu tednu in delovišču. Aplikacija z nje ne prebere podatkov. Ure vnesi ročno, da bosta vsota in mesečni pregled pravilna."
+          ],
+          [
+            "Kako pošljem evidence po e-pošti?",
+            "Pod »Teden« › »Pošlji po e-pošti«. Izbereš evidence in prejemnika ter pred pošiljanjem vidiš, kaj gre komu. Nato se odpre tvoj e-poštni program in sporočilo pošlješ ti. Prejemnike shraniš pod »Nastavitve« › »Stiki in priljubljeni«."
+          ],
+          [
+            "Ali moram vsak teden vse vnašati znova?",
+            "Ne. Aplikacija ti predlaga pogosta delovišča, izmene in odmore. Nič se ne prevzame, dokler tega ne tapneš. Kar pogosto potrebuješ, označiš z zvezdico v razdelku »Stiki in priljubljeni« in je v vsakem izboru na prvem mestu."
+          ],
+          [
+            "Za katere poklice je aplikacija?",
+            "Za vse, ki jim ure potrjujejo na različnih deloviščih. V razdelku »Nastavitve« izbereš svojo panogo in vklopijo se ustrezna polja. Vsako polje se da spremeniti posebej."
+          ],
+          [
+            "Ali lahko shranim običajen teden?",
+            "Da. Odpri evidenco ur in tapni »Shrani kot vzorčni teden«. Prevzamejo se samo časi, odmori in delovišča, nikoli podpisi ali računi. V razdelku »Razpored« › »Vzorčni tedni« teden znova vneseš. Časi štejejo kot opravljeni šele, ko jih preveriš."
+          ],
+          [
+            "Kako opazim, ali v evidenci kaj manjka?",
+            "V evidenci ur tapni »Preveri teden«. Tam so manjkajoči podatki, podvojeni časi in odstopanja od načrta. Kar zahteva tvoje podjetje, vneseš v razdelku »Nastavitve« › »Stiki in priljubljeni« pri delodajalcu."
+          ]
+        ]
+      ],
+      [
+        "Razpored in merjenje časa",
+        [
+          [
+            "Kako deluje razpored?",
+            "Na začetni strani odpri »Razpored« in vnesi svoje izmene. S »Kopiraj dneve« preneseš dneve, tedne ali celoten krog izmen, tudi večkrat. Aplikacija iz tega vnaprej izpolni nove evidence. Če je bil kateri dan drugačen, spremeniš samo njega."
+          ],
+          [
+            "Ali lahko aplikacija meri delovni čas?",
+            "Da, na začetni strani z »Meri delovni čas«. Tapneš na začetku, ob odmoru in na koncu. Čas teče naprej, tudi če zapreš aplikacijo ali znova zaženeš telefon. Na koncu vse preveriš in vneseš v evidenco."
+          ],
+          [
+            "Kako vodim svoj dopust?",
+            "V »Razpored« odpri stran »Dopust in prosto« in vnesi, koliko dni ti pripada. Aplikacija izračuna, koliko jih je še ostalo. Število je v tvoji pogodbi, aplikacija ga ne predlaga."
+          ],
+          [
+            "Kdo vidi, če vnesem dneve bolezni?",
+            "Samo ti. Podatek je prostovoljen in ga ni ne v PDF-ju ne v gradniku ne v koledarju."
+          ],
+          [
+            "Kako moje izmene pridejo v koledar telefona?",
+            "Pod »Nastavitve« › »Koledar telefona« to vklopiš in izbereš koledar. Če izmeno spremeniš v aplikaciji, se spremeni tudi dogodek. Spremembe v koledarju se ne prenesejo v aplikacijo. Če se tvoj koledar sinhronizira z računom, na primer pri Applu ali Googlu, so izmene tudi tam."
+          ],
+          [
+            "Ali obstaja gradnik?",
+            "Da, za iPhone in Android. Na začetnem zaslonu pridrži prst in med gradniki izberi HourNote. Prikazuje tvojo naslednjo izmeno in ure v tednu. Kdor pogleda tvoj začetni zaslon, jih prav tako vidi. Delovišče kaže gradnik samo, če to vklopiš."
+          ],
+          [
+            "Ali lahko dobim svoje ure kot tabelo?",
+            "Da. Odpri »Statistika« in tapni »Deli kot tabelo«. Tabelo lahko odpreš z Excelom ali Numbers in vsebuje vsako izmeno."
+          ]
+        ]
+      ],
+      [
+        "Podatki in varnostna kopija",
+        [
+          [
+            "Ali moji podatki ostanejo na telefonu?",
+            "Da. Tvoji vnosi se shranijo na tvojem telefonu in se ne prenašajo nam. Ni računa in ni našega strežnika, ne moremo jih videti. Naprej gre samo to, kar deliš, natisneš ali varnostno kopiraš. Če je na telefonu vklopljeno varnostno kopiranje Appla ali Googla, lahko vnose zajame."
+          ],
+          [
+            "Ali lahko aplikacijo zaklenem?",
+            "Da. Pod »Nastavitve« vklopiš Face ID, Touch ID, prstni odtis ali kodo naprave. Aplikacija jih potem zahteva ob odprtju in po premoru."
+          ],
+          [
+            "Kako varnostno kopiram svoje evidence?",
+            "Pod »Nastavitve« tapni »Varnostno kopiraj podatke« in datoteko hrani na mestu, ki mu zaupaš. Datoteka ni šifrirana in vsebuje tudi podpise in fotografije. Zaščitena je samo z geslom, ki ga določiš ob kopiranju."
+          ],
+          [
+            "Kako preidem na nov telefon?",
+            "Na stari napravi naredi kopijo, datoteko prenesi na novo in tam pod »Nastavitve« tapni »Obnovi varnostno kopijo«. Če imaš polno različico, tam najprej obnovi nakup. Sicer se vrne samo brezplačna evidenca."
+          ],
+          [
+            "Kaj se zgodi, če aplikacijo izbrišem?",
+            "Potem se z naprave izbrišejo tudi tvoji vnosi. Prej naredi varnostno kopijo."
+          ]
+        ]
+      ],
+      [
+        "Naprave in jeziki",
+        [
+          [
+            "Na katerih napravah deluje HourNote?",
+            "Na iPhonu in iPadu od različice 16 in na napravah Android od različice Android 8."
+          ],
+          [
+            "Ali lahko povečam pisavo?",
+            "Da, v nastavitvah naprave pod zaslonom ali dostopnostjo. Aplikacija prevzame to velikost."
+          ],
+          [
+            "Ne dobivam opomnikov. Zakaj?",
+            "Vklopi jih pod »Nastavitve« › »Opomniki« in v nastavitvah naprave dovoli obvestila aplikacije. Način varčevanja z energijo jih lahko zakasni."
+          ],
+          [
+            "V katerih jezikih je HourNote?",
+            "Število jezikov: 45, isti kot na tem spletnem mestu. Jezik PDF-ja izbereš ločeno od jezika aplikacije."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Za katere poklice je aplikacija?",
+      "Za vse, ki jim ure potrjujejo na različnih deloviščih. V razdelku »Nastavitve« izbereš svojo panogo in vklopijo se ustrezna polja. Vsako polje se da spremeniti posebej."
+    ],
+    "krank": [
+      "Kdo vidi, če vnesem dneve bolezni?",
+      "Samo ti. Podatek je prostovoljen in ga ni ne v PDF-ju ne v gradniku ne v koledarju."
+    ],
+    "widgetOrt": "Delovišče kaže gradnik samo, če to vklopiš."
+  },
+  "datenschutz": {
+    "titel": "Varstvo podatkov v aplikaciji HourNote",
+    "beschreibung": "Izjava o varstvu podatkov za aplikacijo HourNote in to spletno mesto.",
+    "h1": "Varstvo podatkov",
+    "lead": "Velja za aplikacijo HourNote in za to spletno mesto."
+  },
+  "impressum": {
+    "titel": "Podatki o ponudniku aplikacije HourNote",
+    "beschreibung": "Podatki o ponudniku aplikacije HourNote in tega spletnega mesta.",
+    "h1": "Podatki o ponudniku",
+    "lead": "Veljajo za aplikacijo HourNote in za to spletno mesto."
+  },
+  "agb": {
+    "titel": "HourNote: Pogoji uporabe",
+    "beschreibung": "HourNote: Brezplačna uporaba in polna različica, Nakup in plačilo, Pouk o pravici do odstopa, Vzorčni odstopni obrazec.",
+    "h1": "Pogoji uporabe"
+  },
+  "webDatenschutz": {
+    "titel": "To spletno mesto",
+    "absaetze": [
+      "Spletno mesto gostuje na GitHub Pages, storitvi družbe GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, ZDA. Ko odpreš stran, GitHub v dnevnikih obdeluje tehnično potrebne podatke, med drugim tvoj naslov IP, čas, odprto stran, brskalnik in operacijski sistem.",
+      "To je potrebno za prikaz in varno delovanje spletnega mesta. Pravna podlaga je naš zakoniti interes (člen 6(1)(f) Splošne uredbe o varstvu podatkov). Na obseg in čas hrambe dnevnikov nimamo vpliva. Pri tem se podatki lahko prenesejo v ZDA. Več je v izjavi o zasebnosti družbe GitHub (docs.github.com/site-policy).",
+      "Spletno mesto ne nastavlja piškotkov, ne meri obiskov in ne nalaga pisav, slik ali skriptov drugih ponudnikov. Šele ko tapneš povezavo na tujo stran, veljajo njena določila."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Povezave",
+    "absaetze": [
+      "To spletno mesto vsebuje povezave na strani drugih ponudnikov. Za njihovo vsebino so odgovorni ti ponudniki. Ko smo povezave dodali, ni bilo vidnih kršitev prava. Če za kakšno izvemo, povezavo odstranimo."
+    ]
+  },
+  "fehlt": {
+    "titel": "Strani ni mogoče najti",
+    "text": "Ta stran ne obstaja (več).",
+    "link": "Na domačo stran"
+  },
+  "storeApple": "Prenesi HourNote iz App Stora",
+  "storeGoogle": "Prenesi HourNote iz Googla Play"
+}
