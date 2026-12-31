@@ -224,6 +224,14 @@
           [
             "Dla jakich zawodów jest ta aplikacja?",
             "Dla wszystkich, którym potwierdza się godziny w różnych miejscach. W „Ustawienia” wybierz branżę, a odpowiednie pola się włączą. Każde pole możesz zmienić osobno."
+          ],
+          [
+            "Czy mogę zapisać typowy tydzień?",
+            "Tak. Otwórz kartę pracy i dotknij „Zapisz jako tydzień wzorcowy”. Przejmowane są tylko godziny, przerwy i miejsca pracy, nigdy podpisy ani paragony. W „Grafik” › „Tygodnie wzorcowe” wpisujesz ten tydzień ponownie. Godziny liczą się jako przepracowane dopiero po sprawdzeniu."
+          ],
+          [
+            "Jak zauważę, że na karcie czegoś brakuje?",
+            "Dotknij „Sprawdź tydzień” na karcie pracy. Zobaczysz brakujące dane, podwójne godziny i różnice względem planu. Wymagania firmy wpisujesz w „Ustawienia” › „Kontakty i ulubione” przy pracodawcy."
           ]
         ]
       ],

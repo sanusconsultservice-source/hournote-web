@@ -224,6 +224,14 @@
           [
             "Per quali professioni è pensata l’app?",
             "Per tutte le persone che si fanno confermare le ore in luoghi sempre diversi. In “Impostazioni” scegli il tuo settore e si attivano i campi adatti. Ogni campo si può cambiare singolarmente."
+          ],
+          [
+            "Posso salvare una settimana tipica?",
+            "Sì. Apri un foglio ore e tocca «Salva come settimana tipo». Vengono copiati solo orari, pause e luoghi di lavoro, mai firme o ricevute. In «Piano turni» › «Settimane tipo» riutilizzi la settimana. Gli orari contano come lavorati solo quando li controlli."
+          ],
+          [
+            "Come mi accorgo se manca qualcosa sul foglio?",
+            "Tocca «Controlla la settimana» nel foglio ore. Trovi i dati mancanti, gli orari doppi e le differenze rispetto al piano. Ciò che richiede la tua azienda si inserisce in «Impostazioni» › «Contatti e preferiti», nella scheda del datore di lavoro."
           ]
         ]
       ],

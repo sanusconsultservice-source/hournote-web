@@ -224,6 +224,14 @@
           [
             "À quels métiers l’app s’adresse-t-elle ?",
             "À toutes les personnes qui font confirmer leurs heures sur des lieux différents. Dans « Réglages », choisissez votre secteur : les champs adaptés sont alors activés. Chaque champ peut être modifié séparément."
+          ],
+          [
+            "Puis-je enregistrer une semaine type ?",
+            "Oui. Ouvre une feuille d’heures et touche « Enregistrer comme semaine type ». Seuls les horaires, les pauses et les lieux de travail sont repris, jamais les signatures ni les justificatifs. Sous « Planning » › « Semaines types », tu réutilises la semaine. Les horaires ne comptent comme travaillés que lorsque tu les vérifies."
+          ],
+          [
+            "Comment savoir s’il manque quelque chose sur la feuille ?",
+            "Touche « Vérifier la semaine » dans la feuille d’heures. Tu y vois les indications manquantes, les horaires en double et les écarts par rapport au planning. Ce que ton entreprise exige se saisit sous « Réglages » › « Contacts et favoris », dans la fiche de l’employeur."
           ]
         ]
       ],

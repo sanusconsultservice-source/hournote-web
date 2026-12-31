@@ -72,9 +72,9 @@
         "Profiel: naam, beroep, bedrijf, telefoonnummer, personeelsnummer en kenteken.",
         "Werklocaties: naam, adres, telefoonnummer, afdeling of kostenplaats, contactpersoon met functie, tijdzone en afstand.",
         "Urenbriefjes: datum, begin, einde en pauzes, naam van de dienst, opmerkingen en de velden die je aanzet, zoals reisafstand, reistijd, oproepdienst, opdracht, werkzaamheden en materiaal.",
-        "Rooster en vakantie: geplande diensten met tijden en werklocatie, vrije dagen, vakantie, tijd voor tijd, eigen soorten afwezigheid, je recht op vakantie en je notities daarbij.",
+        "Rooster en vakantie: geplande diensten met tijden en werklocatie, vrije dagen, vakantie, tijd voor tijd, eigen soorten afwezigheid, je recht op vakantie en je notities daarbij. Ook bewaarde voorbeeldweken horen daarbij.",
         "Ziektedagen alleen als je ze invult. Dat zijn gegevens over je gezondheid. Ze dienen alleen voor je eigen overzicht en staan niet in de pdf en ook niet in de widget, in meldingen of in de agenda van je telefoon.",
-        "Contacten: naam, functie, telefoonnummer en e-mailadres van werkgevers, contactpersonen en ontvangers, en verder afdelingen en inlevertermijnen.",
+        "Contacten: naam, functie, telefoonnummer en e-mailadres van werkgevers, contactpersonen en ontvangers, en verder afdelingen en inlevertermijnen. Bij werkgevers ook je personeelsnummer, afdeling, opdracht en welke gegevens zij op het briefje vragen.",
         "Tijdregistratie en versturen: begin en pauzes van een lopende registratie en wanneer je welk urenbriefje naar welk adres hebt gestuurd.",
         "Onkosten en foto’s: datum, doel, bedrag en valuta van een uitgave, foto’s van bonnen, van het resultaat van het werk en van papieren urenbriefjes, en je bijschriften daarbij.",
         "Team: namen en werktijden van de personen die je op een gezamenlijk urenbriefje zet.",
@@ -124,7 +124,8 @@
         "Bij het delen geeft de app de pdf door aan de app die je kiest, bijvoorbeeld een mailprogramma of WhatsApp. Bij het afdrukken gaat hij naar de afdrukdienst van je toestel. Vanaf dan gelden de voorwaarden van die aanbieder en van de ontvanger.",
         "Verstuur je per e-mail, dan opent de app je mailprogramma met ontvanger, onderwerp, tekst en pdf. Versturen moet je zelf doen. De app heeft geen toegang tot je mailbox en leest geen e-mails.",
         "Het exemplaar voor de werklocatie bevat geen reisafstand, afwezigheid, personeelsnummer en kenteken en ook geen onkosten en foto’s. In het exemplaar voor het bedrijf staan ze wel. Staat er een team op het briefje, dan bevatten beide exemplaren de namen en werktijden daarvan.",
-        "Met “Reservekopie maken” maak je een bestand met alle gegevens, handtekeningen en foto’s. Het is niet versleuteld. Bewaar het op een plek die je vertrouwt. Het is alleen beveiligd als je bij het maken van de kopie een wachtwoord instelt."
+        "Met “Reservekopie maken” maak je een bestand met alle gegevens, handtekeningen en foto’s. Het is niet versleuteld. Bewaar het op een plek die je vertrouwt. Het is alleen beveiligd als je bij het maken van de kopie een wachtwoord instelt.",
+        "Met ‘Uren exporteren voor {lohnApp}’ maak je een bestand voor onze app voor looncontrole. Daarin staan per dienst de datum, tijden, pauzes, naam van de dienst, werklocatie, tijdzone en het bedrijf, plus een kenmerk van tekens zonder betekenis waaraan de andere app de dienst herkent. Je naam, handtekeningen, foto’s, opmerkingen en gegevens over het team staan er niet in. Ook dit bestand is niet versleuteld. Je bepaalt zelf waar je het naartoe stuurt."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Je krijgt de app via de App Store van Apple of via Google Play. Bij het downloaden, betalen en bijwerken verwerkt de aanbieder gegevens, zoals je account, betaalgegevens en het tijdstip. Daarvoor is die zelf verantwoordelijk. De privacybepalingen van Apple (apple.com/legal/privacy) en Google (policies.google.com/privacy) zijn van toepassing.",
         "Wij krijgen van deze aanbieders verkooprapporten en kunnen bij afzonderlijke bestellingen gegevens zien zoals bestelnummer, tijdstip, bedrag en land, bijvoorbeeld voor een terugbetaling. Betaalgegevens zoals rekening- of kaartnummers krijgen wij niet. De rechtsgronden zijn artikel 6 lid 1 onder b AVG (overeenkomst) en onder c AVG (fiscale verplichtingen).",
         "Heb je op je toestel toegestaan om diagnosegegevens met app-ontwikkelaars te delen, dan stellen Apple en Google ons crashrapporten beschikbaar. Die bevatten technische gegevens zoals het toestelmodel en de versie van het besturingssysteem, maar geen urenbriefjes. De rechtsgrond is ons gerechtvaardigde belang bij een app zonder fouten (artikel 6 lid 1 onder f AVG). Je kunt dit altijd uitzetten in de instellingen van je toestel.",
-        "Als je de app beoordeelt, geef je de beoordeling bij Apple of Google af. Het venster daarvoor kan vanzelf verschijnen nadat je een ondertekend urenbriefje hebt gedeeld. De app weet niet of je het hebt ingevuld. Gepubliceerde beoordelingen kunnen we net als ieder ander lezen en beantwoorden."
+        "Als je de app beoordeelt, geef je de beoordeling bij Apple of Google af. Het venster daarvoor kan één keer vanzelf verschijnen wanneer je later het archief opent. In de instellingen kun je dat uitschakelen. De app weet niet of je het hebt ingevuld. Gepubliceerde beoordelingen kunnen we net als ieder ander lezen en beantwoorden."
       ]
     },
     {

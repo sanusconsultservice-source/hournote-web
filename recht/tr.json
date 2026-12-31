@@ -72,9 +72,9 @@
         "Profil: ad, meslek, şirket, telefon numarası, personel numarası ve araç plakası.",
         "Çalışma yerleri: ad, adres, telefon numarası, bölüm veya masraf yeri, pozisyonuyla birlikte ilgili kişi, saat dilimi ve mesafe.",
         "Çalışma çizelgeleri: tarih, başlangıç, bitiş ve molalar, vardiyanın adı, notlar ve açtığınız alanlar, örneğin iş yolu, yol süresi, nöbet bekleme, iş emri, yapılan işler ve malzeme.",
-        "Vardiya planı ve izin: saatleri ve çalışma yeriyle planlanan vardiyalar, boş günler, yıllık izin, mesai karşılığı izin, kendi devamsızlık türleriniz, izin hakkınız ve bunlara yazdığınız notlar.",
+        "Vardiya planı ve izin: saatleri ve çalışma yeriyle planlanan vardiyalar, boş günler, yıllık izin, mesai karşılığı izin, kendi devamsızlık türleriniz, izin hakkınız ve bunlara yazdığınız notlar. Kaydedilen örnek haftalar da buna dahildir.",
         "Hastalık günleri, yalnızca siz girerseniz. Bunlar sağlığınızla ilgili bilgilerdir. Yalnızca kendi takibinize yarar; PDF’de, widget’ta, bildirimlerde ve telefonunuzun takviminde yer almaz.",
-        "Kişiler: işverenlerin, ilgili kişilerin ve alıcıların adı, görevi, telefon numarası ve e-posta adresi, ayrıca bölümler ve teslim süreleri.",
+        "Kişiler: işverenlerin, ilgili kişilerin ve alıcıların adı, görevi, telefon numarası ve e-posta adresi, ayrıca bölümler ve teslim süreleri. İşverenlerde ayrıca personel numaran, bölüm, iş ve çizelgede istedikleri bilgiler.",
         "Süre kaydı ve gönderme: işleyen bir kaydın başlangıcı ve molaları ile hangi çizelgeyi ne zaman hangi adrese gönderdiğiniz.",
         "Masraflar ve fotoğraflar: bir harcamanın tarihi, amacı, tutarı ve para birimi, fişlerin, biten işin ve kâğıt çizelgelerin fotoğrafları ve fotoğraf altına yazdıklarınız.",
         "Ekip: ortak bir çalışma çizelgesine yazdığınız kişilerin adları ve çalışma süreleri.",
@@ -124,7 +124,8 @@
         "Paylaşırken uygulama hazır PDF’yi seçtiğiniz uygulamaya verir, örneğin bir e-posta programına veya WhatsApp’a. Yazdırırken PDF cihazınızın yazdırma hizmetine gider. O andan itibaren ilgili sağlayıcının ve alıcının kuralları geçerlidir.",
         "E-postayla gönderirken uygulama, e-posta programınızı alıcı, konu, metin ve PDF ile açar. Göndermeyi kendiniz yaparsınız. Uygulamanın posta kutunuza erişimi yoktur ve hiçbir e-postayı okumaz.",
         "Çalışma yeri nüshasında iş yolu, evden uzakta geçen süre, personel numarası, araç plakası, masraflar ve fotoğraflar bulunmaz. Şirket nüshasında bunlar vardır. Çizelgede bir ekip varsa iki nüsha da ekiptekilerin adlarını ve çalışma sürelerini içerir.",
-        "“Verileri yedekle” ile tüm girdileri, imzaları ve fotoğrafları içeren bir dosya oluşturursunuz. Bu dosya şifrelenmemiştir. Onu güvendiğiniz bir yerde saklayın. Yalnızca yedekleme sırasında bir parola belirlerseniz korunur."
+        "“Verileri yedekle” ile tüm girdileri, imzaları ve fotoğrafları içeren bir dosya oluşturursunuz. Bu dosya şifrelenmemiştir. Onu güvendiğiniz bir yerde saklayın. Yalnızca yedekleme sırasında bir parola belirlerseniz korunur.",
+        "“Saatleri {lohnApp} için dışa aktar” ile ücret kontrolü uygulamamız için bir dosya oluşturursunuz. Dosyada her vardiya için tarih, saatler, molalar, vardiyanın adı, çalışma yeri, saat dilimi ve şirket ile diğer uygulamanın vardiyayı tanımasını sağlayan, anlamsız karakterlerden oluşan bir kimlik bulunur. Adınız, imzalar, fotoğraflar, notlar ve ekip bilgileri yer almaz. Bu dosya da şifrelenmemiştir. Onu nereye vereceğinize siz karar verirsiniz."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Uygulamayı Apple’ın App Store’undan veya Google Play’den alırsınız. İndirme, ödeme ve güncelleme sırasında ilgili işletmeci hesabınız, ödeme bilgileri ve zaman gibi verileri işler. Bundan kendisi sorumludur. Apple’ın (apple.com/legal/privacy) ve Google’ın (policies.google.com/privacy) gizlilik kuralları geçerlidir.",
         "İşletmecilerden satış raporları alırız ve tek tek siparişlerde, örneğin bir iade için, sipariş numarası, zaman, tutar ve ülke gibi bilgileri görebiliriz. Hesap veya kart numarası gibi ödeme bilgilerini almayız. Hukuki dayanaklar GDPR md. 6 fıkra 1 bent b (sözleşme) ve bent c’dir (vergi yükümlülükleri).",
         "Cihazınızda tanılama verilerinin uygulama geliştiricileriyle paylaşılmasına izin verdiyseniz Apple ve Google bize çökme raporları sunar. Bunlar cihaz modeli ve işletim sistemi sürümü gibi teknik bilgiler içerir, çalışma çizelgesi içermez. Hukuki dayanak, hatasız bir uygulamaya yönelik meşru menfaatimizdir (GDPR md. 6 fıkra 1 bent f). Bunu cihazınızın ayarlarından dilediğiniz zaman kapatabilirsiniz.",
-        "Uygulamayı değerlendirirseniz yorumunuzu Apple’a veya Google’a verirsiniz. Bunun penceresi, imzalı bir çalışma çizelgesi paylaştıktan sonra kendiliğinden çıkabilir. Uygulama, pencereyi doldurup doldurmadığınızı öğrenmez. Yayımlanan yorumları herkes gibi okuyabilir ve yanıtlayabiliriz."
+        "Uygulamayı değerlendirirseniz yorumunuzu Apple’a veya Google’a verirsiniz. Bunun penceresi, daha sonra arşivi açtığınızda bir kez kendiliğinden çıkabilir. Bunu ayarlardan kapatabilirsiniz. Uygulama, pencereyi doldurup doldurmadığınızı öğrenmez. Yayımlanan yorumları herkes gibi okuyabilir ve yanıtlayabiliriz."
       ]
     },
     {

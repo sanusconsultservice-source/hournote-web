@@ -72,9 +72,9 @@
         "Perfil: nome, função, empresa, número de telefone, matrícula e placa do veículo.",
         "Locais de trabalho: nome, endereço, número de telefone, setor ou centro de custo, pessoa de contato com o cargo, fuso horário e distância.",
         "Folhas de ponto: data, início, fim e intervalos, nome do turno, observações e os campos que você ativar, como deslocamento, tempo de viagem, sobreaviso, serviço, trabalhos realizados e material.",
-        "Escala e férias: turnos planejados com horários e local de trabalho, folgas, férias, folga compensatória, ausências próprias, os dias de férias a que você tem direito e suas notas.",
+        "Escala e férias: turnos planejados com horários e local de trabalho, folgas, férias, folga compensatória, ausências próprias, os dias de férias a que você tem direito e suas notas. Isso inclui também as semanas modelo salvas.",
         "Dias de doença, somente se você os registrar. São informações sobre a sua saúde. Elas servem apenas para o seu próprio controle e não aparecem no PDF, no widget, nas notificações nem no calendário do seu celular.",
-        "Contatos: nome, cargo, número de telefone e endereço de e-mail de empresas, pessoas de contato e destinatários, além de setores e prazos de entrega.",
+        "Contatos: nome, cargo, número de telefone e endereço de e-mail de empresas, pessoas de contato e destinatários, além de setores e prazos de entrega. No caso de empregadores, também o seu número de matrícula, setor, projeto e os dados que eles exigem na folha.",
         "Registro de tempo e envio: início e intervalos de um registro em andamento e quando você enviou qual folha de ponto para qual endereço.",
         "Despesas e fotos: data, finalidade, valor e moeda de uma despesa, fotos de comprovantes, do trabalho realizado e de folhas em papel, além das suas legendas.",
         "Equipe: nomes e horários das pessoas que você inclui em uma folha de ponto conjunta.",
@@ -124,7 +124,8 @@
         "Ao compartilhar, o app entrega o PDF pronto ao app que você escolher, por exemplo um programa de e-mail ou o WhatsApp. Ao imprimir, ele vai para o serviço de impressão do seu aparelho. A partir daí valem as condições do respectivo fornecedor e do destinatário.",
         "Se você enviar por e-mail, o app abre o seu programa de e-mail com destinatário, assunto, texto e PDF. O envio é feito por você. O app não tem acesso à sua caixa de e-mail e não lê nenhum e-mail.",
         "A via do local de trabalho não contém deslocamento, tempo fora de casa, matrícula, placa do veículo, despesas nem fotos. A via da empresa os contém. Se houver uma equipe na folha, as duas vias contêm os nomes e horários dela.",
-        "Com “Fazer backup”, você cria um arquivo com todos os dados, assinaturas e fotos. Ele não é criptografado. Guarde-o em um lugar de sua confiança. Ele só fica protegido se você definir uma senha ao fazer o backup."
+        "Com “Fazer backup”, você cria um arquivo com todos os dados, assinaturas e fotos. Ele não é criptografado. Guarde-o em um lugar de sua confiança. Ele só fica protegido se você definir uma senha ao fazer o backup.",
+        "Com “Exportar horas para {lohnApp}”, você cria um arquivo para o nosso app de conferência do salário. Ele contém, para cada turno, a data, os horários, as pausas, o nome do turno, o local, o fuso horário e a empresa, além de um identificador de caracteres sem significado pelo qual o outro app reconhece o turno. Seu nome, assinaturas, fotos, observações e dados da equipe não são incluídos. Esse arquivo também não é criptografado. Você decide para onde ele vai."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Você obtém o app na App Store da Apple ou no Google Play. Ao baixar, pagar e atualizar, o respectivo operador trata dados como a sua conta de cliente, dados de pagamento e horário. Ele mesmo é responsável por isso. Valem as políticas de privacidade da Apple (apple.com/legal/privacy) e do Google (policies.google.com/privacy).",
         "Os operadores nos enviam relatórios de vendas e podemos ver dados de pedidos individuais, como número do pedido, horário, valor e país, por exemplo para um reembolso. Não recebemos dados de pagamento, como números de conta ou de cartão. As bases legais são o art. 6, par. 1, alínea b, do RGPD (contrato) e a alínea c do RGPD (obrigações fiscais).",
         "Se você permitiu no seu aparelho o compartilhamento de dados de diagnóstico com desenvolvedores de apps, a Apple e o Google nos fornecem relatórios de falhas. Eles contêm dados técnicos, como o modelo do aparelho e a versão do sistema operacional, mas nenhuma folha de ponto. A base legal é o nosso interesse legítimo em um app sem erros (art. 6, par. 1, alínea f, do RGPD). Você pode desativar isso a qualquer momento nas configurações do seu aparelho.",
-        "Se você avaliar o app, a avaliação é entregue à Apple ou ao Google. A janela para isso pode aparecer sozinha depois que você compartilha uma folha de ponto assinada. O app não fica sabendo se você a preencheu. Podemos ler e responder às avaliações publicadas como qualquer outra pessoa."
+        "Se você avaliar o app, a avaliação é entregue à Apple ou ao Google. A janela para isso pode aparecer sozinha uma vez, quando você abrir o arquivo mais tarde. Você pode desativar isso nos ajustes. O app não fica sabendo se você a preencheu. Podemos ler e responder às avaliações publicadas como qualquer outra pessoa."
       ]
     },
     {

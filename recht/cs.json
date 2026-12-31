@@ -72,9 +72,9 @@
         "Profil: jméno, povolání, firma, telefonní číslo, osobní číslo a registrační značka.",
         "Pracoviště: název, adresa, telefonní číslo, oddělení nebo nákladové středisko, kontaktní osoba s funkcí, časové pásmo a vzdálenost.",
         "Výkazy práce: datum, začátek, konec a přestávky, název směny, poznámky a pole, která zapnete, například cesta do práce, doba jízdy, pohotovost, zakázka, provedené práce a materiál.",
-        "Plán směn a dovolená: naplánované směny s časy a pracovištěm, volné dny, dovolená, náhradní volno, vlastní druhy nepřítomnosti, váš nárok na dovolenou a vaše poznámky k nim.",
+        "Plán směn a dovolená: naplánované směny s časy a pracovištěm, volné dny, dovolená, náhradní volno, vlastní druhy nepřítomnosti, váš nárok na dovolenou a vaše poznámky k nim. Patří sem i uložené vzorové týdny.",
         "Dny nemoci, jen pokud je zapíšete. Jde o údaje o vašem zdraví. Slouží výhradně vašemu vlastnímu přehledu a nejsou v PDF ani ve widgetu, v oznámeních nebo v kalendáři vašeho telefonu.",
-        "Kontakty: jméno, funkce, telefonní číslo a e-mailová adresa zaměstnavatelů, kontaktních osob a příjemců, dále oddělení a termíny odevzdání.",
+        "Kontakty: jméno, funkce, telefonní číslo a e-mailová adresa zaměstnavatelů, kontaktních osob a příjemců, dále oddělení a termíny odevzdání. U zaměstnavatelů také tvé osobní číslo, oddělení, zakázka a údaje, které na výkazu vyžadují.",
         "Měření času a odesílání: začátek a přestávky běžícího měření a kdy jste který výkaz práce poslali na jakou adresu.",
         "Výdaje a fotky: datum, účel, částka a měna výdaje, fotky účtenek, výsledku práce a papírových výkazů a vaše popisky k nim.",
         "Tým: jména a pracovní doba lidí, které zapíšete do společného výkazu práce.",
@@ -124,7 +124,8 @@
         "Při sdílení předá aplikace hotové PDF aplikaci, kterou vyberete, například e-mailovému programu nebo WhatsAppu. Při tisku jde do tiskové služby vašeho zařízení. Od té chvíle platí pravidla daného poskytovatele a příjemce.",
         "Když posíláte e-mailem, otevře aplikace váš e-mailový program s příjemcem, předmětem, textem a PDF. Odeslat ho musíte sami. Aplikace nemá přístup do vaší schránky a nečte žádné e-maily.",
         "Vyhotovení pro pracoviště neobsahuje cestu do práce, nepřítomnost doma, osobní číslo a registrační značku ani výdaje a fotky. Vyhotovení pro firmu je obsahuje. Je-li ve výkazu tým, obsahují obě vyhotovení jeho jména a pracovní dobu.",
-        "Tlačítkem „Zálohovat data“ vytvoříte soubor se všemi záznamy, podpisy a fotkami. Není šifrovaný. Uložte ho na místo, kterému důvěřujete. Chráněný je jen tehdy, když při zálohování zadáte heslo."
+        "Tlačítkem „Zálohovat data“ vytvoříte soubor se všemi záznamy, podpisy a fotkami. Není šifrovaný. Uložte ho na místo, kterému důvěřujete. Chráněný je jen tehdy, když při zálohování zadáte heslo.",
+        "Tlačítkem „Exportovat hodiny pro {lohnApp}“ vytvoříte soubor pro naši aplikaci ke kontrole mzdy. U každé směny obsahuje datum, časy, přestávky, název směny, pracoviště, časové pásmo a firmu, k tomu identifikátor ze znaků bez významu, podle kterého druhá aplikace směnu pozná. Vaše jméno, podpisy, fotky, poznámky a údaje o týmu v něm nejsou. Ani tento soubor není šifrovaný. Sami rozhodujete, komu ho předáte."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Aplikaci získáte přes App Store od Applu nebo přes Google Play. Při stažení, platbě a aktualizaci zpracovává příslušný provozovatel údaje, například váš účet, platební údaje a čas. Odpovídá za to sám. Platí zásady ochrany osobních údajů společností Apple (apple.com/legal/privacy) a Google (policies.google.com/privacy).",
         "Od provozovatelů dostáváme přehledy prodejů a u jednotlivých objednávek můžeme vidět údaje jako číslo objednávky, čas, částku a zemi, například kvůli vrácení peněz. Platební údaje, jako čísla účtů nebo karet, nedostáváme. Právním základem je čl. 6 odst. 1 písm. b) GDPR (smlouva) a písm. c) GDPR (daňové povinnosti).",
         "Pokud jste v zařízení povolili sdílení diagnostických údajů s vývojáři aplikací, poskytují nám Apple a Google hlášení o pádech. Obsahují technické údaje, jako model zařízení a verzi operačního systému, ale žádné výkazy práce. Právním základem je náš oprávněný zájem na bezchybné aplikaci (čl. 6 odst. 1 písm. f) GDPR). Můžete to kdykoli vypnout v nastavení zařízení.",
-        "Když aplikaci ohodnotíte, odevzdáváte hodnocení společnosti Apple nebo Google. Okno k tomu se může objevit samo poté, co sdílíte podepsaný výkaz práce. Aplikace se nedozví, zda jste ho vyplnili. Zveřejněná hodnocení můžeme číst a odpovídat na ně jako kdokoli jiný."
+        "Když aplikaci ohodnotíte, odevzdáváte hodnocení společnosti Apple nebo Google. Okno k tomu se může jednou objevit samo, když později otevřete archiv. V nastavení to můžete vypnout. Aplikace se nedozví, zda jste ho vyplnili. Zveřejněná hodnocení můžeme číst a odpovídat na ně jako kdokoli jiný."
       ]
     },
     {

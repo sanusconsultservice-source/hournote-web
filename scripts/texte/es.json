@@ -224,6 +224,14 @@
           [
             "¿Para qué profesiones está pensada la app?",
             "Para todas las personas que necesitan que les confirmen sus horas en lugares distintos. En «Ajustes» eliges tu sector y se activan los campos adecuados. Puedes cambiar cada campo por separado."
+          ],
+          [
+            "¿Puedo guardar una semana típica?",
+            "Sí. Abre una hoja de horas y toca «Guardar como semana modelo». Solo se copian horarios, pausas y lugares de trabajo, nunca firmas ni recibos. En «Plan de turnos» › «Semanas modelo» vuelves a usar la semana. Los horarios solo cuentan como trabajados cuando los revisas."
+          ],
+          [
+            "¿Cómo sé si falta algo en la hoja?",
+            "Toca «Revisar la semana» en la hoja de horas. Allí aparecen los datos que faltan, los horarios duplicados y las diferencias con el plan. Lo que exige tu empresa lo indicas en «Ajustes» › «Contactos y favoritos», en la ficha del empleador."
           ]
         ]
       ],

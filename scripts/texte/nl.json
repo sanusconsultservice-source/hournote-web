@@ -224,6 +224,14 @@
           [
             "Voor welke beroepen is de app bedoeld?",
             "Voor iedereen die zijn uren op wisselende locaties laat bevestigen. Onder ‘Instellingen’ kies je je branche, dan staan de passende velden aan. Elk veld kun je apart wijzigen."
+          ],
+          [
+            "Kan ik een typische week bewaren?",
+            "Ja. Open een urenbriefje en tik op ‘Bewaren als voorbeeldweek’. Alleen tijden, pauzes en werklocaties worden overgenomen, nooit handtekeningen of bonnen. Onder ‘Rooster’ › ‘Voorbeeldweken’ vul je de week opnieuw in. De tijden tellen pas als gewerkt als je ze controleert."
+          ],
+          [
+            "Hoe merk ik of er iets op het briefje ontbreekt?",
+            "Tik in het urenbriefje op ‘Week controleren’. Daar staan ontbrekende gegevens, dubbele tijden en afwijkingen van de planning. Wat je bedrijf vraagt, vul je in onder ‘Instellingen’ › ‘Contacten en favorieten’ bij de werkgever."
           ]
         ]
       ],

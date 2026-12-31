@@ -224,6 +224,14 @@
           [
             "Pentru ce meserii este aplicația?",
             "Pentru toți cei cărora li se confirmă orele în locuri diferite. În „Setări” îți alegi domeniul și se activează câmpurile potrivite. Fiecare câmp poate fi schimbat separat."
+          ],
+          [
+            "Pot salva o săptămână tipică?",
+            "Da. Deschide o fișă de pontaj și atinge „Salvează ca săptămână model”. Se preiau doar orele, pauzele și locurile de muncă, niciodată semnături sau bonuri. La „Plan de ture” › „Săptămâni model” introduci din nou săptămâna. Orele contează ca lucrate abia după ce le verifici."
+          ],
+          [
+            "Cum îmi dau seama dacă lipsește ceva pe fișă?",
+            "Atinge „Verifică săptămâna” în fișa de pontaj. Acolo apar datele lipsă, orele duble și diferențele față de plan. Ce cere firma ta introduci la „Setări” › „Contacte și favorite”, la angajator."
           ]
         ]
       ],

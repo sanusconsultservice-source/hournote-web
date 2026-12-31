@@ -72,9 +72,9 @@
         "Profil: név, foglalkozás, cég, telefonszám, törzsszám és rendszám.",
         "Munkahelyek: név, cím, telefonszám, részleg vagy költséghely, kapcsolattartó a beosztásával, időzóna és távolság.",
         "Munkaidőlapok: dátum, kezdés, befejezés és szünetek, a műszak neve, megjegyzések és a bekapcsolt mezők, például munkába járás, utazási idő, készenlét, megrendelés, elvégzett munkák és anyagok.",
-        "Műszakbeosztás és szabadság: tervezett műszakok időpontokkal és munkahellyel, szabadnapok, szabadság, lecsúsztatás, saját távolléttípusok, az Önnek járó szabadság és az Ön ezekhez írt jegyzetei.",
+        "Műszakbeosztás és szabadság: tervezett műszakok időpontokkal és munkahellyel, szabadnapok, szabadság, lecsúsztatás, saját távolléttípusok, az Önnek járó szabadság és az Ön ezekhez írt jegyzetei. Ide tartoznak az elmentett mintahetek is.",
         "Betegnapok, de csak akkor, ha beírja őket. Ezek az egészségére vonatkozó adatok. Kizárólag az Ön saját áttekintését szolgálják, és nem szerepelnek sem a PDF-ben, sem a widgeten, sem az értesítésekben, sem a telefon naptárában.",
-        "Kapcsolatok: munkáltatók, kapcsolattartók és címzettek neve, beosztása, telefonszáma és e-mail-címe, továbbá részlegek és leadási határidők.",
+        "Kapcsolatok: munkáltatók, kapcsolattartók és címzettek neve, beosztása, telefonszáma és e-mail-címe, továbbá részlegek és leadási határidők. Munkáltatóknál a törzsszámod, a részleg, a megbízás és az is, milyen adatokat kérnek a lapon.",
         "Időmérés és küldés: egy futó mérés kezdete és szünetei, valamint az, hogy mikor melyik munkaidőlapot milyen címre küldte.",
         "Kiadások és fotók: egy kiadás dátuma, célja, összege és pénzneme, fotók a bizonylatokról, az elvégzett munkáról és a papíralapú lapokról, valamint az Ön képaláírásai.",
         "Csapat: azoknak a neve és munkaideje, akiket Ön egy közös munkaidőlapra felvesz.",
@@ -124,7 +124,8 @@
         "Megosztáskor az alkalmazás átadja a kész PDF-et az Ön által választott alkalmazásnak, például egy levelezőprogramnak vagy a WhatsAppnak. Nyomtatáskor a készülék nyomtatási szolgáltatásához kerül. Ettől kezdve az adott szolgáltató és a címzett szabályai érvényesek.",
         "Ha e-mailben küld, az alkalmazás megnyitja a levelezőprogramját a címzettel, a tárggyal, a szöveggel és a PDF-fel. Elküldeni Önnek kell. Az alkalmazás nem fér hozzá a postafiókjához, és nem olvas e-maileket.",
         "A munkahelynek szánt példány nem tartalmazza a munkába járást, az otthontól való távollétet, a törzsszámot és a rendszámot, sem a kiadásokat és a fotókat. A cégnek szánt példány tartalmazza ezeket. Ha csapat is szerepel a lapon, mindkét példány tartalmazza a csapattagok nevét és munkaidejét.",
-        "A „Biztonsági mentés” gombbal fájlt hoz létre az összes bejegyzéssel, aláírással és fotóval. A fájl nincs titkosítva. Olyan helyen őrizze, amelyben megbízik. Csak akkor védett, ha mentéskor jelszót ad meg."
+        "A „Biztonsági mentés” gombbal fájlt hoz létre az összes bejegyzéssel, aláírással és fotóval. A fájl nincs titkosítva. Olyan helyen őrizze, amelyben megbízik. Csak akkor védett, ha mentéskor jelszót ad meg.",
+        "A „Órák exportálása ide: {lohnApp}” gombbal fájlt hoz létre a bérellenőrző alkalmazásunk számára. Ez műszakonként a dátumot, az időpontokat, a szüneteket, a műszak nevét, a munkahelyet, az időzónát és a céget tartalmazza, valamint egy jelentés nélküli karakterekből álló azonosítót, amelyről a másik alkalmazás felismeri a műszakot. Az Ön neve, az aláírások, a fotók, a megjegyzések és a csapat adatai nincsenek benne. Ez a fájl sincs titkosítva. Ön dönti el, hová adja tovább."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Az alkalmazást az Apple App Store-jából vagy a Google Playről szerezheti be. Letöltéskor, fizetéskor és frissítéskor az adott üzemeltető adatokat kezel, például a fiókját, a fizetési adatokat és az időpontot. Ezért ő maga felel. Az Apple (apple.com/legal/privacy) és a Google (policies.google.com/privacy) adatvédelmi szabályai érvényesek.",
         "Az üzemeltetőktől értékesítési kimutatásokat kapunk, és egyes megrendeléseknél, például visszatérítés miatt, láthatunk olyan adatokat, mint a rendelésszám, az időpont, az összeg és az ország. Fizetési adatokat, például számla- vagy kártyaszámot nem kapunk. A jogalap a GDPR 6. cikk (1) bekezdés b) pontja (szerződés) és c) pontja (adózási kötelezettségek).",
         "Ha a készülékén engedélyezte a diagnosztikai adatok megosztását az alkalmazásfejlesztőkkel, az Apple és a Google összeomlási jelentéseket ad át nekünk. Ezek műszaki adatokat tartalmaznak, például a készülék típusát és az operációs rendszer verzióját, de munkaidőlapokat nem. A jogalap a hibátlan alkalmazáshoz fűződő jogos érdekünk (GDPR 6. cikk (1) bekezdés f) pont). Ezt a készülék beállításaiban bármikor kikapcsolhatja.",
-        "Ha értékeli az alkalmazást, az értékelést az Apple-nek vagy a Google-nek adja le. Az ehhez szükséges ablak magától is megjelenhet, miután megosztott egy aláírt munkaidőlapot. Az alkalmazás nem tudja meg, hogy kitöltötte-e. A közzétett értékeléseket ugyanúgy olvashatjuk és válaszolhatunk rájuk, mint bárki más."
+        "Ha értékeli az alkalmazást, az értékelést az Apple-nek vagy a Google-nek adja le. Az ehhez szükséges ablak egyszer magától is megjelenhet, amikor később megnyitja az archívumot. Ezt a beállításokban kikapcsolhatja. Az alkalmazás nem tudja meg, hogy kitöltötte-e. A közzétett értékeléseket ugyanúgy olvashatjuk és válaszolhatunk rájuk, mint bárki más."
       ]
     },
     {

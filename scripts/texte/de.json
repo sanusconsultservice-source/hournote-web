@@ -33,7 +33,7 @@
     "weg": [
       [
         "Eintragen",
-        "Beginn, Ende und Pause genügen. Gleiche Tage füllst du auf einmal aus, die Stunden rechnet die App zusammen, auch bei Nachtdiensten."
+        "Beginn, Ende und Pause genügen. Gleiche Tage füllst du auf einmal aus, die Stunden rechnet die App zusammen, auch bei Nachtdiensten. „Woche prüfen“ zeigt dir vor der Unterschrift, was noch fehlt."
       ],
       [
         "Unterschreiben lassen",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Dienstplan",
-        "Eigene Dienste mit Farbe und Kürzel. Tage und ganze Wochen kopierst du mit Vorschau, und neue Stundenzettel füllt der Plan vor."
+        "Eigene Dienste mit Farbe und Kürzel. Tage und ganze Wochen kopierst du mit Vorschau, und neue Stundenzettel füllt der Plan vor. Eine typische Woche speicherst du als Muster und trägst sie später wieder ein."
       ],
       [
         "urlaub",
@@ -224,6 +224,14 @@
           [
             "Für welche Berufe ist die App gedacht?",
             "Für alle, die ihre Stunden an wechselnden Einsatzorten bestätigen lassen. Unter „Einstellungen“ wählst du deine Branche, dann sind passende Felder eingeschaltet. Jedes Feld lässt sich einzeln ändern."
+          ],
+          [
+            "Kann ich eine typische Woche speichern?",
+            "Ja. Öffne einen Stundenzettel und tippe auf „Als Musterwoche speichern“. Übernommen werden nur Zeiten, Pausen und Einsatzorte, nie Unterschriften oder Belege. Unter „Dienstplan“ › „Musterwochen“ trägst du die Woche wieder ein. Die Zeiten gelten erst als gearbeitet, wenn du sie prüfst."
+          ],
+          [
+            "Wie merke ich, ob auf dem Zettel etwas fehlt?",
+            "Tippe im Stundenzettel auf „Woche prüfen“. Dort stehen fehlende Angaben, doppelte Zeiten und Abweichungen vom Plan. Was deine Firma verlangt, trägst du unter „Einstellungen“ › „Kontakte und Favoriten“ beim Arbeitgeber ein."
           ]
         ]
       ],

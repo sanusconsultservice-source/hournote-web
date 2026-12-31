@@ -33,7 +33,7 @@
     "weg": [
       [
         "Enter",
-        "Start, end and break are all it takes. Fill in similar days in one go. The app adds up your hours, night shifts included."
+        "Start, end and break are all it takes. Fill in similar days in one go. The app adds up your hours, night shifts included. “Check the week” shows you what is still missing before you sign."
       ],
       [
         "Get it signed",
@@ -102,7 +102,7 @@
       [
         "plan",
         "Shift plan",
-        "Your own shifts with colour and short code. Copy days and whole weeks with a preview, and the plan prefills new timesheets."
+        "Your own shifts with colour and short code. Copy days and whole weeks with a preview, and the plan prefills new timesheets. Save a typical week as a template and enter it again later."
       ],
       [
         "urlaub",
@@ -224,6 +224,14 @@
           [
             "Which jobs is the app for?",
             "For everyone who has their hours confirmed at changing locations. Choose your industry in “Settings” and suitable fields are switched on. You can change every field individually."
+          ],
+          [
+            "Can I save a typical week?",
+            "Yes. Open a timesheet and tap “Save as week template”. Only times, breaks and workplaces are copied, never signatures or receipts. Under “Shift plan” › “Week templates” you enter the week again. The times only count as worked once you check them."
+          ],
+          [
+            "How do I notice if something is missing on the timesheet?",
+            "Tap “Check the week” in the timesheet. It lists missing details, overlapping times and differences from the plan. You enter what your company requires under “Settings” › “Contacts and favourites” in the employer’s entry."
           ]
         ]
       ],

@@ -224,6 +224,14 @@
           [
             "Pro jaká povolání je aplikace určená?",
             "Pro všechny, kdo si nechávají potvrzovat hodiny na různých místech. V „Nastavení“ vyberte svůj obor a zapnou se vhodná pole. Každé pole lze změnit zvlášť."
+          ],
+          [
+            "Můžu si uložit typický týden?",
+            "Ano. Otevři výkaz práce a klepni na „Uložit jako vzorový týden“. Převezmou se jen časy, přestávky a pracoviště, nikdy podpisy ani doklady. V „Plán směn“ › „Vzorové týdny“ týden znovu zapíšeš. Časy se počítají jako odpracované, až je zkontroluješ."
+          ],
+          [
+            "Jak poznám, že na výkazu něco chybí?",
+            "Klepni ve výkazu na „Zkontrolovat týden“. Uvidíš chybějící údaje, dvojí časy a odchylky od plánu. Co firma vyžaduje, zadáš v „Nastavení“ › „Kontakty a oblíbené“ u zaměstnavatele."
           ]
         ]
       ],

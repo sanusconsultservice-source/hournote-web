@@ -72,9 +72,9 @@
         "Profil: imię i nazwisko, zawód, firma, numer telefonu, numer pracownika i numer rejestracyjny.",
         "Miejsca pracy: nazwa, adres, numer telefonu, dział lub centrum kosztów, osoba kontaktowa ze stanowiskiem, strefa czasowa i odległość.",
         "Karty pracy: data, początek, koniec i przerwy, nazwa zmiany, uwagi oraz pola, które włączysz, na przykład dojazd, czas przejazdu, dyżur, zlecenie, wykonane prace i materiały.",
-        "Grafik i urlop: zaplanowane zmiany z godzinami i miejscem pracy, dni wolne, urlop, odbiór nadgodzin, własne rodzaje nieobecności, przysługujący Ci urlop i Twoje notatki do nich.",
+        "Grafik i urlop: zaplanowane zmiany z godzinami i miejscem pracy, dni wolne, urlop, odbiór nadgodzin, własne rodzaje nieobecności, przysługujący Ci urlop i Twoje notatki do nich. Należą do nich także zapisane tygodnie wzorcowe.",
         "Dni choroby tylko wtedy, gdy je wpiszesz. Są to dane o Twoim zdrowiu. Służą wyłącznie Twojemu własnemu podsumowaniu i nie ma ich ani w pliku PDF, ani w widżecie, w powiadomieniach czy w kalendarzu telefonu.",
-        "Kontakty: nazwa, funkcja, numer telefonu i adres e-mail pracodawców, osób kontaktowych i odbiorców, a także działy i terminy oddania.",
+        "Kontakty: nazwa, funkcja, numer telefonu i adres e-mail pracodawców, osób kontaktowych i odbiorców, a także działy i terminy oddania. Przy pracodawcach także twój numer pracowniczy, dział, zlecenie i dane wymagane na karcie.",
         "Pomiar czasu i wysyłanie: początek i przerwy trwającego pomiaru oraz to, kiedy i na jaki adres wysłano daną kartę pracy.",
         "Wydatki i zdjęcia: data, cel, kwota i waluta wydatku, zdjęcia paragonów, efektów pracy i papierowych kart pracy oraz Twoje podpisy pod zdjęciami.",
         "Zespół: nazwiska i godziny pracy osób, które wpiszesz na wspólną kartę pracy.",
@@ -124,7 +124,8 @@
         "Przy udostępnianiu aplikacja przekazuje gotowy plik PDF wybranej przez Ciebie aplikacji, na przykład programowi pocztowemu lub WhatsAppowi. Przy drukowaniu plik trafia do usługi drukowania na urządzeniu. Od tej chwili obowiązują zasady danego dostawcy i odbiorcy.",
         "Przy wysyłaniu e-mailem aplikacja otwiera Twój program pocztowy z odbiorcą, tematem, treścią i plikiem PDF. Wiadomość musisz wysłać samodzielnie. Aplikacja nie ma dostępu do Twojej skrzynki i nie czyta żadnych e-maili.",
         "Egzemplarz dla miejsca pracy nie zawiera dojazdu, nieobecności w domu, numeru pracownika i numeru rejestracyjnego ani wydatków i zdjęć. Egzemplarz dla firmy je zawiera. Jeśli na karcie jest zespół, oba egzemplarze zawierają nazwiska i godziny pracy jego członków.",
-        "Przyciskiem „Utwórz kopię zapasową” tworzysz plik ze wszystkimi wpisami, podpisami i zdjęciami. Nie jest on szyfrowany. Przechowuj go w miejscu, któremu ufasz. Jest chroniony tylko wtedy, gdy przy tworzeniu kopii ustawisz hasło."
+        "Przyciskiem „Utwórz kopię zapasową” tworzysz plik ze wszystkimi wpisami, podpisami i zdjęciami. Nie jest on szyfrowany. Przechowuj go w miejscu, któremu ufasz. Jest chroniony tylko wtedy, gdy przy tworzeniu kopii ustawisz hasło.",
+        "Przyciskiem „Eksportuj godziny do {lohnApp}” tworzysz plik dla naszej aplikacji do sprawdzania wypłaty. Dla każdej zmiany zawiera on datę, godziny, przerwy, nazwę zmiany, miejsce pracy, strefę czasową i firmę oraz identyfikator ze znaków bez znaczenia, po którym druga aplikacja rozpoznaje zmianę. Twojego imienia i nazwiska, podpisów, zdjęć, uwag i danych zespołu w nim nie ma. Ten plik również nie jest szyfrowany. To Ty decydujesz, komu go przekażesz."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Aplikację otrzymujesz przez App Store firmy Apple lub przez Google Play. Przy pobieraniu, płatności i aktualizacji dany operator przetwarza dane, na przykład Twoje konto, dane płatnicze i godzinę. Sam za to odpowiada. Obowiązują zasady ochrony prywatności Apple (apple.com/legal/privacy) i Google (policies.google.com/privacy).",
         "Od operatorów otrzymujemy raporty sprzedaży, a przy poszczególnych zamówieniach możemy zobaczyć dane takie jak numer zamówienia, godzina, kwota i kraj, na przykład w celu zwrotu pieniędzy. Nie otrzymujemy danych płatniczych, takich jak numery kont lub kart. Podstawą prawną są art. 6 ust. 1 lit. b RODO (umowa) i lit. c RODO (obowiązki podatkowe).",
         "Jeśli na urządzeniu włączono udostępnianie danych diagnostycznych twórcom aplikacji, Apple i Google przekazują nam raporty o awariach. Zawierają one dane techniczne, takie jak model urządzenia i wersja systemu operacyjnego, ale nie karty pracy. Podstawą prawną jest nasz prawnie uzasadniony interes, jakim jest aplikacja bez błędów (art. 6 ust. 1 lit. f RODO). Możesz to w każdej chwili wyłączyć w ustawieniach urządzenia.",
-        "Jeśli oceniasz aplikację, opinia trafia do Apple lub Google. Okno do tego może pojawić się samo po udostępnieniu podpisanej karty pracy. Aplikacja nie dowiaduje się, czy zostało wypełnione. Opublikowane opinie możemy czytać i na nie odpowiadać tak jak każdy."
+        "Jeśli oceniasz aplikację, opinia trafia do Apple lub Google. Okno do tego może raz pojawić się samo przy późniejszym otwarciu archiwum. Można to wyłączyć w ustawieniach. Aplikacja nie dowiaduje się, czy zostało wypełnione. Opublikowane opinie możemy czytać i na nie odpowiadać tak jak każdy."
       ]
     },
     {

@@ -224,6 +224,14 @@
           [
             "Ứng dụng dành cho nghề nào?",
             "Dành cho mọi người cần xác nhận giờ làm ở nhiều nơi khác nhau. Trong “Cài đặt”, chọn ngành nghề của bạn và các mục phù hợp sẽ được bật. Mỗi mục đều có thể thay đổi riêng."
+          ],
+          [
+            "Tôi có thể lưu một tuần điển hình không?",
+            "Có. Mở một bảng chấm công và chạm vào “Lưu làm tuần mẫu”. Chỉ giờ làm, giờ nghỉ và nơi làm việc được chép lại, không bao giờ có chữ ký hay biên lai. Trong “Lịch ca” › “Các tuần mẫu” bạn nhập lại tuần đó. Giờ chỉ được tính là đã làm khi bạn kiểm tra."
+          ],
+          [
+            "Làm sao biết bảng còn thiếu gì?",
+            "Chạm vào “Kiểm tra tuần” trong bảng chấm công. Ở đó có thông tin còn thiếu, giờ bị trùng và khác biệt so với kế hoạch. Yêu cầu của công ty bạn nhập trong “Cài đặt” › “Liên hệ và mục yêu thích” ở mục của công ty."
           ]
         ]
       ],

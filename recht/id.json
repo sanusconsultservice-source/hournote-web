@@ -72,9 +72,9 @@
         "Profil: nama, pekerjaan, perusahaan, nomor telepon, nomor karyawan, dan nomor polisi kendaraan.",
         "Lokasi kerja: nama, alamat, nomor telepon, departemen atau pusat biaya, narahubung beserta jabatan, zona waktu, dan jarak.",
         "Lembar jam kerja: tanggal, mulai, selesai dan istirahat, nama shift, catatan, serta kolom yang Anda aktifkan, seperti perjalanan kerja, waktu perjalanan, waktu siaga, pesanan, pekerjaan yang dilakukan, dan material.",
-        "Jadwal shift dan cuti: shift yang direncanakan beserta jam dan lokasi kerja, hari bebas, cuti, libur pengganti, jenis ketidakhadiran sendiri, jatah cuti, dan catatan Anda tentangnya.",
+        "Jadwal shift dan cuti: shift yang direncanakan beserta jam dan lokasi kerja, hari bebas, cuti, libur pengganti, jenis ketidakhadiran sendiri, jatah cuti, dan catatan Anda tentangnya. Minggu contoh yang disimpan juga termasuk.",
         "Hari sakit, hanya jika Anda mengisinya. Ini adalah data tentang kesehatan Anda. Data ini hanya untuk ringkasan Anda sendiri dan tidak muncul di PDF, widget, notifikasi, maupun kalender ponsel Anda.",
-        "Kontak: nama, jabatan, nomor telepon, dan alamat email pemberi kerja, narahubung, dan penerima, serta departemen dan batas penyerahan.",
+        "Kontak: nama, jabatan, nomor telepon, dan alamat email pemberi kerja, narahubung, dan penerima, serta departemen dan batas penyerahan. Untuk pemberi kerja juga nomor karyawan, departemen, pekerjaan, dan data yang mereka minta di lembar.",
         "Pencatatan waktu dan pengiriman: mulai dan istirahat dari pencatatan yang sedang berjalan, serta kapan Anda mengirim lembar jam kerja yang mana ke alamat yang mana.",
         "Pengeluaran dan foto: tanggal, tujuan, jumlah dan mata uang pengeluaran, foto bukti, hasil kerja, dan lembar jam kerja kertas, serta keterangan foto Anda.",
         "Tim: nama dan jam kerja orang yang Anda tulis di lembar jam kerja bersama.",
@@ -124,7 +124,8 @@
         "Saat membagikan, aplikasi menyerahkan PDF yang sudah jadi kepada aplikasi yang Anda pilih, misalnya aplikasi email atau WhatsApp. Saat mencetak, PDF dikirim ke layanan cetak perangkat Anda. Sejak itu berlaku ketentuan penyedia tersebut dan penerimanya.",
         "Jika Anda mengirim lewat email, aplikasi membuka aplikasi email Anda dengan penerima, subjek, teks, dan PDF. Anda harus mengirimnya sendiri. Aplikasi tidak memiliki akses ke kotak surat Anda dan tidak membaca email.",
         "Salinan untuk lokasi kerja tidak memuat perjalanan kerja, waktu jauh dari rumah, nomor karyawan, nomor polisi, pengeluaran, dan foto. Salinan untuk perusahaan memuatnya. Jika ada tim di lembar tersebut, kedua salinan memuat nama dan jam kerja anggotanya.",
-        "Dengan “Cadangkan data” Anda membuat file berisi semua isian, tanda tangan, dan foto. File ini tidak dienkripsi. Simpan di tempat yang Anda percayai. Berkas hanya terlindungi jika Anda menetapkan kata sandi saat mencadangkan."
+        "Dengan “Cadangkan data” Anda membuat file berisi semua isian, tanda tangan, dan foto. File ini tidak dienkripsi. Simpan di tempat yang Anda percayai. Berkas hanya terlindungi jika Anda menetapkan kata sandi saat mencadangkan.",
+        "Dengan “Ekspor jam kerja untuk {lohnApp}” Anda membuat file untuk aplikasi kami yang memeriksa gaji. Untuk setiap shift, file ini memuat tanggal, jam, istirahat, nama shift, lokasi kerja, zona waktu, dan perusahaan, serta pengenal berupa karakter tanpa makna yang dipakai aplikasi lain itu untuk mengenali shift. Nama Anda, tanda tangan, foto, catatan, dan data tim tidak termasuk. File ini juga tidak dienkripsi. Anda sendiri yang menentukan ke mana file ini diberikan."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Anda mendapatkan aplikasi melalui App Store dari Apple atau Google Play. Saat mengunduh, membayar, dan memperbarui, pengelola toko memproses data seperti akun pelanggan, data pembayaran, dan waktu. Pengelola tersebut bertanggung jawab atas hal itu. Kebijakan privasi Apple (apple.com/legal/privacy) dan Google (policies.google.com/privacy) berlaku.",
         "Kami menerima laporan penjualan dari pengelola dan dapat melihat data pesanan tertentu seperti nomor pesanan, waktu, jumlah, dan negara, misalnya untuk pengembalian dana. Kami tidak menerima data pembayaran seperti nomor rekening atau kartu. Dasar hukumnya adalah Pasal 6 ayat 1 huruf b GDPR (kontrak) dan huruf c GDPR (kewajiban pajak).",
         "Jika Anda mengizinkan perangkat membagikan data diagnostik kepada pengembang aplikasi, Apple dan Google menyediakan laporan kerusakan kepada kami. Laporan memuat data teknis seperti model perangkat dan versi sistem operasi, tetapi tidak memuat lembar jam kerja. Dasar hukumnya adalah kepentingan sah kami atas aplikasi yang bebas kesalahan (Pasal 6 ayat 1 huruf f GDPR). Anda dapat menonaktifkannya kapan saja di setelan perangkat.",
-        "Jika Anda menilai aplikasi, ulasan diserahkan kepada Apple atau Google. Jendela untuk itu dapat muncul sendiri setelah Anda membagikan lembar jam kerja yang sudah ditandatangani. Aplikasi tidak mengetahui apakah Anda mengisinya. Kami dapat membaca dan menjawab ulasan yang diterbitkan seperti orang lain."
+        "Jika Anda menilai aplikasi, ulasan diserahkan kepada Apple atau Google. Jendela untuk itu dapat muncul sendiri satu kali saat Anda membuka arsip di kemudian hari. Anda dapat mematikannya di setelan. Aplikasi tidak mengetahui apakah Anda mengisinya. Kami dapat membaca dan menjawab ulasan yang diterbitkan seperti orang lain."
       ]
     },
     {

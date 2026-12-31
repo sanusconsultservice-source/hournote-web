@@ -224,6 +224,14 @@
           [
             "Untuk pekerjaan apa aplikasi ini?",
             "Untuk semua yang jam kerjanya dikonfirmasi di lokasi berbeda-beda. Di “Setelan”, pilih bidang Anda dan kolom yang sesuai akan aktif. Setiap kolom bisa diubah sendiri-sendiri."
+          ],
+          [
+            "Bisakah saya menyimpan minggu yang biasa?",
+            "Bisa. Buka lembar jam kerja lalu ketuk “Simpan sebagai minggu contoh”. Yang disalin hanya jam, istirahat, dan lokasi kerja, tidak pernah tanda tangan atau bukti. Di “Jadwal shift” › “Minggu contoh” kamu mengisi minggu itu lagi. Jam baru dihitung sebagai jam kerja setelah kamu periksa."
+          ],
+          [
+            "Bagaimana saya tahu ada yang kurang di lembar?",
+            "Ketuk “Periksa minggu ini” di lembar jam kerja. Di sana terlihat data yang kurang, jam ganda, dan perbedaan dari rencana. Ketentuan perusahaan kamu isi di “Setelan” › “Kontak dan favorit” pada data perusahaan."
           ]
         ]
       ],

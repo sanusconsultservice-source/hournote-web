@@ -224,6 +224,14 @@
           [
             "Uygulama hangi meslekler için?",
             "Saatlerini farklı yerlerde onaylatan herkes için. “Ayarlar” bölümünde sektörünüzü seçin, uygun alanlar açılır. Her alan ayrı ayrı değiştirilebilir."
+          ],
+          [
+            "Tipik bir haftayı kaydedebilir miyim?",
+            "Evet. Bir çalışma çizelgesi aç ve “Örnek hafta olarak kaydet” seçeneğine dokun. Yalnızca saatler, molalar ve çalışma yerleri alınır, imzalar ya da fişler asla alınmaz. “Vardiya planı” › “Örnek haftalar” altında haftayı yeniden girersin. Saatler ancak kontrol ettiğinde çalışılmış sayılır."
+          ],
+          [
+            "Çizelgede bir şeyin eksik olduğunu nasıl anlarım?",
+            "Çizelgede “Haftayı kontrol et” seçeneğine dokun. Eksik bilgiler, çakışan saatler ve plandan farklar orada görünür. Şirketinin istediklerini “Ayarlar” › “Kişiler ve favoriler” altında işverenin kaydına girersin."
           ]
         ]
       ],

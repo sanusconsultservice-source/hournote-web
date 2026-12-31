@@ -72,9 +72,9 @@
         "Profil: Name, Tätigkeit, Firma, Telefonnummer, Personalnummer und Kfz-Kennzeichen.",
         "Einsatzorte: Name, Anschrift, Telefonnummer, Abteilung oder Kostenstelle, Ansprechperson mit Position, Zeitzone und Entfernung.",
         "Stundenzettel: Datum, Beginn, Ende und Pausen, Name des Dienstes, Bemerkungen und die Felder, die du dazuschaltest, etwa Arbeitsweg, Fahrzeit, Bereitschaft, Auftrag, ausgeführte Arbeiten und Material.",
-        "Dienstplan und Urlaub: geplante Dienste mit Zeiten und Einsatzort, freie Tage, Urlaub, Freizeitausgleich, eigene Abwesenheiten, dein Urlaubsanspruch und deine Notizen dazu.",
+        "Dienstplan und Urlaub: geplante Dienste mit Zeiten und Einsatzort, freie Tage, Urlaub, Freizeitausgleich, eigene Abwesenheiten, dein Urlaubsanspruch und deine Notizen dazu. Dazu gehören auch gespeicherte Musterwochen.",
         "Krankheitstage nur, wenn du sie einträgst. Das sind Angaben über deine Gesundheit. Sie dienen allein deiner eigenen Übersicht und stehen weder im PDF noch im Widget, in Mitteilungen oder im Kalender deines Handys.",
-        "Kontakte: Name, Funktion, Telefonnummer und E-Mail-Adresse von Arbeitgebern, Ansprechpersonen und Empfängern, dazu Abteilungen und Abgabefristen.",
+        "Kontakte: Name, Funktion, Telefonnummer und E-Mail-Adresse von Arbeitgebern, Ansprechpersonen und Empfängern, dazu Abteilungen und Abgabefristen. Bei Arbeitgebern auch deine Personalnummer, Abteilung, Auftrag und welche Angaben sie auf dem Zettel verlangen.",
         "Zeiterfassung und Versand: Beginn und Pausen einer laufenden Erfassung und wann du welchen Stundenzettel an welche Adresse geschickt hast.",
         "Spesen und Fotos: Datum, Zweck, Betrag und Währung einer Ausgabe, Fotos von Belegen, vom Arbeitsergebnis und von Papierstundenzetteln, dazu deine Bildunterschriften.",
         "Team: Namen und Arbeitszeiten der Personen, die du auf einen gemeinsamen Stundenzettel schreibst.",
@@ -124,7 +124,8 @@
         "Beim Teilen übergibt die App das fertige PDF an die App, die du auswählst, zum Beispiel ein E-Mail-Programm oder WhatsApp. Beim Drucken geht es an den Druckdienst deines Geräts. Ab dann gelten die Bestimmungen des jeweiligen Anbieters und des Empfängers.",
         "Sendest du per E-Mail, öffnet die App dein E-Mail-Programm mit Empfänger, Betreff, Text und PDF. Abschicken musst du selbst. Die App hat keinen Zugang zu deinem Postfach und liest keine E-Mails.",
         "Die Ausfertigung für den Einsatzort enthält weder Arbeitsweg, Abwesenheit, Personalnummer und Kfz-Kennzeichen noch Spesen und Fotos. In der Ausfertigung für die Firma sind sie enthalten. Steht ein Team auf dem Zettel, enthalten beide Ausfertigungen dessen Namen und Arbeitszeiten.",
-        "Mit „Daten sichern“ erstellst du eine Datei mit allen Einträgen, Unterschriften und Fotos. Sie ist nicht verschlüsselt. Bewahre sie an einem Ort auf, dem du vertraust. Nur mit einem Passwort, das du beim Sichern festlegst, ist die Datei geschützt."
+        "Mit „Daten sichern“ erstellst du eine Datei mit allen Einträgen, Unterschriften und Fotos. Sie ist nicht verschlüsselt. Bewahre sie an einem Ort auf, dem du vertraust. Nur mit einem Passwort, das du beim Sichern festlegst, ist die Datei geschützt.",
+        "Mit „Stunden für {lohnApp} ausgeben“ erstellst du eine Datei für unsere App zur Lohnprüfung. Darin stehen je Dienst Datum, Zeiten, Pausen, Name des Dienstes, Einsatzort, Zeitzone und Firma, dazu eine Kennung aus Zeichen ohne Bedeutung, an der die andere App den Dienst wiedererkennt. Dein Name, Unterschriften, Fotos, Bemerkungen und Angaben zum Team sind nicht enthalten. Auch diese Datei ist nicht verschlüsselt. Du entscheidest selbst, wohin du sie gibst."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Du bekommst die App über den App Store von Apple oder über Google Play. Beim Herunterladen, Bezahlen und Aktualisieren verarbeitet der jeweilige Betreiber Daten, etwa dein Kundenkonto, Zahlungsdaten und Zeitpunkt. Dafür ist er selbst verantwortlich. Es gelten die Datenschutzbestimmungen von Apple (apple.com/legal/privacy) und Google (policies.google.com/privacy).",
         "Wir erhalten von den Betreibern Verkaufsberichte und können zu einzelnen Bestellungen Angaben wie Bestellnummer, Zeitpunkt, Betrag und Land einsehen, etwa für eine Erstattung. Zahlungsdaten wie Konto- oder Kartennummern erhalten wir nicht. Rechtsgrundlagen sind Art. 6 Abs. 1 lit. b DSGVO (Vertrag) und lit. c DSGVO (steuerliche Pflichten).",
         "Hast du auf deinem Gerät erlaubt, Diagnosedaten mit App-Entwicklern zu teilen, stellen Apple und Google uns Absturzberichte bereit. Sie enthalten technische Angaben wie Gerätemodell und Version des Betriebssystems, aber keine Stundenzettel. Rechtsgrundlage ist unser berechtigtes Interesse an einer fehlerfreien App (Art. 6 Abs. 1 lit. f DSGVO). Du kannst das jederzeit in den Einstellungen deines Geräts abschalten.",
-        "Wenn du die App bewertest, gibst du die Bewertung bei Apple oder Google ab. Nach dem Teilen eines unterschriebenen Stundenzettels kann das Fenster dafür von selbst erscheinen. Ob du es ausgefüllt hast, erfährt die App nicht. Veröffentlichte Bewertungen können wir wie alle anderen lesen und beantworten."
+        "Wenn du die App bewertest, gibst du die Bewertung bei Apple oder Google ab. Das Fenster dafür kann einmal von selbst erscheinen, wenn du später das Archiv öffnest. In den Einstellungen kannst du das abschalten. Ob du es ausgefüllt hast, erfährt die App nicht. Veröffentlichte Bewertungen können wir wie alle anderen lesen und beantworten."
       ]
     },
     {

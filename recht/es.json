@@ -72,9 +72,9 @@
         "Perfil: nombre, ocupación, empresa, número de teléfono, número de personal y matrícula del vehículo.",
         "Lugares de trabajo: nombre, dirección, número de teléfono, departamento o centro de coste, persona de contacto con su puesto, zona horaria y distancia.",
         "Hojas de horas: fecha, inicio, fin y pausas, nombre del turno, observaciones y los campos que actives, como desplazamiento, tiempo de viaje, guardia, encargo, trabajos realizados y material.",
-        "Plan de turnos y vacaciones: turnos planificados con horario y lugar de trabajo, días libres, vacaciones, descanso compensatorio, ausencias propias, los días de vacaciones que te corresponden y tus notas.",
+        "Plan de turnos y vacaciones: turnos planificados con horario y lugar de trabajo, días libres, vacaciones, descanso compensatorio, ausencias propias, los días de vacaciones que te corresponden y tus notas. También incluye las semanas modelo guardadas.",
         "Días de enfermedad, solo si los introduces. Son datos sobre tu salud. Sirven únicamente para tu propio control y no aparecen en el PDF, ni en el widget, ni en las notificaciones, ni en el calendario de tu teléfono.",
-        "Contactos: nombre, cargo, número de teléfono y correo electrónico de empresas, personas de contacto y destinatarios, además de departamentos y plazos de entrega.",
+        "Contactos: nombre, cargo, número de teléfono y correo electrónico de empresas, personas de contacto y destinatarios, además de departamentos y plazos de entrega. En el caso de los empleadores, también tu número de personal, departamento, encargo y los datos que exigen en la hoja.",
         "Registro de tiempo y envío: inicio y pausas de un registro en curso, y cuándo has enviado qué hoja de horas a qué dirección.",
         "Gastos y fotos: fecha, concepto, importe y moneda de un gasto, fotos de recibos, del trabajo realizado y de hojas en papel, además de tus textos para las fotos.",
         "Equipo: nombres y horarios de las personas que incluyes en una hoja de horas conjunta.",
@@ -124,7 +124,8 @@
         "Al compartir, la app entrega el PDF terminado a la app que elijas, por ejemplo un programa de correo o WhatsApp. Al imprimir, va al servicio de impresión de tu dispositivo. A partir de ese momento se aplican las condiciones de ese proveedor y del destinatario.",
         "Si envías por correo electrónico, la app abre tu programa de correo con destinatario, asunto, texto y PDF. Tienes que enviarlo tú. La app no tiene acceso a tu buzón y no lee ningún correo.",
         "La copia para el lugar de trabajo no contiene desplazamiento, tiempo fuera de casa, número de personal, matrícula, gastos ni fotos. La copia para la empresa sí los contiene. Si en la hoja figura un equipo, ambas copias contienen sus nombres y horarios.",
-        "Con «Hacer copia de seguridad» creas un archivo con todos los datos, firmas y fotos. No está cifrado. Guárdalo en un lugar de confianza. Solo está protegido si estableces una contraseña al hacer la copia."
+        "Con «Hacer copia de seguridad» creas un archivo con todos los datos, firmas y fotos. No está cifrado. Guárdalo en un lugar de confianza. Solo está protegido si estableces una contraseña al hacer la copia.",
+        "Con «Exportar horas para {lohnApp}» creas un archivo para nuestra app de revisión de nóminas. Contiene, para cada turno, la fecha, las horas, las pausas, el nombre del turno, el lugar, la zona horaria y la empresa, además de un identificador de caracteres sin significado con el que la otra app reconoce el turno. No incluye tu nombre, firmas, fotos, notas ni datos del equipo. Este archivo tampoco está cifrado. Tú decides a dónde lo envías."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Obtienes la app en el App Store de Apple o en Google Play. Al descargar, pagar y actualizar, el operador correspondiente trata datos como tu cuenta de cliente, los datos de pago y la hora. Él es el responsable de ello. Se aplican las políticas de privacidad de Apple (apple.com/legal/privacy) y Google (policies.google.com/privacy).",
         "Los operadores nos envían informes de ventas y podemos ver datos de pedidos concretos, como número de pedido, hora, importe y país, por ejemplo para un reembolso. No recibimos datos de pago como números de cuenta o de tarjeta. Las bases jurídicas son el art. 6, apdo. 1, letra b) RGPD (contrato) y la letra c) RGPD (obligaciones fiscales).",
         "Si has permitido en tu dispositivo compartir datos de diagnóstico con los desarrolladores de apps, Apple y Google nos facilitan informes de fallos. Contienen datos técnicos como el modelo del dispositivo y la versión del sistema operativo, pero no hojas de horas. La base jurídica es nuestro interés legítimo en una app sin errores (art. 6, apdo. 1, letra f) RGPD). Puedes desactivarlo en cualquier momento en los ajustes de tu dispositivo.",
-        "Si valoras la app, entregas la valoración a Apple o a Google. La ventana para ello puede aparecer por sí sola después de compartir una hoja de horas firmada. La app no sabe si la has rellenado. Podemos leer y responder las valoraciones publicadas como cualquier otra persona."
+        "Si valoras la app, entregas la valoración a Apple o a Google. La ventana para ello puede aparecer por sí sola una vez, cuando abras el archivo más adelante. Puedes desactivarlo en los ajustes. La app no sabe si la has rellenado. Podemos leer y responder las valoraciones publicadas como cualquier otra persona."
       ]
     },
     {

@@ -72,9 +72,9 @@
         "Profil: nume, profesie, firmă, număr de telefon, număr de angajat și număr de înmatriculare.",
         "Locuri de muncă: denumire, adresă, număr de telefon, departament sau centru de cost, persoană de contact cu funcția ei, fus orar și distanță.",
         "Fișe de pontaj: data, începutul, sfârșitul și pauzele, denumirea turei, observații și câmpurile pe care le activezi, de exemplu drumul la muncă, timpul de deplasare, garda, comanda, lucrările efectuate și materialele.",
-        "Plan de ture și concediu: ture planificate cu ore și loc de muncă, zile libere, concediu, timp liber compensatoriu, absențe proprii, zilele de concediu care ți se cuvin și notițele tale despre ele.",
+        "Plan de ture și concediu: ture planificate cu ore și loc de muncă, zile libere, concediu, timp liber compensatoriu, absențe proprii, zilele de concediu care ți se cuvin și notițele tale despre ele. Aici intră și săptămânile model salvate.",
         "Zile de boală, doar dacă le introduci. Acestea sunt date despre sănătatea ta. Ele servesc numai evidenței tale proprii și nu apar în PDF, în widget, în notificări sau în calendarul telefonului tău.",
-        "Contacte: numele, funcția, numărul de telefon și adresa de e-mail ale angajatorilor, persoanelor de contact și destinatarilor, precum și secții și termene de predare.",
+        "Contacte: numele, funcția, numărul de telefon și adresa de e-mail ale angajatorilor, persoanelor de contact și destinatarilor, precum și secții și termene de predare. La angajatori și numărul tău de personal, departamentul, comanda și datele pe care le cer pe fișă.",
         "Înregistrarea timpului și trimiterea: începutul și pauzele unei înregistrări în curs, precum și când ai trimis ce fișă de pontaj la ce adresă.",
         "Cheltuieli și fotografii: data, scopul, suma și moneda unei cheltuieli, fotografii ale bonurilor, ale rezultatelor lucrării și ale fișelor pe hârtie, precum și textele scrise de tine sub ele.",
         "Echipă: numele și orele de lucru ale persoanelor pe care le introduci într-o fișă de pontaj comună.",
@@ -124,7 +124,8 @@
         "La partajare, aplicația transmite PDF-ul gata creat aplicației pe care o alegi, de exemplu unui program de e-mail sau WhatsApp. La tipărire, el ajunge la serviciul de tipărire al dispozitivului. Din acel moment se aplică regulile furnizorului și ale destinatarului respectiv.",
         "Dacă trimiți prin e-mail, aplicația deschide programul tău de e-mail cu destinatarul, subiectul, textul și PDF-ul. De trimis trebuie să îl trimiți tu. Aplicația nu are acces la căsuța ta de e-mail și nu citește e-mailuri.",
         "Exemplarul pentru locul de muncă nu conține drumul la muncă, absența de acasă, numărul de angajat și numărul de înmatriculare, nici cheltuielile și fotografiile. Exemplarul pentru firmă le conține. Dacă pe fișă este trecută o echipă, ambele exemplare conțin numele și orele ei de lucru.",
-        "Cu „Creează copie de siguranță” creezi un fișier cu toate înregistrările, semnăturile și fotografiile. Nu este criptat. Păstrează-l într-un loc în care ai încredere. Este protejat doar dacă setezi o parolă la crearea copiei."
+        "Cu „Creează copie de siguranță” creezi un fișier cu toate înregistrările, semnăturile și fotografiile. Nu este criptat. Păstrează-l într-un loc în care ai încredere. Este protejat doar dacă setezi o parolă la crearea copiei.",
+        "Cu „Exportă orele pentru {lohnApp}” creezi un fișier pentru aplicația noastră de verificare a salariului. Pentru fiecare tură, acesta conține data, orele, pauzele, numele turei, locul de muncă, fusul orar și firma, plus un identificator din caractere fără semnificație, după care cealaltă aplicație recunoaște tura. Numele tău, semnăturile, fotografiile, observațiile și datele echipei nu sunt incluse. Nici acest fișier nu este criptat. Tu decizi cui îl dai."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Primești aplicația prin App Store de la Apple sau prin Google Play. La descărcare, plată și actualizare, operatorul respectiv prelucrează date, de exemplu contul tău, datele de plată și ora. Pentru aceasta răspunde el însuși. Se aplică politicile de confidențialitate ale Apple (apple.com/legal/privacy) și Google (policies.google.com/privacy).",
         "De la operatori primim rapoarte de vânzări și, la comenzi individuale, putem vedea date precum numărul comenzii, ora, suma și țara, de exemplu pentru o rambursare. Nu primim date de plată precum numere de cont sau de card. Temeiurile juridice sunt art. 6 alin. (1) lit. b RGPD (contract) și lit. c RGPD (obligații fiscale).",
         "Dacă ai permis pe dispozitiv partajarea datelor de diagnosticare cu dezvoltatorii de aplicații, Apple și Google ne pun la dispoziție rapoarte de blocare. Ele conțin date tehnice, precum modelul dispozitivului și versiunea sistemului de operare, dar nu fișe de pontaj. Temeiul juridic este interesul nostru legitim pentru o aplicație fără erori (art. 6 alin. (1) lit. f RGPD). Poți dezactiva oricând această opțiune în setările dispozitivului.",
-        "Dacă evaluezi aplicația, recenzia ajunge la Apple sau Google. Fereastra pentru aceasta poate apărea de la sine după ce trimiți o fișă de pontaj semnată. Aplicația nu află dacă ai completat-o. Putem citi recenziile publicate și putem răspunde la ele, ca oricine altcineva."
+        "Dacă evaluezi aplicația, recenzia ajunge la Apple sau Google. Fereastra pentru aceasta poate apărea de la sine o dată, când deschizi arhiva mai târziu. Poți dezactiva acest lucru în setări. Aplicația nu află dacă ai completat-o. Putem citi recenziile publicate și putem răspunde la ele, ca oricine altcineva."
       ]
     },
     {

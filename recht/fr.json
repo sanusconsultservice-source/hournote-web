@@ -72,9 +72,9 @@
         "Profil : nom, métier, entreprise, numéro de téléphone, matricule et immatriculation du véhicule.",
         "Lieux de travail : nom, adresse, numéro de téléphone, service ou centre de coûts, interlocuteur et son poste, fuseau horaire et distance.",
         "Feuilles d’heures : date, début, fin et pauses, nom du service, remarques et les champs que vous activez, comme le trajet, le temps de route, l’astreinte, la mission, les travaux effectués et le matériel.",
-        "Planning et congés : services prévus avec horaires et lieu de travail, jours de repos, congés, récupération, vos propres types d’absence, vos droits à congés et vos notes à ce sujet.",
+        "Planning et congés : services prévus avec horaires et lieu de travail, jours de repos, congés, récupération, vos propres types d’absence, vos droits à congés et vos notes à ce sujet. Les semaines types enregistrées en font aussi partie.",
         "Jours de maladie, uniquement si vous les saisissez. Ce sont des informations sur votre santé. Elles servent seulement à votre propre suivi et ne figurent ni dans le PDF, ni dans le widget, ni dans les notifications, ni dans le calendrier de votre téléphone.",
-        "Contacts : nom, fonction, numéro de téléphone et adresse e-mail des employeurs, interlocuteurs et destinataires, ainsi que les unités et les dates limites de remise.",
+        "Contacts : nom, fonction, numéro de téléphone et adresse e-mail des employeurs, interlocuteurs et destinataires, ainsi que les unités et les dates limites de remise. Pour les employeurs, aussi ton matricule, le service, la mission et les indications exigées sur la feuille.",
         "Pointage et envoi : début et pauses d’un pointage en cours, et à quel moment vous avez envoyé quelle feuille d’heures à quelle adresse.",
         "Frais et photos : date, motif, montant et devise d’une dépense, photos de justificatifs, du travail réalisé et de feuilles papier, ainsi que vos légendes.",
         "Équipe : noms et horaires des personnes que vous inscrivez sur une feuille d’heures commune.",
@@ -124,7 +124,8 @@
         "Lors du partage, l’app remet le PDF terminé à l’app que vous choisissez, par exemple une messagerie ou WhatsApp. À l’impression, il est transmis au service d’impression de votre appareil. À partir de là, les conditions du fournisseur concerné et du destinataire s’appliquent.",
         "Si vous envoyez par e-mail, l’app ouvre votre messagerie avec le destinataire, l’objet, le texte et le PDF. C’est à vous d’envoyer l’e-mail. L’app n’a pas accès à votre boîte aux lettres et ne lit aucun e-mail.",
         "L’exemplaire pour le lieu de travail ne contient ni trajet, ni absence du domicile, ni matricule, ni immatriculation, ni frais, ni photos. L’exemplaire pour l’entreprise les contient. Si une équipe figure sur la feuille, les deux exemplaires contiennent ses noms et horaires.",
-        "« Sauvegarder les données » crée un fichier avec toutes les saisies, signatures et photos. Il n’est pas chiffré. Conservez-le dans un endroit de confiance. Il n’est protégé que si vous définissez un mot de passe lors de la sauvegarde."
+        "« Sauvegarder les données » crée un fichier avec toutes les saisies, signatures et photos. Il n’est pas chiffré. Conservez-le dans un endroit de confiance. Il n’est protégé que si vous définissez un mot de passe lors de la sauvegarde.",
+        "« Exporter les heures pour {lohnApp} » crée un fichier pour notre application de vérification de la paie. Il contient pour chaque service la date, les heures, les pauses, le nom du service, le lieu, le fuseau horaire et l’entreprise, ainsi qu’un identifiant fait de caractères sans signification, grâce auquel l’autre application reconnaît le service. Votre nom, les signatures, les photos, les remarques et les données de l’équipe n’y figurent pas. Ce fichier n’est pas chiffré non plus. Vous décidez vous-même où vous l’envoyez."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "Vous obtenez l’app via l’App Store d’Apple ou Google Play. Lors du téléchargement, du paiement et de la mise à jour, l’exploitant concerné traite des données comme votre compte client, vos données de paiement et l’heure. Il en est lui-même responsable. Les politiques de confidentialité d’Apple (apple.com/legal/privacy) et de Google (policies.google.com/privacy) s’appliquent.",
         "Les exploitants nous fournissent des rapports de vente et nous pouvons consulter, pour chaque commande, des indications comme le numéro, l’heure, le montant et le pays, par exemple pour un remboursement. Nous ne recevons pas de données de paiement comme des numéros de compte ou de carte. Les bases juridiques sont l’art. 6, par. 1, point b) RGPD (contrat) et point c) RGPD (obligations fiscales).",
         "Si vous avez autorisé sur votre appareil le partage de données de diagnostic avec les développeurs d’apps, Apple et Google nous fournissent des rapports de plantage. Ils contiennent des informations techniques comme le modèle de l’appareil et la version du système d’exploitation, mais aucune feuille d’heures. La base juridique est notre intérêt légitime à proposer une app sans erreurs (art. 6, par. 1, point f) RGPD). Vous pouvez désactiver ce partage à tout moment dans les réglages de votre appareil.",
-        "Si vous notez l’app, vous déposez votre avis chez Apple ou Google. La fenêtre prévue à cet effet peut apparaître d’elle-même après le partage d’une feuille d’heures signée. L’app ne sait pas si vous l’avez remplie. Nous pouvons lire les avis publiés et y répondre, comme tout le monde."
+        "Si vous notez l’app, vous déposez votre avis chez Apple ou Google. La fenêtre prévue à cet effet peut apparaître d’elle-même une fois, lorsque vous ouvrez les archives plus tard. Vous pouvez désactiver cela dans les réglages. L’app ne sait pas si vous l’avez remplie. Nous pouvons lire les avis publiés et y répondre, comme tout le monde."
       ]
     },
     {

@@ -224,6 +224,14 @@
           [
             "Para quais profissões o app foi pensado?",
             "Para todos que precisam ter suas horas confirmadas em locais diferentes. Em “Ajustes”, você escolhe o seu setor e os campos adequados são ativados. Cada campo pode ser alterado separadamente."
+          ],
+          [
+            "Posso salvar uma semana típica?",
+            "Sim. Abra uma folha de ponto e toque em “Salvar como semana modelo”. Só são copiados horários, intervalos e locais de trabalho, nunca assinaturas ou comprovantes. Em “Escala” › “Semanas modelo” você usa a semana de novo. Os horários só contam como trabalhados quando você os confere."
+          ],
+          [
+            "Como percebo se falta algo na folha?",
+            "Toque em “Conferir a semana” na folha de ponto. Ali aparecem dados que faltam, horários duplicados e diferenças em relação ao plano. O que a sua empresa exige você informa em “Ajustes” › “Contatos e favoritos”, no cadastro do empregador."
           ]
         ]
       ],

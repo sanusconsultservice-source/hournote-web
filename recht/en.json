@@ -72,9 +72,9 @@
         "Profile: name, job title, company, phone number, staff number and vehicle registration.",
         "Workplaces: name, address, phone number, department or cost centre, contact person and position, time zone and distance.",
         "Timesheets: date, start, end and breaks, name of the shift, notes and the fields you switch on, such as travel distance, travel time, on-call time, job, work done and materials.",
-        "Shift plan and leave: planned shifts with times and workplace, days off, holidays, time off in lieu, your own types of absence, your holiday entitlement and your notes on them.",
+        "Shift plan and leave: planned shifts with times and workplace, days off, holidays, time off in lieu, your own types of absence, your holiday entitlement and your notes on them. This also includes saved week templates.",
         "Sick days only if you enter them. These are details about your health. They serve only your own overview and appear neither in the PDF nor in the widget, in notifications or in your phone's calendar.",
-        "Contacts: name, role, phone number and email address of employers, contact persons and recipients, plus departments and submission deadlines.",
+        "Contacts: name, role, phone number and email address of employers, contact persons and recipients, plus departments and submission deadlines. For employers, also your personnel number, department, job and which details they require on the timesheet.",
         "Time recording and sending: start and breaks of a running recording, and when you sent which timesheet to which address.",
         "Expenses and photos: date, purpose, amount and currency of an expense, photos of receipts, of your work and of paper timesheets, and your captions.",
         "Team: names and working hours of the people you put on a shared timesheet.",
@@ -124,7 +124,8 @@
         "When you share, the app hands the finished PDF to the app you choose, for example an email app or WhatsApp. When you print, it goes to your device's print service. From then on the terms of that provider and of the recipient apply.",
         "When you send by email, the app opens your email program with recipient, subject, text and PDF. You have to send it yourself. The app has no access to your mailbox and does not read any emails.",
         "The copy for the workplace contains no travel distance, time away, staff number, vehicle registration, expenses or photos. The copy for your company includes them. If there is a team on the timesheet, both copies contain its names and working hours.",
-        "“Back up data” creates a file with all entries, signatures and photos. It is not encrypted. Keep it in a place you trust. It is only protected if you set a password when backing up."
+        "“Back up data” creates a file with all entries, signatures and photos. It is not encrypted. Keep it in a place you trust. It is only protected if you set a password when backing up.",
+        "“Export hours for {lohnApp}” creates a file for our app for checking pay. For each shift it contains the date, times, breaks, name of the shift, workplace, time zone and company, plus an identifier made of meaningless characters by which the other app recognises the shift. Your name, signatures, photos, notes and team details are not included. This file is not encrypted either. You decide where it goes."
       ]
     },
     {
@@ -149,7 +150,7 @@
         "You get the app from Apple's App Store or from Google Play. When you download, pay and update, the store operator processes data such as your customer account, payment details and time. The operator is responsible for this. The privacy policies of Apple (apple.com/legal/privacy) and Google (policies.google.com/privacy) apply.",
         "The operators give us sales reports, and we can see details of individual orders such as order number, time, amount and country, for example to handle a refund. We do not receive payment details such as account or card numbers. The legal bases are Art. 6 (1) (b) GDPR (contract) and (c) GDPR (tax obligations).",
         "If you have allowed your device to share diagnostic data with app developers, Apple and Google provide us with crash reports. They contain technical details such as device model and operating system version, but no timesheets. The legal basis is our legitimate interest in an app that works properly (Art. 6 (1) (f) GDPR). You can switch this off in your device settings at any time.",
-        "If you rate the app, you submit your review to Apple or Google. The window for this may appear by itself after you share a signed timesheet. The app does not learn whether you completed it. We can read and answer published reviews like everyone else."
+        "If you rate the app, you submit your review to Apple or Google. The window for this may appear by itself once, when you open the archive later. You can turn this off in the settings. The app does not learn whether you completed it. We can read and answer published reviews like everyone else."
       ]
     },
     {

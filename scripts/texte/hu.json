@@ -224,6 +224,14 @@
           [
             "Milyen foglalkozásoknak készült az alkalmazás?",
             "Mindenkinek, aki változó helyeken igazoltatja az óráit. A „Beállítások” alatt válassza ki az ágazatát, és bekapcsolnak a megfelelő mezők. Minden mező külön is módosítható."
+          ],
+          [
+            "Elmenthetek egy tipikus hetet?",
+            "Igen. Nyiss meg egy munkaidőlapot, és koppints erre: „Mentés mintahétként”. Csak az idők, szünetek és munkahelyek kerülnek át, aláírás vagy bizonylat soha. A „Műszakbeosztás” › „Mintahetek” alatt írod be újra a hetet. Az idők csak akkor számítanak ledolgozottnak, ha ellenőrizted őket."
+          ],
+          [
+            "Honnan tudom, ha valami hiányzik a lapról?",
+            "Koppints a munkaidőlapon erre: „Hét ellenőrzése”. Itt látod a hiányzó adatokat, a dupla időket és az eltéréseket a tervtől. A cég előírásait a „Beállítások” › „Kapcsolatok, kedvencek” alatt, a munkáltatónál adod meg."
           ]
         ]
       ],
