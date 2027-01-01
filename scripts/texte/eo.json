@@ -1,0 +1,366 @@
+{
+  "name": "Esperanto",
+  "ort": "eo_PL",
+  "untertitel": "Horfolioj, subskribitaj surloke",
+  "zumInhalt": "Iri al la enhavo",
+  "sprache": "Lingvo",
+  "menue": "Paĝoj",
+  "nav": {
+    "start": "Komenco",
+    "support": "Helpo",
+    "datenschutz": "Privateco",
+    "impressum": "Eldonaj informoj",
+    "agb": "Ĝeneralaj kondiĉoj"
+  },
+  "start": {
+    "titel": "HourNote: plenigu horfolion, subskribigu ĝin kaj sendu ĝin kiel PDF",
+    "beschreibung": "HourNote estas la horfolia aplikaĵo por vi, kiu laboras en ŝanĝiĝantaj lokoj. Enskribu horojn, subskribigu ilin surloke kaj kunhavigu la PDF. 9,99 € unufoje, sen abono.",
+    "h1": "Via horfolio, tuj subskribita",
+    "lead": "Enskribu viajn horojn, subskribigu ilin sur la telefono kaj sendu la finitan folion kiel PDF. Por vi, kiu laboras en ŝanĝiĝantaj lokoj.",
+    "kurz": [
+      "9,99 € unufoje, sen abono",
+      "La unua horfolio estas senpaga",
+      "Datumoj sur via telefono, neniu konto"
+    ],
+    "bilder": {
+      "start": "Komenca paĝo kun la horoj de ĉi tiu semajno",
+      "zettel": "Horfolio kun la tagoj kaj la sumo de la semajno",
+      "unterschrift": "Subskribo per la fingro",
+      "vorschau": "Antaŭrigardo de la finita PDF"
+    },
+    "bilderHinweis": "Bildoj el la aplikaĵo. Ĉiuj nomoj kaj horoj estas inventitaj.",
+    "wegTitel": "Kiel ĝi funkcias",
+    "weg": [
+      [
+        "Enskribi",
+        "Komenco, fino kaj paŭzo sufiĉas. Samajn tagojn vi plenigas samtempe, kaj la aplikaĵo sumigas la horojn, ankaŭ ĉe noktaj deĵoroj. “Kontroli la semajnon” montras al vi, kio mankas antaŭ la subskribo."
+      ],
+      [
+        "Subskribigi",
+        "Vi kaj la laborloko subskribas per la fingro sur la telefono. Poste la horfolio estas ŝlosita."
+      ],
+      [
+        "Sendi",
+        "Sendu la PDF per retpoŝto aŭ WhatsApp aŭ presu ĝin. Via propra ekzemplero restas en la arkivo."
+      ]
+    ],
+    "kannTitel": "Kion povas HourNote",
+    "kann": [
+      [
+        "orte",
+        "Pluraj laborlokoj",
+        "Enskribu ĉiun lokon unufoje kaj uzu ĝin ree kaj ree. Semajno kun pluraj lokoj eniras unu komunan horfolion aŭ plurajn."
+      ],
+      [
+        "felder",
+        "Por ĉiuj branĉoj",
+        "Flegado, konstruado, tekniko, purigado, gardado kaj pli: ŝaltu nur la kampojn, kiujn vi bezonas, ekzemple mendon, materialon aŭ vojaĝtempon."
+      ],
+      [
+        "zwei",
+        "Du ekzempleroj",
+        "Via firmao ricevas ĉiujn informojn. La laborloko ricevas folion sen veturita distanco, persona numero, registra numero, elspezoj kaj fotoj."
+      ],
+      [
+        "belege",
+        "Elspezoj kaj fotoj",
+        "Elspezoj kun foto de la kvitanco kaj fotoj de la farita laboro eniras la PDF por via firmao."
+      ],
+      [
+        "team",
+        "Teama folio",
+        "Unu folio por pluraj personoj en la sama loko, ekzemple sur konstruejo."
+      ],
+      [
+        "ueber",
+        "Kromhoroj kaj krompagoj",
+        "Enskribu la kontraktajn horojn kaj la krompagojn el via kontrakto. La aplikaĵo tiam kalkulas kromhorojn kaj horojn kun krompago."
+      ],
+      [
+        "monat",
+        "Monato kaj jaro",
+        "Kontraktaj horoj, kromhoroj, noktaj, dimanĉaj kaj festotagaj horoj kun diagramo. Tiel estas facile kompari ilin kun la salajrofolio."
+      ],
+      [
+        "glocke",
+        "Memorigoj",
+        "Se vi volas, via telefono memorigas vin pri la sekva deĵoro, pri mankantaj horoj kaj subskriboj kaj pri limdatoj por liveri."
+      ],
+      [
+        "papier",
+        "Ankaŭ sur papero",
+        "Presu malplenan horfolion kaj plenigu ĝin mane. Plenigitan paperan folion vi povas konservi kiel foton."
+      ]
+    ],
+    "planTitel": "Plani, mezuri, havi superrigardon",
+    "plan": [
+      [
+        "zeit",
+        "Tempomezurado",
+        "Komenco, paŭzo kaj fino per unu tuŝeto. Kuranta mezurado daŭras, ankaŭ kiam vi fermas la aplikaĵon."
+      ],
+      [
+        "plan",
+        "Plano",
+        "Propraj specoj de deĵoro kun koloro kaj mallongigo. Tagojn kaj tutajn semajnojn vi kopias kun antaŭrigardo, kaj la plano antaŭplenigas novajn horfoliojn. Tipan semajnon vi povas konservi kiel ŝablonon kaj poste denove enskribi."
+      ],
+      [
+        "urlaub",
+        "Ferioj kaj libertempo",
+        "Via rajto je ferioj, transportitaj tagoj kaj la resto en unu loko. Krome libertempo por kromhoroj kaj propraj specoj de foresto."
+      ],
+      [
+        "kalender",
+        "En la kalendaro",
+        "Se vi volas, viaj deĵoroj aperas ankaŭ en la kalendaro de via telefono. Se vi ŝanĝas deĵoron, ankaŭ la evento ŝanĝiĝas."
+      ],
+      [
+        "widget",
+        "Sur la hejmekrano",
+        "La fenestraĵo montras la sekvan deĵoron, la horojn de ĉi tiu semajno kaj kiom mankas ĝis la kontraktaj horoj."
+      ],
+      [
+        "versand",
+        "Rapide sendita",
+        "Ricevanto, temo kaj teksto estas konservitaj. Vi ankoraŭfoje vidas la PDF kaj la ricevanton kaj mem konfirmas ĉiun sendon."
+      ]
+    ],
+    "datenTitel": "Viaj datumoj restas sur via telefono",
+    "datenText": "Neniu konto, neniu nia servilo, neniu reklamo kaj neniu spurado. Ni ne povas vidi viajn datumojn. La telefonon forlasas nur tio, kion vi mem kunhavigas, presas aŭ sekurkopias.",
+    "datenLink": "Legi la deklaron pri privateco",
+    "preisTitel": "9,99 € unufoje, sen abono",
+    "frei": "Senpaga",
+    "freiPunkte": [
+      "Via unua horfolio, kun subskriboj kaj PDF",
+      "Unu malplena horfolio por presi",
+      "Deĵorplano, superrigardoj kaj sekurkopio",
+      "Vidi, ŝanĝi, kunhavigi kaj forigi viajn enskribojn"
+    ],
+    "voll": "Plena versio",
+    "preis": "9,99 €",
+    "einmalig": "unufoje",
+    "vollPunkte": [
+      "Tiom da horfolioj, kiom vi volas",
+      "Tiom da laborlokoj en semajno, kiom vi volas",
+      "Tiom da malplenaj horfolioj por presi, kiom vi volas",
+      "Unu pago, neniu abono"
+    ],
+    "preisFuss": "Prezo en Germanio. En aliaj landoj ĝi povas esti alia. La precizan prezon la vendejo montras al vi antaŭ la aĉeto.",
+    "mehr": "Oftaj demandoj kaj kontakto"
+  },
+  "support": {
+    "titel": "Helpo pri HourNote",
+    "beschreibung": "Helpo pri HourNote: oftaj demandoj pri aĉeto, uzado kaj sekurkopio, kaj kontaktaj informoj.",
+    "h1": "Helpo",
+    "lead": "Ĉi tie vi trovas respondojn al oftaj demandoj. Se via mankas, skribu al ni.",
+    "rolle": "Fondinto · Sanus Consult",
+    "motivation": "Mi scias el propra sperto, kiel ĝene estas dependi de la paperaj folioj de la firmao. Foje ne estis iuj, foje mi unue devis serĉi ilin. Tial mi konas la malfortajn punktojn el unua mano. Jen kial mi kreis HourNote.",
+    "email": "Retpoŝto",
+    "telefon": "Telefono",
+    "land": "Germanio",
+    "hinweis": "Ĉe eraroj helpas al ni la modelo de via aparato, la versio de la operaciumo kaj mallonga priskribo, kiam la eraro okazas. Bonvolu ne sendi al ni plenigitajn horfoliojn.",
+    "faqTitel": "Oftaj demandoj",
+    "faq": [
+      [
+        "Aĉeto kaj prezo",
+        [
+          [
+            "Kiom kostas HourNote?",
+            "HourNote kostas 9,99 € unufoje. Vi pagas unufoje kaj poste uzas la plenan version sen pliaj kostoj. Ĝi ne estas abono. Unue vi povas senpage provi la aplikaĵon. La prezo validas por Germanio. En aliaj landoj ĝi povas esti alia, kaj la vendejo montras ĝin al vi antaŭ la aĉeto."
+          ],
+          [
+            "Kio estas senpaga?",
+            "La elŝuto, via unua horfolio kaj unu malplena horfolio por presi. La unua horfolio validas por unu semajno ĉe unu laborloko, kun subskriboj kaj PDF."
+          ],
+          [
+            "Kion mi plu povas uzi sen aĉeto?",
+            "Ĉion, kion vi enskribis, vi ĉiam povas vidi, ŝanĝi, kunhavigi, sekurkopii kaj forigi. Ankaŭ la deĵorplano, ferioj, statistiko, memorigoj, kalendaro kaj fenestraĵo restas senpagaj. La plenan version vi bezonas por ĉiu plia horfolio, ankaŭ por dua laborloko en la sama semajno, kaj por pliaj malplenaj horfolioj por presi."
+          ],
+          [
+            "Mi havas novan telefonon. Ĉu mi devas denove aĉeti?",
+            "Ne, se vi uzas la saman konton en la sama vendejo. Malfermu “Agordoj” › “Plena versio” kaj tuŝetu “Restaŭri aĉeton”. Inter Apple kaj Google aĉetoj ne estas transigeblaj."
+          ],
+          [
+            "Kiel mi ricevas mian monon reen?",
+            "La aĉeton prizorgas la vendejo. Tial bonvolu peti repagon ĉe Apple sub reportaproblem.apple.com aŭ en via konto de Google Play. Se tio ne funkcias, skribu al ni."
+          ]
+        ]
+      ],
+      [
+        "Horfolioj kaj subskribo",
+        [
+          [
+            "Kiel la laborloko subskribas?",
+            "Mallonge donu vian telefonon. La persono enskribas sian nomon kaj subskribas per fingro. Se via laborloko subskribas nur sur papero, presu la horfolion kaj poste metu ĝin en la arkivon per “Subskribita sur papero”."
+          ],
+          [
+            "Ĉu mia firmao akceptas subskribon sur telefono?",
+            "Tion decidas via firmao, do plej bone demandu antaŭ la unua deĵoro. Se ĝi postulas subskribon sur papero, vi povas presi ĉiun horfolion."
+          ],
+          [
+            "Ĉu mi ankoraŭ povas ŝanĝi subskribitan horfolion?",
+            "Jes, per “Ŝanĝi”. La subskribita versio restas konservita. Vi komencas novan, kiun ambaŭ flankoj devas denove subskribi. Tiel la subskribo ĉiam kongruas kun la horoj sur la horfolio."
+          ],
+          [
+            "Kiel la aplikaĵo kalkulas noktajn deĵorojn kaj paŭzojn?",
+            "Se la fino estas pli frua ol la komenco, la deĵoro daŭras trans noktomezo. Ĝi kalkuliĝas en la tago, en kiu ĝi komenciĝis. Paŭzojn vi enskribas kiel daŭron aŭ kun horoj, kaj ili estas subtrahataj."
+          ],
+          [
+            "Ĉu la aplikaĵo kalkulas kromhorojn kaj krompagojn?",
+            "Jes, per la valoroj, kiujn vi mem enskribas el via kontrakto aŭ kolektiva kontrakto. La aplikaĵo proponas neniujn valorojn kaj ne kontrolas ilin. Ĝi kalkulas horojn, ne monon. Nenio el tio aperas en la PDF; la superrigardo estas nur por vi."
+          ],
+          [
+            "Ĉu mi povas foti paperan horfolion?",
+            "Jes. Vi metas la foton ĉe la ĝusta semajno kaj laborloko. La aplikaĵo ne legas ĝin. Enskribu la horojn mem, por ke la sumo kaj la monata superrigardo ĝustu."
+          ],
+          [
+            "Kiel mi sendas horfoliojn per retpoŝto?",
+            "Sub “Semajno” › “Sendi per retpoŝto”. Elektu horfoliojn kaj ricevanton, kaj antaŭ la sendo vi vidas, kio iras al kiu. Poste malfermiĝas via retpoŝta programo; la retmesaĝon vi sendas mem. Ricevantojn vi konservas sub “Agordoj” › “Kontaktoj”."
+          ],
+          [
+            "Ĉu mi devas ĉiusemajne denove enskribi ĉion?",
+            "Ne. La aplikaĵo proponas viajn kutimajn laborlokojn, deĵorojn kaj paŭzojn. Nenio estas enskribata, antaŭ ol vi tuŝetas la proponon. Kion vi ofte uzas, tion marku per stelo sub “Kontaktoj”, kaj ĝi aperos unue en ĉiu elekto."
+          ],
+          [
+            "Por kiuj profesioj estas la aplikaĵo?",
+            "Por ĉiuj, kiuj devas konfirmigi siajn horojn en ŝanĝiĝantaj lokoj. Elektu vian branĉon en “Agordoj”, kaj la taŭgaj kampoj estos ŝaltitaj. Ĉiun kampon vi povas ankaŭ ŝanĝi unuope."
+          ],
+          [
+            "Ĉu mi povas konservi tipan semajnon?",
+            "Jes. Malfermu horfolion kaj tuŝetu “Konservi kiel ŝablonan semajnon”. Estas transprenataj nur horoj, paŭzoj kaj laborlokoj, neniam subskriboj aŭ kvitancoj. Sub “Plano” › “Ŝablonaj semajnoj” vi denove enskribas la semajnon. La horoj validas kiel laboritaj nur, kiam vi kontrolis ilin."
+          ],
+          [
+            "Kiel mi rimarkas, ĉu io mankas sur la horfolio?",
+            "Tuŝetu “Kontroli la semajnon” en la horfolio. Ĝi montras mankantajn informojn, interkovrajn tempojn kaj diferencojn de la plano. Kion postulas via firmao, tion vi enskribas sub “Agordoj” › “Kontaktoj” ĉe la dunganto."
+          ]
+        ]
+      ],
+      [
+        "Deĵorplano kaj tempomezurado",
+        [
+          [
+            "Kiel funkcias la deĵorplano?",
+            "Malfermu “Plano” sur la komenca paĝo kaj enskribu viajn deĵorojn. Per “Kopii tagojn” vi kopias tagojn, semajnojn aŭ tutan ritmon, laŭvole plurfoje. La aplikaĵo uzas la planon por antaŭplenigi novajn horfoliojn. Se tago okazis alimaniere, simple ŝanĝu ĝin."
+          ],
+          [
+            "Ĉu la aplikaĵo povas mezuri mian labortempon dum la laboro?",
+            "Jes, per “Registri tempon” sur la komenca paĝo. Tuŝetu ĉe la komenco, ĉe paŭzoj kaj ĉe la fino. La tempo plu kalkuliĝas, eĉ se vi fermas la aplikaĵon aŭ restartigas la telefonon. Fine vi kontrolas ĉion kaj transprenas ĝin en la horfolion."
+          ],
+          [
+            "Kiel mi sekvas miajn feriojn?",
+            "Malfermu “Ferioj kaj libertempo” en “Plano” kaj enskribu vian rajton. La aplikaĵo kalkulas, kio restas. La rajton vi trovas en via kontrakto; la aplikaĵo ne proponas ĝin."
+          ],
+          [
+            "Kiu vidas tion, kiam mi enskribas malsantagojn?",
+            "Nur vi. La informo estas nedeviga kaj aperas nek en la PDF nek en la fenestraĵo nek en la kalendaro."
+          ],
+          [
+            "Kiel miaj deĵoroj venas en la kalendaron de mia telefono?",
+            "Ŝaltu tion sub “Agordoj” › “Kalendaro de via telefono” kaj elektu kalendaron. Se vi ŝanĝas deĵoron en la aplikaĵo, ankaŭ la evento ŝanĝiĝas. Ŝanĝoj faritaj en la kalendaro ne revenas en la aplikaĵon. Se via kalendaro estas sinkronigata kun konto, ekzemple ĉe Apple aŭ Google, la deĵoroj venas ankaŭ tien."
+          ],
+          [
+            "Ĉu ekzistas fenestraĵo?",
+            "Jes, por iPhone kaj Android. Tenu la fingron sur la hejmekrano kaj elektu HourNote inter la fenestraĵoj. Ĝi montras vian sekvan deĵoron kaj la horojn de la semajno. Ankaŭ kiu rigardas vian hejmekranon, tiu povas vidi tion. La laborloko estas videbla en la fenestraĵo nur, se vi ŝaltas tion."
+          ],
+          [
+            "Ĉu mi povas ricevi miajn horojn kiel tabelon?",
+            "Jes. Malfermu “Statistiko” kaj tuŝetu “Kunhavigi kiel tabelon”. La tabelo estas malfermebla en programoj kiel Excel kaj Numbers kaj enhavas ĉiun deĵoron."
+          ]
+        ]
+      ],
+      [
+        "Datumoj kaj sekurkopio",
+        [
+          [
+            "Ĉu miaj datumoj restas sur la telefono?",
+            "Jes. Viaj enskriboj estas sur via telefono kaj ne estas sendataj al ni. Ne ekzistas konto kaj neniu nia servilo, do ni ne povas vidi ilin. Pludonata estas nur tio, kion vi mem kunhavigas, presas aŭ sekurkopias. Se via telefono uzas la aparatan sekurkopion de Apple aŭ Google, viaj enskriboj povas esti inkluzivitaj en ĝi."
+          ],
+          [
+            "Ĉu mi povas ŝlosi la aplikaĵon?",
+            "Jes. Ŝaltu en “Agordoj” Face ID, Touch ID, fingrospuron aŭ la kodon de via aparato. La aplikaĵo tiam petas ĝin ĉe la malfermo kaj post paŭzo."
+          ],
+          [
+            "Kiel mi sekurkopias miajn horfoliojn?",
+            "Tuŝetu “Fari sekurkopion” en “Agordoj” kaj konservu la dosieron en loko, kiun vi fidas. La dosiero ne estas ĉifrita kaj enhavas ankaŭ subskribojn kaj fotojn. Ĝi estas protektita nur, se vi difinas pasvorton ĉe la sekurkopiado."
+          ],
+          [
+            "Kiel mi transiras al nova telefono?",
+            "Sekurkopiu viajn datumojn sur la malnova aparato, transigu la dosieron al la nova kaj tuŝetu tie “Restaŭri sekurkopion” en “Agordoj”. Se vi havas la plenan version, unue restaŭru tie vian aĉeton. Alie revenas nur la senpaga horfolio."
+          ],
+          [
+            "Kio okazas, se mi forigas la aplikaĵon?",
+            "Ankaŭ viaj enskriboj tiam estas forigitaj de la aparato. Unue faru sekurkopion."
+          ]
+        ]
+      ],
+      [
+        "Aparatoj kaj lingvoj",
+        [
+          [
+            "Sur kiuj aparatoj funkcias HourNote?",
+            "iPhone kaj iPad kun versio 16 de la operaciumo aŭ pli nova kaj Android-aparatoj kun Android 8 aŭ pli nova."
+          ],
+          [
+            "Ĉu mi povas pligrandigi la tekston?",
+            "Jes, en la agordoj de via aparato sub ekrano aŭ alirebleco. La aplikaĵo sekvas tiun grandecon."
+          ],
+          [
+            "Mi ne ricevas memorigojn. Kial?",
+            "Ŝaltu ilin sub “Agordoj” › “Memorigoj” kaj permesu sciigojn por la aplikaĵo en la agordoj de via aparato. Energiŝpara reĝimo povas prokrasti ilin."
+          ],
+          [
+            "En kiuj lingvoj ekzistas HourNote?",
+            "En 98 lingvoj, la samaj kiel sur ĉi tiu retejo. La lingvon de la PDF vi elektas sendepende de la lingvo de la aplikaĵo."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Por kiuj profesioj estas la aplikaĵo?",
+      "Por ĉiuj, kiuj devas konfirmigi siajn horojn en ŝanĝiĝantaj lokoj. Elektu vian branĉon en “Agordoj”, kaj la taŭgaj kampoj estos ŝaltitaj. Ĉiun kampon vi povas ankaŭ ŝanĝi unuope."
+    ],
+    "krank": [
+      "Kiu vidas tion, kiam mi enskribas malsantagojn?",
+      "Nur vi. La informo estas nedeviga kaj aperas nek en la PDF nek en la fenestraĵo nek en la kalendaro."
+    ],
+    "widgetOrt": "La laborloko estas videbla en la fenestraĵo nur, se vi ŝaltas tion."
+  },
+  "datenschutz": {
+    "titel": "Deklaro pri privateco de HourNote",
+    "beschreibung": "Deklaro pri privateco de la aplikaĵo HourNote kaj de ĉi tiu retejo.",
+    "h1": "Deklaro pri privateco",
+    "lead": "Validas por la aplikaĵo HourNote kaj por ĉi tiu retejo."
+  },
+  "impressum": {
+    "titel": "Eldonaj informoj de HourNote",
+    "beschreibung": "Eldonaj informoj de la aplikaĵo HourNote kaj de ĉi tiu retejo.",
+    "h1": "Eldonaj informoj",
+    "lead": "Validas por la aplikaĵo HourNote kaj por ĉi tiu retejo."
+  },
+  "agb": {
+    "titel": "HourNote: Ĝeneralaj kondiĉoj",
+    "beschreibung": "HourNote: Senpaga uzo kaj plena versio, Aĉeto kaj pago, Instruo pri retiriĝo, Modela formularo por retiriĝo.",
+    "h1": "Ĝeneralaj kondiĉoj"
+  },
+  "webDatenschutz": {
+    "titel": "Ĉi tiu retejo",
+    "absaetze": [
+      "La retejo estas ĉe GitHub Pages, servo de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Kiam vi malfermas paĝon, GitHub traktas en siaj servilaj protokoloj teknike necesajn informojn, interalie vian IP-adreson, la tempon, la malfermitan paĝon, la retumilon kaj la operaciumon.",
+      "Tio necesas, por ke la retejo estu atingebla kaj sekura. La jura bazo estas nia legitima intereso pri tio (Art. 6 al. 1 lit. f GDPR). Ni havas neniun influon sur tio, kiom ampleksaj estas ĉi tiuj protokoloj kaj kiom longe ili estas konservataj. Datumoj povas esti transdonataj al Usono. Pli pri tio estas en la deklaro pri privateco de GitHub (docs.github.com/site-policy).",
+      "La retejo metas neniujn kuketojn, ne mezuras vizitojn kaj ŝargas neniujn tiparojn, bildojn aŭ skriptojn de aliaj provizantoj. Nur kiam vi tuŝetas ligilon al fremda retejo, validas la reguloj de tiu."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Ligiloj",
+    "absaetze": [
+      "Ĉi tiu retejo enhavas ligilojn al retejoj de aliaj provizantoj. Pri la tiea enhavo ili mem respondecas. Kiam la ligiloj estis metitaj, ne estis signoj de leĝrompoj. Se ni ekscias pri iu, ni forigas la ligilon."
+    ]
+  },
+  "fehlt": {
+    "titel": "Paĝo ne trovita",
+    "text": "Ĉi tiu paĝo ne ekzistas aŭ ne plu ekzistas.",
+    "link": "Al la komenca paĝo"
+  },
+  "storeApple": "Elŝuti HourNote el la App Store",
+  "storeGoogle": "Elŝuti HourNote el Google Play"
+}

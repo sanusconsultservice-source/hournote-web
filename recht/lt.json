@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Duomenys pagal § 5 DDG (Vokietijos skaitmeninių paslaugų įstatymas)",
+      "absaetze": [
+        "{firma}\nSavininkas: {inhaber}\n{strasse}\n{ort}\nVokietija"
+      ]
+    },
+    {
+      "titel": "Kontaktai",
+      "absaetze": [
+        "Telefonas: {telefon}\nEl. paštas: {email}"
+      ]
+    },
+    {
+      "titel": "Pridėtinės vertės mokestis",
+      "absaetze": [
+        "PVM mokėtojo kodas pagal Vokietijos apyvartos mokesčio įstatymo § 27 a: {ustId}"
+      ]
+    },
+    {
+      "titel": "Atsakingas už turinį pagal § 18 2 d. MStV (Vokietijos valstybinė žiniasklaidos sutartis)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Vartotojų ginčų sprendimas",
+      "absaetze": [
+        "Nesame nei įpareigoti, nei pasirengę dalyvauti ginčų sprendimo procedūrose vartotojų ginčų sprendimo institucijoje."
+      ]
+    },
+    {
+      "titel": "Atsakomybė už turinį",
+      "absaetze": [
+        "Šios programėlės turinys parengtas kruopščiai. Vis dėlto negalime garantuoti, kad jis teisingas, išsamus ir naujausias.",
+        "{app} padeda užfiksuoti ir sudėti darbo laiką. Programėlė nepakeičia teisinės ar mokesčių konsultacijos. Patikrinkite savo duomenis prieš pasirašydami ar perduodami darbo laiko lapą."
+      ]
+    },
+    {
+      "titel": "Autorių teisės",
+      "absaetze": [
+        "Šios programėlės tekstus, vaizdus ir programos kodą saugo Vokietijos autorių teisė. Norint juos dauginti, apdoroti ir platinti už autorių teisės ribų, reikia raštiško teikėjo sutikimo. Jūsų pačių darbo laiko lapai priklauso jums, ir galite juos naudoti kaip norite."
+      ]
+    },
+    {
+      "titel": "Būklė",
+      "absaetze": [
+        "2026 m. gruodis. Jei kalbų versijos skiriasi, galioja versija vokiečių kalba, nebent privalomosios teisės normos nustato kitaip."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Trumpai",
+      "absaetze": [
+        "{app} jūsų darbo laiko lapus išsaugo jūsų įrenginyje. Nėra paskyros, ir programėlei neturime serverio. Jūsų įrašų matyti negalime.",
+        "Perduodama tik tai, ką patys bendrinate, spausdinate ar įrašote į atsarginę kopiją. Programėlėje nėra nei reklamos, nei analitikos."
+      ]
+    },
+    {
+      "titel": "Duomenų valdytojas",
+      "absaetze": [
+        "{firma}\nSavininkas: {inhaber}\n{strasse}\n{ort}\nVokietija\nTelefonas: {telefon}\nEl. paštas: {email}",
+        "Esame atsakingi už tvarkymą, kurį atliekame patys, pvz., kai atsiunčiate mums el. laišką. Įrašai programėlėje yra tik jūsų rankose."
+      ]
+    },
+    {
+      "titel": "Kokie duomenys yra programėlėje",
+      "absaetze": [
+        "Programėlė išsaugo tik tai, ką įvedate. Visi duomenys savanoriški. Darbo laiko lapui reikia bent vardo, darbo vietos ir darbo laiko.",
+        "Profilis: vardas ir pavardė, pareigos, įmonė, telefono numeris, darbuotojo numeris ir automobilio numeris.",
+        "Darbo vietos: pavadinimas, adresas, telefono numeris, skyrius ar išlaidų centras, kontaktinis asmuo ir pareigos, laiko juosta ir atstumas.",
+        "Darbo laiko lapai: data, pradžia, pabaiga ir pertraukos, pamainos pavadinimas, pastabos ir laukai, kuriuos įjungiate, pvz., kelionės atstumas, kelionės laikas, budėjimas, užsakymas, atliktas darbas ir medžiagos.",
+        "Pamainų grafikas ir atostogos: suplanuotos pamainos su laikais ir darbo vieta, laisvos dienos, atostogos, laisvas laikas už viršvalandžius, jūsų pačių neatvykimo rūšys, jums priklausančios atostogos ir jūsų pastabos prie jų. Čia įeina ir išsaugoti savaičių šablonai.",
+        "Nedarbingumo dienos tik tada, jei jas įvedate. Tai duomenys apie jūsų sveikatą. Jie skirti tik jūsų apžvalgai ir nerodomi nei PDF, nei valdiklyje, nei pranešimuose, nei telefono kalendoriuje.",
+        "Kontaktai: darbdavių, kontaktinių asmenų ir gavėjų vardai, vaidmenys, telefono numeriai ir el. pašto adresai, taip pat skyriai ir pateikimo terminai. Prie darbdavių ir jūsų darbuotojo numeris, skyrius, užsakymas ir duomenys, kurių jie reikalauja darbo laiko lape.",
+        "Laiko matavimas ir siuntimas: vykstančio matavimo pradžia ir pertraukos, taip pat kada kurį darbo laiko lapą kuriuo adresu išsiuntėte.",
+        "Išlaidos ir nuotraukos: išlaidų data, paskirtis, suma ir valiuta, kvitų, jūsų darbo ir popierinių darbo laiko lapų nuotraukos ir jūsų užrašai prie jų.",
+        "Komanda: žmonių, kuriuos įvedate į bendrą darbo laiko lapą, vardai ir darbo laikas.",
+        "Sutarties duomenys: sutarties valandos, priedai ir šventės, jei juos įvedate. Programėlė pagal juos skaičiuoja tik jūsų apžvalgą. PDF jų nėra.",
+        "Parašai su vardu, pareigomis ir data.",
+        "Mėnesio apžvalga: valandos, kurias įvedate iš savo algalapio.",
+        "Nustatymai: pvz., kalba, išvaizda, veiklos sritis, pamainos ir priminimų laikas."
+      ]
+    },
+    {
+      "titel": "Saugojimas įrenginyje",
+      "absaetze": [
+        "Visi įrašai yra apsaugotoje programėlės saugykloje jūsų įrenginyje. Programėlė jų nesiunčia nei mums, nei tretiesiems asmenims. Ji veikia be interneto, ryšio reikia tik perkant.",
+        "Prieiga prie šios saugyklos būtina, kad programėlė darytų tai, ko iš jos prašote (§ 25 2 d. 2 p. TDDDG, Vokietijos įstatymas).",
+        "Jei naudojate operacinės sistemos įrenginio atsarginę kopiją, pvz., „Apple iCloud“ ar kopiją „Google“ paskyroje, joje gali būti programėlės duomenų, kaip ir kitų programėlių. Ar ši kopija kuriama, nustatote įrenginio nustatymuose. Taikomos „Apple“ ar „Google“ sąlygos. Mes prieigos prie jos neturime.",
+        "Programėlė neturi savo slaptažodžio. Apsaugokite įrenginį ekrano užraktu."
+      ]
+    },
+    {
+      "titel": "Parašai",
+      "absaetze": [
+        "Parašai išsaugomi kaip nubrėžtos linijos, kad būtų matomi darbo laiko lape. Programėlė neužrašo spaudimo ar greičio. Ji parašų nelygina ir pagal juos nieko neatpažįsta.",
+        "Kiekvienas parašas priklauso tik vienam darbo laiko lapui. Jokiam kitam programėlė jo nesiūlo."
+      ]
+    },
+    {
+      "titel": "Kamera ir nuotraukos",
+      "absaetze": [
+        "Nuotrauka patenka į programėlę tik tada, kai patys ją padarote arba pasirenkate. Tam programėlė atidaro jūsų įrenginio kamerą arba vaizdų parinkiklį. Ji nenaršo jūsų nuotraukų ir mato tik pasirinktą vaizdą.",
+        "Prieš išsaugodama programėlė vaizdą sumažina ir sukuria iš naujo. Vieta ir kiti papildomi kameros duomenys pašalinami. Programėlė iš vaizdo nieko neskaito, taip pat laikų ar sumų, ir neatpažįsta žmonių.",
+        "Nuotraukos yra programėlės saugykloje. Ištrynus nuotrauką, išlaidą ar darbo laiko lapą, programėlė ištrina ir susijusį vaizdą. Originalas jūsų nuotraukų bibliotekoje nepaliečiamas."
+      ]
+    },
+    {
+      "titel": "Duomenys apie kitus asmenis",
+      "absaetze": [
+        "Darbo laiko lape gali būti duomenų apie kitus, pvz., asmens, patvirtinančio jūsų valandas, vardas, pareigos ir parašas. Įveskite tik tai, ko reikia lapui. Už šiuos duomenis atsakote jūs, o naudojant darbui galbūt ir jūsų įmonė.",
+        "Išsaugokite tik kontaktus, kurių reikia darbo laiko lapams, geriausia darbinius adresus.",
+        "Jei pildote komandos darbo laiko lapą, jame yra jūsų kolegų vardai ir darbo laikas. Iš anksto išsiaiškinkite su įmone, ar tai leidžiama, ir lapą perduokite tik tiems, kam jis skirtas.",
+        "Nefotografuokite žmonių be jų sutikimo ir nieko konfidencialaus, pvz., klientų dokumentų ar vietų, kur fotografuoti draudžiama.",
+        "Neįveskite duomenų apie pacientus, gyventojus ar klientus, kurių darbo laiko lape neturi būti."
+      ]
+    },
+    {
+      "titel": "Kai bendrinate, spausdinate ar kuriate kopiją",
+      "absaetze": [
+        "Bendrinant programėlė perduoda paruoštą PDF jūsų pasirinktai programėlei, pvz., el. pašto programėlei ar „WhatsApp“. Spausdinant jis perduodamas įrenginio spausdinimo paslaugai. Nuo to momento taikomos to teikėjo ir gavėjo sąlygos.",
+        "Siunčiant el. paštu programėlė atidaro jūsų el. pašto programą su gavėju, tema, tekstu ir PDF. Išsiųsti turite patys. Programėlė neturi prieigos prie jūsų pašto dėžutės ir laiškų neskaito.",
+        "Darbo vietai skirtame egzemplioriuje nėra kelionės atstumo, nebuvimo laiko, darbuotojo numerio, automobilio numerio, išlaidų ir nuotraukų. Jūsų įmonei skirtame egzemplioriuje jie yra. Jei lape yra komanda, abiejuose egzemplioriuose nurodyti jos narių vardai ir darbo laikas.",
+        "„Išsaugoti duomenis“ sukuria failą su visais įrašais, parašais ir nuotraukomis. Jis nešifruotas. Laikykite jį patikimoje vietoje. Jis apsaugotas tik tada, jei kurdami kopiją nustatote slaptažodį.",
+        "„Eksportuoti valandas į {lohnApp}“ sukuria failą mūsų atlyginimo tikrinimo programėlei. Kiekvienai pamainai jame yra data, laikai, pertraukos, pamainos pavadinimas, darbo vieta, laiko juosta ir įmonė, taip pat kodas iš nieko nereiškiančių ženklų, pagal kurį kita programėlė atpažįsta pamainą. Jūsų vardo, parašų, nuotraukų, pastabų ir komandos duomenų jame nėra. Šis failas taip pat nešifruotas. Kur jis patenka, sprendžiate jūs."
+      ]
+    },
+    {
+      "titel": "Leidimai ir pranešimai",
+      "absaetze": [
+        "Leidimo siųsti pranešimus programėlė prašo tik tada, kai įjungiate priminimą. Priminimus planuoja pats įrenginys, be serverio. Pranešime gali būti nurodyta pamaina, laikas, darbo vieta ir darbdavys. Priklausomai nuo įrenginio nustatymų tai matoma užrakintame ekrane.",
+        "Programėlė naudoja kamerą ir nuotraukas tik tada, kai pridedate nuotrauką. Priklausomai nuo įrenginio jūsų paprašys leidimo naudoti kamerą. Programėlė nesinaudoja jūsų vieta, mikrofonu ar įrenginio adresų knyga.",
+        "Jei tai įjungiate, programėlė atidaroma tik su „Face ID“, „Touch ID“, piršto atspaudu arba įrenginio kodu. Tikrina operacinė sistema. Programėlė sužino tik tai, ar patikra pavyko, ir negauna veido ar piršto atspaudo duomenų.",
+        "Kalendorius: prieigos prie kalendoriaus programėlė prašo tik tada, jei tai įjungiate. Ji įrašo ten jūsų pamainas ir keičia ar trina tik savo pačios sukurtus įvykius. Darbo vieta ir atostogos pridedamos tik jums pasirinkus. Kitų įvykių ji neanalizuoja ir niekur nesiunčia. Jei kalendorius priklauso paskyrai, pvz., „Apple“, „Google“ ar jūsų įmonės, įrenginys perkelia pamainas ir ten. Tada jas gali matyti kiekvienas, kas mato tą kalendorių.",
+        "Valdiklis: jei įdedate jį į pradžios ekraną, ten atvirai matoma kita pamaina, savaitės valandos ir vykstantis laiko matavimas, net kai programėlė užrakinta. Darbo vietą jis rodo tik jums tai įjungus."
+      ]
+    },
+    {
+      "titel": "Jokios reklamos, jokio sekimo",
+      "absaetze": [
+        "Programėlėje nėra reklamos, analitikos ir identifikatorių, pagal kuriuos jus būtų galima atpažinti. Nekuriame profilių ir nepriimame automatizuotų sprendimų."
+      ]
+    },
+    {
+      "titel": "„App Store“ ir „Google Play“",
+      "absaetze": [
+        "Programėlę gaunate iš „Apple App Store“ arba „Google Play“. Atsisiunčiant, mokant ir atnaujinant parduotuvės valdytojas tvarko tokius duomenis kaip jūsų kliento paskyra, mokėjimo duomenys ir laikas. Už tai atsako jis. Taikoma „Apple“ (apple.com/legal/privacy) ir „Google“ (policies.google.com/privacy) privatumo politika.",
+        "Valdytojai teikia mums pardavimo ataskaitas, o pavienių užsakymų atveju galime matyti tokius duomenis kaip užsakymo numeris, laikas, suma ir šalis, pvz., pinigų grąžinimui sutvarkyti. Mokėjimo duomenų, tokių kaip sąskaitų ar kortelių numeriai, negauname. Teisinis pagrindas yra BDAR 6 str. 1 d. b p. (sutartis) ir c p. (mokestinės prievolės).",
+        "Jei įrenginiui leidote dalytis diagnostikos duomenimis su programėlių kūrėjais, „Apple“ ir „Google“ teikia mums strigčių ataskaitas. Jose yra techninių duomenų, pvz., įrenginio modelis ir operacinės sistemos versija, bet ne darbo laiko lapų. Teisinis pagrindas yra mūsų teisėtas interesas, kad programėlė veiktų tinkamai (BDAR 6 str. 1 d. f p.). Tai bet kada galite išjungti įrenginio nustatymuose.",
+        "Vertindami programėlę atsiliepimą pateikiate „Apple“ arba „Google“. Tam skirtas langas gali kartą pasirodyti pats, kai vėliau atidarysite archyvą. Tai galite išjungti nustatymuose. Programėlė nesužino, ar jį užpildėte. Paskelbtus atsiliepimus galime skaityti ir į juos atsakyti kaip ir visi kiti."
+      ]
+    },
+    {
+      "titel": "Pirkimas programėlėje",
+      "absaetze": [
+        "Pirmasis darbo laiko lapas programėlėje ir vienas tuščias lapas spausdinti yra nemokami. Pilnąją versiją perkate per „App Store“ arba „Google Play“. Ten programėlė klausia kainos ir ar pirkote pilnąją versiją. Ši užklausa vyksta tarp jūsų įrenginio ir „Apple“ ar „Google“, o ne per mūsų serverį. Jūsų darbo laiko lapai neperduodami.",
+        "Įrenginyje programėlė įsimena, ar nupirkta pilnoji versija ir ar panaudotas nemokamas darbo laiko lapas ir nemokamas tuščias lapas. Tai lieka net ištrynus visus duomenis, kad jūsų pirkinys nedingtų. Įrašas apie pirkimą dingsta pašalinus programėlę. Įrašas, kad nemokami lapai panaudoti, lieka įrenginyje ir pašalinus programėlę: „iPhone“ „Keychain“ saugykloje, „Android“ įrenginyje „Google Play“ paslaugose. Kitaip po kiekvieno įdiegimo iš naujo jie vėl būtų nemokami. Šiame įraše nėra duomenų apie jus, ir mes jo negauname. Ši prieiga būtina, kad programėlė darytų tai, ko iš jos prašote (§ 25 2 d. 2 p. TDDDG, Vokietijos įstatymas)."
+      ]
+    },
+    {
+      "titel": "Kai mums rašote",
+      "absaetze": [
+        "Jei atsiunčiate mums el. laišką, tvarkome jūsų adresą ir turinį, kad galėtume atsakyti. Teisinis pagrindas yra BDAR 6 str. 1 d. b p., jei kalbama apie jūsų pirkinį, kitais atvejais BDAR 6 str. 1 d. f p. Mūsų teisėtas interesas yra atsakyti į užklausas ir tobulinti programėlę.",
+        "Jei laišką atidarote iš programėlės, jau įrašyta programėlės versija, įrenginio modelis, operacinė sistema ir kalba. Jei atsisakote pirkinio, vietoj to nurodytas jūsų vardas ir, jei įvedate, užsakymo numeris. Viską matote iš anksto ir laišką išsiunčiate patys.",
+        "Mūsų pašto dėžutė yra „Google“ („Gmail“). Duomenys gali būti perduoti į JAV. Daugiau apie tai rasite „Google“ privatumo politikoje (policies.google.com/privacy).",
+        "Žinutes ištriname, kai tik jų nebereikia ir nėra įstatymo nustatyto saugojimo termino. Nesiųskite mums užpildytų darbo laiko lapų."
+      ]
+    },
+    {
+      "titel": "Kiek laiko saugomi duomenys",
+      "absaetze": [
+        "Jūsų įrašai lieka įrenginyje, kol juos ištrinate. Atskirus darbo laiko lapus, darbo vietas ir pamainas galite trinti po vieną, o skiltyje „Nustatymai“ ir visus duomenis iš karto. Pašalinus programėlę, iš įrenginio ištrinami ir jos duomenys. Lieka tik įrašas apie nemokamus darbo laiko lapus, žr. „Pirkimas programėlėje“.",
+        "Tai neliečia kopijų, kurias sukūrėte anksčiau: bendrintų PDF, išsiųstų laiškų, atsarginių kopijų failų ir įrenginio kopijų. Pamainas telefono kalendoriuje programėlė ištrina, kai programėlėje išjungiate kalendorių arba ištrinate visus duomenis. Jei tik pašalinate programėlę, jos lieka kalendoriuje."
+      ]
+    },
+    {
+      "titel": "Jūsų teisės",
+      "absaetze": [
+        "Turite teisę susipažinti su duomenimis (BDAR 15 str.), juos ištaisyti (16 str.), ištrinti (17 str.), apriboti jų tvarkymą (18 str.) ir teisę į duomenų perkeliamumą (20 str.).",
+        "Šiomis teisėmis programėlės įrašams naudojatės tiesiogiai patys: savo įrenginyje juos peržiūrite, keičiate, įrašote į kopiją ir ištrinate. Mes tuo padėti negalime, nes jų neturime. Visais kitais atvejais pakanka laisvos formos žinutės adresu {email}."
+      ]
+    },
+    {
+      "titel": "Teisė nesutikti",
+      "absaetze": [
+        "Jei duomenis tvarkome remdamiesi teisėtu interesu (BDAR 6 str. 1 d. f p.), bet kada galite nesutikti dėl priežasčių, susijusių su jūsų konkrečiu atveju (BDAR 21 str.). Pakanka laisvos formos žinutės adresu {email}."
+      ]
+    },
+    {
+      "titel": "Teisė pateikti skundą",
+      "absaetze": [
+        "Galite pateikti skundą duomenų apsaugos institucijai, pvz., ten, kur gyvenate ar dirbate. Mūsų atveju atsakingas Reino krašto-Pfalco žemės duomenų apsaugos ir informacijos laisvės įgaliotinis Vokietijoje."
+      ]
+    },
+    {
+      "titel": "Pakeitimai",
+      "absaetze": [
+        "Šią politiką pritaikome, kai pasikeičia programėlė arba teisės aktai. Dabartinę versiją visada rasite čia, programėlėje.",
+        "Būklė: 2026 m. gruodis. Jei kalbų versijos skiriasi, galioja versija vokiečių kalba, nebent privalomosios teisės normos nustato kitaip."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Taikymas ir teikėjas",
+      "absaetze": [
+        "Šios sąlygos taikomos programėlei {app} ir pilnosios versijos pirkimui. Teikėjas yra:",
+        "{firma}\nSavininkas: {inhaber}\n{strasse}\n{ort}\nVokietija\nTelefonas: {telefon}\nEl. paštas: {email}",
+        "Programėlę atsisiunčiate iš „Apple App Store“ arba „Google Play“. Papildomai taikomos tos parduotuvės sąlygos, o „App Store“ atveju standartinė „Apple“ programėlių licencijos sutartis. Jūsų, kaip vartotojo, įstatyminės teisės bet kuriuo atveju lieka nepaliestos."
+      ]
+    },
+    {
+      "titel": "Ką daro programėlė",
+      "absaetze": [
+        "Su {app} užfiksuojate darbo laiką, gaunate jo patvirtinimą ir perduodate jį kaip PDF. Programėlė skaičiuoja pagal tai, ką įvedate. Patikrinkite savo duomenis prieš pasirašydami ar perduodami darbo laiko lapą.",
+        "Jūsų įmonė ir darbo vieta pačios sprendžia, ar pripažįsta parašą telefone. Programėlė nepakeičia teisinės ar mokesčių konsultacijos."
+      ]
+    },
+    {
+      "titel": "Nemokamas naudojimas ir pilnoji versija",
+      "absaetze": [
+        "Vienas darbo laiko lapas, t. y. viena savaitė vienoje darbo vietoje, ir vienas tuščias lapas spausdinti yra nemokami. Ką įvedėte, visada galite peržiūrėti, keisti, bendrinti, įrašyti į kopiją ir ištrinti.",
+        "Pilnoji versija yra vienkartinis pirkinys, o ne prenumerata. Su ja kuriate neribotai darbo laiko lapų ir spausdinate neribotai tuščių lapų. Ji galioja parduotuvės paskyrai, su kuria pirkote. Perkelti jos tarp „Apple“ ir „Google“ negalima."
+      ]
+    },
+    {
+      "titel": "Pirkimas ir mokėjimas",
+      "absaetze": [
+        "Kainą su mokesčiais parduotuvė parodo prieš perkant. Sutartis sudaroma, kai parduotuvėje patvirtinate pirkimą ir parduotuvė jį priima. Mokate per savo parduotuvės paskyrą ir iš ten gaunate kvitą.",
+        "„App Store“ parduotuvėje „Apple“ tarpininkauja parduodant. Jei Europos ekonominėje erdvėje perkate per „Google Play“, pagal „Google“ sąlygas pirkimo sutartį sudarote su „Google Commerce Limited“.",
+        "Pilnoji versija atrakinama iškart nupirkus."
+      ]
+    },
+    {
+      "titel": "Informacija apie teisę atsisakyti sutarties",
+      "absaetze": [
+        "Teisė atsisakyti sutarties",
+        "Jūs turite teisę per 14 dienų atsisakyti šios sutarties, nenurodydami jokios priežasties. Sutarties atsisakymo laikotarpis baigsis po 14 dienų nuo sutarties sudarymo dienos.",
+        "Kad pasinaudotumėte teise atsisakyti sutarties, privalote mums ({firma}, {inhaber}, {strasse}, {ort}, Vokietija, telefonas: {telefon}, el. paštas: {email}) pranešti apie savo sprendimą atsisakyti šios sutarties vienareikšmiu pareiškimu (pvz., laišku, išsiųstu paštu arba el. paštu). Galite pasinaudoti pridedama pavyzdine sutarties atsisakymo forma, tačiau tai nėra privaloma.",
+        "Teise atsisakyti sutarties galite pasinaudoti ir internetu programėlėje, skiltyje „{einstellungen}“ › „{widerruf}“. Jei pasinaudosite šia internetine funkcija, nedelsdami patvariojoje laikmenoje (pvz., el. paštu) atsiųsime jums gavimo patvirtinimą su pareiškimo atsisakyti sutarties turiniu ir jo gavimo data bei laiku.",
+        "Kad būtų laikomasi sutarties atsisakymo termino, pakanka, kad pranešimą apie tai, kad naudojatės teise atsisakyti sutarties, išsiųstumėte prieš pasibaigiant sutarties atsisakymo laikotarpiui.",
+        "Sutarties atsisakymo pasekmės",
+        "Jei atsisakysite šios sutarties, mes be nepagrįsto delsimo ir bet kuriuo atveju ne vėliau kaip per 14 dienų nuo dienos, kurią mums buvo pranešta apie jūsų sprendimą atsisakyti šios sutarties, grąžinsime jums visus iš jūsų gautus mokėjimus. Grąžinsime tokiomis pačiomis mokėjimo priemonėmis, kokias jūs naudojote pradinei operacijai atlikti, nebent jūs aiškiai sutikote kitaip; bet kuriuo atveju jums nereikės mokėti jokių su tuo susijusių mokesčių."
+      ]
+    },
+    {
+      "titel": "Atsisakymas „Apple“ ir „Google“",
+      "absaetze": [
+        "Mokėjote per parduotuvę, todėl ir pinigai grąžinami per ją. Greičiausia, jei grąžinimo paprašote ir ten: „Apple“ svetainėje reportaproblem.apple.com, „Google“ savo „Google Play“ paskyroje. Jei nepavyksta, parašykite mums, ir mes tuo pasirūpinsime."
+      ]
+    },
+    {
+      "titel": "Pavyzdinė sutarties atsisakymo forma",
+      "absaetze": [
+        "Šią formą užpildykite ir grąžinkite tik tuo atveju, jei norite atsisakyti sutarties.",
+        "Kam: {firma}, {inhaber}, {strasse}, {ort}, Vokietija, el. paštas: {email}\nAš/Mes (*) pranešu/pranešame (*), kad atsisakau/atsisakome (*) savo sutarties dėl šių prekių pirkimo (*)/šios paslaugos teikimo (*)\nUžsakyta (*)/gauta (*)\nVartotojo (-ų) vardas ir pavardė\nVartotojo (-ų) adresas\nVartotojo (-ų) parašas (tik tuo atveju, jei ši forma pateikiama popieriuje)\nData",
+        "(*) Išbraukti, kas netinka."
+      ]
+    },
+    {
+      "titel": "Naudojimo teisė",
+      "absaetze": [
+        "Programėlę savo įrenginiuose galite naudoti asmeniškai ir darbui. Kopijuoti, keisti ar perparduoti ją galite tik tiek, kiek leidžia įstatymas. Jūsų darbo laiko lapai priklauso jums."
+      ]
+    },
+    {
+      "titel": "Naujiniai ir trūkumai",
+      "absaetze": [
+        "Teikiame naujinius, kurių reikia, kad programėlė veiktų, kaip sutarta, ir liktų saugi. Įdiekite juos, kai tik atsiranda parduotuvėje. Jei programėlė turi trūkumą, galioja jūsų įstatyminės teisės. Tokiu atveju rašykite mums adresu {email}."
+      ]
+    },
+    {
+      "titel": "Jūsų duomenys",
+      "absaetze": [
+        "Jūsų įrašai yra jūsų įrenginyje, o ne pas mus. Todėl jų atkurti negalime. Reguliariai kurkite atsarginę kopiją su „{sichern}“ ir saugokite darbo laiko lapus tiek, kiek jų reikia."
+      ]
+    },
+    {
+      "titel": "Atsakomybė",
+      "absaetze": [
+        "Neribotai atsakome už tyčią ir didelį neatsargumą, už žalą gyvybei, kūnui ar sveikatai, pagal Vokietijos atsakomybės už gaminius įstatymą ir tiek, kiek suteikėme garantiją.",
+        "Dėl paprasto neatsargumo atsakome tik tada, kai pažeidžiame pareigą, be kurios sutarties įvykdyti negalima ir kuria galite pasikliauti. Tada atsakomybė ribojama iki žalos, kuri tokiai sutarčiai būdinga ir numatoma. Kitais atvejais už paprastą neatsargumą neatsakome."
+      ]
+    },
+    {
+      "titel": "Pakeitimai",
+      "absaetze": [
+        "Jei šias sąlygas pakeisime, nauja versija galios vėlesniems pirkimams. Jau atliktam pirkimui toliau galioja tuo metu galiojusios sąlygos."
+      ]
+    },
+    {
+      "titel": "Teisė ir ginčai",
+      "absaetze": [
+        "Taikoma Vokietijos teisė, išskyrus JT konvenciją dėl tarptautinio prekių pirkimo–pardavimo sutarčių. Jei gyvenate kitoje šalyje, išlaikote apsaugą, kurią jums suteikia tos šalies privalomosios normos.",
+        "Nesame įpareigoti dalyvauti ginčų sprendimo procedūrose vartotojų ginčų sprendimo institucijoje ir jose nedalyvaujame."
+      ]
+    },
+    {
+      "titel": "Būklė",
+      "absaetze": [
+        "2026 m. gruodis. Jei kalbų versijos skiriasi, galioja versija vokiečių kalba, nebent privalomosios teisės normos nustato kitaip."
+      ]
+    }
+  ]
+}

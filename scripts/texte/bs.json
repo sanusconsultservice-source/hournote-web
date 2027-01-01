@@ -1,0 +1,366 @@
+{
+  "name": "Bosanski",
+  "ort": "bs_BA",
+  "untertitel": "Radni listovi, potpisani na licu mjesta",
+  "zumInhalt": "Idi na sadržaj",
+  "sprache": "Jezik",
+  "menue": "Stranice",
+  "nav": {
+    "start": "Početna",
+    "support": "Pomoć",
+    "datenschutz": "Privatnost",
+    "impressum": "Podaci o izdavaču",
+    "agb": "Uvjeti korištenja"
+  },
+  "start": {
+    "titel": "HourNote: popunite, potpišite i pošaljite radni list kao PDF",
+    "beschreibung": "HourNote je aplikacija za radne listove za sve koji rade na različitim mjestima. Unesite sate, dajte ih na potpis na licu mjesta i podijelite PDF. 9,99 € jednokratno, bez pretplate.",
+    "h1": "Vaš radni list, potpisan odmah na licu mjesta",
+    "lead": "Unesite sate, dajte ih na potpis na telefonu i pošaljite gotov list kao PDF. Za sve koji rade na različitim mjestima.",
+    "kurz": [
+      "9,99 € jednokratno, bez pretplate",
+      "Prvi radni list je besplatan",
+      "Podaci na vašem telefonu, bez naloga"
+    ],
+    "bilder": {
+      "start": "Početna stranica sa satima ove sedmice",
+      "zettel": "Radni list sa danima i sedmičnim zbirom",
+      "unterschrift": "Potpis prstom",
+      "vorschau": "Pregled gotovog PDF-a"
+    },
+    "bilderHinweis": "Slike iz aplikacije. Sva imena i svi sati su izmišljeni.",
+    "wegTitel": "Kako funkcioniše",
+    "weg": [
+      [
+        "Unesite",
+        "Dovoljni su početak, kraj i pauza. Jednake dane popunite odjednom, a aplikacija sabira sate, i u noćnim smjenama. „Provjeri sedmicu“ vam prije potpisa pokazuje šta još nedostaje."
+      ],
+      [
+        "Dajte na potpis",
+        "Vi i vaše radno mjesto potpisujete prstom na telefonu. Nakon toga je list zaključan."
+      ],
+      [
+        "Pošaljite",
+        "Pošaljite PDF imejlom ili putem WhatsAppa, ili ga odštampajte. Vaš primjerak ostaje u arhivi."
+      ]
+    ],
+    "kannTitel": "Šta HourNote može",
+    "kann": [
+      [
+        "orte",
+        "Više radnih mjesta",
+        "Svako unesete jednom i koristite stalno. Sedmica na više mjesta staje na zajednički list ili na odvojene listove."
+      ],
+      [
+        "felder",
+        "Za sve djelatnosti",
+        "Njega, građevina, tehnika, čišćenje, zaštita objekata i drugo: uključite samo polja koja su vam potrebna, na primjer nalog, materijal ili vrijeme puta."
+      ],
+      [
+        "zwei",
+        "Dva primjerka",
+        "Firma dobija sve podatke. Radno mjesto dobija list bez puta, kadrovskog broja, registarske oznake, troškova i fotografija."
+      ],
+      [
+        "belege",
+        "Troškovi i fotografije",
+        "Troškovi sa fotografijom računa i slike završenog posla prilažu se PDF-u za vašu firmu."
+      ],
+      [
+        "team",
+        "Timski list",
+        "Jedan list za više osoba na istom radnom mjestu, na primjer na gradilištu."
+      ],
+      [
+        "ueber",
+        "Prekovremeni sati i dodaci",
+        "Unesite predviđene sate i dodatke iz svog ugovora. Aplikacija zatim broji prekovremene sate i sate sa dodatkom."
+      ],
+      [
+        "monat",
+        "Mjesec i godina",
+        "Predviđeni, prekovremeni, noćni, nedjeljni i praznični sati sa grafikonima. Tako ih je lako uporediti sa obračunom plate."
+      ],
+      [
+        "glocke",
+        "Podsjetnici",
+        "Ako želite, telefon vas podsjeća na sljedeću smjenu, na sate i potpise koji nedostaju i na rokove za predaju."
+      ],
+      [
+        "papier",
+        "I na papiru",
+        "Odštampajte prazan list i popunite ga rukom. Popunjen papirni list možete sačuvati kao fotografiju."
+      ]
+    ],
+    "planTitel": "Planirajte, bilježite, pregledajte",
+    "plan": [
+      [
+        "zeit",
+        "Mjerenje radnog vremena",
+        "Početak, pauza i kraj jednim dodirom. Mjerenje koje je u toku ostaje sačuvano i kada zatvorite aplikaciju."
+      ],
+      [
+        "plan",
+        "Raspored smjena",
+        "Vlastite smjene sa bojom i oznakom. Dane i cijele sedmice kopirate uz pregled, a raspored unaprijed popunjava nove listove. Uobičajenu sedmicu sačuvajte kao šablon i kasnije je ponovo unesite."
+      ],
+      [
+        "urlaub",
+        "Godišnji odmor i slobodni sati",
+        "Pravo na odmor, preneseni dani i preostali dani na jednom mjestu. Uz to i slobodni sati za prekovremeni rad i vlastite vrste odsustva."
+      ],
+      [
+        "kalender",
+        "U kalendaru",
+        "Ako želite, smjene se pojavljuju i u kalendaru telefona. Kada promijenite smjenu, mijenja se i unos."
+      ],
+      [
+        "widget",
+        "Na početnom ekranu",
+        "Vidžet pokazuje sljedeću smjenu, sate ove sedmice i koliko nedostaje do predviđenih sati."
+      ],
+      [
+        "versand",
+        "Poslano za tren",
+        "Primalac, predmet i tekst su sačuvani. PDF i primaoca vidite još jednom i svako slanje sami potvrđujete."
+      ]
+    ],
+    "datenTitel": "Vaši podaci su na vašem telefonu",
+    "datenText": "Bez naloga, bez našeg servera, bez reklama i bez praćenja. Mi ne možemo vidjeti vaše unose. Telefon napušta samo ono što sami podijelite, odštampate ili sačuvate kao rezervnu kopiju.",
+    "datenLink": "Pročitajte izjavu o privatnosti",
+    "preisTitel": "9,99 € jednokratno, bez pretplate",
+    "frei": "Besplatno",
+    "freiPunkte": [
+      "Vaš prvi radni list, sa potpisima i PDF-om",
+      "Jedan prazan list za štampu",
+      "Raspored smjena, pregledi i rezervna kopija",
+      "Pregled, izmjena, dijeljenje i brisanje onoga što ste unijeli"
+    ],
+    "voll": "Puna verzija",
+    "preis": "9,99 €",
+    "einmalig": "jednokratno",
+    "vollPunkte": [
+      "Radnih listova koliko želite",
+      "Radnih mjesta sedmično koliko želite",
+      "Praznih listova za štampu koliko želite",
+      "Platite jednom, bez pretplate"
+    ],
+    "preisFuss": "Cijena u Njemačkoj. U drugim zemljama može biti drugačija. Prodavnica vam prije kupovine prikazuje tačnu cijenu.",
+    "mehr": "Česta pitanja i kontakt"
+  },
+  "support": {
+    "titel": "Pomoć za HourNote",
+    "beschreibung": "Pomoć za HourNote: česta pitanja o kupovini, korištenju i rezervnoj kopiji, kao i kontakt podaci.",
+    "h1": "Pomoć",
+    "lead": "Ovdje su odgovori na česta pitanja. Ako vašeg nema, pišite nam.",
+    "rolle": "Osnivač · Sanus Consult",
+    "motivation": "Iz prve ruke znam koliko je neprijatno zavisiti od papirnih listova koje daju firme. Ponekad lista nije bilo, ponekad sam ga prvo morao tražiti. Slabe tačke zato poznajem iz vlastitog iskustva. Zbog toga sam odlučio napraviti HourNote.",
+    "email": "Imejl",
+    "telefon": "Telefon",
+    "land": "Njemačka",
+    "hinweis": "Ako dođe do greške, pomažu nam model uređaja, verzija operativnog sistema i kratak opis kada se greška javlja. Molimo vas da nam ne šaljete popunjene radne listove.",
+    "faqTitel": "Česta pitanja",
+    "faq": [
+      [
+        "Kupovina i cijena",
+        [
+          [
+            "Koliko košta HourNote?",
+            "HourNote košta 9,99 € jednokratno. Platite jednom i nakon toga koristite punu verziju bez daljih troškova. Pretplate nema. Aplikaciju prije toga možete besplatno isprobati. Cijena važi za Njemačku. U drugim zemljama može biti drugačija, a prodavnica vam je prikazuje prije kupovine."
+          ],
+          [
+            "Šta je besplatno?",
+            "Preuzimanje, vaš prvi radni list i jedan prazan radni list za štampu. Prvi radni list obuhvata jednu sedmicu na jednom radnom mjestu, sa potpisima i PDF-om."
+          ],
+          [
+            "Šta mogu i dalje da koristim bez kupovine?",
+            "Sve što ste unijeli možete uvijek gledati, mijenjati, dijeliti, čuvati u kopiji i brisati. Raspored, odmor, statistika, podsjetnici, kalendar i vidžet takođe ostaju besplatni. Puna verzija vam je potrebna za svaki sljedeći radni list, i za drugo radno mjesto u istoj sedmici, kao i za dodatne prazne listove za štampu."
+          ],
+          [
+            "Imam novi telefon. Moram li ponovo da kupim?",
+            "Ne, dok god koristite isti nalog u istoj prodavnici. Otvorite „Postavke“ › „Puna verzija“ i dodirnite „Vrati kupovinu“. Kupovina se ne može prenijeti između kompanija Apple i Google."
+          ],
+          [
+            "Kako da dobijem povraćaj novca?",
+            "Kupovinu obavlja prodavnica, zato povraćaj zatražite od kompanije Apple na reportaproblem.apple.com ili u svom nalogu za Google Play. Ako to ne uspije, pišite nam."
+          ]
+        ]
+      ],
+      [
+        "Radni listovi i potpisi",
+        [
+          [
+            "Kako se potpisuje na radnom mjestu?",
+            "Nakratko dajte svoj telefon. Osoba upisuje svoje ime i potpisuje se prstom. Ako se na vašem radnom mjestu potpisuje samo na papiru, odštampajte radni list i zatim ga odložite u arhivu pomoću „Potpisan na papiru“."
+          ],
+          [
+            "Da li moja firma priznaje potpis na telefonu?",
+            "O tome odlučuje vaša firma, zato je najbolje da pitate prije prvog angažmana. Ako traži potpis na papiru, možete odštampati svaki radni list."
+          ],
+          [
+            "Mogu li još da izmijenim potpisan radni list?",
+            "Da, pomoću „Izmijeni“. Potpisana verzija se čuva. Počinjete novu, koju obje strane moraju ponovo potpisati. Tako potpis uvijek odgovara satima na radnom listu."
+          ],
+          [
+            "Kako aplikacija računa noćne smjene i pauze?",
+            "Ako je kraj raniji od početka, smjena prelazi ponoć. Računa se u dan kada je počela. Pauze unosite kao trajanje ili sa vremenima i one se odbijaju."
+          ],
+          [
+            "Da li aplikacija računa prekovremene sate i dodatke?",
+            "Da, na osnovu vrijednosti koje sami unesete iz svog ugovora ili kolektivnog ugovora. Aplikacija ne predlaže i ne provjerava stope. Broji sate, a ne novac. Ništa od toga nije u PDF-u, pregled je samo za vas."
+          ],
+          [
+            "Mogu li da fotografišem papirni radni list?",
+            "Da. Fotografiju odlažete uz odgovarajuću sedmicu i radno mjesto. Aplikacija je ne čita. Sate unesite sami da bi zbir i mjesečni pregled bili tačni."
+          ],
+          [
+            "Kako da pošaljem radne listove imejlom?",
+            "Pod „Sedmica“ › „Pošalji e-poštom“. Izaberite radne listove i primaoca, a prije slanja vidite šta kome ide. Zatim se otvara vaša aplikacija za e-poštu, a imejl šaljete sami. Primaoce čuvate pod „Postavke“ › „Kontakti i favoriti“."
+          ],
+          [
+            "Da li svake sedmice moram sve ponovo unositi?",
+            "Ne. Aplikacija vam predlaže uobičajena radna mjesta, smjene i pauze. Ništa se ne unosi dok ne dodirnete prijedlog. Ono što često koristite označite zvezdicom u dijelu „Kontakti i favoriti“ i bit će prvo u svakom izboru."
+          ],
+          [
+            "Za koja zanimanja je aplikacija?",
+            "Za sve kojima se sati potvrđuju na različitim mjestima. U dijelu „Postavke“ izaberite djelatnost i uključuju se odgovarajuća polja. Svako polje možete posebno promijeniti."
+          ],
+          [
+            "Mogu li da sačuvam uobičajenu sedmicu?",
+            "Da. Otvorite radni list i dodirnite „Sačuvaj kao uzornu sedmicu“. Kopiraju se samo vremena, pauze i radna mjesta, nikada potpisi ili računi. Pod „Raspored smjena“ › „Uzorne sedmice“ ponovo unosite tu sedmicu. Vremena se računaju kao odrađena tek kada ih provjerite."
+          ],
+          [
+            "Kako da primijetim ako na radnom listu nešto nedostaje?",
+            "Dodirnite „Provjeri sedmicu“ u radnom listu. Navodi podatke koji nedostaju, preklapanja vremena i odstupanja od rasporeda. Šta vaša firma zahtijeva unosite pod „Postavke“ › „Kontakti i favoriti“ kod poslodavca."
+          ]
+        ]
+      ],
+      [
+        "Raspored smjena i mjerenje vremena",
+        [
+          [
+            "Kako funkcioniše raspored smjena?",
+            "Otvorite „Raspored smjena“ na početnoj strani i unesite svoje smjene. Pomoću „Kopiraj dane“ prenosite dane, sedmice ili cijeli obrazac, i više puta ako želite. Aplikacija na osnovu rasporeda popunjava nove radne listove. Ako je neki dan protekao drugačije, samo ga izmijenite."
+          ],
+          [
+            "Može li aplikacija mjeriti vrijeme dok radim?",
+            "Da, pomoću „Mjerenje vremena“ na početnoj strani. Dodirnite na početku, za pauze i na kraju. Vrijeme teče i ako zatvorite aplikaciju ili ponovo pokrenete telefon. Na kraju sve provjerite i unesete u radni list."
+          ],
+          [
+            "Kako da pratim svoj odmor?",
+            "Otvorite „Godišnji odmor i slobodni sati“ u „Raspored smjena“ i unesite svoje pravo na odmor. Aplikacija računa koliko je preostalo. Koliko vam pripada piše u vašem ugovoru, aplikacija ništa ne predlaže."
+          ],
+          [
+            "Ko vidi ako unesem dane bolovanja?",
+            "Samo vi. Taj podatak je dobrovoljan i ne pojavljuje se ni u PDF-u, ni u vidžetu, ni u kalendaru."
+          ],
+          [
+            "Kako moje smjene dospijevaju u kalendar telefona?",
+            "Uključite to pod „Postavke“ › „Kalendar vašeg telefona“ i izaberite kalendar. Ako izmijenite smjenu u aplikaciji, mijenja se i događaj. Izmjene u kalendaru se ne vraćaju u aplikaciju. Ako se vaš kalendar sinhronizuje sa nalogom, na primjer kod Applea ili Googlea, smjene se pojavljuju i tamo."
+          ],
+          [
+            "Postoji li vidžet?",
+            "Da, za iPhone i Android. Dodirnite i zadržite početni ekran i među vidžetima izaberite HourNote. Prikazuje vašu sljedeću smjenu i sate u sedmici. To vidi i svako ko gleda vaš početni ekran. Radno mjesto se u vidžetu vidi samo ako to uključite."
+          ],
+          [
+            "Mogu li dobiti svoje sate kao tabelu?",
+            "Da. Otvorite „Statistika“ i dodirnite „Podijeli kao tabelu“. Tabela se otvara u programima kao što su Excel i Numbers i sadrži sve smjene."
+          ]
+        ]
+      ],
+      [
+        "Podaci i rezervna kopija",
+        [
+          [
+            "Da li moji podaci ostaju na telefonu?",
+            "Da. Vaši unosi se čuvaju na vašem telefonu i ne šalju se nama. Nema naloga ni našeg servera, pa ih ne možemo vidjeti. Dalje ide samo ono što sami podijelite, odštampate ili sačuvate u rezervnoj kopiji. Ako vaš telefon koristi rezervnu kopiju uređaja kompanije Apple ili Google, vaši unosi mogu biti u njoj."
+          ],
+          [
+            "Mogu li da zaključam aplikaciju?",
+            "Da. U „Postavke“ uključite Face ID, Touch ID, otisak prsta ili šifru uređaja. Aplikacija to zatim traži pri otvaranju i nakon pauze."
+          ],
+          [
+            "Kako da napravim rezervnu kopiju radnih listova?",
+            "Dodirnite „Napravi rezervnu kopiju“ u „Postavke“ i čuvajte datoteku na mjestu kojem vjerujete. Datoteka nije šifrovana i sadrži i potpise i fotografije. Zaštićena je samo ako pri pravljenju kopije zadate lozinku."
+          ],
+          [
+            "Kako da pređem na novi telefon?",
+            "Na starom uređaju napravite rezervnu kopiju, prenesite datoteku na novi i tamo dodirnite „Vrati rezervnu kopiju“ u „Postavke“. Ako imate punu verziju, tamo prvo vratite kupovinu. Inače se vraća samo besplatni radni list."
+          ],
+          [
+            "Šta se dešava ako izbrišem aplikaciju?",
+            "Vaši unosi se tada brišu i sa uređaja. Prethodno napravite rezervnu kopiju."
+          ]
+        ]
+      ],
+      [
+        "Uređaji i jezici",
+        [
+          [
+            "Na kojim uređajima radi HourNote?",
+            "Na iPhone i iPad uređajima sa verzijom 16 operativnog sistema ili novijom i na Android uređajima sa sistemom Android 8 ili novijim."
+          ],
+          [
+            "Mogu li da povećam tekst?",
+            "Da, u postavkama uređaja pod prikazom ili pristupačnošću. Aplikacija prati tu veličinu."
+          ],
+          [
+            "Ne dobijam podsjetnike. Zašto?",
+            "Uključite ih pod „Postavke“ › „Podsjetnici“ i dozvolite obavještenja za aplikaciju u postavkama uređaja. Ušteda baterije ih može odložiti."
+          ],
+          [
+            "Na kojim jezicima postoji HourNote?",
+            "Na 98 jezika, istih kao na ovom veb-sajtu. Jezik PDF-a birate odvojeno od jezika aplikacije."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Za koja zanimanja je aplikacija?",
+      "Za sve kojima se sati potvrđuju na različitim mjestima. U dijelu „Postavke“ izaberite djelatnost i uključuju se odgovarajuća polja. Svako polje možete posebno promijeniti."
+    ],
+    "krank": [
+      "Ko vidi ako unesem dane bolovanja?",
+      "Samo vi. Taj podatak je dobrovoljan i ne pojavljuje se ni u PDF-u, ni u vidžetu, ni u kalendaru."
+    ],
+    "widgetOrt": "Radno mjesto se u vidžetu vidi samo ako to uključite."
+  },
+  "datenschutz": {
+    "titel": "Izjava o privatnosti za HourNote",
+    "beschreibung": "Izjava o privatnosti za aplikaciju HourNote i ovaj veb-sajt.",
+    "h1": "Pravila privatnosti",
+    "lead": "Važi za aplikaciju HourNote i za ovaj veb-sajt."
+  },
+  "impressum": {
+    "titel": "Impresum za HourNote",
+    "beschreibung": "Impresum za aplikaciju HourNote i ovaj veb-sajt.",
+    "h1": "Podaci o izdavaču",
+    "lead": "Važi za aplikaciju HourNote i za ovaj veb-sajt."
+  },
+  "agb": {
+    "titel": "HourNote: Uvjeti korištenja",
+    "beschreibung": "HourNote: Besplatna upotreba i puna verzija, Kupovina i plaćanje, Pouka o pravu na odustanak, Obrazac za odustanak.",
+    "h1": "Uvjeti korištenja"
+  },
+  "webDatenschutz": {
+    "titel": "Ovaj veb-sajt",
+    "absaetze": [
+      "Veb-sajt se nalazi na usluzi GitHub Pages kompanije GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, SAD. Kada otvorite stranicu, GitHub u zapisnicima obrađuje tehnički neophodne podatke, među njima vašu IP adresu, vrijeme, otvorenu stranicu, preglednik i operativni sistem.",
+      "To je potrebno da bi veb-sajt bio dostupan i siguran. Pravni osnov je naš legitimni interes za to (član 6 stav 1 tačka (f) GDPR-a). Na obim i trajanje čuvanja zapisnika nemamo uticaja. Podaci se pri tome mogu prenijeti u SAD. Više o tome piše u GitHub-ovoj izjavi o privatnosti (docs.github.com/site-policy).",
+      "Veb-sajt ne postavlja kolačiće, ne mjeri posjete i ne učitava fontove, slike ni skripte drugih ponuđača. Tek kada dodirnete link ka spoljnoj stranici, važe uvjeti te stranice."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Linkovi",
+    "absaetze": [
+      "Ovaj veb-sajt sadrži linkove ka stranicama drugih ponuđača. Za njihov sadržaj odgovaraju ti ponuđači. Kada su linkovi postavljeni, povrede prava nisu bile uočljive. Ako za neku saznamo, uklonićemo link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Stranica nije pronađena",
+    "text": "Ova stranica ne postoji ili više ne postoji.",
+    "link": "Na početnu stranicu"
+  },
+  "storeApple": "Preuzmite HourNote na App Storeu",
+  "storeGoogle": "Preuzmite HourNote na Google Playu"
+}

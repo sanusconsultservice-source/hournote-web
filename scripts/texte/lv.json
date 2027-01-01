@@ -1,0 +1,366 @@
+{
+  "name": "Latviešu",
+  "ort": "lv_LV",
+  "untertitel": "Darba laika lapas, parakstītas uz vietas",
+  "zumInhalt": "Pāriet uz saturu",
+  "sprache": "Valoda",
+  "menue": "Lapas",
+  "nav": {
+    "start": "Sākums",
+    "support": "Palīdzība",
+    "datenschutz": "Privātums",
+    "impressum": "Izdevēja informācija",
+    "agb": "Noteikumi"
+  },
+  "start": {
+    "titel": "HourNote: aizpildiet, parakstiet un nosūtiet darba laika lapu kā PDF",
+    "beschreibung": "HourNote ir darba laika lapu lietotne visiem, kas strādā dažādās vietās. Ierakstiet stundas, saņemiet parakstu uz vietas un kopīgojiet PDF. 9,99 € vienreiz, bez abonementa.",
+    "h1": "Jūsu darba laika lapa, parakstīta uzreiz uz vietas",
+    "lead": "Ierakstiet stundas, saņemiet parakstu tālrunī un nosūtiet gatavo lapu kā PDF. Visiem, kas strādā dažādās vietās.",
+    "kurz": [
+      "9,99 € vienreiz, bez abonementa",
+      "Pirmā darba laika lapa bez maksas",
+      "Dati jūsu tālrunī, bez konta"
+    ],
+    "bilder": {
+      "start": "Sākumlapa ar šīs nedēļas stundām",
+      "zettel": "Darba laika lapa ar dienām un nedēļas kopsummu",
+      "unterschrift": "Paraksts ar pirkstu",
+      "vorschau": "Gatavā PDF priekšskatījums"
+    },
+    "bilderHinweis": "Attēli no lietotnes. Visi vārdi un stundas ir izdomāti.",
+    "wegTitel": "Kā tas darbojas",
+    "weg": [
+      [
+        "Ierakstiet",
+        "Pietiek ar sākumu, beigām un pārtraukumu. Vienādas dienas aizpildāt vienā piegājienā, un lietotne saskaita stundas, arī nakts maiņās. „Pārbaudīt nedēļu” pirms parakstīšanas parāda, kā vēl trūkst."
+      ],
+      [
+        "Saņemiet parakstu",
+        "Jūs un jūsu darba vieta parakstāties ar pirkstu tālrunī. Pēc tam lapa ir bloķēta."
+      ],
+      [
+        "Nosūtiet",
+        "Nosūtiet PDF pa e-pastu vai WhatsApp, vai izdrukājiet to. Jūsu eksemplārs paliek arhīvā."
+      ]
+    ],
+    "kannTitel": "Ko spēj HourNote",
+    "kann": [
+      [
+        "orte",
+        "Vairākas darba vietas",
+        "Katru izveidojat vienreiz un lietojat pastāvīgi. Nedēļa vairākās vietās ietilpst kopīgā lapā vai atsevišķās lapās."
+      ],
+      [
+        "felder",
+        "Visām nozarēm",
+        "Aprūpe, būvniecība, tehnika, uzkopšana, apsardze un citas: ieslēdziet tikai tos laukus, kas vajadzīgi, piemēram, pasūtījumu, materiālus vai ceļa laiku."
+      ],
+      [
+        "zwei",
+        "Divi eksemplāri",
+        "Uzņēmums saņem visus datus. Darba vieta saņem lapu bez ceļa, darbinieka numura, auto numura, izdevumiem un fotoattēliem."
+      ],
+      [
+        "belege",
+        "Izdevumi un fotoattēli",
+        "Izdevumi ar čeka fotoattēlu un paveiktā darba attēli tiek pievienoti PDF, kas paredzēts jūsu uzņēmumam."
+      ],
+      [
+        "team",
+        "Komandas lapa",
+        "Viena lapa vairākiem cilvēkiem vienā darba vietā, piemēram, būvlaukumā."
+      ],
+      [
+        "ueber",
+        "Virsstundas un piemaksas",
+        "Ierakstiet noteiktās stundas un piemaksas no sava līguma. Pēc tam lietotne skaita virsstundas un stundas ar piemaksu."
+      ],
+      [
+        "monat",
+        "Mēnesis un gads",
+        "Noteiktās stundas, virsstundas, nakts, svētdienu un svētku stundas ar diagrammām. Tā tās ir viegli salīdzināt ar algas aprēķinu."
+      ],
+      [
+        "glocke",
+        "Atgādinājumi",
+        "Ja vēlaties, tālrunis atgādina par nākamo maiņu, trūkstošām stundām un parakstiem un iesniegšanas termiņiem."
+      ],
+      [
+        "papier",
+        "Arī uz papīra",
+        "Izdrukājiet tukšu lapu un aizpildiet ar roku. Aizpildītu papīra lapu varat saglabāt kā fotoattēlu."
+      ]
+    ],
+    "planTitel": "Plānojiet, reģistrējiet, pārskatiet",
+    "plan": [
+      [
+        "zeit",
+        "Darba laika reģistrēšana",
+        "Sākums, pārtraukums un beigas ar vienu pieskārienu. Notiekošā reģistrēšana saglabājas arī tad, ja aizverat lietotni."
+      ],
+      [
+        "plan",
+        "Maiņu grafiks",
+        "Savas maiņas ar krāsu un saīsinājumu. Dienas un veselas nedēļas kopējat ar priekšskatījumu, un grafiks iepriekš aizpilda jaunās lapas. Ierastu nedēļu saglabājiet kā veidni un vēlāk ierakstiet no jauna."
+      ],
+      [
+        "urlaub",
+        "Atvaļinājums un brīvais laiks",
+        "Pienākošās, pārceltās un atlikušās atvaļinājuma dienas vienā skatienā. Arī brīvais laiks par virsstundām un savi prombūtnes veidi."
+      ],
+      [
+        "kalender",
+        "Kalendārā",
+        "Ja vēlaties, maiņas parādās arī tālruņa kalendārā. Mainot maiņu, mainās arī ieraksts."
+      ],
+      [
+        "widget",
+        "Sākuma ekrānā",
+        "Logrīks rāda nākamo maiņu, šīs nedēļas stundas un to, cik trūkst līdz noteiktajām stundām."
+      ],
+      [
+        "versand",
+        "Nosūtīts acumirklī",
+        "Saņēmējs, temats un teksts ir saglabāti. PDF un saņēmēju redzat vēlreiz un katru sūtījumu apstiprināt paši."
+      ]
+    ],
+    "datenTitel": "Jūsu dati ir jūsu tālrunī",
+    "datenText": "Bez konta, bez mūsu servera, bez reklāmām un bez izsekošanas. Mēs nevaram redzēt jūsu ierakstus. No tālruņa iziet tikai tas, ko paši kopīgojat, izdrukājat vai saglabājat kā rezerves kopiju.",
+    "datenLink": "Lasīt privātuma paziņojumu",
+    "preisTitel": "9,99 € vienreiz, bez abonementa",
+    "frei": "Bez maksas",
+    "freiPunkte": [
+      "Jūsu pirmā darba laika lapa ar parakstiem un PDF",
+      "Viena tukša lapa drukāšanai",
+      "Maiņu grafiks, pārskati un rezerves kopija",
+      "Ierakstu skatīšana, maiņa, kopīgošana un dzēšana"
+    ],
+    "voll": "Pilnā versija",
+    "preis": "9,99 €",
+    "einmalig": "vienreiz",
+    "vollPunkte": [
+      "Tik darba laika lapu, cik vēlaties",
+      "Tik darba vietu nedēļā, cik vēlaties",
+      "Tik tukšu lapu drukāšanai, cik vēlaties",
+      "Maksājat vienreiz, bez abonementa"
+    ],
+    "preisFuss": "Cena Vācijā. Citās valstīs tā var atšķirties. Veikals pirms pirkuma parāda precīzu cenu.",
+    "mehr": "Bieži jautājumi un saziņa"
+  },
+  "support": {
+    "titel": "HourNote palīdzība",
+    "beschreibung": "HourNote palīdzība: bieži jautājumi par pirkšanu, lietošanu un rezerves kopiju, kā arī kontaktinformācija.",
+    "h1": "Palīdzība",
+    "lead": "Šeit ir atbildes uz biežiem jautājumiem. Ja jūsējā nav, rakstiet mums.",
+    "rolle": "Dibinātājs · Sanus Consult",
+    "motivation": "No savas pieredzes zinu, cik nepatīkami ir būt atkarīgam no uzņēmumu papīra lapām. Dažreiz lapas nebija, dažreiz man tā vispirms bija jāmeklē. Tāpēc vājās vietas pazīstu no savas pieredzes. Tā nolēmu izveidot HourNote.",
+    "email": "E-pasts",
+    "telefon": "Tālrunis",
+    "land": "Vācija",
+    "hinweis": "Ja rodas kļūda, mums palīdz ierīces modelis, operētājsistēmas versija un īss apraksts, kad tā parādās. Lūdzu, nesūtiet mums aizpildītas darba laika lapas.",
+    "faqTitel": "Bieži jautājumi",
+    "faq": [
+      [
+        "Pirkums un cena",
+        [
+          [
+            "Cik maksā HourNote?",
+            "HourNote maksā 9,99 € vienreiz. Samaksājat vienu reizi un pēc tam lietojat pilno versiju bez papildu izmaksām. Abonementa nav. Pirms tam lietotni varat izmēģināt bez maksas. Cena ir spēkā Vācijā. Citās valstīs tā var atšķirties, un veikals to parāda pirms pirkuma."
+          ],
+          [
+            "Kas ir bez maksas?",
+            "Lejupielāde, pirmā darba laika lapa un viena tukša lapa drukāšanai. Pirmā darba laika lapa aptver vienu nedēļu vienā darba vietā, ar parakstiem un PDF."
+          ],
+          [
+            "Ko vēl varu izmantot bez pirkuma?",
+            "Visu, ko esat ievadījuši, vienmēr varat skatīt, mainīt, kopīgot, dublēt un dzēst. Arī maiņu grafiks, atvaļinājums, statistika, atgādinājumi, kalendārs un logrīks paliek bez maksas. Pilnā versija vajadzīga katrai nākamajai darba laika lapai, arī otrai darba vietai tajā pašā nedēļā, un papildu tukšām lapām drukāšanai."
+          ],
+          [
+            "Man ir jauns tālrunis. Vai jāpērk vēlreiz?",
+            "Nē, ja izmantojat to pašu kontu tajā pašā veikalā. Atveriet „Iestatījumi” › „Pilnā versija” un pieskarieties „Atjaunot pirkumu”. Pirkumus nevar pārnest starp Apple un Google."
+          ],
+          [
+            "Kā atgūt naudu?",
+            "Pirkumu apstrādā veikals, tāpēc naudas atmaksu pieprasiet Apple vietnē reportaproblem.apple.com vai savā Google Play kontā. Ja tas neizdodas, rakstiet mums."
+          ]
+        ]
+      ],
+      [
+        "Darba laika lapas un paraksti",
+        [
+          [
+            "Kā paraksta darba vietā?",
+            "Uz brīdi iedodiet savu tālruni. Persona ievada savu vārdu un parakstās ar pirkstu. Ja jūsu darba vietā paraksta tikai uz papīra, izdrukājiet darba laika lapu un pēc tam ielieciet to arhīvā ar „Parakstīta uz papīra”."
+          ],
+          [
+            "Vai mans uzņēmums pieņem parakstu tālrunī?",
+            "Par to lemj jūsu uzņēmums, tāpēc vislabāk pajautāt pirms pirmā uzdevuma. Ja vajadzīgs paraksts uz papīra, varat izdrukāt katru darba laika lapu."
+          ],
+          [
+            "Vai vēl varu mainīt parakstītu darba laika lapu?",
+            "Jā, ar „Mainīt”. Parakstītā versija tiek saglabāta. Jūs sākat jaunu, kas abām pusēm jāparaksta no jauna. Tā paraksts vienmēr atbilst stundām darba laika lapā."
+          ],
+          [
+            "Kā lietotne skaita nakts maiņas un pārtraukumus?",
+            "Ja beigas ir agrāk par sākumu, maiņa turpinās pēc pusnakts. To skaita tajā dienā, kurā tā sākās. Pārtraukumus ievadāt kā ilgumu vai ar laikiem, un tos atņem."
+          ],
+          [
+            "Vai lietotne aprēķina virsstundas un piemaksas?",
+            "Jā, pēc vērtībām, ko paši ievadāt no sava līguma vai darba koplīguma. Lietotne likmes neiesaka un nepārbauda. Tā skaita stundas, nevis naudu. Nekas no tā nav PDF failā, pārskats ir tikai jums."
+          ],
+          [
+            "Vai varu nofotografēt papīra darba laika lapu?",
+            "Jā. Fotoattēlu pievienojat attiecīgajai nedēļai un darba vietai. Lietotne to nenolasa. Stundas ievadiet paši, lai summa un mēneša pārskats būtu pareizi."
+          ],
+          [
+            "Kā sūtīt darba laika lapas pa e-pastu?",
+            "Sadaļā „Nedēļa” › „Nosūtīt pa e-pastu”. Izvēlieties darba laika lapas un saņēmēju, un pirms sūtīšanas redzat, kas kam tiek sūtīts. Pēc tam atveras jūsu e-pasta programma, e-pastu nosūtāt paši. Saņēmējus saglabājat sadaļā „Iestatījumi” › „Kontakti un izlase”."
+          ],
+          [
+            "Vai katru nedēļu viss jāieraksta no jauna?",
+            "Nē. Lietotne piedāvā ierastās darba vietas, maiņas un pārtraukumus. Nekas netiek ierakstīts, kamēr tam nepieskaraties. Bieži vajadzīgo atzīmējiet ar zvaigznīti sadaļā „Kontakti un izlase”, un tas katrā izvēlē būs pirmais."
+          ],
+          [
+            "Kādām profesijām lietotne ir domāta?",
+            "Visiem, kam stundas apstiprina dažādās vietās. Sadaļā „Iestatījumi” izvēlieties savu nozari, un ieslēdzas piemērotie lauki. Katru lauku varat mainīt atsevišķi."
+          ],
+          [
+            "Vai varu saglabāt tipisku nedēļu?",
+            "Jā. Atveriet darba laika lapu un pieskarieties „Saglabāt kā parauga nedēļu”. Kopē tikai laikus, pārtraukumus un darba vietas, nekad parakstus vai čekus. Sadaļā „Maiņu grafiks” › „Parauga nedēļas” nedēļu ievadāt no jauna. Laikus skaita kā nostrādātus tikai tad, kad esat tos pārbaudījuši."
+          ],
+          [
+            "Kā pamanīt, ka darba laika lapā kaut kā trūkst?",
+            "Darba laika lapā pieskarieties „Pārbaudīt nedēļu”. Tiek parādīti trūkstošie dati, laiki, kas pārklājas, un atšķirības no grafika. Ko prasa jūsu uzņēmums, ievadāt sadaļā „Iestatījumi” › „Kontakti un izlase” pie darba devēja."
+          ]
+        ]
+      ],
+      [
+        "Maiņu grafiks un laika reģistrēšana",
+        [
+          [
+            "Kā darbojas maiņu grafiks?",
+            "Sākumlapā atveriet „Maiņu grafiks” un ievadiet savas maiņas. Ar „Kopēt dienas” pārnesat dienas, nedēļas vai visu paraugu, ja vēlaties, arī vairākas reizes. Pēc grafika lietotne iepriekš aizpilda jaunās darba laika lapas. Ja kāda diena bija citāda, vienkārši to mainiet."
+          ],
+          [
+            "Vai lietotne var mērīt laiku, kamēr strādāju?",
+            "Jā, ar „Uzskaitīt laiku” sākumlapā. Pieskarieties sākumā, pārtraukumos un beigās. Laiks turpina iet arī tad, ja aizverat lietotni vai restartējat tālruni. Beigās visu pārbaudāt un ievadāt darba laika lapā."
+          ],
+          [
+            "Kā sekot savam atvaļinājumam?",
+            "Atveriet „Atvaļinājums un brīvais laiks” sadaļā „Maiņu grafiks” un ievadiet, cik jums pienākas. Lietotne aprēķina atlikumu. Cik jums pienākas, ir norādīts līgumā, lietotne neko neiesaka."
+          ],
+          [
+            "Kas to redz, ja ierakstu slimības dienas?",
+            "Tikai jūs. Šis ieraksts ir brīvprātīgs un neparādās ne PDF, ne logrīkā, ne kalendārā."
+          ],
+          [
+            "Kā manas maiņas nonāk tālruņa kalendārā?",
+            "Ieslēdziet to sadaļā „Iestatījumi” › „Jūsu tālruņa kalendārs” un izvēlieties kalendāru. Ja maināt maiņu lietotnē, mainās arī notikums. Kalendārā veiktās izmaiņas lietotnē neatgriežas. Ja jūsu kalendārs tiek sinhronizēts ar kontu, piemēram, Apple vai Google, maiņas parādās arī tur."
+          ],
+          [
+            "Vai ir logrīks?",
+            "Jā, iPhone un Android ierīcēm. Turiet pirkstu uz sākuma ekrāna un starp logrīkiem izvēlieties HourNote. Tas rāda jūsu nākamo maiņu un nedēļas stundas. To redz arī ikviens, kas skatās uz jūsu sākuma ekrānu. Darba vieta logrīkā redzama tikai tad, ja to ieslēdzat."
+          ],
+          [
+            "Vai varu iegūt savas stundas tabulas veidā?",
+            "Jā. Atveriet „Statistika” un pieskarieties „Kopīgot kā tabulu”. Tabulu var atvērt tādās programmās kā Excel un Numbers, un tajā ir visas maiņas."
+          ]
+        ]
+      ],
+      [
+        "Dati un rezerves kopija",
+        [
+          [
+            "Vai mani dati paliek tālrunī?",
+            "Jā. Jūsu ieraksti tiek glabāti jūsu tālrunī un netiek sūtīti mums. Nav ne konta, ne mūsu servera, tāpēc mēs tos nevaram redzēt. Tālāk nonāk tikai tas, ko paši kopīgojat, izdrukājat vai dublējat. Ja tālrunis izmanto Apple vai Google ierīces dublēšanu, jūsu ieraksti var būt tajā iekļauti."
+          ],
+          [
+            "Vai varu bloķēt lietotni?",
+            "Jā. Sadaļā „Iestatījumi” ieslēdziet Face ID, Touch ID, pirksta nospiedumu vai ierīces kodu. Lietotne to pēc tam prasa atverot un pēc pārtraukuma."
+          ],
+          [
+            "Kā izveidot darba laika lapu rezerves kopiju?",
+            "Pieskarieties „Izveidot rezerves kopiju” sadaļā „Iestatījumi” un glabājiet failu vietā, kurai uzticaties. Fails nav šifrēts, un tajā ir arī paraksti un fotoattēli. Tas ir aizsargāts tikai tad, ja, veidojot kopiju, iestatāt paroli."
+          ],
+          [
+            "Kā pāriet uz jaunu tālruni?",
+            "Vecajā ierīcē izveidojiet rezerves kopiju, pārnesiet failu uz jauno un tur pieskarieties „Atjaunot rezerves kopiju” sadaļā „Iestatījumi”. Ja jums ir pilnā versija, vispirms tur atjaunojiet pirkumu. Citādi atgriežas tikai bezmaksas darba laika lapa."
+          ],
+          [
+            "Kas notiek, ja izdzēšu lietotni?",
+            "Tad jūsu ieraksti tiek izdzēsti arī no ierīces. Pirms tam izveidojiet rezerves kopiju."
+          ]
+        ]
+      ],
+      [
+        "Ierīces un valodas",
+        [
+          [
+            "Kurās ierīcēs darbojas HourNote?",
+            "iPhone un iPad ierīcēs ar operētājsistēmas 16. vai jaunāku versiju un Android ierīcēs ar Android 8 vai jaunāku versiju."
+          ],
+          [
+            "Vai varu palielināt tekstu?",
+            "Jā, ierīces iestatījumos sadaļā par displeju vai pieejamību. Lietotne ievēro šo lielumu."
+          ],
+          [
+            "Nesaņemu atgādinājumus. Kāpēc?",
+            "Ieslēdziet tos sadaļā „Iestatījumi” › „Atgādinājumi” un ierīces iestatījumos atļaujiet lietotnes paziņojumus. Akumulatora taupīšana var tos aizkavēt."
+          ],
+          [
+            "Kādās valodās pieejama HourNote?",
+            "Valodu skaits: 98, tās pašas, kas šajā vietnē. PDF valodu izvēlaties atsevišķi no lietotnes valodas."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Kādām profesijām lietotne ir domāta?",
+      "Visiem, kam stundas apstiprina dažādās vietās. Sadaļā „Iestatījumi” izvēlieties savu nozari, un ieslēdzas piemērotie lauki. Katru lauku varat mainīt atsevišķi."
+    ],
+    "krank": [
+      "Kas to redz, ja ierakstu slimības dienas?",
+      "Tikai jūs. Šis ieraksts ir brīvprātīgs un neparādās ne PDF, ne logrīkā, ne kalendārā."
+    ],
+    "widgetOrt": "Darba vieta logrīkā redzama tikai tad, ja to ieslēdzat."
+  },
+  "datenschutz": {
+    "titel": "HourNote privātuma paziņojums",
+    "beschreibung": "Lietotnes HourNote un šīs vietnes privātuma paziņojums.",
+    "h1": "Privātuma politika",
+    "lead": "Tas attiecas uz lietotni HourNote un šo vietni."
+  },
+  "impressum": {
+    "titel": "HourNote juridiskā informācija",
+    "beschreibung": "Lietotnes HourNote un šīs vietnes juridiskā informācija.",
+    "h1": "Izdevēja informācija",
+    "lead": "Tā attiecas uz lietotni HourNote un šo vietni."
+  },
+  "agb": {
+    "titel": "HourNote: Noteikumi",
+    "beschreibung": "HourNote: Bezmaksas lietošana un pilnā versija, Pirkums un samaksa, Informācija par atteikuma tiesībām, Atteikuma veidlapas paraugs.",
+    "h1": "Noteikumi"
+  },
+  "webDatenschutz": {
+    "titel": "Šī vietne",
+    "absaetze": [
+      "Vietne atrodas GitHub Pages, kas ir uzņēmuma GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, ASV, pakalpojums. Kad atverat lapu, GitHub žurnālos apstrādā tehniski nepieciešamos datus, tostarp jūsu IP adresi, laiku, atvērto lapu, pārlūkprogrammu un operētājsistēmu.",
+      "Tas ir nepieciešams, lai vietne būtu pieejama un darbotos droši. Juridiskais pamats ir mūsu leģitīmās intereses to nodrošināt (VDAR 6. panta 1. punkta f) apakšpunkts). Žurnālu apjomu un glabāšanas ilgumu mēs nevaram ietekmēt. Dati var tikt nosūtīti uz ASV. Vairāk par to rakstīts GitHub privātuma paziņojumā (docs.github.com/site-policy).",
+      "Vietne neizmanto sīkfailus, nemēra apmeklējumus un neielādē citu piegādātāju fontus, attēlus vai skriptus. Tikai tad, kad pieskaraties saitei uz ārēju lapu, ir spēkā tās lapas noteikumi."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Saites",
+    "absaetze": [
+      "Šajā vietnē ir saites uz citu piegādātāju lapām. Par to saturu atbild šie piegādātāji. Ievietojot saites, tiesību pārkāpumi nebija redzami. Ja par tādu uzzināsim, saiti noņemsim."
+    ]
+  },
+  "fehlt": {
+    "titel": "Lapa nav atrasta",
+    "text": "Šīs lapas nav vai vairs nav.",
+    "link": "Uz sākumlapu"
+  },
+  "storeApple": "Lejupielādējiet HourNote no App Store",
+  "storeGoogle": "Lejupielādējiet HourNote no Google Play"
+}

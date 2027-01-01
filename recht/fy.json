@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Gegevens neffens § 5 DDG (Dútske wet oer digitale tsjinsten)",
+      "absaetze": [
+        "{firma}\nEigner: {inhaber}\n{strasse}\n{ort}\nDútslân"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Tillefoan: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "Omsetbelesting",
+      "absaetze": [
+        "Btw-identifikaasjenûmer neffens § 27 a fan de Dútske wet op de omsetbelesting (Umsatzsteuergesetz): {ustId}"
+      ]
+    },
+    {
+      "titel": "Ferantwurdlik foar de ynhâld neffens § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Skeel mei konsuminten",
+      "absaetze": [
+        "Wy binne net ferplichte en net ree om mei te dwaan oan in skeelproseduere by in skeelkommisje foar konsuminten."
+      ]
+    },
+    {
+      "titel": "Oanspraaklikens foar de ynhâld",
+      "absaetze": [
+        "De ynhâld fan dizze app is mei soarch makke. Wy kinne lykwols net garandearje dat dy goed, folslein en aktueel is.",
+        "{app} helpt jo om wurkoeren op te skriuwen en op te tellen. De app ferfangt gjin juridysk of fiskaal advys. Sjoch jo ynfieringen nei foardat jo in oerebriefke ûndertekenje of trochjouwe."
+      ]
+    },
+    {
+      "titel": "Auteursrjocht",
+      "absaetze": [
+        "De teksten, ôfbyldings en programmakoade fan dizze app binne beskerme troch it Dútske auteursrjocht. Foar it kopiearjen, bewurkjen en fersprieden bûten de grinzen fan it auteursrjocht is skriftlike tastimming fan de oanbieder nedich. Jo eigen oerebriefkes binne fan jo, en jo meie se brûke lykas jo wolle."
+      ]
+    },
+    {
+      "titel": "Lêst bywurke",
+      "absaetze": [
+        "Desimber 2026. As de taalferzjes ferskille, jildt de Dútske ferzje, útsein twingend rjocht bepaalt oars."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Yn ’t koart",
+      "absaetze": [
+        "{app} bewarret jo oerebriefkes op jo apparaat. Der is gjin akkount en wy hawwe gjin server foar de app. Wy kinne jo ynfieringen net sjen.",
+        "Allinnich wat jo sels diele, printsje of as reservekopy bewarje, wurdt trochjûn. Yn de app sit gjin reklame en gjin analyze fan jo gebrûk."
+      ]
+    },
+    {
+      "titel": "Ferwurkingsferantwurdlike",
+      "absaetze": [
+        "{firma}\nEigner: {inhaber}\n{strasse}\n{ort}\nDútslân\nTillefoan: {telefon}\nE-mail: {email}",
+        "Wy binne ferantwurdlik foar de ferwurking dy’t wy sels dogge, bygelyks as jo ús in e-mail stjoere. De ynfieringen yn de app hawwe allinnich jo yn hannen."
+      ]
+    },
+    {
+      "titel": "Hokker gegevens yn de app steane",
+      "absaetze": [
+        "De app bewarret allinnich wat jo ynfiere. Alle gegevens binne frijwillich. Foar in oerebriefke hawwe jo op syn minst in namme, in wurkplak en wurktiden nedich.",
+        "Profyl: namme, berop, bedriuw, tillefoannûmer, personielsnûmer en kenteken.",
+        "Wurkplakken: namme, adres, tillefoannûmer, ôfdieling of kosteplak, kontaktpersoan en funksje, tiidsône en ôfstân.",
+        "Oerebriefkes: datum, begjin, ein en skoften, namme fan de tsjinst, oantekeningen en de fjilden dy’t jo oansette, lykas reisôfstân, reistiid, beskikberens, opdracht, dien wurk en materiaal.",
+        "Rooster en ferlof: plande tsjinsten mei tiden en wurkplak, frije dagen, fakânsje, frije tiid foar oerwurk, eigen soarten ôfwêzigens, hoefolle ferlof jo rjocht op hawwe en jo oantekeningen dêrby. Dêr hearre ek bewarre wikesjabloanen by.",
+        "Siikdagen allinnich as jo dy ynfiere. Dat binne gegevens oer jo sûnens. Se binne allinnich foar jo eigen oersjoch en steane net yn de PDF, net yn de widget, net yn meldingen en net yn de aginda fan jo tillefoan.",
+        "Kontakten: namme, rol, tillefoannûmer en e-mailadres fan wurkjouwers, kontaktpersoanen en ûntfangers, en ek ôfdielingen en ynlevertermynen. By wurkjouwers ek jo personielsnûmer, ôfdieling, opdracht en hokker gegevens se op it oerebriefke hawwe wolle.",
+        "Tiid registrearje en ferstjoere: begjin en skoften fan in rinnende registraasje, en wannear’t jo hokker oerebriefke nei hokker adres stjoerd hawwe.",
+        "Unkosten en foto’s: datum, doel, bedrach en faluta fan in útjefte, foto’s fan bonnen, fan jo wurk en fan papieren oerebriefkes, en jo byskriften.",
+        "Team: nammen en wurktiden fan de minsken dy’t jo op in mienskiplik oerebriefke sette.",
+        "Gegevens oer it kontrakt: kontraktoeren, taslaggen en feestdagen, as jo dy ynfiere. De app brûkt se allinnich om jo eigen oersjoch te berekkenjen. Se steane net yn de PDF.",
+        "Hantekeningen mei namme, rol en datum.",
+        "Moanneoersjoch: de oeren dy’t jo fan jo leanstrookje ynfiere.",
+        "Ynstellingen: bygelyks taal, uterlik, branche, tsjinsten en de tiid foar oantinkens."
+      ]
+    },
+    {
+      "titel": "Opslach op it apparaat",
+      "absaetze": [
+        "Alle ynfieringen steane yn de beskerme opslach fan de app op jo apparaat. De app stjoert se net nei ús en net nei tredden. Er wurket sûnder ynternet, allinnich foar in oankeap is in ferbining nedich.",
+        "Tagong ta dizze opslach is nedich, sadat de app dwaan kin wat jo derfan freegje (§ 25 (2) nr. 2 TDDDG).",
+        "Brûke jo de reservekopy fan jo bestjoeringssysteem, lykas de iCloud-reservekopy fan Apple of de reservekopy yn jo Google-akkount, dan kinne de gegevens fan de app dêr lykas by oare apps yn sitte. Jo beslute yn de ynstellingen fan jo apparaat oft dizze reservekopy makke wurdt. De betingsten fan Apple of Google jilde. Wy hawwe dêr gjin tagong ta.",
+        "De app hat gjin eigen wachtwurd. Beskermje jo apparaat mei in skermbeskoatteling."
+      ]
+    },
+    {
+      "titel": "Hantekeningen",
+      "absaetze": [
+        "Hantekeningen wurde as tekene linen bewarre, sadat se op it oerebriefke te sjen binne. De app leit gjin druk of snelheid fêst. Er ferliket gjin hantekeningen en werkent dêr nimmen oan.",
+        "Elke hantekening heart by krekt ien oerebriefke. De app biedt se foar gjin oar oerebriefke oan."
+      ]
+    },
+    {
+      "titel": "Kamera en foto’s",
+      "absaetze": [
+        "In foto komt allinnich yn de app as jo dy sels meitsje of kieze. De app iepenet dêrfoar de kamera of de ôfbyldingskiezer fan jo apparaat. Er trochsiket jo foto’s net en sjocht allinnich de foto dy’t jo kieze.",
+        "Foar it bewarjen makket de app de foto lytser en bout dy op ’e nij op. It plak en oare ekstra gegevens fan de kamera falle dêrby wei. De app lêst neat út de foto, ek gjin tiden of bedraggen, en werkent gjin minsken.",
+        "De foto’s steane yn de opslach fan de app. Wiskje jo in foto, in útjefte of it oerebriefke, dan wisket de app ek de foto dy’t derby heart. It orizjineel yn jo fotobiblioteek bliuwt dêr bûten."
+      ]
+    },
+    {
+      "titel": "Gegevens oer oare minsken",
+      "absaetze": [
+        "Yn in oerebriefke kinne gegevens oer oaren stean, lykas de namme, de rol en de hantekening fan de persoan dy’t jo oeren befêstiget. Folje allinnich yn wat foar it oerebriefke nedich is. Jo binne ferantwurdlik foar dizze gegevens, en by gebrûk foar it wurk miskien jo bedriuw ek.",
+        "Bewarje allinnich kontakten dy’t jo foar jo oerebriefkes nedich hawwe, it leafst saaklike adressen.",
+        "Hâlde jo in oerebriefke foar in team by, dan steane dêr de nammen en wurktiden fan jo kollega’s op. Oerlis foarôf mei jo bedriuw oft jo dat meie, en jou it briefke allinnich troch oan de minsken foar wa’t it bedoeld is.",
+        "Meitsje gjin foto’s fan minsken sûnder harren tastimming, en ek net fan fertroulike saken, lykas dokuminten fan klanten of plakken dêr’t fotografearjen ferbean is.",
+        "Folje gjin gegevens yn oer pasjinten, bewenners of klanten dy’t net op in oerebriefke thúshearre."
+      ]
+    },
+    {
+      "titel": "As jo diele, printsje of in reservekopy meitsje",
+      "absaetze": [
+        "By it dielen jout de app de klearre PDF oan de app dy’t jo kieze, bygelyks in e-mailapp of WhatsApp. By it printsjen giet er nei de printtsjinst fan jo apparaat. Fan dan ôf jilde de betingsten fan dy oanbieder en fan de ûntfanger.",
+        "By it ferstjoeren mei e-mail iepenet de app jo e-mailprogramma mei ûntfanger, ûnderwerp, tekst en PDF. Jo moatte de e-mail sels ferstjoere. De app hat gjin tagong ta jo postbus en lêst gjin e-mails.",
+        "Yn it eksimplaar foar it wurkplak steane gjin reisôfstân, tiid fan hûs, personielsnûmer, kenteken, ûnkosten of foto’s. Yn it eksimplaar foar jo bedriuw steane se wol. Stiet der in team op it oerebriefke, dan steane de nammen en wurktiden dêrfan yn beide eksimplaren.",
+        "“Reservekopy meitsje” makket in bestân mei alle ynfieringen, hantekeningen en foto’s. It is net fersifere. Bewarje it op in plak dat jo fertrouwe. It is allinnich befeilige as jo by it meitsjen in wachtwurd ynstelle.",
+        "“Oeren foar {lohnApp} eksportearje” makket in bestân foar ús app om it lean nei te sjen. Foar elke tsjinst steane dêr de datum, tiden, skoften, namme fan de tsjinst, wurkplak, tiidsône en bedriuw yn, en ek in koade fan tekens sûnder betsjutting dêr’t de oare app de tsjinst oan werkent. Jo namme, hantekeningen, foto’s, oantekeningen en gegevens fan it team steane der net yn. Ek dit bestân is net fersifere. Jo bepale wêr’t it hinne giet."
+      ]
+    },
+    {
+      "titel": "Tastimmingen en meldingen",
+      "absaetze": [
+        "De app freget pas tastimming om meldingen te stjoeren as jo in oantinken oansette. Jo apparaat plant de oantinkens sels yn, sûnder server. Yn de melding kinne de tsjinst, de tiid, it wurkplak en de wurkjouwer stean. Ofhinklik fan de ynstellingen fan jo apparaat is dat te sjen op it beskoattelskerm.",
+        "De app brûkt kamera en foto’s allinnich as jo in foto tafoegje. Ofhinklik fan jo apparaat wurdt jo om tastimming frege om de kamera te brûken. De app hat gjin tagong ta jo lokaasje, jo mikrofoan of it adresboek fan jo apparaat.",
+        "As jo dit oansette, iepenet de app allinnich mei Face ID, Touch ID, in fingerôfdruk of jo apparaatkoade. It bestjoeringssysteem docht de kontrôle. De app heart allinnich oft dy slagge is en krijt gjin gegevens oer gesicht of fingerôfdruk.",
+        "Aginda: de app freget allinnich tagong ta jo aginda as jo dit oansette. Er set jo tsjinsten dêryn en feroaret of wisket allinnich ôfspraken dy’t er sels makke hat. Wurkplak en ferlof komme der allinnich by as jo dat kieze. Oare ôfspraken wurde net besjoen en nearne hinne stjoerd. Heart de aginda by in akkount, bygelyks by Apple, Google of jo bedriuw, dan set jo apparaat de tsjinsten dêr ek hinne oer. Elkenien dy’t dy aginda sjen kin, kin se dan ek sjen.",
+        "Widget: as jo dy op it thússkerm sette, binne jo folgjende tsjinst, de oeren fan de wike en in rinnende tiidregistraasje dêr iepen te sjen, ek as de app beskoattele is. It wurkplak toant er allinnich as jo dat oansette."
+      ]
+    },
+    {
+      "titel": "Gjin reklame, gjin tracking",
+      "absaetze": [
+        "Yn de app sit gjin reklame, gjin analyze fan jo gebrûk en gjin kenmerk dêr’t jo oan te werkennen binne. Wy meitsje gjin profilen en nimme gjin automatisearre besluten."
+      ]
+    },
+    {
+      "titel": "App Store en Google Play",
+      "absaetze": [
+        "Jo krije de app yn de App Store fan Apple of yn Google Play. As jo downloade, betelje en bywurkje, ferwurket de winkeleksploitant gegevens lykas jo klantakkount, betelgegevens en tiid. De eksploitant is dêr ferantwurdlik foar. De privacyferklearrings fan Apple (apple.com/legal/privacy) en Google (policies.google.com/privacy) jilde.",
+        "De eksploitanten jouwe ús ferkeaprapporten, en wy kinne gegevens fan losse bestellings sjen, lykas bestelnûmer, tiid, bedrach en lân, bygelyks om in werombetelling te behanneljen. Betelgegevens lykas rekken- of kaartnûmers krije wy net. De rjochtsgrûnen binne artikel 6, lid 1, ûnder b) AVG (oerienkomst) en ûnder c) AVG (fiskale plichten).",
+        "Hawwe jo jo apparaat tastien om diagnostyske gegevens mei app-ûntwikkelers te dielen, dan jouwe Apple en Google ús crashrapporten. Dêr steane technyske gegevens yn lykas it model fan it apparaat en de ferzje fan it bestjoeringssysteem, mar gjin oerebriefkes. De rjochtsgrûn is ús gerjochtfeardige belang by in app dy’t goed wurket (artikel 6, lid 1, ûnder f) AVG). Jo kinne dit altyd útsette yn de ynstellingen fan jo apparaat.",
+        "As jo de app beoardielje, jouwe jo jo beoardieling oan Apple of Google. It finster dêrfoar kin ien kear fansels iepengean as jo letter it argyf iepenje. Jo kinne dat yn de ynstellingen útsette. De app heart net oft jo in beoardieling jûn hawwe. Publisearre beoardielingen kinne wy lêze en beantwurdzje lykas elkenien."
+      ]
+    },
+    {
+      "titel": "Keapje yn de app",
+      "absaetze": [
+        "It earste oerebriefke yn de app en ien leech oerebriefke om te printsjen binne fergees. De folsleine ferzje keapje jo fia de App Store of Google Play. De app freget dêr nei de priis en oft jo de folsleine ferzje kocht hawwe. Dy fraach giet tusken jo apparaat en Apple of Google, net oer in server fan ús. Jo oerebriefkes wurde net oerbrocht.",
+        "Op jo apparaat ûnthâldt de app oft de folsleine ferzje kocht is en oft it fergeze oerebriefke en it fergeze lege oerebriefke brûkt binne. Dat bliuwt ek as jo alle gegevens wiskje, sadat jo oankeap net ferlern giet. De oantekening oer de oankeap ferdwynt as jo de app fuorthelje. De oantekening dat de fergeze oerebriefkes brûkt binne, bliuwt op it apparaat, ek as jo de app fuorthelje: op de iPhone yn de Sleutelhanger, op Android by de Google Play-tsjinsten. Oars soene se nei elke nije ynstallaasje wer fergees wêze. Yn dizze oantekening stiet neat oer jo, en wy krije dy net. Dizze tagong is nedich, sadat de app dwaan kin wat jo derfan wolle (§ 25 (2) nr. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "As jo ús skriuwe",
+      "absaetze": [
+        "As jo ús in e-mail stjoere, ferwurkje wy jo adres en de ynhâld om antwurdzje te kinnen. De rjochtsgrûn is artikel 6, lid 1, ûnder b) AVG as it om jo oankeap giet, oars artikel 6, lid 1, ûnder f) AVG. Us gerjochtfeardige belang is om fragen te beantwurdzjen en de app better te meitsjen.",
+        "As jo de e-mail út de app wei iepenje, binne appferzje, apparaatmodel, bestjoeringssysteem en taal al ynfolle. As jo in oankeap werroppe, stiet ynstee jo namme deryn en, as jo dat opjouwe, it bestelnûmer. Jo sjogge alles foarôf en ferstjoere de e-mail sels.",
+        "Us postbus stiet by Google (Gmail). Gegevens kinne dêrby nei de FS oerbrocht wurde. Mear hjiroer stiet yn de privacyferklearring fan Google (policies.google.com/privacy).",
+        "Wy wiskje berjochten sadree’t wy se net mear nedich hawwe en der gjin wetlike bewartermyn jildt. Stjoer ús gjin ynfolle oerebriefkes."
+      ]
+    },
+    {
+      "titel": "Hoe lang’t de gegevens bliuwe",
+      "absaetze": [
+        "Jo ynfieringen bliuwe op it apparaat oant jo se wiskje. Jo kinne losse oerebriefkes, wurkplakken en tsjinsten wiskje, of alle gegevens yn ien kear ûnder “Ynstellingen”. Helje jo de app fuort, dan wurde de gegevens dêrfan ek fan it apparaat wiske. Allinnich de oantekening oer de fergeze oerebriefkes bliuwt, sjoch “Keapje yn de app”.",
+        "Dit jildt net foar kopyen dy’t jo earder makke hawwe: dielde PDF’s, ferstjoerde e-mails, bestannen mei in reservekopy en reservekopyen fan it apparaat. Tsjinsten yn de aginda fan jo tillefoan wisket de app as jo de aginda yn de app útsette of alle gegevens wiskje. As jo allinnich de app fuorthelje, bliuwe se yn de aginda."
+      ]
+    },
+    {
+      "titel": "Jo rjochten",
+      "absaetze": [
+        "Jo hawwe rjocht op ynsjen (artikel 15 AVG), ferbettering (artikel 16), wiskjen (artikel 17), beheining fan de ferwurking (artikel 18) en oerdraachberens fan gegevens (artikel 20).",
+        "Foar de ynfieringen yn de app brûke jo dizze rjochten daliks sels: jo besjogge, feroarje en wiskje se op jo apparaat en meitsje dêr in reservekopy fan. Wy kinne dêr net by helpe, om’t wy se net hawwe. Foar al it oare is in foarmfrij berjocht oan {email} genôch."
+      ]
+    },
+    {
+      "titel": "Rjocht fan beswier",
+      "absaetze": [
+        "As wy gegevens ferwurkje op grûn fan in gerjochtfeardich belang (artikel 6, lid 1, ûnder f) AVG), kinne jo dêr altyd beswier tsjin meitsje om redenen dy’t mei jo bysûndere situaasje te krijen hawwe (artikel 21 AVG). In foarmfrij berjocht oan {email} is genôch."
+      ]
+    },
+    {
+      "titel": "Rjocht om in klacht yn te tsjinjen",
+      "absaetze": [
+        "Jo kinne in klacht yntsjinje by in tafersjochhâlder foar gegevensbeskerming, bygelyks dêr’t jo wenje of wurkje. Foar ús is dat de Steatskommissaris foar gegevensbeskerming en ynformaasjefrijheid fan Rynlân-Palts, Dútslân."
+      ]
+    },
+    {
+      "titel": "Feroarings",
+      "absaetze": [
+        "Wy wurkje dizze ferklearring by as de app of de wet feroaret. De hjoeddeiske ferzje fine jo altyd hjir yn de app.",
+        "Lêst bywurke: desimber 2026. As de taalferzjes ferskille, jildt de Dútske ferzje, útsein twingend rjocht bepaalt oars."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Tapassing en oanbieder",
+      "absaetze": [
+        "Dizze betingsten jilde foar de app {app} en foar de oankeap fan de folsleine ferzje. De oanbieder is:",
+        "{firma}\nEigner: {inhaber}\n{strasse}\n{ort}\nDútslân\nTillefoan: {telefon}\nE-mail: {email}",
+        "Jo downloade de app út de App Store fan Apple of út Google Play. Dêrneist jilde de betingsten fan de winkel, en by de App Store de standertlisinsjeoerienkomst fan Apple foar apps. Jo wetlike rjochten as konsumint bliuwe yn alle gefallen lykas se binne."
+      ]
+    },
+    {
+      "titel": "Wat de app docht",
+      "absaetze": [
+        "Mei {app} skriuwe jo wurktiden op, litte jo se befêstigje en jouwe jo se as PDF troch. De app rekkenet mei wat jo ynfiere. Sjoch jo gegevens nei foardat jo in oerebriefke ûndertekenje of trochjouwe.",
+        "Jo bedriuw en jo wurkplak beslute sels oft se in hantekening op in tillefoan akseptearje. De app ferfangt gjin juridysk of fiskaal advys."
+      ]
+    },
+    {
+      "titel": "Fergees gebrûk en folsleine ferzje",
+      "absaetze": [
+        "Ien oerebriefke, dus ien wike op ien wurkplak, en ien leech oerebriefke om te printsjen binne fergees. Wat jo ynfierd hawwe, kinne jo altyd besjen, feroarje, diele en wiskje, en dêr kinne jo altyd in reservekopy fan meitsje.",
+        "De folsleine ferzje is in ienmalige oankeap, gjin abonnemint. Dêrmei kinne jo safolle oerebriefkes meitsje en safolle lege oerebriefkes printsje as jo wolle. Dy jildt foar it winkelakkount dêr’t jo dy mei kocht hawwe. Oersette tusken Apple en Google kin net."
+      ]
+    },
+    {
+      "titel": "Oankeap en betelling",
+      "absaetze": [
+        "De winkel lit jo foar de oankeap de priis mei belestingen sjen. De oerienkomst komt ta stân as jo de oankeap yn de winkel befêstigje en de winkel dy akseptearret. Jo betelje fia jo winkelakkount en krije de kwitânsje ek dêrwei.",
+        "Yn de App Store regelet Apple de ferkeap as tuskenpersoan. As jo yn de Europeeske Ekonomyske Romte by Google Play keapje, slute jo neffens de betingsten fan Google de keapoerienkomst mei Google Commerce Limited.",
+        "De folsleine ferzje wurdt fuort nei de oankeap frijjûn."
+      ]
+    },
+    {
+      "titel": "Ynformaasje oer it werroppen",
+      "absaetze": [
+        "Rjocht fan werropping",
+        "Jo hawwe it rjocht om binnen in termyn fan 14 dagen sûnder opjefte fan redenen de oerienkomst te werroppen. De termyn foar werropping ferrint 14 dagen nei de dei dat de oerienkomst sletten is.",
+        "Om it rjocht fan werropping te brûken, moatte jo ús ({firma}, {inhaber}, {strasse}, {ort}, Dútslân, tillefoan: {telefon}, e-mail: {email}) mei in dúdlike ferklearring (bygelyks in brief mei de post of in e-mail) witte litte dat jo besletten hawwe om de oerienkomst te werroppen. Jo kinne hjirfoar it taheakke modelformulier foar werropping brûke, mar dat is net ferplichte.",
+        "Jo kinne jo rjocht fan werropping ek online brûke yn de app ûnder “{einstellungen}” › “{widerruf}”. As jo dizze online funksje brûke, stjoere wy jo sûnder fertraging op in duorsume gegevensdrager (bygelyks mei e-mail) in befêstiging fan ûntfangst, mei de ynhâld fan de ferklearring en de datum en tiid fan ûntfangst.",
+        "Om de termyn foar werropping te heljen, is it genôch dat jo jo meidieling oer it brûken fan it rjocht fan werropping stjoere foardat de termyn foarby is.",
+        "Gefolgen fan de werropping",
+        "As jo de oerienkomst werroppe, krije jo alle betellings dy’t wy fan jo krigen hawwe, sûnder ûnnedige fertraging en yn alle gefallen net letter as 14 dagen neidat wy fan jo beslút om de oerienkomst te werroppen heard hawwe, fan ús werom. Wy betelje jo werom mei itselde betelmiddel dêr’t jo de oarspronklike transaksje mei dien hawwe, útsein jo hawwe útdruklik mei wat oars ynstimd; yn alle gefallen wurde jo foar sa’n werombetelling gjin kosten yn rekken brocht."
+      ]
+    },
+    {
+      "titel": "Werroppe by Apple en Google",
+      "absaetze": [
+        "Jo hawwe fia de winkel betelle, dêrom rint de werombetelling dêr ek fia. It giet it fluchst as jo dy dêr ek oanfreegje: by Apple op reportaproblem.apple.com, by Google yn jo Google Play-akkount. Slagget dat net, skriuw ús dan, wy regelje it."
+      ]
+    },
+    {
+      "titel": "Modelformulier foar werropping",
+      "absaetze": [
+        "Folje dit formulier allinnich yn en stjoer it werom as jo de oerienkomst werroppe wolle.",
+        "Oan {firma}, {inhaber}, {strasse}, {ort}, Dútslân, e-mail: {email}\nIk/Wy (*) diel/diele (*) jo hjirby mei dat ik/wy (*) myn/ús (*) oerienkomst oer de ferkeap fan de folgjende guod (*)/de levering fan de folgjende tsjinst (*) werrop/werroppe (*)\nBesteld op (*)/ûntfongen op (*)\nNamme fan konsumint(en)\nAdres fan konsumint(en)\nHantekening fan konsumint(en) (allinnich as dit formulier op papier ynstjoerd wurdt)\nDatum",
+        "(*) Wat net fan tapassing is trochstreekje."
+      ]
+    },
+    {
+      "titel": "Gebrûksrjocht",
+      "absaetze": [
+        "Jo meie de app op jo apparaten privee en foar it wurk brûke. Kopiearje, feroarje of trochferkeapje meie jo allinnich as de wet dat talit. Jo oerebriefkes binne fan jo."
+      ]
+    },
+    {
+      "titel": "Updates en mankeminten",
+      "absaetze": [
+        "Wy leverje de updates dy’t nedich binne, sadat de app wurket lykas ôfpraat en feilich bliuwt. Ynstallearje se sadree’t se yn de winkel steane. Hat de app in mankemint, dan jilde jo wetlike rjochten. Skriuw ús dan op {email}."
+      ]
+    },
+    {
+      "titel": "Jo gegevens",
+      "absaetze": [
+        "Jo ynfieringen steane op jo apparaat, net by ús. Wy kinne se dêrom net weromsette. Meitsje dêr geregeld in reservekopy fan mei “{sichern}” en bewarje jo oerebriefkes salang’t jo se nedich hawwe."
+      ]
+    },
+    {
+      "titel": "Oanspraaklikens",
+      "absaetze": [
+        "Wy binne sûnder beheining oansprekber by opset en grouwe skuld, by skea oan libben, lichem of sûnens, neffens de Dútske wet oer produktoanspraaklikens (Produkthaftungsgesetz) en foar safier’t wy in garânsje jûn hawwe.",
+        "By lichte skuld binne wy allinnich oansprekber as wy in plicht skeine dêr’t de oerienkomst net sûnder útfierd wurde kin en dêr’t jo op fertrouwe meie. De oanspraaklikens is dan beheind ta de skea dy’t foar dit soarte oerienkomst typysk en te ferwachtsjen is. Oars binne wy by lichte skuld net oansprekber."
+      ]
+    },
+    {
+      "titel": "Feroarings",
+      "absaetze": [
+        "As wy dizze betingsten feroarje, jildt de nije ferzje foar lettere oankeapen. Foar in oankeap dy’t jo al dien hawwe, bliuwe de betingsten fan dy tiid jilden."
+      ]
+    },
+    {
+      "titel": "Rjocht en skelen",
+      "absaetze": [
+        "It Dútske rjocht jildt, útsein it Weensk Keapferdrach fan de Feriene Naasjes. Wenje jo yn in oar lân, dan hâlde jo de beskerming dy’t de twingende regels fan dat lân jo jouwe.",
+        "Wy binne net ferplichte om mei te dwaan oan in skeelproseduere by in skeelkommisje foar konsuminten en dogge dêr net oan mei."
+      ]
+    },
+    {
+      "titel": "Lêst bywurke",
+      "absaetze": [
+        "Desimber 2026. As de taalferzjes ferskille, jildt de Dútske ferzje, útsein twingend rjocht bepaalt oars."
+      ]
+    }
+  ]
+}

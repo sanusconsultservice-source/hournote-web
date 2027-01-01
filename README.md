@@ -1,6 +1,6 @@
 # Website von HourNote
 
-Startseite, Support, Datenschutz, Impressum und AGB in 45 Sprachen. Deutsch liegt im Hauptordner, jede andere Sprache in ihrem Ordner. Reines HTML, keine Pakete, keine Skripte im Browser, nichts von fremden Servern.
+Startseite, Support, Datenschutz, Impressum und AGB in 98 Sprachen. Deutsch liegt im Hauptordner, jede andere Sprache in ihrem Ordner. Reines HTML, keine Pakete, keine Skripte im Browser, nichts von fremden Servern.
 
 **Ändern:** Text in `scripts/texte/<sprache>.json` (alle Dateien haben dieselben Schlüssel), danach `node scripts/bauen.mjs`. Die HTML-Seiten entstehen daraus und werden nicht von Hand geändert.
 

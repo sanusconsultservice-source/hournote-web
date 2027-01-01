@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Impormasyon ayon sa § 5 DDG (batas ng Germany sa mga digital na serbisyo)",
+      "absaetze": [
+        "{firma}\nMay-ari: {inhaber}\n{strasse}\n{ort}\nGermany"
+      ]
+    },
+    {
+      "titel": "Contact",
+      "absaetze": [
+        "Telepono: {telefon}\nEmail: {email}"
+      ]
+    },
+    {
+      "titel": "VAT",
+      "absaetze": [
+        "Numero ng pagkakakilanlan sa VAT ayon sa § 27 a ng batas ng Germany sa VAT (UStG): {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable sa nilalaman ayon sa § 18 (2) MStV (kasunduang pangmidya ng Germany)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Paglutas ng alitan sa mga mamimili",
+      "absaetze": [
+        "Hindi kami obligado at hindi rin handang lumahok sa paglutas ng alitan sa harap ng lupon ng arbitrasyon para sa mga mamimili."
+      ]
+    },
+    {
+      "titel": "Pananagutan sa nilalaman",
+      "absaetze": [
+        "Maingat na ginawa ang nilalaman ng app na ito. Gayunman, hindi namin magagarantiyahan na tama, kumpleto o napapanahon ito.",
+        "Tinutulungan ka ng {app} na itala at sumahin ang oras ng trabaho. Hindi pinapalitan ng app ang payong legal o sa buwis. Suriin ang mga inilagay mo bago pirmahan o ipasa ang timesheet."
+      ]
+    },
+    {
+      "titel": "Karapatang-ari",
+      "absaetze": [
+        "Protektado ng batas ng Germany sa karapatang-ari ang mga teksto, larawan at program code ng app na ito. Kailangan ang nakasulat na pahintulot ng provider sa pagkopya, pag-edit at pamamahagi nang lampas sa pinapayagan ng batas sa karapatang-ari. Sa iyo ang sarili mong mga timesheet at magagamit mo ang mga ito kung paano mo gusto."
+      ]
+    },
+    {
+      "titel": "Huling na-update",
+      "absaetze": [
+        "Disyembre 2026. Kung magkaiba ang mga bersyon sa iba’t ibang wika, ang bersyong German ang masusunod maliban kung iba ang itinatakda ng batas na hindi maaaring isantabi."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Sa madaling salita",
+      "absaetze": [
+        "Ini-store ng {app} ang mga timesheet mo sa device mo. Walang account at wala kaming pinapatakbong server para sa app. Hindi namin makikita ang mga inilagay mo.",
+        "Ang ikaw mismo ang nagbahagi, nag-print o nag-backup lang ang naipapasa. Walang ad at walang analytics ang app."
+      ]
+    },
+    {
+      "titel": "Controller ng data",
+      "absaetze": [
+        "{firma}\nMay-ari: {inhaber}\n{strasse}\n{ort}\nGermany\nTelepono: {telefon}\nEmail: {email}",
+        "Responsable kami sa pagpoproseso na kami mismo ang gumagawa, halimbawa kapag nag-email ka sa amin. Ikaw lang ang may hawak ng mga nasa app."
+      ]
+    },
+    {
+      "titel": "Anong data ang nasa app",
+      "absaetze": [
+        "Ang inilalagay mo lang ang ini-store ng app. Boluntaryo ang lahat ng detalye. Para sa timesheet, kailangan ang kahit pangalan, lugar ng trabaho at oras ng trabaho.",
+        "Profile: pangalan, posisyon, kompanya, numero ng telepono, numero ng empleado at plaka ng sasakyan.",
+        "Mga lugar ng trabaho: pangalan, address, numero ng telepono, departamento o cost centre, contact person at posisyon, time zone at layo.",
+        "Mga timesheet: petsa, simula, tapos at mga pahinga, pangalan ng shift, mga tala at ang mga field na ino-on mo, gaya ng layo ng biyahe, oras ng biyahe, oras ng on-call, trabaho, mga nagawa at materyales.",
+        "Plano ng shift at bakasyon: mga nakaplanong shift na may oras at lugar ng trabaho, mga day off, holiday, kapalit na pahinga, sarili mong mga uri ng pagliban, karapatan mo sa bakasyon at mga tala mo sa mga ito. Kasama rin ang mga naka-save na template ng linggo.",
+        "Mga araw ng sakit, kung ilalagay mo lang. Detalye ito tungkol sa kalusugan mo. Para lang ito sa sarili mong buod at hindi lumalabas sa PDF, sa widget, sa mga notification o sa kalendaryo ng telepono mo.",
+        "Mga contact: pangalan, tungkulin, numero ng telepono at email address ng mga employer, contact person at tatanggap, pati mga departamento at deadline ng pagsumite. Para sa mga employer, pati ang numero mo bilang empleado, departamento, trabaho at kung aling mga detalye ang hinihingi nila sa timesheet.",
+        "Pagtatala ng oras at pagpapadala: simula at mga pahinga ng tumatakbong pagtatala, at kung kailan mo ipinadala ang aling timesheet sa aling address.",
+        "Mga gastos at litrato: petsa, layunin, halaga at pera ng gastos, mga litrato ng resibo, ng trabaho mo at ng papel na timesheet, at ang mga caption mo.",
+        "Team: mga pangalan at oras ng trabaho ng mga taong inilalagay mo sa pinagsasaluhang timesheet.",
+        "Mga detalye ng kontrata: oras sa kontrata, mga dagdag-bayad at holiday, kung ilalagay mo. Ginagamit lang ito ng app para kuwentahin ang sarili mong buod. Hindi ito lumalabas sa PDF.",
+        "Mga pirma na may pangalan, tungkulin at petsa.",
+        "Buwanang buod: ang mga oras na inilalagay mo mula sa payslip mo.",
+        "Mga setting: halimbawa wika, itsura, industriya, mga shift at oras ng mga paalala."
+      ]
+    },
+    {
+      "titel": "Pag-store sa device mo",
+      "absaetze": [
+        "Nasa protektadong storage ng app sa device mo ang lahat ng inilagay. Hindi ito ipinapadala ng app sa amin o sa ikatlong partido. Gumagana ito nang walang internet; sa pagbili lang kailangan ang koneksyon.",
+        "Kailangan ang access sa storage na ito para magawa ng app ang hinihingi mo (§ 25 (2) no. 2 TDDDG, batas ng Germany).",
+        "Kung ginagamit mo ang device backup ng operating system mo, gaya ng iCloud backup ng Apple o ng backup sa Google account mo, maaaring kasama roon ang data ng app, tulad ng sa ibang app. Ikaw ang nagpapasya sa mga setting ng device kung tatakbo ang backup na ito. Nalalapat ang mga tuntunin ng Apple o Google. Wala kaming access dito.",
+        "Walang sariling password ang app. Protektahan ang device mo gamit ang lock ng screen."
+      ]
+    },
+    {
+      "titel": "Mga pirma",
+      "absaetze": [
+        "Ini-store ang mga pirma bilang iginuhit na linya para lumabas sa timesheet. Hindi itinatala ng app ang diin o bilis. Hindi nito inihahambing ang mga pirma at hindi nito kinikilala ang sinuman sa pamamagitan ng mga ito.",
+        "Para sa iisang timesheet lang ang bawat pirma. Hindi ito iniaalok ng app para sa iba."
+      ]
+    },
+    {
+      "titel": "Camera at mga litrato",
+      "absaetze": [
+        "Papasok lang sa app ang litrato kung ikaw mismo ang kumuha o pumili nito. Binubuksan ng app ang camera o pagpili ng larawan ng device mo para rito. Hindi nito hinahalughog ang mga litrato mo at ang piniling larawan lang ang nakikita nito.",
+        "Bago i-save, pinaliliit ng app ang larawan at ginagawa itong muli. Nawawala ang lokasyon at iba pang dagdag na detalyeng inilagay ng camera. Walang binabasa ang app mula sa larawan, pati oras o halaga, at hindi ito kumikilala ng tao.",
+        "Nasa storage ng app ang mga litrato. Kapag binura mo ang litrato, gastos o timesheet, buburahin din ng app ang larawang kabilang dito. Hindi naaapektuhan ang orihinal sa photo library mo."
+      ]
+    },
+    {
+      "titel": "Mga detalye tungkol sa ibang tao",
+      "absaetze": [
+        "Maaaring may detalye tungkol sa iba ang timesheet, gaya ng pangalan, tungkulin at pirma ng taong nagkukumpirma ng oras mo. Ang kailangan lang sa timesheet ang ilagay. Ikaw ang responsable sa mga detalyeng ito, at sa paggamit sa trabaho ay posibleng pati ang kompanya mo.",
+        "Ang mga contact lang na kailangan mo sa mga timesheet ang i-save, mas mabuti kung address sa trabaho.",
+        "Kung gumagawa ka ng timesheet para sa isang team, nasa loob nito ang mga pangalan at oras ng trabaho ng mga katrabaho mo. Alamin muna sa kompanya mo kung puwede ito, at ipasa lang ang timesheet sa mga taong para rito.",
+        "Huwag kunan ng litrato ang sinuman nang walang pahintulot o ang anumang kumpidensyal, gaya ng mga dokumento ng customer o mga lugar na bawal kunan.",
+        "Huwag maglagay ng mga detalye tungkol sa mga pasyente, residente o customer na hindi dapat nasa timesheet."
+      ]
+    },
+    {
+      "titel": "Kapag nagbabahagi, nagpi-print o nagba-backup ka",
+      "absaetze": [
+        "Kapag nagbahagi ka, ibinibigay ng app ang tapos na PDF sa app na pinili mo, halimbawa isang email app o WhatsApp. Kapag nag-print ka, pupunta ito sa serbisyo ng pag-print ng device mo. Mula roon, nalalapat ang mga tuntunin ng provider na iyon at ng tatanggap.",
+        "Kapag nagpadala ka sa email, binubuksan ng app ang email program mo na may tatanggap, paksa, teksto at PDF. Ikaw mismo ang dapat magpadala. Walang access ang app sa mailbox mo at hindi ito nagbabasa ng email.",
+        "Walang layo ng biyahe, oras na wala sa bahay, numero ng empleado, plaka ng sasakyan, gastos o litrato ang kopya para sa lugar ng trabaho. Mayroon nito ang kopya para sa kompanya mo. Kung may team sa timesheet, nasa parehong kopya ang mga pangalan at oras ng trabaho nito.",
+        "Gumagawa ang “Mag-backup ng data” ng file na may lahat ng inilagay, pirma at litrato. Hindi ito naka-encrypt. Itago ito sa lugar na pinagkakatiwalaan mo. Protektado lang ito kung magtatakda ka ng password sa pag-backup.",
+        "Gumagawa ang “I-export ang oras para sa {lohnApp}” ng file para sa app namin sa pagsusuri ng sahod. Sa bawat shift, laman nito ang petsa, oras, mga pahinga, pangalan ng shift, lugar ng trabaho, time zone at kompanya, pati isang identifier na binubuo ng mga character na walang kahulugan para makilala ng kabilang app ang shift. Hindi kasama ang pangalan mo, mga pirma, litrato, tala at detalye ng team. Hindi rin naka-encrypt ang file na ito. Ikaw ang magpapasya kung saan ito mapupunta."
+      ]
+    },
+    {
+      "titel": "Mga pahintulot at notification",
+      "absaetze": [
+        "Humihingi lang ng pahintulot ang app na magpadala ng notification kapag nag-on ka ng paalala. Ang device mo mismo ang nag-iiskedyul ng mga paalala, walang server. Maaaring ipakita ng notification ang shift, oras, lugar ng trabaho at employer. Depende sa mga setting ng device, makikita ito sa lock screen.",
+        "Ginagamit lang ng app ang camera at mga litrato kapag nagdagdag ka ng litrato. Depende sa device, hihingan ka ng pahintulot na gamitin ang camera. Hindi ina-access ng app ang lokasyon, mikropono o address book ng device mo.",
+        "Kapag in-on mo ito, magbubukas lang ang app gamit ang Face ID, Touch ID, fingerprint o passcode ng device. Ang operating system ang nagsusuri. Resulta lang ang nalalaman ng app at wala itong natatanggap na data ng mukha o fingerprint.",
+        "Kalendaryo: humihingi lang ng access ang app sa kalendaryo mo kung io-on mo ito. Inilalagay nito roon ang mga shift mo at ang mga event lang na ito mismo ang gumawa ang binabago o binubura nito. Idinaragdag lang ang lugar ng trabaho at bakasyon kung pipiliin mo. Hindi nito sinusuri ang ibang event o ipinapadala kahit saan. Kung sa isang account ang kalendaryo, halimbawa sa Apple, Google o kompanya mo, ililipat din doon ng device ang mga shift. Makikita rin ang mga ito ng sinumang nakakakita sa kalendaryong iyon.",
+        "Widget: kung ilalagay mo ito sa home screen, lantad doon ang susunod mong shift, ang oras ng linggo at ang tumatakbong pagtatala ng oras, kahit naka-lock ang app. Ipinapakita lang nito ang lugar ng trabaho kung io-on mo ito."
+      ]
+    },
+    {
+      "titel": "Walang ad, walang tracking",
+      "absaetze": [
+        "Walang ad, analytics o identifier sa app na magagamit para makilala ka. Hindi kami gumagawa ng profile at hindi kami gumagawa ng mga awtomatikong desisyon."
+      ]
+    },
+    {
+      "titel": "App Store at Google Play",
+      "absaetze": [
+        "Nakukuha mo ang app sa App Store ng Apple o sa Google Play. Kapag nag-download, nagbayad at nag-update ka, pinoproseso ng operator ng store ang data gaya ng customer account, mga detalye ng bayad at oras. Ang operator ang responsable rito. Nalalapat ang mga patakaran sa privacy ng Apple (apple.com/legal/privacy) at Google (policies.google.com/privacy).",
+        "Binibigyan kami ng mga operator ng mga ulat ng benta, at nakikita namin ang mga detalye ng bawat order gaya ng numero ng order, oras, halaga at bansa, halimbawa para asikasuhin ang refund. Wala kaming natatanggap na detalye ng bayad gaya ng numero ng account o card. Ang mga legal na batayan ay Art. 6 (1) (b) GDPR (kontrata) at (c) GDPR (mga obligasyon sa buwis).",
+        "Kung pinayagan mo ang device mo na magbahagi ng diagnostic data sa mga app developer, binibigyan kami ng Apple at Google ng mga ulat ng pag-crash. May mga teknikal na detalye ito gaya ng modelo ng device at bersyon ng operating system, pero walang timesheet. Ang legal na batayan ay ang lehitimong interes namin sa app na gumagana nang maayos (Art. 6 (1) (f) GDPR). Mao-off mo ito anumang oras sa mga setting ng device.",
+        "Kung ire-rate mo ang app, sa Apple o Google mapupunta ang review mo. Maaaring kusang lumabas nang isang beses ang window para rito kapag binuksan mo ang archive kalaunan. Mao-off mo ito sa mga setting. Hindi nalalaman ng app kung natapos mo ito. Nababasa at nasasagot namin ang mga nakalathalang review gaya ng lahat."
+      ]
+    },
+    {
+      "titel": "Pagbili sa app",
+      "absaetze": [
+        "Libre ang unang timesheet sa app at isang blangkong timesheet na ipi-print. Binibili mo ang buong bersyon sa App Store o Google Play. Doon itinatanong ng app ang presyo at kung nabili mo na ang buong bersyon. Sa pagitan ng device mo at ng Apple o Google ang pagtatanong na ito, hindi sa server namin. Hindi ipinapadala ang mga timesheet mo.",
+        "Tinatandaan ng app sa device mo kung nabili na ang buong bersyon at kung nagamit na ang libreng timesheet at ang libreng blangkong timesheet. Mananatili ito kahit burahin mo ang lahat ng data, para hindi mawala ang binili mo. Mawawala ang tala tungkol sa pagbili kapag inalis mo ang app. Mananatili sa device ang tala na nagamit na ang mga libreng timesheet kahit alisin mo ang app: sa Keychain sa iPhone, sa mga serbisyo ng Google Play sa Android. Kung hindi, magiging libre ulit ang mga ito pagkatapos ng bawat pag-install muli. Walang impormasyon tungkol sa iyo ang talang ito, at hindi namin ito natatanggap. Kailangan ang access na ito para magawa ng app ang hinihingi mo (§ 25 (2) no. 2 TDDDG, batas ng Germany)."
+      ]
+    },
+    {
+      "titel": "Kapag sumulat ka sa amin",
+      "absaetze": [
+        "Kung mag-email ka sa amin, pinoproseso namin ang address mo at ang nilalaman para makasagot. Ang legal na batayan ay Art. 6 (1) (b) GDPR kung tungkol ito sa binili mo, kung hindi, Art. 6 (1) (f) GDPR. Ang lehitimong interes namin ay sagutin ang mga tanong at pahusayin ang app.",
+        "Kung bubuksan mo ang email mula sa app, nakalagay na ang bersyon ng app, modelo ng device, operating system at wika. Kung aatras ka sa pagbili, pangalan mo naman ang laman nito at, kung ibibigay mo, ang numero ng order. Makikita mo muna ang lahat, at ikaw mismo ang magpapadala ng email.",
+        "Nasa Google (Gmail) ang mailbox namin. Maaaring mailipat ang data sa USA. Nasa patakaran sa privacy ng Google ang mga detalye (policies.google.com/privacy).",
+        "Binubura namin ang mga mensahe kapag hindi na namin kailangan at walang panahon ng pagtatago na itinatakda ng batas. Huwag magpadala sa amin ng mga napunan nang timesheet."
+      ]
+    },
+    {
+      "titel": "Gaano katagal itinatago ang data",
+      "absaetze": [
+        "Mananatili sa device ang mga inilagay mo hanggang burahin mo. Mabubura mo ang bawat timesheet, lugar ng trabaho at shift, o ang lahat ng data nang sabay sa “Mga Setting”. Kung aalisin mo ang app, mabubura rin sa device ang data nito. Ang tala lang tungkol sa mga libreng timesheet ang mananatili, tingnan ang “Pagbili sa app”.",
+        "Hindi nito naaapektuhan ang mga kopyang ginawa mo na: mga naibahaging PDF, naipadalang email, backup na file at backup ng device. Binubura ng app ang mga shift sa kalendaryo ng telepono mo kapag in-off mo ang kalendaryo sa app o binura mo ang lahat ng data. Kung ang app lang ang aalisin mo, mananatili ang mga ito sa kalendaryo."
+      ]
+    },
+    {
+      "titel": "Ang mga karapatan mo",
+      "absaetze": [
+        "May karapatan ka sa access (Art. 15 GDPR), pagwawasto (Art. 16), pagbura (Art. 17), paglilimita ng pagpoproseso (Art. 18) at paglilipat ng data (Art. 20).",
+        "Direkta mong ginagamit ang mga karapatang ito sa mga nasa app: ikaw mismo ang tumitingin, nagbabago, nagba-backup at nagbubura ng mga ito sa device mo. Hindi kami makakatulong dito dahil wala sa amin ang mga ito. Para sa lahat ng iba pa, sapat na ang simpleng mensahe sa {email}."
+      ]
+    },
+    {
+      "titel": "Karapatang tumutol",
+      "absaetze": [
+        "Kung nagpoproseso kami ng data batay sa lehitimong interes (Art. 6 (1) (f) GDPR), maaari kang tumutol anumang oras dahil sa mga kadahilanang kaugnay ng partikular mong sitwasyon (Art. 21 GDPR). Sapat na ang simpleng mensahe sa {email}."
+      ]
+    },
+    {
+      "titel": "Karapatang magreklamo",
+      "absaetze": [
+        "Maaari kang magreklamo sa awtoridad sa proteksyon ng data, halimbawa kung saan ka nakatira o nagtatrabaho. Ang awtoridad na may saklaw sa amin ay ang State Commissioner for Data Protection and Freedom of Information ng Rhineland-Palatinate, Germany."
+      ]
+    },
+    {
+      "titel": "Mga pagbabago",
+      "absaetze": [
+        "Ina-update namin ang patakarang ito kapag nagbago ang app o ang batas. Palagi mong makikita rito sa app ang kasalukuyang bersyon.",
+        "Huling na-update: Disyembre 2026. Kung magkaiba ang mga bersyon sa iba’t ibang wika, ang bersyong German ang masusunod maliban kung iba ang itinatakda ng batas na hindi maaaring isantabi."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Saklaw at provider",
+      "absaetze": [
+        "Para sa app na {app} at sa pagbili ng buong bersyon ang mga tuntuning ito. Ang provider ay:",
+        "{firma}\nMay-ari: {inhaber}\n{strasse}\n{ort}\nGermany\nTelepono: {telefon}\nEmail: {email}",
+        "Dina-download mo ang app mula sa App Store ng Apple o sa Google Play. Nalalapat din ang sariling mga tuntunin ng store, at sa App Store, ang karaniwang kasunduan ng Apple sa lisensya ng mga app. Sa lahat ng pagkakataon, hindi naaapektuhan ang mga karapatan mo ayon sa batas bilang mamimili."
+      ]
+    },
+    {
+      "titel": "Ano ang ginagawa ng app",
+      "absaetze": [
+        "Gamit ang {app}, itinatala mo ang oras ng trabaho, ipinapakumpirma ito at ipinapasa bilang PDF. Nagkukuwenta ang app gamit ang inilalagay mo. Suriin ang mga detalye mo bago pirmahan o ipasa ang timesheet.",
+        "Ang kompanya at lugar ng trabaho mo ang nagpapasya kung tatanggapin nila ang pirma sa telepono. Hindi pinapalitan ng app ang payong legal o sa buwis."
+      ]
+    },
+    {
+      "titel": "Libreng paggamit at buong bersyon",
+      "absaetze": [
+        "Libre ang isang timesheet, ibig sabihin isang linggo sa isang lugar ng trabaho, at isang blangkong sheet na ipi-print. Palagi mong matitingnan, mababago, maibabahagi, maba-backup at mabubura ang inilagay mo.",
+        "Isang beses na pagbili ang buong bersyon, hindi subscription. Gamit ito, makakagawa ka ng kahit ilang timesheet at makakapag-print ng kahit ilang blangkong sheet. Para ito sa account sa store na ginamit mo sa pagbili. Hindi ito maililipat sa pagitan ng Apple at Google."
+      ]
+    },
+    {
+      "titel": "Pagbili at pagbabayad",
+      "absaetze": [
+        "Ipinapakita ng store ang presyo kasama ang mga buwis bago ka bumili. Nabubuo ang kontrata kapag kinumpirma mo ang pagbili sa store at tinanggap ito ng store. Nagbabayad ka sa pamamagitan ng account mo sa store at doon mo rin matatanggap ang resibo.",
+        "Sa App Store, ahente sa pagbebenta ang Apple. Kung bibili ka sa Google Play sa European Economic Area, nakasaad sa mga tuntunin ng Google na sa Google Commerce Limited ka nakikipagkontrata ng pagbili.",
+        "Na-a-unlock agad ang buong bersyon pagkatapos bumili."
+      ]
+    },
+    {
+      "titel": "Mga tagubilin sa pag-atras",
+      "absaetze": [
+        "Karapatang umatras",
+        "May karapatan kang umatras sa kontratang ito sa loob ng 14 na araw nang hindi nagbibigay ng dahilan. Matatapos ang panahon ng pag-atras pagkalipas ng 14 na araw mula sa araw na nabuo ang kontrata.",
+        "Para gamitin ang karapatang umatras, kailangan mong ipaalam sa amin ({firma}, {inhaber}, {strasse}, {ort}, Germany, telepono: {telefon}, email: {email}) ang pasya mong umatras sa kontratang ito sa pamamagitan ng malinaw na pahayag (hal. liham na ipinadala sa koreo o email). Magagamit mo ang kalakip na modelong form ng pag-atras, pero hindi ito obligado.",
+        "Magagamit mo rin ang karapatang umatras online sa app sa “{einstellungen}” › “{widerruf}”. Kung gagamitin mo ang online na function na ito, agad naming ipapadala sa iyo sa pangmatagalang anyo (hal. sa email) ang kumpirmasyon ng pagtanggap, kasama ang nilalaman ng pahayag ng pag-atras at ang petsa at oras ng pagtanggap nito.",
+        "Para umabot sa panahon ng pag-atras, sapat nang ipadala mo ang abiso ng paggamit ng karapatang umatras bago matapos ang panahong iyon.",
+        "Mga epekto ng pag-atras",
+        "Kung aatras ka sa kontratang ito, ibabalik namin ang lahat ng bayad na natanggap namin mula sa iyo nang walang hindi makatwirang pagkaantala at hindi lalampas sa 14 na araw mula sa araw na naipaalam sa amin ang pasya mong umatras sa kontratang ito. Gagamitin namin sa pagbabalik ang parehong paraan ng pagbabayad na ginamit mo sa orihinal na transaksyon, maliban kung hayagan kang sumang-ayon sa iba; sa anumang kaso, wala kang babayarang singil dahil sa pagbabalik na ito."
+      ]
+    },
+    {
+      "titel": "Pag-atras sa Apple at Google",
+      "absaetze": [
+        "Sa store ka nagbayad, kaya doon din dadaan ang refund. Pinakamabilis kung doon ka rin hihiling ng refund: sa Apple, sa reportaproblem.apple.com; sa Google, sa Google Play account mo. Kung hindi iyon gumana, sumulat sa amin at kami ang bahala."
+      ]
+    },
+    {
+      "titel": "Modelong form ng pag-atras",
+      "absaetze": [
+        "Punan at ibalik lang ang form na ito kung gusto mong umatras sa kontrata.",
+        "Para sa {firma}, {inhaber}, {strasse}, {ort}, Germany, email: {email}\nIpinapaalam ko/namin (*) na umaatras ako/kami (*) sa aking/aming (*) kontrata ng pagbili ng mga sumusunod na produkto (*)/para sa pagbibigay ng sumusunod na serbisyo (*)\nInorder noong (*)/natanggap noong (*)\nPangalan ng (mga) mamimili\nAddress ng (mga) mamimili\nPirma ng (mga) mamimili (kailangan lang kapag sa papel ipinadala ang form na ito)\nPetsa",
+        "(*) Burahin ang hindi angkop."
+      ]
+    },
+    {
+      "titel": "Karapatang gumamit",
+      "absaetze": [
+        "Magagamit mo ang app sa mga device mo nang pribado at sa trabaho. Puwede mo lang itong kopyahin, baguhin o ibenta muli kung saan pinapayagan ng batas. Sa iyo ang mga timesheet mo."
+      ]
+    },
+    {
+      "titel": "Mga update at depekto",
+      "absaetze": [
+        "Ibinibigay namin ang mga update na kailangan para gumana ang app ayon sa napagkasunduan at manatiling ligtas. I-install ang mga ito kapag nasa store na. Kung may depekto ang app, nalalapat ang mga karapatan mo ayon sa batas. Sumulat sa amin sa {email} kung mangyari iyon."
+      ]
+    },
+    {
+      "titel": "Ang data mo",
+      "absaetze": [
+        "Nasa device mo ang mga inilagay mo, wala sa amin. Kaya hindi namin maibabalik ang mga ito. Regular na mag-backup gamit ang “{sichern}” at itago ang mga timesheet mo hangga’t kailangan mo."
+      ]
+    },
+    {
+      "titel": "Pananagutan",
+      "absaetze": [
+        "Walang limitasyon ang pananagutan namin sa sinadya at malubhang kapabayaan, sa pinsala sa buhay, katawan o kalusugan, ayon sa batas ng Germany sa pananagutan sa produkto, at sa saklaw ng garantiyang ibinigay namin.",
+        "Sa simpleng kapabayaan, mananagot lang kami kung lalabagin namin ang isang tungkuling hindi matutupad ang kontrata kung wala at maaasahan mong tutuparin. Limitado noon ang pananagutan sa pinsalang karaniwan at mahuhulaan sa ganitong uri ng kontrata. Sa iba pang kaso, wala kaming pananagutan sa simpleng kapabayaan."
+      ]
+    },
+    {
+      "titel": "Mga pagbabago",
+      "absaetze": [
+        "Kung babaguhin namin ang mga tuntuning ito, para sa mga susunod na pagbili ang bagong bersyon. Sa nagawa mo nang pagbili, nalalapat pa rin ang mga tuntuning may bisa noong panahong iyon."
+      ]
+    },
+    {
+      "titel": "Batas at mga alitan",
+      "absaetze": [
+        "Batas ng Germany ang nalalapat, hindi kasama ang UN Convention on Contracts for the International Sale of Goods. Kung nakatira ka sa ibang bansa, nasa iyo pa rin ang proteksyong ibinibigay ng mga panuntunan ng bansang iyon na hindi maaaring isantabi.",
+        "Hindi kami obligadong lumahok sa paglutas ng alitan sa harap ng lupon ng arbitrasyon para sa mga mamimili at hindi kami lumalahok dito."
+      ]
+    },
+    {
+      "titel": "Huling na-update",
+      "absaetze": [
+        "Disyembre 2026. Kung magkaiba ang mga bersyon sa iba’t ibang wika, ang bersyong German ang masusunod maliban kung iba ang itinatakda ng batas na hindi maaaring isantabi."
+      ]
+    }
+  ]
+}

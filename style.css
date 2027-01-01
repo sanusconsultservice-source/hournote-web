@@ -15,7 +15,9 @@
 @font-face { font-family: Inter; src: url(schriften/inter-griechisch.woff2) format('woff2'); font-weight: 100 900; font-display: swap;
   unicode-range: U+374-376, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3D7, U+3DC-3DD, U+3F0-3F6, U+3F9-3FA, U+3FC-3FF; }
 @font-face { font-family: Inter; src: url(schriften/inter-kyrillisch.woff2) format('woff2'); font-weight: 100 900; font-display: swap;
-  unicode-range: U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+  unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+@font-face { font-family: Inter; src: url(schriften/inter-kyrillisch-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap;
+  unicode-range: U+460-48F, U+492-4AF, U+4B2-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
 
 :root {
   --titel: Fraunces, Georgia, serif; --hoch: 1.15;
@@ -39,8 +41,8 @@
 }
 
 /* Fraunces kann nur Latein, sonst steht auch der Titel in der Textschrift. Arabische, indische und thailändische Schrift braucht höhere Zeilen. */
-:root:is(:lang(ru), :lang(uk), :lang(el), :lang(ar), :lang(fa), :lang(ur), :lang(he), :lang(hi), :lang(bn), :lang(gu), :lang(pa), :lang(mr), :lang(or), :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(th), :lang(zh), :lang(ja), :lang(ko)) { --titel: Inter, system-ui, sans-serif; --hoch: 1.3; }
-:root:is(:lang(ar), :lang(fa), :lang(ur), :lang(hi), :lang(bn), :lang(gu), :lang(pa), :lang(mr), :lang(or), :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(th)) { --hoch: 1.4; }
+:root:is(:lang(ru), :lang(uk), :lang(be), :lang(bg), :lang(mk), :lang(kk), :lang(ky), :lang(mn), :lang(tg), :lang(ha), :lang(el), :lang(hy), :lang(ka), :lang(am), :lang(he), :lang(ar), :lang(fa), :lang(ur), :lang(ps), :lang(ckb), :lang(hi), :lang(bn), :lang(as), :lang(ne), :lang(si), :lang(gu), :lang(pa), :lang(mr), :lang(or), :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(my), :lang(km), :lang(lo), :lang(th), :lang(zh), :lang(ja), :lang(ko)) { --titel: Inter, system-ui, sans-serif; --hoch: 1.3; }
+:root:is(:lang(ar), :lang(fa), :lang(ur), :lang(ps), :lang(ckb), :lang(hi), :lang(bn), :lang(as), :lang(ne), :lang(si), :lang(gu), :lang(pa), :lang(mr), :lang(or), :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(my), :lang(km), :lang(lo), :lang(th), :lang(am)) { --hoch: 1.4; }
 :lang(zh) :is(h1, h2), body:lang(ko) { word-break: keep-all; } /* sonst bricht der Titel mitten im Wort um */
 
 * { box-sizing: border-box; }
@@ -169,8 +171,10 @@ details p { padding-bottom: 4px; }
   .kopf { column-gap: 12px; }
   .kontakt { flex-direction: column; }
 }
-@media (max-width: 350px) {
+@media (max-width: 375px) {
   .marke { gap: 8px; }
   .marke img { width: 36px; height: 36px; }
   .marke strong { font-size: 20px; }
+  .marke span { min-width: 0; }
+  .marke small { font-size: 11.5px; overflow-wrap: anywhere; }
 }

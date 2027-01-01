@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Infurmazioni secondu u § 5 DDG (lege tedesca nant’à i servizii numerichi)",
+      "absaetze": [
+        "{firma}\nPruprietariu: {inhaber}\n{strasse}\n{ort}\nGermania"
+      ]
+    },
+    {
+      "titel": "Cuntattu",
+      "absaetze": [
+        "Telefonu: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "IVA",
+      "absaetze": [
+        "Numeru d’identificazione IVA secondu u § 27 a di a lege tedesca nant’à l’IVA: {ustId}"
+      ]
+    },
+    {
+      "titel": "Rispunsevule di u cuntenutu secondu u § 18 par. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Risuluzione di e liti cù i cunsumatori",
+      "absaetze": [
+        "Ùn simu nè ubligati nè disposti à participà à una prucedura di risuluzione di e liti davanti à un organismu di cunciliazione per i cunsumatori."
+      ]
+    },
+    {
+      "titel": "Rispunsabilità per u cuntenutu",
+      "absaetze": [
+        "U cuntenutu di st’appiecazione hè statu fattu cù primura. Ma ùn pudemu micca garantisce ch’ellu sia ghjustu, cumpletu è à ghjornu.",
+        "{app} t’aiuta à nutà è addiziunà l’ore di travagliu. L’appiecazione ùn rimpiazza micca un cunsigliu ghjuridicu o fiscale. Verificheghja e to inscrizzioni prima di firmà un fogliu d’ore o di dallu ad altri."
+      ]
+    },
+    {
+      "titel": "Diritti d’autore",
+      "absaetze": [
+        "I testi, e fiure è u codice di prugramma di st’appiecazione sò prutetti da u dirittu d’autore tedescu. Cupialli, mudificalli è sparghjeli fora di i limiti di u dirittu d’autore richiede l’accunsentu scrittu di u fornitore. I to fogli d’ore sò toi è i poi aduprà cum’è tù voli."
+      ]
+    },
+    {
+      "titel": "Statu",
+      "absaetze": [
+        "Dicembre 2026. S’è e versioni di lingua sò differente, vale a versione tedesca, for di s’è una lege imperativa dice altrimente."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "In corta",
+      "absaetze": [
+        "{app} arregistreghja i to fogli d’ore nant’à u to apparechju. Ùn ci hè nisun contu è ùn avemu nisun servore per l’appiecazione. Ùn pudemu micca vede e to inscrizzioni.",
+        "Esce solu ciò ch’è tù sparti, stampi o salvi tù stessu. L’appiecazione ùn cuntene nè publicità nè analisi di l’usu."
+      ]
+    },
+    {
+      "titel": "Rispunsevule",
+      "absaetze": [
+        "{firma}\nPruprietariu: {inhaber}\n{strasse}\n{ort}\nGermania\nTelefonu: {telefon}\nE-mail: {email}",
+        "Simu rispunsevuli di i trattamenti ch’è no femu noi stessi, per esempiu quandu tù ci mandi un e-mail. L’inscrizzioni in l’appiecazione sò solu in e to mani."
+      ]
+    },
+    {
+      "titel": "Chì dati ci sò in l’appiecazione",
+      "absaetze": [
+        "L’appiecazione arregistreghja solu ciò ch’è tù inscrivi. Tutti i dati sò vulintarii. Per un fogliu d’ore ci volenu almenu un nome, un locu di travagliu è l’ore di travagliu.",
+        "Prufilu: nome, mistieru, impresa, numeru di telefonu, numeru persunale è targa.",
+        "Lochi di travagliu: nome, indirizzu, numeru di telefonu, serviziu o centru di costu, persona di cuntattu è a so funzione, fusu orariu è distanza.",
+        "Fogli d’ore: data, principiu, fine è pause, nome di u turnu, nutazioni è i campi ch’è tù attivi, cum’è distanza, tempu di viaghju, guardia, cummanda, travagliu fattu è materiale.",
+        "Calendariu di i turni è cungedu: turni previsti cù ore è locu di travagliu, ghjorni liberi, vacanze, ricuperu d’ore, i to tipi d’assenza, u to dirittu à u cungedu è e to nutazioni. Ci sò ancu e settimane tipiche arregistrate.",
+        "I ghjorni di malatia solu s’è tù l’inscrivi. Sò dati nant’à a to salute. Servenu solu à u to propiu riassuntu è ùn cumpariscenu nè in u PDF nè in u widget, in e nutificazioni o in u calendariu di u telefonu.",
+        "Cuntatti: nome, rollu, numeru di telefonu è indirizzu e-mail di datori di travagliu, persone di cuntattu è destinatarii, è ancu servizii è date limite di cunsegna. Per i datori di travagliu, ancu u to numeru persunale, u serviziu, a cummanda è i dati ch’elli dumandanu nant’à u fogliu d’ore.",
+        "Arregistramentu di u tempu è spedizione: principiu è pause di un arregistramentu in corsu, è quandu tù hai mandatu chì fogliu d’ore à chì indirizzu.",
+        "Spese è ritratti: data, scopu, somma è muneta di una spesa, ritratti di ricevute, di u to travagliu è di fogli d’ore di carta, è e to didascalie.",
+        "Squadra: nomi è ore di travagliu di e persone ch’è tù inscrivi nant’à un fogliu cumunu.",
+        "Dati di u cuntrattu: ore previste, maiurazioni è ghjorni di festa, s’è tù l’inscrivi. L’appiecazione l’adopra solu per calculà u to propiu riassuntu. Ùn cumpariscenu micca in u PDF.",
+        "Firme cù nome, funzione è data.",
+        "Riassuntu di u mese: l’ore ch’è tù inscrivi da u to bullettinu.",
+        "Preferenze: per esempiu lingua, aspettu, settore, turni è l’ora di i ricordi."
+      ]
+    },
+    {
+      "titel": "Arregistramentu nant’à u to apparechju",
+      "absaetze": [
+        "Tutte l’inscrizzioni sò in u spaziu prutettu di l’appiecazione nant’à u to apparechju. L’appiecazione ùn e manda nè à noi nè à altri. Funziona senza internet; solu a compra hà bisognu di una cunnessione.",
+        "L’accessu à stu spaziu hè necessariu perchè l’appiecazione faccia ciò ch’è tù li dumandi (§ 25 par. 2 n. 2 TDDDG).",
+        "S’è tù adopri a salvaguardia di u to sistema, cum’è a salvaguardia iCloud d’Apple o quella di u to contu Google, i dati di l’appiecazione ci ponu esse cumpresi cum’è quelli di l’altre appiecazioni. Decidi tù in e preferenze di l’apparechju s’ella hè attiva. Valenu e cundizioni d’Apple o di Google. Noi ùn ci avemu nisun accessu.",
+        "L’appiecazione ùn hà micca una parolla d’intesa soia. Prutegi per piacè u to apparechju cù u bloccu di u screnu."
+      ]
+    },
+    {
+      "titel": "Firme",
+      "absaetze": [
+        "E firme sò arregistrate cum’è linee disegnate affinch’elle cumpariscanu nant’à u fogliu d’ore. L’appiecazione ùn arregistreghja nè pressione nè velocità. Ùn paraguneghja micca e firme è ùn ricunnosce nimu da elle.",
+        "Ogni firma appartene à un fogliu d’ore solu. L’appiecazione ùn a prupone per nisun altru."
+      ]
+    },
+    {
+      "titel": "Camera è ritratti",
+      "absaetze": [
+        "Un ritrattu entre in l’appiecazione solu s’è tù u faci o u scegli tù stessu. Per quessa l’appiecazione apre a camera o a scelta di fiure di u to apparechju. Ùn cerca micca in i to ritratti è vede solu a fiura ch’è tù scegli.",
+        "Prima d’arregistralla, l’appiecazione riduce a fiura è a crea torna. U locu è l’altri dati aghjunti da a camera spariscenu. L’appiecazione ùn leghje nunda da a fiura, mancu ore o somme, è ùn ricunnosce nimu.",
+        "I ritratti sò in u spaziu di l’appiecazione. S’è tù squassi un ritrattu, una spesa o u fogliu d’ore, l’appiecazione squassa ancu a fiura currispundente. L’uriginale in a to galleria ùn hè micca tuccatu."
+      ]
+    },
+    {
+      "titel": "Dati nant’à altre persone",
+      "absaetze": [
+        "Un fogliu d’ore pò cuntene dati nant’à altre persone, cum’è u nome, a funzione è a firma di quellu chì cunferma e to ore. Inscrivi solu ciò chì u fogliu richiede. Sì rispunsevule tù di sti dati, è per l’usu prufessiunale forse ancu a to impresa.",
+        "Arregistreghja solu i cuntatti chì ti servenu per i to fogli d’ore, u megliu cù indirizzi prufessiunali.",
+        "S’è tù teni un fogliu d’ore per una squadra, ci sò nomi è ore di travagliu di i to culleghi. Chjarisci prima cù a to impresa s’è tù u poi fà, è dà u fogliu solu à quelli chì l’anu da avè.",
+        "Ùn piglià nimu in ritrattu senza u so accunsentu è nunda di cunfidenziale, cum’è ducumenti di clienti o lochi induve i ritratti sò pruibiti.",
+        "Ùn inscrive micca dati nant’à pazienti, residenti o clienti chì ùn vanu micca nant’à un fogliu d’ore."
+      ]
+    },
+    {
+      "titel": "Quandu tù sparti, stampi o salvi",
+      "absaetze": [
+        "Quandu tù sparti, l’appiecazione dà u PDF prontu à l’appiecazione ch’è tù scegli, per esempiu un’appiecazione di posta o WhatsApp. Quandu tù stampi, và à u serviziu di stampa di u to apparechju. Da tandu valenu e cundizioni di quellu fornitore è di u destinatariu.",
+        "Quandu tù mandi per e-mail, l’appiecazione apre u to prugramma di posta cù destinatariu, ughjettu, testu è PDF. Devi mandallu tù stessu. L’appiecazione ùn hà nisun accessu à a to casella è ùn leghje nisun e-mail.",
+        "A copia per u locu di travagliu ùn cuntene micca distanza, tempu fora di casa, numeru persunale, targa, spese o ritratti. A copia per a to impresa i cuntene. S’è nant’à u fogliu ci hè una squadra, e duie copie ne cuntenenu i nomi è l’ore di travagliu.",
+        "“Salvaguardà i dati” crea un schedariu cù tutte l’inscrizzioni, e firme è i ritratti. Ùn hè micca cifratu. Tenilu in un locu di fiducia. Hè prutettu solu s’è tù metti una parolla d’intesa quandu tù u salvi.",
+        "“Espurtà l’ore per {lohnApp}” crea un schedariu per a nostra appiecazione chì verificheghja a paga. Per ogni turnu cuntene data, ore, pause, nome di u turnu, locu di travagliu, fusu orariu è impresa, è un identificatore di segni senza significatu chì permette à l’altra appiecazione di ricunnosce u turnu. U to nome, e firme, i ritratti, e nutazioni è i dati di a squadra ùn ci sò micca. Ancu stu schedariu ùn hè micca cifratu. Decidi tù induve ellu và."
+      ]
+    },
+    {
+      "titel": "Permessi è nutificazioni",
+      "absaetze": [
+        "L’appiecazione dumanda u permessu di mandà nutificazioni solu quandu tù attivi un ricordu. L’apparechju pianificheghja i ricordi da per sè, senza servore. A nutificazione pò mustrà u turnu, l’ora, u locu di travagliu è u datore di travagliu. Secondu e preferenze di l’apparechju, si vede nant’à u screnu di bloccu.",
+        "L’appiecazione adopra a camera è i ritratti solu quandu tù aghjunghji un ritrattu. Secondu l’apparechju, ti serà dumandatu u permessu d’aduprà a camera. L’appiecazione ùn hà accessu nè à u to locu, nè à u microfonu, nè à a rubrica di u to apparechju.",
+        "S’è tù l’attivi, l’appiecazione s’apre solu cù Face ID, Touch ID, un’impronta o u codice di u to apparechju. A verificazione a face u sistema. L’appiecazione sà solu s’ella hè riesciuta è ùn riceve nisun datu di a faccia o di l’impronta.",
+        "Calendariu: l’appiecazione dumanda l’accessu à u to calendariu solu s’è tù l’attivi. Ci inscrive i to turni è cambia o squassa solu l’appuntamenti ch’ella hà creatu ella stessa. U locu di travagliu è u cungedu sò aghjunti solu s’è tù u voli. Ùn analizeghja micca l’altri appuntamenti è ùn i manda in nisun locu. S’è u calendariu appartene à un contu, per esempiu d’Apple, di Google o di a to impresa, l’apparechju ci manda ancu i turni. Quellu chì pò vede quellu calendariu vede tandu ancu i turni.",
+        "Widget: s’è tù u metti nant’à u screnu d’iniziu, u to prossimu turnu, l’ore di a settimana è un arregistramentu in corsu sò visibili quallà, ancu quandu l’appiecazione hè bluccata. Mostra u locu di travagliu solu s’è tù l’attivi."
+      ]
+    },
+    {
+      "titel": "Nisuna publicità, nisun seguitu",
+      "absaetze": [
+        "L’appiecazione ùn cuntene nè publicità, nè analisi di l’usu, nè identificatori chì permettenu di ricunnosceti. Ùn creemu micca prufili è ùn pigliemu micca decisioni autumatizate."
+      ]
+    },
+    {
+      "titel": "App Store è Google Play",
+      "absaetze": [
+        "L’appiecazione vene da l’App Store d’Apple o da Google Play. Quandu tù scarichi, paghi è attualizeghji, u gestore di a buttega tratta dati cum’è u to contu di cliente, i dati di pagamentu è l’ora. Ne hè rispunsevule u gestore. Valenu e regule di prutezzione di i dati d’Apple (apple.com/legal/privacy) è di Google (policies.google.com/privacy).",
+        "I gestori ci danu raporti di vendita, è pudemu vede detaglii di cummande singule cum’è numeru di cummanda, ora, somma è paese, per esempiu per un rimbursamentu. Ùn ricevemu micca dati di pagamentu cum’è numeri di contu o di carta. E basi ghjuridiche sò l’articulu 6, paragrafu 1, lettera b) di u RGPD (cuntrattu) è lettera c) di u RGPD (oblighi fiscali).",
+        "S’è tù hai permessu à u to apparechju di sparte dati di diagnosticu cù i sviluppatori, Apple è Google ci danu raporti di crash. Cuntenenu dati tecnichi cum’è u mudellu di l’apparechju è a versione di u sistema, ma nisun fogliu d’ore. A basa ghjuridica hè u nostru interessu legittimu per un’appiecazione chì funziona bè (articulu 6, paragrafu 1, lettera f) di u RGPD). U poi disattivà quandu tù voli in e preferenze di l’apparechju.",
+        "S’è tù valuteghji l’appiecazione, mandi a to valutazione à Apple o à Google. A finestra per quessa pò cumparisce da per sè una volta, quandu tù apri dopu l’archiviu. A poi disattivà in e preferenze. L’appiecazione ùn sà micca s’è tù l’hai finita. E valutazioni publicate e pudemu leghje è rispondeci cum’è tutti."
+      ]
+    },
+    {
+      "titel": "Compra in l’appiecazione",
+      "absaetze": [
+        "U primu fogliu d’ore in l’appiecazione è un fogliu viotu da stampà sò gratisi. A versione cumpleta a compri per via di l’App Store o di Google Play. L’appiecazione ci dumanda u prezzu è s’è tù hai cumpratu a versione cumpleta. Sta dumanda passa trà u to apparechju è Apple o Google, micca per un servore nostru. I to fogli d’ore ùn sò micca trasmessi.",
+        "Nant’à u to apparechju, l’appiecazione si ramenta s’è a versione cumpleta hè stata cumprata è s’è u fogliu d’ore gratisi è u fogliu viotu gratisi sò stati aduprati. Quessa resta ancu s’è tù squassi tutti i dati, affinchì a to compra ùn sia micca persa. A nutazione nant’à a compra sparisce quandu tù cacci l’appiecazione. A nutazione chì i fogli gratisi sò stati aduprati resta nant’à l’apparechju ancu s’è tù cacci l’appiecazione: in u Keychain nant’à iPhone, in i servizii Google Play nant’à Android. Osinnò serianu torna gratisi dopu à ogni nova installazione. Sta nutazione ùn cuntene nisuna infurmazione nant’à tè, è noi ùn a ricevemu micca. St’accessu hè necessariu perchè l’appiecazione faccia ciò ch’è tù voli (§ 25 par. 2 n. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Quandu tù ci scrivi",
+      "absaetze": [
+        "S’è tù ci mandi un e-mail, trattemu u to indirizzu è u cuntenutu per risponde. A basa ghjuridica hè l’articulu 6, paragrafu 1, lettera b) di u RGPD s’ellu si tratta di a to compra, osinnò l’articulu 6, paragrafu 1, lettera f) di u RGPD. U nostru interessu legittimu hè di risponde à e dumande è di migliurà l’appiecazione.",
+        "S’è tù apri l’e-mail da l’appiecazione, a versione di l’appiecazione, u mudellu di l’apparechju, u sistema è a lingua ci sò digià scritti. S’è tù ti ritiri da una compra, ci hè invece u to nome è, s’è tù u dai, u numeru di cummanda. Vedi tuttu prima è mandi l’e-mail tù stessu.",
+        "A nostra casella hè ind’è Google (Gmail). I dati ponu esse trasferiti à i Stati Uniti. I detaglii sò in e regule di prutezzione di i dati di Google (policies.google.com/privacy).",
+        "Squassemu i missaghji quandu ùn ci ne vole più è ùn ci hè nisun termine legale di cunservazione. Per piacè ùn ci mandà micca fogli d’ore riempiuti."
+      ]
+    },
+    {
+      "titel": "Quantu tempu restanu i dati",
+      "absaetze": [
+        "E to inscrizzioni restanu nant’à l’apparechju finu à ch’è tù e squassi. Poi squassà fogli d’ore, lochi di travagliu è turni unu per unu, o tutti i dati in una volta sottu à “Preferenze”. S’è tù cacci l’appiecazione, ancu i so dati sò squassati da l’apparechju. Ferma solu a nutazione nant’à i fogli d’ore gratisi, vede “Compra in l’appiecazione”.",
+        "E copie ch’è tù hai fattu prima ùn ne sò micca tuccate: PDF sparti, e-mail mandati, schedarii di salvaguardia è salvaguardie di l’apparechju. L’appiecazione squassa i turni da u calendariu di u telefonu quandu tù disattivi u calendariu in l’appiecazione o squassi tutti i dati. S’è tù cacci solu l’appiecazione, restanu in u calendariu."
+      ]
+    },
+    {
+      "titel": "I to diritti",
+      "absaetze": [
+        "Hai u dirittu d’accessu (articulu 15 di u RGPD), di rettificazione (articulu 16), di squassatura (articulu 17), di limitazione di u trattamentu (articulu 18) è di purtabilità di i dati (articulu 20).",
+        "Per l’inscrizzioni in l’appiecazione eserciti sti diritti tù stessu: e vedi, e cambii, e salvi è e squassi nant’à u to apparechju. Noi ùn ti ci pudemu micca aiutà, perchè ùn l’avemu micca. Per tuttu u restu basta un missaghju senza forma à {email}."
+      ]
+    },
+    {
+      "titel": "Dirittu d’uppusizione",
+      "absaetze": [
+        "S’è no trattemu dati nant’à a basa di un interessu legittimu (articulu 6, paragrafu 1, lettera f) di u RGPD), ti poi oppone quandu tù voli per ragioni ligate à a to situazione particulare (articulu 21 di u RGPD). Basta un missaghju senza forma à {email}."
+      ]
+    },
+    {
+      "titel": "Dirittu di lagnanza",
+      "absaetze": [
+        "Ti poi lagnà à un’autorità di prutezzione di i dati, per esempiu induve tù stai o travagli. L’autorità cumpetente per noi hè u cumissariu regiunale à a prutezzione di i dati è à a libertà d’infurmazione di a Renania-Palatinatu, in Germania."
+      ]
+    },
+    {
+      "titel": "Cambiamenti",
+      "absaetze": [
+        "Attualizemu sta dichjarazione quandu cambia l’appiecazione o a lege. A versione attuale a trovi sempre quì in l’appiecazione.",
+        "Statu: dicembre 2026. S’è e versioni di lingua sò differente, vale a versione tedesca, for di s’è una lege imperativa dice altrimente."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Campu d’applicazione è fornitore",
+      "absaetze": [
+        "Ste cundizioni valenu per l’appiecazione {app} è per a compra di a versione cumpleta. U fornitore hè:",
+        "{firma}\nPruprietariu: {inhaber}\n{strasse}\n{ort}\nGermania\nTelefonu: {telefon}\nE-mail: {email}",
+        "Scarichi l’appiecazione da l’App Store d’Apple o da Google Play. Valenu ancu e cundizioni di a buttega, è per l’App Store u cuntrattu di licenza standard d’Apple per l’appiecazioni. I to diritti legali di cunsumatore restanu in ogni casu cum’elli sò."
+      ]
+    },
+    {
+      "titel": "Ciò chì face l’appiecazione",
+      "absaetze": [
+        "Cù {app} noti l’ore di travagliu, e faci cunfermà è e dai cum’è PDF. L’appiecazione calculeghja cù ciò ch’è tù inscrivi. Verificheghja i to dati prima di firmà un fogliu d’ore o di dallu ad altri.",
+        "A to impresa è u locu di travagliu decidenu elli stessi s’elli accettanu una firma nant’à u telefonu. L’appiecazione ùn rimpiazza micca un cunsigliu ghjuridicu o fiscale."
+      ]
+    },
+    {
+      "titel": "Usu gratisi è versione cumpleta",
+      "absaetze": [
+        "Un fogliu d’ore, vole dì una settimana in un locu di travagliu, è un fogliu viotu da stampà sò gratisi. Ciò ch’è tù hai inscrittu u poi sempre vede, cambià, sparte, salvà è squassà.",
+        "A versione cumpleta hè una compra unica, micca un abbunamentu. Cù ella poi creà quanti fogli d’ore è stampà quanti fogli vioti ch’è tù voli. Vale per u contu di a buttega cù u quale tù l’hai cumprata. Ùn si pò micca passà trà Apple è Google."
+      ]
+    },
+    {
+      "titel": "Compra è pagamentu",
+      "absaetze": [
+        "A buttega ti mostra u prezzu cù e tasse prima di a compra. U cuntrattu hè cunclusu quandu tù cunfermi a compra in a buttega è a buttega l’accetta. Paghi cù u to contu di a buttega è da quallà ricevi ancu a ricevuta.",
+        "In l’App Store, Apple face a vendita cum’è intermediariu. S’è tù compri nant’à Google Play in u Spaziu economicu europeu, e cundizioni di Google dicenu chì u cuntrattu di compra u cunchjudi cù Google Commerce Limited.",
+        "A versione cumpleta hè aperta subitu dopu à a compra."
+      ]
+    },
+    {
+      "titel": "Istruzzioni nant’à u dirittu di ritirata",
+      "absaetze": [
+        "Dirittu di ritirata",
+        "Hai u dirittu di ritiratti da stu cuntrattu in un termine di 14 ghjorni senza dà nisuna ragione. U termine di ritirata hè di 14 ghjorni da u ghjornu di a cunclusione di u cuntrattu.",
+        "Per esercità u to dirittu di ritirata, ci devi infurmà ({firma}, {inhaber}, {strasse}, {ort}, Germania, telefonu: {telefon}, e-mail: {email}) di a to decisione di ritiratti da stu cuntrattu cù una dichjarazione chjara (per esempiu una lettera mandata per posta o un e-mail). Poi aduprà u mudellu di formulariu di ritirata quì aghjuntu, ma ùn hè micca ubligatoriu.",
+        "Poi esercità u to dirittu di ritirata ancu in ligna, in l’appiecazione sottu à “{einstellungen}” › “{widerruf}”. S’è tù adopri sta funzione, ti mandemu senza ritardu, nant’à un supportu durevule (per esempiu per e-mail), una cunferma di ricevuta cù u cuntenutu di a dichjarazione di ritirata è cù a data è l’ora di a so ricevuta.",
+        "Per rispettà u termine di ritirata, basta chì tù mandi a cumunicazione nant’à l’eserciziu di u dirittu di ritirata prima di a fine di u termine di ritirata.",
+        "Effetti di a ritirata",
+        "S’è tù ti ritiri da stu cuntrattu, ti duvemu rimbursà tutti i pagamenti ch’è no avemu ricevutu da tè, senza ritardu è à u più tardi 14 ghjorni dopu à u ghjornu quandu simu stati infurmati di a to decisione di ritiratti da stu cuntrattu. Per u rimbursamentu aduprimu u listessu mezu di pagamentu ch’è tù hai adupratu per a transazione iniziale, for di s’è no ci simu accurdati chjaramente altrimente; in nisun casu ti costerà qualcosa stu rimbursamentu."
+      ]
+    },
+    {
+      "titel": "Ritirata cù Apple è Google",
+      "absaetze": [
+        "Hai pagatu in a buttega, dunque ancu u rimbursamentu passa per ella. U più prestu hè s’è tù u dumandi ancu quallà: à Apple nant’à reportaproblem.apple.com, à Google in u to contu Google Play. S’ellu ùn funziona micca, scrivici è ce n’occupemu noi."
+      ]
+    },
+    {
+      "titel": "Mudellu di formulariu di ritirata",
+      "absaetze": [
+        "S’è tù ti voli ritirà da u cuntrattu, riempi stu formulariu è mandaccilu.",
+        "À {firma}, {inhaber}, {strasse}, {ort}, Germania, e-mail: {email}\nCù a presente eiu/noi (*) mi ritiru/ci ritiremu (*) da u cuntrattu cunclusu da mè/noi (*) per a compra di i beni seguenti (*)/per a furnitura di u serviziu seguente (*)\nCummandatu u (*)/ricevutu u (*)\nNome di u cunsumatore/di i cunsumatori\nIndirizzu di u cunsumatore/di i cunsumatori\nFirma di u cunsumatore/di i cunsumatori (solu s’è stu formulariu hè mandatu nant’à carta)\nData",
+        "(*) Cancellà ciò chì ùn cunvene micca."
+      ]
+    },
+    {
+      "titel": "Dirittu d’usu",
+      "absaetze": [
+        "Poi aduprà l’appiecazione nant’à i to apparechji in privatu è per u travagliu. A poi cupià, mudificà o rivende solu induve a lege u permette. I to fogli d’ore sò toi."
+      ]
+    },
+    {
+      "titel": "Attualizazioni è difetti",
+      "absaetze": [
+        "Furnimu l’attualizazioni necessarie perchè l’appiecazione funzioni cum’è accurdatu è fermi sicura. Installale quand’elle sò in a buttega. S’è l’appiecazione hà un difettu, valenu i to diritti legali. In quellu casu scrivici per piacè à {email}."
+      ]
+    },
+    {
+      "titel": "I to dati",
+      "absaetze": [
+        "E to inscrizzioni sò nant’à u to apparechju, micca ind’è noi. Per quessa ùn e pudemu micca risturà. Salvale regularmente cù “{sichern}” è cunserva i to fogli d’ore finu à ch’è tù n’hai bisognu."
+      ]
+    },
+    {
+      "titel": "Rispunsabilità",
+      "absaetze": [
+        "Simu rispunsevuli senza limite per l’intenzione è a negligenza grave, per i danni à a vita, à u corpu o à a salute, secondu a lege tedesca nant’à a rispunsabilità per i prudutti è in a misura di una garanzia ch’è no avemu datu.",
+        "In casu di negligenza simplice simu rispunsevuli solu s’è no ùn rispettemu micca un obligu senza u quale u cuntrattu ùn si pò micca cumpie è nant’à u quale ti poi fidà. A rispunsabilità hè tandu limitata à u dannu tipicu è prevedibile per stu tipu di cuntrattu. Osinnò ùn simu micca rispunsevuli per a negligenza simplice."
+      ]
+    },
+    {
+      "titel": "Cambiamenti",
+      "absaetze": [
+        "S’è no cambiemu ste cundizioni, a nova versione vale per e compre dopu. Per una compra digià fatta cuntinueghjanu à valè e cundizioni di quellu mumentu."
+      ]
+    },
+    {
+      "titel": "Dirittu è liti",
+      "absaetze": [
+        "Vale u dirittu tedescu, senza a cunvenzione di l’ONU nant’à a vendita internaziunale di merci. S’è tù stai in un altru paese, cunservi a prutezzione chì ti danu e regule imperative di quellu paese.",
+        "Ùn simu micca ubligati à participà à una prucedura di risuluzione di e liti davanti à un organismu di cunciliazione per i cunsumatori è ùn ci participemu micca."
+      ]
+    },
+    {
+      "titel": "Statu",
+      "absaetze": [
+        "Dicembre 2026. S’è e versioni di lingua sò differente, vale a versione tedesca, for di s’è una lege imperativa dice altrimente."
+      ]
+    }
+  ]
+}

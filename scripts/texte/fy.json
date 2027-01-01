@@ -1,0 +1,366 @@
+{
+  "name": "Frysk",
+  "ort": "fy_NL",
+  "untertitel": "Oerebriefkes, op it plak sels ûndertekene",
+  "zumInhalt": "Nei de ynhâld",
+  "sprache": "Taal",
+  "menue": "Siden",
+  "nav": {
+    "start": "Start",
+    "support": "Help",
+    "datenschutz": "Privacy",
+    "impressum": "Kolofon",
+    "agb": "Betingsten"
+  },
+  "start": {
+    "titel": "HourNote: oerebriefke ynfolje, ûndertekenje litte en as PDF ferstjoere",
+    "beschreibung": "HourNote is de app foar oerebriefkes as jo op wikseljende plakken wurkje. Folje oeren yn, lit se op it plak sels ûndertekenje en diel de PDF. 9,99 € ien kear, sûnder abonnemint.",
+    "h1": "Jo oerebriefke, daliks ûndertekene",
+    "lead": "Folje oeren yn, lit se op de tillefoan ûndertekenje en ferstjoer it klearre briefke as PDF. Foar elkenien dy’t op wikseljende plakken wurket.",
+    "kurz": [
+      "9,99 € ien kear, sûnder abonnemint",
+      "It earste oerebriefke is fergees",
+      "Gegevens op jo tillefoan, gjin akkount"
+    ],
+    "bilder": {
+      "start": "Startside mei de oeren fan dizze wike",
+      "zettel": "Oerebriefke mei de dagen en it totaal fan de wike",
+      "unterschrift": "Hantekening mei de finger",
+      "vorschau": "Foarbyld fan de klearre PDF"
+    },
+    "bilderHinweis": "Ofbyldings út de app. Alle nammen en tiden binne betocht.",
+    "wegTitel": "Sa wurket it",
+    "weg": [
+      [
+        "Ynfolje",
+        "Begjin, ein en skoft binne genôch. Gelikense dagen folje jo yn ien kear yn, en de app telt de oeren op, ek by nachttsjinsten. “Wike neisjen” lit jo foar it ûndertekenjen sjen wat der ûntbrekt."
+      ],
+      [
+        "Undertekenje litte",
+        "Jo en it wurkplak ûndertekenje mei de finger op de tillefoan. Dêrnei is it oerebriefke beskoattele."
+      ],
+      [
+        "Ferstjoere",
+        "Ferstjoer de PDF mei e-mail of WhatsApp, of print him. Jo eigen eksimplaar stiet yn it argyf."
+      ]
+    ],
+    "kannTitel": "Wat HourNote kin",
+    "kann": [
+      [
+        "orte",
+        "Mear wurkplakken",
+        "Folje elk plak ien kear yn en brûk it hieltyd wer. In wike mei mear plakken past op ien mienskiplik briefke of op aparte briefkes."
+      ],
+      [
+        "felder",
+        "Foar alle branches",
+        "Soarch, bou, technyk, skjinmeitsjen, befeiliging en mear: set allinnich de fjilden oan dy’t jo nedich hawwe, bygelyks opdracht, materiaal of reistiid."
+      ],
+      [
+        "zwei",
+        "Twa eksimplaren",
+        "It bedriuw krijt alle gegevens. It wurkplak krijt in briefke sûnder reisôfstân, personielsnûmer, kenteken, ûnkosten en foto’s."
+      ],
+      [
+        "belege",
+        "Unkosten en foto’s",
+        "Unkosten mei in foto fan de bon en foto’s fan it diene wurk komme yn de PDF foar jo bedriuw."
+      ],
+      [
+        "team",
+        "Teambriefke",
+        "Ien briefke foar mear minsken op itselde plak, bygelyks op in bouplak."
+      ],
+      [
+        "ueber",
+        "Oerwurk en taslaggen",
+        "Folje kontraktoeren en taslaggen út jo kontrakt yn. De app telt dan oerwurk en oeren mei taslach."
+      ],
+      [
+        "monat",
+        "Moanne en jier",
+        "Kontraktoeren, oerwurk, nacht-, snein- en feestdeioeren mei diagrammen. Sa ferlykje jo se maklik mei jo leanstrookje."
+      ],
+      [
+        "glocke",
+        "Oantinkens",
+        "As jo wolle, tinkt de tillefoan jo oan de folgjende tsjinst, oan oeren en hantekeningen dy’t ûntbrekke en oan ynlevertermynen."
+      ],
+      [
+        "papier",
+        "Ek op papier",
+        "Print in leech oerebriefke en folje it mei de hân yn. In ynfolle briefke op papier kinne jo as foto bewarje."
+      ]
+    ],
+    "planTitel": "Planne, registrearje, neisjen",
+    "plan": [
+      [
+        "zeit",
+        "Tiid registrearje",
+        "Begjin, skoft en ein mei ien tik. In rinnende registraasje bliuwt bestean, ek as jo de app slute."
+      ],
+      [
+        "plan",
+        "Rooster",
+        "Eigen tsjinstsoarten mei kleur en ôfkoarting. Dagen en hiele wiken kopiearje jo mei in foarbyld, en it rooster follet nije oerebriefkes foarôf yn. In gewoane wike kinne jo as sjabloan bewarje en letter wer ynfiere."
+      ],
+      [
+        "urlaub",
+        "Fakânsje en frije tiid",
+        "It ferlof dêr’t jo rjocht op hawwe, de dagen dy’t jo meinimme en wat der oer is, op ien plak. En ek frije tiid foar oerwurk en eigen soarten ôfwêzigens."
+      ],
+      [
+        "kalender",
+        "Yn de aginda",
+        "As jo wolle, steane jo tsjinsten ek yn de aginda fan jo tillefoan. Feroarje jo in tsjinst, dan feroaret de ôfspraak mei."
+      ],
+      [
+        "widget",
+        "Op it thússkerm",
+        "De widget toant de folgjende tsjinst, de oeren fan dizze wike en hoefolle der noch ûntbrekke foar de kontraktoeren."
+      ],
+      [
+        "versand",
+        "Gau ferstjoerd",
+        "Untfanger, ûnderwerp en tekst binne bewarre. Jo sjogge de PDF en de ûntfanger noch ien kear en befêstigje elke ferstjoering sels."
+      ]
+    ],
+    "datenTitel": "Jo gegevens steane op jo tillefoan",
+    "datenText": "Gjin akkount, gjin server fan ús, gjin reklame en gjin tracking. Wy kinne jo gegevens net sjen. Allinnich wat jo sels diele, printsje of as reservekopy bewarje, giet fan de tillefoan ôf.",
+    "datenLink": "Privacyferklearring lêze",
+    "preisTitel": "9,99 € ien kear, sûnder abonnemint",
+    "frei": "Fergees",
+    "freiPunkte": [
+      "Jo earste oerebriefke, mei hantekeningen en PDF",
+      "Ien leech oerebriefke om te printsjen",
+      "Rooster, oersjoggen en reservekopy",
+      "Jo ynfieringen besjen, feroarje, diele en wiskje"
+    ],
+    "voll": "Folsleine ferzje",
+    "preis": "9,99 €",
+    "einmalig": "ien kear",
+    "vollPunkte": [
+      "Safolle oerebriefkes as jo wolle",
+      "Safolle wurkplakken yn ’e wike as jo wolle",
+      "Safolle lege oerebriefkes om te printsjen as jo wolle",
+      "Ien betelling, gjin abonnemint"
+    ],
+    "preisFuss": "Priis yn Dútslân. Yn oare lannen kin dy oars wêze. De krekte priis lit de winkel jo foar de oankeap sjen.",
+    "mehr": "Faak stelde fragen en kontakt"
+  },
+  "support": {
+    "titel": "Help foar HourNote",
+    "beschreibung": "Help foar HourNote: faak stelde fragen oer oankeap, gebrûk en reservekopy, en kontaktgegevens.",
+    "h1": "Help",
+    "lead": "Hjir fine jo antwurden op faak stelde fragen. Stiet jo fraach der net by, skriuw ús dan.",
+    "rolle": "Oprjochter · Sanus Consult",
+    "motivation": "Ik wit út eigen ûnderfining hoe lestich it is om ôf te hingjen fan de papieren briefkes fan it bedriuw. Soms wiene der gjin, soms moast ik se earst sykje. Dêrom ken ik de swakke plakken fan tichteby. Dat is de reden dat ik HourNote makke haw.",
+    "email": "E-mail",
+    "telefon": "Tillefoan",
+    "land": "Dútslân",
+    "hinweis": "By in flater helpe ús it apparaatmodel, de ferzje fan it bestjoeringssysteem en in koarte beskriuwing fan wannear’t de flater foarkomt. Stjoer ús gjin ynfolle oerebriefkes.",
+    "faqTitel": "Faak stelde fragen",
+    "faq": [
+      [
+        "Oankeap en priis",
+        [
+          [
+            "Wat kostet HourNote?",
+            "HourNote kostet 9,99 € ien kear. Jo betelje ien kear en brûke de folsleine ferzje dêrnei sûnder fierdere kosten. Der is gjin abonnemint. Earst kinne jo de app fergees útprobearje. De priis jildt foar Dútslân. Yn oare lannen kin dy oars wêze, en de winkel lit jo dy foar de oankeap sjen."
+          ],
+          [
+            "Wat is fergees?",
+            "De download, jo earste oerebriefke en ien leech oerebriefke om te printsjen. It earste oerebriefke giet oer ien wike op ien wurkplak, mei hantekeningen en PDF."
+          ],
+          [
+            "Wat kin ik sûnder oankeap noch brûke?",
+            "Alles wat jo ynfierd hawwe, kinne jo altyd besjen, feroarje, diele, in reservekopy fan meitsje en wiskje. Ek rooster, ferlof, statistyk, oantinkens, aginda en widget bliuwe fergees. De folsleine ferzje hawwe jo nedich foar elk folgjend oerebriefke, ek foar in twadde wurkplak yn deselde wike, en foar mear lege oerebriefkes om te printsjen."
+          ],
+          [
+            "Ik haw in nije tillefoan. Moat ik op ’e nij keapje?",
+            "Nee, salang’t jo itselde akkount yn deselde winkel brûke. Iepenje “Ynstellingen” › “Folsleine ferzje” en tik op “Oankeap weromsette”. Oankeapen kinne net fan Apple nei Google of oarsom oerset wurde."
+          ],
+          [
+            "Hoe krij ik myn jild werom?",
+            "De winkel regelet de oankeap, freegje de werombetelling dêrom oan by Apple op reportaproblem.apple.com of yn jo Google Play-akkount. Slagget dat net, skriuw ús dan."
+          ]
+        ]
+      ],
+      [
+        "Oerebriefkes en hantekening",
+        [
+          [
+            "Hoe ûndertekenet it wurkplak?",
+            "Jou jo tillefoan efkes oer. De persoan folt syn of har namme yn en ûndertekenet mei de finger. Undertekenet jo wurkplak allinnich op papier, print it oerebriefke dan en set it dêrnei mei “Op papier ûndertekene” yn it argyf."
+          ],
+          [
+            "Akseptearret myn bedriuw in hantekening op de tillefoan?",
+            "Dat beslút jo bedriuw, dus freegje it leafst foar de earste ynset. As it in hantekening op papier hawwe wol, kinne jo elk oerebriefke printsje."
+          ],
+          [
+            "Kin ik in ûndertekene oerebriefke noch feroarje?",
+            "Ja, mei “Wizigje”. De ûndertekene ferzje bliuwt bewarre. Jo begjinne in nije, dy’t beide kanten wer ûndertekenje moatte. Sa past de hantekening altyd by de oeren op it briefke."
+          ],
+          [
+            "Hoe giet de app om mei nachttsjinsten en skoften?",
+            "Is de ein earder as it begjin, dan duorret de tsjinst oant nei middernacht. Dy telt by de dei dat er begûn is. Skoften fiere jo yn as doer of mei tiden, en se wurde der ôf helle."
+          ],
+          [
+            "Berekkenet de app oerwurk en taslaggen?",
+            "Ja, mei de wearden dy’t jo sels út jo kontrakt of cao ynfiere. De app stelt gjin tariven foar en sjocht se net nei. Er telt oeren, gjin jild. Neat hjirfan komt yn de PDF, it oersjoch is allinnich foar jo."
+          ],
+          [
+            "Kin ik in foto fan in papieren oerebriefke meitsje?",
+            "Ja. Jo sette de foto by de goede wike en it goede wurkplak. De app lêst dy net. Folje de oeren sels yn, dan kloppe it totaal en it moanneoersjoch."
+          ],
+          [
+            "Hoe ferstjoer ik oerebriefkes mei e-mail?",
+            "Under “Wike” › “Mei e-mail ferstjoere”. Kies oerebriefkes en in ûntfanger, en foar it ferstjoeren sjogge jo wat nei wa giet. Dêrnei iepenet jo e-mailprogramma, jo ferstjoere de e-mail sels. Untfangers bewarje jo ûnder “Ynstellingen” › “Kontakten”."
+          ],
+          [
+            "Moat ik alle wiken alles op ’e nij ynfolje?",
+            "Nee. De app stelt jo gewoane wurkplakken, tsjinsten en skoften foar. Der wurdt neat ynfierd oant jo op it útstel tikke. Jou wat jo faak brûke ûnder “Kontakten” in stjer, dan stiet it yn elke kar foaroan."
+          ],
+          [
+            "Foar hokker beroppen is de app?",
+            "Foar elkenien dy’t syn of har oeren op wikseljende plakken befêstigje litte moat. Kies jo branche yn de “Ynstellingen”, dan geane de passende fjilden oan. Elk fjild kinne jo ek apart feroarje."
+          ],
+          [
+            "Kin ik in gewoane wike bewarje?",
+            "Ja. Iepenje in oerebriefke en tik op “As wikesjabloan bewarje”. Allinnich tiden, skoften en wurkplakken wurde oernommen, nea hantekeningen of bonnen. Under “Rooster” › “Wikesjabloanen” fiere jo de wike wer yn. De tiden telle pas as wurke as jo se neisjoen hawwe."
+          ],
+          [
+            "Hoe sjoch ik dat der wat ûntbrekt op it oerebriefke?",
+            "Tik yn it oerebriefke op “Wike neisjen”. Dêr steane gegevens dy’t ûntbrekke, tiden dy’t oerlaapje en ferskillen mei it rooster. Wat jo bedriuw hawwe wol, folje jo yn ûnder “Ynstellingen” › “Kontakten” by de wurkjouwer."
+          ]
+        ]
+      ],
+      [
+        "Rooster en tiid registrearje",
+        [
+          [
+            "Hoe wurket it rooster?",
+            "Iepenje “Rooster” op de startside en fier jo tsjinsten yn. Mei “Dagen kopiearje” nimme jo dagen, wiken of in hiel patroan oer, as jo wolle mear as ien kear. De app brûkt it rooster om nije oerebriefkes foarôf yn te foljen. Gie in dei oars, feroarje dy dan gewoan."
+          ],
+          [
+            "Kin de app myn wurktiid mjitte wylst ik wurkje?",
+            "Ja, mei “Tiid registrearje” op de startside. Tik by it begjin, by skoften en oan ’e ein. De tiid rint troch, ek as jo de app slute of de tillefoan op ’e nij starte. Oan ’e ein sjogge jo alles nei en nimme it oer yn it oerebriefke."
+          ],
+          [
+            "Hoe hâld ik myn ferlof by?",
+            "Iepenje “Fakânsje en frije tiid” yn it “Rooster” en folje yn hoefolle dagen jo rjocht op hawwe. De app berekkenet wat der oer is. It tal dagen stiet yn jo kontrakt, de app stelt neat foar."
+          ],
+          [
+            "Wa sjocht it as ik siikdagen ynfier?",
+            "Allinnich jo. It gegeven is frijwillich en stiet net yn de PDF, net yn de widget en net yn de aginda."
+          ],
+          [
+            "Hoe komme myn tsjinsten yn de aginda fan myn tillefoan?",
+            "Set it oan ûnder “Ynstellingen” › “De aginda fan jo tillefoan” en kies in aginda. Feroarje jo in tsjinst yn de app, dan feroaret de ôfspraak yn de aginda mei. Wat jo yn de aginda feroarje, komt net werom yn de app. Wurdt jo aginda syngronisearre mei in akkount, bygelyks by Apple of Google, dan komme de tsjinsten dêr ek yn te stean."
+          ],
+          [
+            "Is der in widget?",
+            "Ja, foar iPhone en Android. Hâld it thússkerm yndrukt en kies HourNote by de widgets. It toant jo folgjende tsjinst en de oeren fan de wike. Dat kin elkenien sjen dy’t op jo thússkerm sjocht. It wurkplak is allinnich yn de widget te sjen as jo dat oansette."
+          ],
+          [
+            "Kin ik myn oeren as tabel krije?",
+            "Ja. Iepenje “Statistyk” en tik op “As tabel diele”. De tabel giet iepen yn programma’s lykas Excel en Numbers, en elke tsjinst stiet deryn."
+          ]
+        ]
+      ],
+      [
+        "Gegevens en reservekopy",
+        [
+          [
+            "Bliuwe myn gegevens op de tillefoan?",
+            "Ja. Jo ynfieringen steane op jo tillefoan en wurde net nei ús stjoerd. Der is gjin akkount en gjin server fan ús, dus wy kinne se net sjen. Allinnich wat jo sels diele, printsje of as reservekopy bewarje, wurdt trochjûn. Brûkt jo tillefoan de reservekopy fan Apple of Google, dan kinne jo ynfieringen dêr yn sitte."
+          ],
+          [
+            "Kin ik de app beskoattelje?",
+            "Ja. Set yn de “Ynstellingen” Face ID, Touch ID, fingerôfdruk of jo apparaatkoade oan. De app freget der dan om by it iepenjen en nei in skoft."
+          ],
+          [
+            "Hoe meitsje ik in reservekopy fan myn oerebriefkes?",
+            "Tik yn de “Ynstellingen” op “Reservekopy meitsje” en bewarje it bestân op in plak dat jo fertrouwe. It bestân is net fersifere en der sitte ek hantekeningen en foto’s yn. It is allinnich befeilige as jo by it meitsjen in wachtwurd ynstelle."
+          ],
+          [
+            "Hoe gean ik oer nei in nije tillefoan?",
+            "Meitsje op it âlde apparaat in reservekopy, set it bestân oer nei it nije en tik dêr yn de “Ynstellingen” op “Reservekopy weromsette”. Hawwe jo de folsleine ferzje, set jo oankeap dêr dan earst werom. Oars komt allinnich it fergeze oerebriefke werom."
+          ],
+          [
+            "Wat bart der as ik de app wiskje?",
+            "Dan wurde jo ynfieringen ek fan it apparaat wiske. Meitsje earst in reservekopy."
+          ]
+        ]
+      ],
+      [
+        "Apparaten en talen",
+        [
+          [
+            "Op hokker apparaten wurket HourNote?",
+            "iPhone en iPad mei ferzje 16 fan it bestjoeringssysteem of nijer, en Android-apparaten mei Android 8 of nijer."
+          ],
+          [
+            "Kin ik de tekst grutter meitsje?",
+            "Ja, yn de ynstellingen fan jo apparaat ûnder skerm of tagonklikens. De app folget dy grutte."
+          ],
+          [
+            "Ik krij gjin oantinkens. Hoe komt dat?",
+            "Set se oan ûnder “Ynstellingen” › “Oantinkens” en stean yn de ynstellingen fan jo apparaat meldingen foar de app ta. De batterijbesparring kin se fertrage."
+          ],
+          [
+            "Yn hokker talen is HourNote der?",
+            "Yn 98 talen, deselde as op dizze webside. De taal fan de PDF kieze jo los fan de taal fan de app."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Foar hokker beroppen is de app?",
+      "Foar elkenien dy’t syn of har oeren op wikseljende plakken befêstigje litte moat. Kies jo branche yn de “Ynstellingen”, dan geane de passende fjilden oan. Elk fjild kinne jo ek apart feroarje."
+    ],
+    "krank": [
+      "Wa sjocht it as ik siikdagen ynfier?",
+      "Allinnich jo. It gegeven is frijwillich en stiet net yn de PDF, net yn de widget en net yn de aginda."
+    ],
+    "widgetOrt": "It wurkplak is allinnich yn de widget te sjen as jo dat oansette."
+  },
+  "datenschutz": {
+    "titel": "Privacyferklearring fan HourNote",
+    "beschreibung": "Privacyferklearring foar de app HourNote en dizze webside.",
+    "h1": "Privacyferklearring",
+    "lead": "Jildt foar de app HourNote en foar dizze webside."
+  },
+  "impressum": {
+    "titel": "Kolofon fan HourNote",
+    "beschreibung": "Kolofon fan de app HourNote en dizze webside.",
+    "h1": "Kolofon",
+    "lead": "Jildt foar de app HourNote en foar dizze webside."
+  },
+  "agb": {
+    "titel": "HourNote: Betingsten",
+    "beschreibung": "HourNote: Fergees gebrûk en folsleine ferzje, Oankeap en betelling, Ynformaasje oer it werroppen, Modelformulier foar werropping.",
+    "h1": "Betingsten"
+  },
+  "webDatenschutz": {
+    "titel": "Dizze webside",
+    "absaetze": [
+      "De webside stiet by GitHub Pages, in tsjinst fan GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, FS. As jo in side iepenje, ferwurket GitHub yn syn serverlochboeken gegevens dy’t technysk nedich binne, lykas jo IP-adres, de tiid, de side dy’t jo iepene hawwe, de browser en it bestjoeringssysteem.",
+      "Dat is nedich, sadat de webside beskikber en feilich is. De rjochtsgrûn is ús gerjochtfeardige belang dêrby (artikel 6, lid 1, ûnder f) AVG). Wy hawwe gjin ynfloed op de omfang en de bewartiid fan dizze lochboeken. Gegevens kinne nei de FS oerbrocht wurde. Mear hjiroer stiet yn de privacyferklearring fan GitHub (docs.github.com/site-policy).",
+      "De webside set gjin cookies, mjit gjin besites en laadt gjin lettertypen, ôfbyldings of skripts fan oare oanbieders. Pas as jo op in keppeling nei in eksterne side tikke, jilde de regels fan dy side."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Keppelings",
+    "absaetze": [
+      "Op dizze webside steane keppelings nei siden fan oare oanbieders. Dy binne sels ferantwurdlik foar harren ynhâld. Doe’t de keppelings pleatst waarden, wie der gjin skeining fan de wet te sjen. As wy dêr fan hearre, helje wy de keppeling fuort."
+    ]
+  },
+  "fehlt": {
+    "titel": "Side net fûn",
+    "text": "Dizze side is der net, of net mear.",
+    "link": "Nei de startside"
+  },
+  "storeApple": "HourNote downloade yn de App Store",
+  "storeGoogle": "HourNote downloade yn Google Play"
+}

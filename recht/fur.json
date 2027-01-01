@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Informazions seont il § 5 DDG (leç todescje sui servizis digjitâi)",
+      "absaetze": [
+        "{firma}\nTitolâr: {inhaber}\n{strasse}\n{ort}\nGjermanie"
+      ]
+    },
+    {
+      "titel": "Contat",
+      "absaetze": [
+        "Telefon: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "IVA",
+      "absaetze": [
+        "Numar di identificazion IVA seont il § 27 a de leç todescje su la IVA: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsabil dal contignût seont il § 18 par. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Risoluzion des lits cui consumadôrs",
+      "absaetze": [
+        "No sin ni obleâts ni disponûts a partecipâ a une procedure di risoluzion des lits denant di un organisim di conciliazion pai consumadôrs."
+      ]
+    },
+    {
+      "titel": "Responsabilitât pal contignût",
+      "absaetze": [
+        "Il contignût di cheste aplicazion al è stât fat cun cure. Però no podìn garantî che al sedi just, complet e inzornât.",
+        "{app} ti jude a segnâ e sumâ lis oris di lavôr. La aplicazion no sostituìs un consei legâl o fiscâl. Controle i tiei dâts prin di firmâ un sfuei des oris o di dâlu ator."
+      ]
+    },
+    {
+      "titel": "Dirits di autôr",
+      "absaetze": [
+        "I tescj, lis imagjins e il codiç di program di cheste aplicazion a son protets dal dirit di autôr todesc. Par copiâju, modificâju e distribuîju fûr dai limits dal dirit di autôr al covente il consens scrit dal furnidôr. I tiei sfueis des oris a son tiei e tu puedis doprâju come che tu vuelis."
+      ]
+    },
+    {
+      "titel": "Situazion",
+      "absaetze": [
+        "Dicembar 2026. Se lis versions di lenghe a son diferentis, e vâl la version todescje, se une leç imperative no dîs altri."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "In struc",
+      "absaetze": [
+        "{app} e salve i tiei sfueis des oris sul to dispositîf. Nol è cont e no vin servidôr pe aplicazion. No podìn viodi i tiei dâts.",
+        "Al va fûr dome ce che tu condividis, tu stampis o tu salvis tu. La aplicazion no à dentri ni publicitât ni analisi dal ûs."
+      ]
+    },
+    {
+      "titel": "Responsabil",
+      "absaetze": [
+        "{firma}\nTitolâr: {inhaber}\n{strasse}\n{ort}\nGjermanie\nTelefon: {telefon}\nE-mail: {email}",
+        "O sin responsabii dai trataments che o fasìn nô, par esempli cuant che tu nus mandis une e-mail. I dâts te aplicazion a son dome tes tôs mans."
+      ]
+    },
+    {
+      "titel": "Cuâi dâts che a son te aplicazion",
+      "absaetze": [
+        "La aplicazion e salve dome ce che tu inserissis. Ducj i dâts a son volontaris. Par un sfuei des oris a coventin almancul un non, un puest di lavôr e lis oris di lavôr.",
+        "Profîl: non, mistîr, imprese, numar di telefon, numar di matricule e targhe.",
+        "Puescj di lavôr: non, direzion, numar di telefon, repart o centri di cost, persone di contat e la sô funzion, fûs orari e distance.",
+        "Sfueis des oris: date, inizi, fin e pausis, non dal turni, notis e i cjamps che tu ativis, come distance, timp di viaç, reperibilitât, comission, lavôr fat e materiâl.",
+        "Plan dai turnis e feriis: turnis previodûts cun oris e puest di lavôr, dîs libars, vacancis, recupar di oris, i tiei gjenars di assence, il to dirit aes feriis e lis tôs notis. A son ancje lis setemanis tipichis salvadis.",
+        "I dîs di malatie dome se tu ju inserissis. A son dâts su la tô salût. A servissin dome al to struc e no vegnin fûr ni tal PDF ni tal widget, tes notifichis o tal calendari dal telefon.",
+        "Contats: non, rûl, numar di telefon e direzion e-mail di dadôrs di lavôr, personis di contat e destinataris, e ancje reparts e scjadencis di consegne. Pai dadôrs di lavôr, ancje il to numar di matricule, il repart, la comission e i dâts che a domandin tal sfuei des oris.",
+        "Regjistrazion dal timp e spedizion: inizi e pausis di une regjistrazion in cors, e cuant che tu âs mandât cuâl sfuei des oris a cuâl direzion.",
+        "Spesis e fotos: date, fin, impuart e monede di une spese, fotos di ricevudis, dal to lavôr e di sfueis des oris di cjarte, e lis tôs didascaliis.",
+        "Scuadre: nons e oris di lavôr des personis che tu inserissis suntun sfuei comun.",
+        "Dâts dal contrat: oris previodudis, maiorazions e dîs di fieste, se tu ju inserissis. La aplicazion ju dopre dome par calcolâ il to struc. No vegnin fûr tal PDF.",
+        "Firmis cun non, funzion e date.",
+        "Struc dal mês: lis oris che tu inserissis de tô buste paie.",
+        "Impostazions: par esempli lenghe, aspiet, setôr, turnis e la ore dai promemoriis."
+      ]
+    },
+    {
+      "titel": "Salvament sul to dispositîf",
+      "absaetze": [
+        "Ducj i dâts a son tal spazi protet de aplicazion sul to dispositîf. La aplicazion no ju mande ni a nô ni a di altris. E funzione cence internet; dome la compre e à bisugne di une conession.",
+        "L’acès a chest spazi al è necessari par che la aplicazion e fasi ce che tu i domandis (§ 25 par. 2 n. 2 TDDDG).",
+        "Se tu dopris la copie di sigurece dal to sisteme, come la copie iCloud di Apple o chê dal to cont Google, i dâts de aplicazion a puedin jessi includûts come chei di altris aplicazions. Tu decidis tu tes impostazions dal dispositîf se e je ative. A valin lis cundizions di Apple o di Google. Nô no vin nissun acès.",
+        "La aplicazion no à une password sô. Protêç par plasê il to dispositîf cul bloc dal visôr."
+      ]
+    },
+    {
+      "titel": "Firmis",
+      "absaetze": [
+        "Lis firmis a vegnin salvadis come liniis dissegnadis par che a vegnin fûr tal sfuei des oris. La aplicazion no regjistre ni pression ni sveltece. No confronte lis firmis e no ricognòs nissun di chês.",
+        "Ogni firme e je di un sôl sfuei des oris. La aplicazion no le propon par nissun altri."
+      ]
+    },
+    {
+      "titel": "Fotocjamare e fotos",
+      "absaetze": [
+        "Une foto e jentre te aplicazion dome se tu le fasis o tu le sielzis tu. Par chest la aplicazion e vierç la fotocjamare o la sielte di imagjins dal to dispositîf. No cîr tes tôs fotos e e viôt dome la imagjin che tu sielzis.",
+        "Prin di salvâle, la aplicazion e ridûs la imagjin e le cree di gnûf. Il puest e chei altris dâts zontâts de fotocjamare a sparissin. La aplicazion no lei nuie de imagjin, nancje oris o impuarts, e no ricognòs nissun.",
+        "Lis fotos a son tal spazi de aplicazion. Se tu eliminis une foto, une spese o il sfuei des oris, la aplicazion e elimine ancje la imagjin che i corispuint. L’origjinâl te tô galarie nol ven tocjât."
+      ]
+    },
+    {
+      "titel": "Dâts su altris personis",
+      "absaetze": [
+        "Un sfuei des oris al pues vê dentri dâts su altris personis, come il non, la funzion e la firme di cui che al conferme lis tôs oris. Inserìs dome ce che al covente al sfuei. Di chescj dâts tu sês responsabil tu, e pal ûs professionâl magari ancje la tô imprese.",
+        "Salve dome i contats che ti coventin pai sfueis des oris, miôr cun direzions professionâls.",
+        "Se tu tegnis un sfuei des oris par une scuadre, dentri a son nons e oris di lavôr dai tiei colegas. Clarìs prin cu la tô imprese se tu puedis fâlu, e da il sfuei dome a cui che al à di vêlu.",
+        "No sta fâ fotos a nissun cence il so consens e a nuie di riservât, come documents di clients o puescj dulà che lis fotos a son improibidis.",
+        "No sta inserî dâts su pazients, residents o clients che no van intun sfuei des oris."
+      ]
+    },
+    {
+      "titel": "Cuant che tu condividis, tu stampis o tu salvis",
+      "absaetze": [
+        "Cuant che tu condividis, la aplicazion e da il PDF pront ae aplicazion che tu sielzis, par esempli une aplicazion di pueste o WhatsApp. Cuant che tu stampis, al va al servizi di stampe dal to dispositîf. Di in chê volte a valin lis cundizions di chel furnidôr e dal destinatari.",
+        "Cuant che tu mandis par e-mail, la aplicazion e vierç il to program di pueste cun destinatari, ogjet, test e PDF. Tu âs di mandâle tu. La aplicazion no à nissun acès ae tô casele e no lei nissune e-mail.",
+        "La copie pal puest di lavôr no à dentri distance, timp fûr di cjase, numar di matricule, targhe, spesis o fotos. La copie pe tô imprese ju à. Se tal sfuei e je une scuadre, dutis dôs lis copiis a àn i nons e lis oris di lavôr.",
+        "“Fâs une copie dai dâts” al cree un file cun ducj i dâts, lis firmis e lis fotos. Nol è cifrât. Tenlu intun puest di fiducie. Al è protet dome se tu metis une password cuant che tu lu salvis.",
+        "“Espuarte lis oris par {lohnApp}” al cree un file pe nestre aplicazion che e controle la paie. Par ogni turni al à date, oris, pausis, non dal turni, puest di lavôr, fûs orari e imprese, e un identificadôr di segns cence significât che al permet a chê altre aplicazion di ricognossi il turni. Il to non, lis firmis, lis fotos, lis notis e i dâts de scuadre no son dentri. Nancje chest file nol è cifrât. Tu decidis tu dulà che al va."
+      ]
+    },
+    {
+      "titel": "Permès e notifichis",
+      "absaetze": [
+        "La aplicazion e domande il permès di mandâ notifichis dome cuant che tu ativis un promemorie. Il dispositîf al planifiche i promemoriis di bessôl, cence servidôr. La notifiche e pues mostrâ il turni, la ore, il puest di lavôr e il dadôr di lavôr. Seont lis impostazions dal dispositîf, chest si viôt tal visôr di bloc.",
+        "La aplicazion e dopre la fotocjamare e lis fotos dome cuant che tu zontis une foto. Seont il dispositîf, ti vignarà domandât il permès di doprâ la fotocjamare. La aplicazion no à acès ni al puest dulà che tu sês, ni al microfon, ni ae rubriche dal to dispositîf.",
+        "Se tu lu ativis, la aplicazion si vierç dome cun Face ID, Touch ID, une impronte digjitâl o il codiç dal to dispositîf. Il control lu fâs il sisteme. La aplicazion e sa dome se al è lât ben e no ricêf nissun dât de muse o de impronte.",
+        "Calendari: la aplicazion e domande l’acès al to calendari dome se tu lu ativis. E inserìs li i tiei turnis e e cambie o elimine dome i events che e à creât jê. Il puest di lavôr e lis feriis si zontin dome se tu lu vuelis. No analize chei altris events e no ju mande di nissune bande. Se il calendari al è di un cont, par esempli di Apple, di Google o de tô imprese, il dispositîf al mande li ancje i turnis. Cui che al pues viodi chel calendari al viôt alore ancje i turnis.",
+        "Widget: se tu lu metis te schermade principâl, il to turni che al ven, lis oris de setemane e une regjistrazion in cors si viodin li in clâr, ancje cuant che la aplicazion e je blocade. Al mostre il puest di lavôr dome se tu lu ativis."
+      ]
+    },
+    {
+      "titel": "Nissune publicitât, nissun traciament",
+      "absaetze": [
+        "La aplicazion no à dentri ni publicitât, ni analisi dal ûs, ni identificadôrs che a permetin di ricognossiti. No creìn profîi e no cjapìn decisions automatizadis."
+      ]
+    },
+    {
+      "titel": "App Store e Google Play",
+      "absaetze": [
+        "La aplicazion e rive dal App Store di Apple o di Google Play. Cuant che tu discjamis, tu paiis e tu inzornis, il gjestôr de buteghe al trate dâts come il to cont di client, i dâts di paiament e la ore. Di chest al è responsabil il gjestôr. A valin lis informativis su la riservatece di Apple (apple.com/legal/privacy) e di Google (policies.google.com/privacy).",
+        "I gjestôrs nus dan rapuarts di vendite, e o podìn viodi dâts di ordins singui come numar di ordin, ore, impuart e paîs, par esempli par un rimbors. No ricevìn dâts di paiament come numars di cont o di cjarte. Lis basis juridichis a son l’articul 6, paragraf 1, letare b) dal RGPD (contrat) e letare c) dal RGPD (oblics fiscâi).",
+        "Se tu âs permetût al to dispositîf di condividi dâts diagnostics cui svilupadôrs, Apple e Google nus dan rapuarts dai erôrs. A àn dentri dâts tecnics come il model dal dispositîf e la version dal sisteme, ma nissun sfuei des oris. La base juridiche e je il nestri interès legjitim par une aplicazion che e funzioni ben (articul 6, paragraf 1, letare f) dal RGPD). Tu puedis disativâlu cuant che tu vuelis tes impostazions dal dispositîf.",
+        "Se tu valutis la aplicazion, tu mandis la tô valutazion a Apple o a Google. Il barcon par chest al pues vignî fûr di bessôl une volte, cuant che plui indevant tu vierzis l’archivi. Tu puedis disativâlu tes impostazions. La aplicazion no sa se tu le âs finide. Lis valutazions publicadis o podìn leilis e rispuindi come ducj."
+      ]
+    },
+    {
+      "titel": "Compre te aplicazion",
+      "absaetze": [
+        "Il prin sfuei des oris te aplicazion e un sfuei vueit di stampâ a son gratuits. La version complete tu le compris tal App Store o in Google Play. La aplicazion e domande li il presit e se tu âs comprât la version complete. Cheste domande e passe jenfri il to dispositîf e Apple o Google, no par un servidôr nestri. I tiei sfueis des oris no vegnin mandâts.",
+        "Sul to dispositîf, la aplicazion si vise se la version complete e je stade comprade e se il sfuei des oris gratuit e il sfuei vueit gratuit a son stâts doprâts. Chest al reste ancje se tu eliminis ducj i dâts, par che la tô compre no vadi pierdude. La note su la compre e sparìs cuant che tu gjavis la aplicazion. La note che i sfueis gratuits a son stâts doprâts e reste sul dispositîf ancje se tu gjavis la aplicazion: tal Keychain su iPhone, tai servizis Google Play su Android. Se no a saressin gratuits di gnûf dopo di ogni instalazion gnove. Cheste note no à nissune informazion su di te, e nô no le ricevìn. Chest acès al è necessari par che la aplicazion e fasi ce che tu vuelis (§ 25 par. 2 n. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Cuant che tu nus scrivis",
+      "absaetze": [
+        "Se tu nus mandis une e-mail, o tratìn la tô direzion e il contignût par rispuindi. La base juridiche e je l’articul 6, paragraf 1, letare b) dal RGPD se si trate de tô compre, se no l’articul 6, paragraf 1, letare f) dal RGPD. Il nestri interès legjitim al è di rispuindi aes domandis e di miorâ la aplicazion.",
+        "Se tu vierzis la e-mail de aplicazion, la version de aplicazion, il model dal dispositîf, il sisteme e la lenghe a son za scrits. Se tu recedis di une compre, al è impen il to non e, se tu lu dâs, il numar di ordin. Tu viodis dut prin e tu mandis tu la e-mail.",
+        "La nestre casele e je li di Google (Gmail). I dâts a puedin jessi trasferîts tai Stâts Unîts. I detais a son te informative su la riservatece di Google (policies.google.com/privacy).",
+        "O eliminìn i messaçs cuant che no nus coventin plui e nol è nissun tiermin legâl di conservazion. Par plasê no sta mandânus sfueis des oris jemplâts."
+      ]
+    },
+    {
+      "titel": "Trop timp che a restin i dâts",
+      "absaetze": [
+        "I tiei dâts a restin sul dispositîf fin che no tu ju eliminis. Tu puedis eliminâ sfueis des oris, puescj di lavôr e turnis un par un, o ducj i dâts intune volte sot di “Impostazions”. Se tu gjavis la aplicazion, a vegnin eliminâts dal dispositîf ancje i siei dâts. E reste dome la note sui sfueis des oris gratuits, cjale “Compre te aplicazion”.",
+        "Chest nol tocje lis copiis che tu âs fat prin: PDF condividûts, e-mail mandadis, files di sigurece e copiis di sigurece dal dispositîf. La aplicazion e elimine i turnis dal calendari dal telefon cuant che tu disativis il calendari te aplicazion o tu eliminis ducj i dâts. Se tu gjavis dome la aplicazion, a restin tal calendari."
+      ]
+    },
+    {
+      "titel": "I tiei dirits",
+      "absaetze": [
+        "Tu âs il dirit di acès (articul 15 dal RGPD), di retifiche (articul 16), di eliminazion (articul 17), di limitazion dal tratament (articul 18) e di puartabilitât dai dâts (articul 20).",
+        "Pai dâts te aplicazion tu esercitis chescj dirits tu: tu ju viodis, tu ju cambiis, tu ju copiis e tu ju eliminis sul to dispositîf. Nô no podìn judâti in chest, parcè che no ju vin. Par dut il rest al baste un messaç cence forme a {email}."
+      ]
+    },
+    {
+      "titel": "Dirit di oposizion",
+      "absaetze": [
+        "Se o tratìn dâts su la base di un interès legjitim (articul 6, paragraf 1, letare f) dal RGPD), tu puedis oponiti cuant che tu vuelis par resons leadis ae tô situazion particolâr (articul 21 dal RGPD). Al baste un messaç cence forme a {email}."
+      ]
+    },
+    {
+      "titel": "Dirit di reclam",
+      "absaetze": [
+        "Tu puedis fâ reclam a une autoritât di protezion dai dâts, par esempli dulà che tu vivis o tu lavoris. La autoritât competente par nô e je il comissari regjonâl pe protezion dai dâts e pe libertât di informazion de Renanie-Palatinât, in Gjermanie."
+      ]
+    },
+    {
+      "titel": "Cambiaments",
+      "absaetze": [
+        "O inzornìn cheste informative cuant che e cambie la aplicazion o la leç. La version atuâl tu le cjatis simpri chi te aplicazion.",
+        "Situazion: Dicembar 2026. Se lis versions di lenghe a son diferentis, e vâl la version todescje, se une leç imperative no dîs altri."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Cjamp di aplicazion e furnidôr",
+      "absaetze": [
+        "Chestis cundizions a valin pe aplicazion {app} e pe compre de version complete. Il furnidôr al è:",
+        "{firma}\nTitolâr: {inhaber}\n{strasse}\n{ort}\nGjermanie\nTelefon: {telefon}\nE-mail: {email}",
+        "Tu discjamis la aplicazion dal App Store di Apple o di Google Play. A valin ancje lis cundizions de buteghe, e pal App Store il contrat di licence standard di Apple pes aplicazions. I tiei dirits legâi di consumadôr a restin in ogni câs come che a son."
+      ]
+    },
+    {
+      "titel": "Ce che e fâs la aplicazion",
+      "absaetze": [
+        "Cun {app} tu segnis lis oris di lavôr, tu lis fasis confermâ e tu lis dâs come PDF. La aplicazion e calcole cun ce che tu inserissis. Controle i tiei dâts prin di firmâ un sfuei des oris o di dâlu ator.",
+        "La tô imprese e il puest di lavôr a decidin lôr se a acetin une firme sul telefon. La aplicazion no sostituìs un consei legâl o fiscâl."
+      ]
+    },
+    {
+      "titel": "Ûs gratuit e version complete",
+      "absaetze": [
+        "Un sfuei des oris, o ben une setemane intun puest di lavôr, e un sfuei vueit di stampâ a son gratuits. Ce che tu âs inserît tu puedis simpri viodilu, cambiâlu, condividilu, salvâlu e eliminâlu.",
+        "La version complete e je une compre di une volte sole, no un abonament. Cun jê tu puedis creâ ducj i sfueis des oris e stampâ ducj i sfueis vueits che tu vuelis. E vâl pal cont de buteghe cul cuâl tu le âs comprade. No si pues spostâle jenfri Apple e Google."
+      ]
+    },
+    {
+      "titel": "Compre e paiament",
+      "absaetze": [
+        "La buteghe ti mostre il presit cu lis tassis prin de compre. Il contrat al è sierât cuant che tu confermis la compre te buteghe e la buteghe le acete. Tu paiis cul to cont de buteghe e di li tu âs ancje la ricevude.",
+        "Tal App Store, Apple e fâs la vendite come intermediari. Se tu compris su Google Play tal Spazi economic european, lis cundizions di Google a disin che il contrat di compre tu lu sieris cun Google Commerce Limited.",
+        "La version complete e je disblocade subit dopo de compre."
+      ]
+    },
+    {
+      "titel": "Istruzions sul dirit di recès",
+      "absaetze": [
+        "Dirit di recès",
+        "Tu âs il dirit di recedi di chest contrat dentri di 14 dîs cence dâ nissune reson. Il tiermin di recès al è di 14 dîs dal dì de conclusion dal contrat.",
+        "Par esercitâ il dirit di recès, tu âs di informânus ({firma}, {inhaber}, {strasse}, {ort}, Gjermanie, telefon: {telefon}, e-mail: {email}) de tô decision di recedi di chest contrat cuntune declarazion clare (par esempli une letare mandade par pueste o une e-mail). Tu puedis doprâ il model di recès achì zontât, ma nol è obligatori.",
+        "Tu puedis esercitâ il dirit di recès ancje in linie, te aplicazion sot di “{einstellungen}” › “{widerruf}”. Se tu dopris cheste funzion, ti mandìn cence ritart, suntun supuart durevul (par esempli par e-mail), une conferme di ricevude cul contignût de declarazion di recès e cu la date e la ore che e je rivade.",
+        "Par rispietâ il tiermin di recès, al baste che tu mandis la comunicazion sul esercizi dal dirit di recès prin che al scjadi il tiermin di recès.",
+        "Efiets dal recès",
+        "Se tu recedis di chest contrat, o vin di tornâti ducj i paiaments che o vin ricevût di te, cence ritart e al plui tart dentri di 14 dîs dal dì che o sin stâts informâts de tô decision di recedi di chest contrat. Pal rimbors o doprìn il stes mieç di paiament che tu âs doprât pe transazion iniziâl, gjavât se si sin metûts dacuardi clâr in altre maniere; in nissun câs chest rimbors ti costarà alc."
+      ]
+    },
+    {
+      "titel": "Recès cun Apple e Google",
+      "absaetze": [
+        "Tu âs paiât te buteghe, duncje ancje il rimbors al passe par li. La maniere plui svelte e je di domandâlu ancje li: a Apple su reportaproblem.apple.com, a Google tal to cont Google Play. Se nol funzione, scrivinus e o pensìn nô."
+      ]
+    },
+    {
+      "titel": "Model di recès",
+      "absaetze": [
+        "Se tu vuelis recedi dal contrat, jemple chest modul e mandinusal.",
+        "A {firma}, {inhaber}, {strasse}, {ort}, Gjermanie, e-mail: {email}\nCun cheste jo/nô (*) o recêt/o recedìn (*) dal contrat sierât di me/nô (*) pe compre dai bens culì sot (*)/pe furnidure dal servizi culì sot (*)\nOrdenât ai (*)/ricevût ai (*)\nNon dal consumadôr/dai consumadôrs\nDirezion dal consumadôr/dai consumadôrs\nFirme dal consumadôr/dai consumadôrs (dome se chest modul al ven mandât su cjarte)\nDate",
+        "(*) Scancele ce che nol covente."
+      ]
+    },
+    {
+      "titel": "Dirit di ûs",
+      "absaetze": [
+        "Tu puedis doprâ la aplicazion sui tiei dispositîfs in privât e par lavôr. Tu puedis copiâle, modificâle o tornâ a vendile dome dulà che la leç lu permet. I tiei sfueis des oris a son tiei."
+      ]
+    },
+    {
+      "titel": "Inzornaments e difiets",
+      "absaetze": [
+        "O furnìn i inzornaments necessaris par che la aplicazion e funzioni come metût dacuardi e e resti sigure. Instaliju cuant che a son te buteghe. Se la aplicazion e à un difiet, a valin i tiei dirits legâi. In chel câs scrivinus par plasê a {email}."
+      ]
+    },
+    {
+      "titel": "I tiei dâts",
+      "absaetze": [
+        "I tiei dâts a son sul to dispositîf. Nô no ju vin. Par chest no podìn ripristinâju. Fasint une copie regolarmentri cun “{sichern}” e ten i tiei sfueis des oris fin che ti coventin."
+      ]
+    },
+    {
+      "titel": "Responsabilitât",
+      "absaetze": [
+        "O sin responsabii cence limits pe intenzion e pe negligjence grivie, pai dams ae vite, al cuarp o ae salût, seont la leç todescje su la responsabilitât pai prodots e te misure di une garanzie che o vin dade.",
+        "In câs di negligjence semplice o sin responsabii dome se no rispietìn un oblic cence dal cuâl il contrat no si pues eseguîlu e su chel tu puedis fidâti. La responsabilitât alore e je limitade al dam tipic e previodibil par chest gjenar di contrat. Pal rest no sin responsabii pe negligjence semplice."
+      ]
+    },
+    {
+      "titel": "Cambiaments",
+      "absaetze": [
+        "Se o cambìn chestis cundizions, la gnove version e vâl pes compris dopo. Par une compre za fate a continuin a valê lis cundizions di chel moment."
+      ]
+    },
+    {
+      "titel": "Dirit e lits",
+      "absaetze": [
+        "Al vâl il dirit todesc, cence la convenzion de ONU su la vendite internazionâl di marcjanziis. Se tu vivis intun altri paîs, tu tegnis la protezion che ti dan lis regulis imperativis di chel paîs.",
+        "No sin obleâts a partecipâ a une procedure di risoluzion des lits denant di un organisim di conciliazion pai consumadôrs e no partecipìn."
+      ]
+    },
+    {
+      "titel": "Situazion",
+      "absaetze": [
+        "Dicembar 2026. Se lis versions di lenghe a son diferentis, e vâl la version todescje, se une leç imperative no dîs altri."
+      ]
+    }
+  ]
+}

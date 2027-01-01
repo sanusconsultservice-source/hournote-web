@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Amakuru hakurikijwe § 5 DDG (itegeko ry’Ubudage rya serivisi z’ikoranabuhanga)",
+      "absaetze": [
+        "{firma}\nNyir’ikigo: {inhaber}\n{strasse}\n{ort}\nGermany"
+      ]
+    },
+    {
+      "titel": "Uburyo bwo kuvugana",
+      "absaetze": [
+        "Telefoni: {telefon}\nImeyili: {email}"
+      ]
+    },
+    {
+      "titel": "Umusoro wa VAT",
+      "absaetze": [
+        "Nimero ya VAT hakurikijwe § 27 a y’itegeko ry’Ubudage rya VAT: {ustId}"
+      ]
+    },
+    {
+      "titel": "Ushinzwe ibirimo hakurikijwe § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Gukemura amakimbirane y’abaguzi",
+      "absaetze": [
+        "Ntidutegetswe kandi ntidushaka kwitabira uburyo bwo gukemura amakimbirane imbere y’urwego rwunga abaguzi."
+      ]
+    },
+    {
+      "titel": "Inshingano ku birimo",
+      "absaetze": [
+        "Ibiri muri iyi porogaramu byakozwe mu bwitonzi. Ariko ntidushobora kwemeza ko ari ukuri, ko byuzuye cyangwa ko bigezweho.",
+        "{app} igufasha kwandika no guteranya amasaha y’akazi. Porogaramu ntisimbura inama z’amategeko cyangwa iz’imisoro. Genzura ibyo wanditse mbere yo gushyira umukono ku rupapuro rw’amasaha cyangwa kuruha abandi."
+      ]
+    },
+    {
+      "titel": "Uburenganzira bw’umwanditsi",
+      "absaetze": [
+        "Inyandiko, amashusho na kode bya porogaramu birinzwe n’itegeko ry’Ubudage ry’uburenganzira bw’umwanditsi. Kubikopora, kubihindura no kubikwirakwiza birenze ibyemewe n’iryo tegeko bisaba uruhushya rwanditse rw’utanga porogaramu. Impapuro zawe z’amasaha ni izawe kandi ushobora kuzikoresha uko ushaka."
+      ]
+    },
+    {
+      "titel": "Itariki yavuguruweho",
+      "absaetze": [
+        "Ukuboza 2026. Niba verisiyo z’indimi zitandukanye, hakurikizwa iy’ikidage, keretse itegeko ritegeka rivuze ukundi."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Mu magambo make",
+      "absaetze": [
+        "{app} ibika impapuro zawe z’amasaha ku gikoresho cyawe. Nta konti ihari kandi nta seriveri ya porogaramu dufite. Ntidushobora kubona ibyo wandika.",
+        "Hasohoka gusa ibyo wowe ubwawe usangije, ucapye cyangwa ubitse. Porogaramu nta matangazo yamamaza irimo kandi ntisesengura imikoreshereze."
+      ]
+    },
+    {
+      "titel": "Ushinzwe amakuru",
+      "absaetze": [
+        "{firma}\nNyir’ikigo: {inhaber}\n{strasse}\n{ort}\nGermany\nTelefoni: {telefon}\nImeyili: {email}",
+        "Dushinzwe itunganywa ry’amakuru dukora ubwacu, urugero iyo utwoherereje imeyili. Ibyo wanditse muri porogaramu biri mu maboko yawe gusa."
+      ]
+    },
+    {
+      "titel": "Amakuru ari muri porogaramu",
+      "absaetze": [
+        "Porogaramu ibika gusa ibyo wandika. Ibisobanuro byose bitangwa ku bushake. Ku rupapuro rw’amasaha ukeneye nibura izina, ahantu h’akazi n’amasaha y’akazi.",
+        "Umwirondoro: izina, umurimo, ikigo, nimero ya telefoni, nimero y’umukozi na puraki y’imodoka.",
+        "Ahantu h’akazi: izina, aderesi, nimero ya telefoni, ishami cyangwa aho ikiguzi cyandikwa, uwo kuvugana na we n’umwanya we, isaha y’akarere n’intera.",
+        "Impapuro z’amasaha: itariki, itangira, irangira n’uturuhuko, izina rya shifuti, inyandiko n’imyanya ufungura, nk’intera y’urugendo, igihe cy’urugendo, igihe cyo gutegereza guhamagarwa, umurimo wahawe, ibyakozwe n’ibikoresho byakoreshejwe.",
+        "Gahunda ya shifuti n’ikiruhuko: shifuti ziteganyijwe n’amasaha yazo n’ahantu h’akazi, iminsi y’ikiruhuko, ikiruhuko cy’umwaka, ikiruhuko gisimbura amasaha, ubwoko bwawe bwite bw’ukutaboneka, ikiruhuko ufitiye uburenganzira n’inyandiko zawe kuri byo. Harimo n’inyandikorugero z’ibyumweru zabitswe.",
+        "Iminsi y’uburwayi gusa iyo uyanditse. Ibi ni ibisobanuro ku buzima bwawe. Bikora ku ncamake yawe gusa kandi ntibigaragara muri PDF, muri wijeti, mu menyesha cyangwa muri kalindari ya telefoni yawe.",
+        "Abo kuvugana na bo: izina, umwanya, nimero ya telefoni na aderesi ya imeyili by’abakoresha, abo kuvugana na bo n’abohererezwa, hamwe n’amashami n’amatariki ntarengwa yo kohereza. Ku bakoresha hariho na nimero yawe y’umukozi, ishami, umurimo n’ibisobanuro basaba ku rupapuro rw’amasaha.",
+        "Kubara igihe no kohereza: itangira n’uturuhuko by’ibara ririmo gukora, n’igihe wohererejeho urupapuro rw’amasaha n’aderesi warwohereje.",
+        "Ayakoreshejwe n’amafoto: itariki, impamvu, amafaranga n’ubwoko bwayo, amafoto y’inyemezabuguzi, ay’akazi kawe n’ay’impapuro z’amasaha zanditseho intoki, n’amagambo uyandikaho.",
+        "Itsinda: amazina n’amasaha y’akazi by’abantu ushyira ku rupapuro rw’amasaha rusangiwe.",
+        "Ibisobanuro by’amasezerano: amasaha ateganyijwe, inyongera n’iminsi y’ikiruhuko rusange, iyo ubyanditse. Porogaramu ibikoresha gusa mu kubara incamake yawe. Ntibigaragara muri PDF.",
+        "Imikono ifite izina, umwanya n’itariki.",
+        "Incamake y’ukwezi: amasaha wandika avuye ku rupapuro rwawe rw’umushahara.",
+        "Igenamiterere: urugero ururimi, uko igaragara, ubwoko bw’akazi, shifuti n’isaha y’inzibutso."
+      ]
+    },
+    {
+      "titel": "Kubika ku gikoresho",
+      "absaetze": [
+        "Ibyo wandika byose biri mu bubiko burinzwe bwa porogaramu ku gikoresho cyawe. Porogaramu ntibitwoherereza kandi ntibyohereza ku bandi. Ikora nta interineti; kugura ni byo byonyine biyikenera.",
+        "Gukoresha ubu bubiko ni ngombwa kugira ngo porogaramu ikore ibyo uyisaba (§ 25 (2) no. 2 TDDDG).",
+        "Niba ukoresha kopi y’igikoresho ya sisitemu yawe, nka kopi ya iCloud ya Apple cyangwa kopi yo muri konti yawe ya Google, amakuru ya porogaramu ashobora kubamo nk’ay’izindi porogaramu. Ni wowe ugena mu igenamiterere ry’igikoresho cyawe niba iyo kopi ikorwa. Hakurikizwa amabwiriza ya Apple cyangwa Google. Twe ntidushobora kuyigeraho.",
+        "Porogaramu nta jambo ry’ibanga ryayo bwite ifite. Rinda igikoresho cyawe ukoresheje gufunga ekara."
+      ]
+    },
+    {
+      "titel": "Imikono",
+      "absaetze": [
+        "Imikono ibikwa nk’imirongo yashushanyijwe kugira ngo igaragare ku rupapuro rw’amasaha. Porogaramu ntiyandika imbaraga zo gukanda cyangwa umuvuduko. Ntigereranya imikono kandi nta muntu iyimenyeraho.",
+        "Buri mukono ni uw’urupapuro rumwe gusa rw’amasaha. Porogaramu ntiwutanga ku rundi."
+      ]
+    },
+    {
+      "titel": "Kamera n’amafoto",
+      "absaetze": [
+        "Ifoto yinjira muri porogaramu gusa iyo wowe ubwawe uyifashe cyangwa uyihisemo. Porogaramu ifungura kamera y’igikoresho cyawe cyangwa aho guhitiramo amashusho. Ntishakisha mu mafoto yawe kandi ibona gusa ishusho wahisemo.",
+        "Mbere yo kubika, porogaramu igabanya ingano y’ishusho ikayikora bushya. Aho yafatiwe n’ibindi bisobanuro byongewemo na kamera bivaho. Porogaramu nta cyo isoma mu ishusho, n’amasaha cyangwa amafaranga, kandi ntimenya abantu.",
+        "Amafoto ari mu bubiko bwa porogaramu. Iyo usibye ifoto, ayakoreshejwe cyangwa urupapuro rw’amasaha, porogaramu isiba n’ishusho bijyanye. Ifoto y’umwimerere iri mu bubiko bwawe bw’amafoto ntikorwaho."
+      ]
+    },
+    {
+      "titel": "Amakuru y’abandi bantu",
+      "absaetze": [
+        "Urupapuro rw’amasaha rushobora kubamo amakuru y’abandi, nk’izina, umwanya n’umukono by’uwemeza amasaha yawe. Andika gusa ibyo urupapuro rw’amasaha rukeneye. Ni wowe ushinzwe aya makuru, kandi mu kazi bishoboka ko n’ikigo cyawe kiyashinzwe.",
+        "Bika gusa abo kuvugana na bo ukeneye ku mpapuro zawe z’amasaha, byaba byiza ari aderesi z’akazi.",
+        "Niba wandika urupapuro rw’amasaha rw’itsinda, ruba rurimo amazina n’amasaha y’akazi by’abo mukorana. Banza ubaze ikigo cyawe niba ubyemerewe, kandi urupapuro rw’amasaha uruhe gusa abo rugenewe.",
+        "Ntugafotore umuntu atabyemeye cyangwa ikintu cy’ibanga, nk’inyandiko z’abakiriya cyangwa ahantu gufotora bibujijwe.",
+        "Ntukandike amakuru y’abarwayi, abatuye mu kigo cyangwa abakiriya atagomba kuba ku rupapuro rw’amasaha."
+      ]
+    },
+    {
+      "titel": "Iyo usangije, ucapye cyangwa ubitse",
+      "absaetze": [
+        "Iyo usangije, porogaramu iha PDF yarangiye porogaramu wahisemo, urugero iya imeyili cyangwa WhatsApp. Iyo ucapye, ijya kuri serivisi yo gucapa y’igikoresho cyawe. Kuva ubwo hakurikizwa amabwiriza y’uwo utanga serivisi n’ay’uwakiriye.",
+        "Iyo wohereje kuri imeyili, porogaramu ifungura porogaramu yawe ya imeyili irimo uwohererezwa, umutwe, amagambo na PDF. Ugomba kuyohereza ubwawe. Porogaramu ntigera ku isanduku yawe ya imeyili kandi nta meyili isoma.",
+        "Kopi y’aho ukorera ntirimo intera y’urugendo, igihe umara utari mu rugo, nimero y’umukozi, puraki y’imodoka, ayakoreshejwe cyangwa amafoto. Kopi y’ikigo cyawe irabirimo. Niba ku rupapuro rw’amasaha hari itsinda, kopi zombi ziba zirimo amazina n’amasaha y’akazi byaryo.",
+        "“Bika kopi y’amakuru” ikora fayili irimo ibyo wanditse byose, imikono n’amafoto. Ntirinzwe. Yibike ahantu wizeye. Irindwa gusa iyo ushyizeho ijambo ry’ibanga mu gihe cyo kuyibika.",
+        "“Ohereza amasaha kuri {lohnApp}” ikora fayili ya porogaramu yacu yo kugenzura umushahara. Kuri buri shifuti irimo itariki, amasaha, uturuhuko, izina rya shifuti, ahantu h’akazi, isaha y’akarere n’ikigo, hamwe n’ikiranga cy’inyuguti zidafite icyo zisobanura gituma iyindi porogaramu imenya shifuti. Izina ryawe, imikono, amafoto, inyandiko n’amakuru y’itsinda ntibirimo. Iyi fayili na yo ntirinzwe. Ni wowe ugena aho ijya."
+      ]
+    },
+    {
+      "titel": "Impushya zo ku gikoresho n’imenyesha",
+      "absaetze": [
+        "Porogaramu isaba uruhushya rwo kohereza imenyesha gusa iyo ufunguye urwibutso. Igikoresho cyawe gitegura inzibutso ubwacyo, nta seriveri. Imenyesha rishobora kwerekana shifuti, isaha, ahantu h’akazi n’umukoresha. Bitewe n’igenamiterere ry’igikoresho cyawe, ibi bigaragara no ku ekara ifunze.",
+        "Porogaramu ikoresha kamera n’amafoto gusa iyo wongeyemo ifoto. Bitewe n’igikoresho cyawe, usabwa uruhushya rwo gukoresha kamera. Porogaramu ntigera ku ho uherereye, kuri mikoro yawe cyangwa ku gitabo cya aderesi cy’igikoresho cyawe.",
+        "Iyo ubifunguye, porogaramu ifunguka gusa ukoresheje Face ID, Touch ID, igikumwe cyangwa kode y’igikoresho cyawe. Sisitemu y’igikoresho ni yo ikora igenzura. Porogaramu imenya gusa niba byagenze neza kandi ntihabwa amakuru yo mu maso cyangwa y’igikumwe.",
+        "Kalindari: porogaramu isaba kugera kuri kalindari yawe gusa iyo ubifunguye. Yandikamo shifuti zawe kandi ihindura cyangwa isiba gusa ibyo yanditse ubwayo. Ahantu h’akazi n’ikiruhuko byongerwamo gusa iyo ubihisemo. Ntisesengura ibindi byanditswe kandi ntibyohereza ahandi. Niba kalindari ari iya konti, urugero ya Apple, Google cyangwa y’ikigo cyawe, igikoresho cyawe cyoherezayo na shifuti. Umuntu wese ushobora kubona iyo kalindari na we ashobora kuzibona.",
+        "Wijeti: iyo uyishyize ahabanza kuri telefoni, shifuti yawe ikurikira, amasaha y’icyumweru n’igihe kirimo kubarwa bigaragarira buri wese aho, nubwo porogaramu yaba ifunze. Yerekana ahantu h’akazi gusa iyo ubifunguye."
+      ]
+    },
+    {
+      "titel": "Nta matangazo yamamaza, nta gukurikiranwa",
+      "absaetze": [
+        "Porogaramu nta matangazo yamamaza irimo, ntisesengura imikoreshereze kandi nta biranga bishobora gukoreshwa mu kukumenya ifite. Nta myirondoro dukora kandi nta byemezo bifatwa n’imashini ubwazo."
+      ]
+    },
+    {
+      "titel": "App Store na Google Play",
+      "absaetze": [
+        "Porogaramu uyikura kuri App Store ya Apple cyangwa kuri Google Play. Iyo uyivanye, wishyuye cyangwa uvuguruye, nyir’iduka atunganya amakuru nka konti yawe y’umukiriya, ibisobanuro by’ubwishyu n’igihe. Ni we ubishinzwe. Hakurikizwa politiki y’ibanga ya Apple (apple.com/legal/privacy) n’iya Google (policies.google.com/privacy).",
+        "Ba nyir’amaduka baduha raporo z’ibyagurishijwe, kandi dushobora kubona ibisobanuro bya buri komande nka nimero yayo, igihe, amafaranga n’igihugu, urugero kugira ngo dutunganye gusubiza amafaranga. Ntiduhabwa ibisobanuro by’ubwishyu nka nimero za konti cyangwa iz’amakarita. Ishingiro mu mategeko ni Art. 6 (1) (b) GDPR (amasezerano) na (c) GDPR (inshingano z’imisoro).",
+        "Niba waremereye igikoresho cyawe gusangiza abakora porogaramu amakuru yo gusuzuma, Apple na Google biduha raporo z’uko porogaramu yahagaze. Zirimo ibisobanuro bya tekiniki nk’ubwoko bw’igikoresho na verisiyo ya sisitemu, ariko nta mpapuro z’amasaha zirimo. Ishingiro mu mategeko ni inyungu zacu zemewe zo kugira porogaramu ikora neza (Art. 6 (1) (f) GDPR). Ushobora kubihagarika igihe cyose mu igenamiterere ry’igikoresho cyawe.",
+        "Iyo uhaye porogaramu amanota, wohereza igitekerezo cyawe kuri Apple cyangwa Google. Idirishya ryabyo rishobora kwibonekeza rimwe gusa, igihe ufunguye ububiko nyuma. Ushobora kubihagarika mu igenamiterere. Porogaramu ntimenya niba warabirangije. Ibitekerezo byatangajwe dushobora kubisoma no kubisubiza nk’abandi bose."
+      ]
+    },
+    {
+      "titel": "Kugura muri porogaramu",
+      "absaetze": [
+        "Urupapuro rwa mbere rw’amasaha muri porogaramu n’urupapuro rumwe rw’ubusa rwo gucapa ni ubuntu. Verisiyo yuzuye uyigura kuri App Store cyangwa Google Play. Porogaramu ibazayo igiciro kandi niba waraguze verisiyo yuzuye. Uku kubaza kuba hagati y’igikoresho cyawe na Apple cyangwa Google, ntikunyura kuri seriveri yacu. Impapuro zawe z’amasaha ntizoherezwa.",
+        "Ku gikoresho cyawe, porogaramu yibuka niba verisiyo yuzuye yaraguzwe kandi niba urupapuro rw’amasaha rw’ubuntu n’urupapuro rw’ubusa rw’ubuntu byarakoreshejwe. Ibi bigumaho nubwo wasiba amakuru yose, kugira ngo ibyo waguze bitatakara. Inyandiko y’ubuguzi ivaho iyo ukuyeho porogaramu. Inyandiko ivuga ko impapuro z’ubuntu zakoreshejwe iguma ku gikoresho nubwo wakuraho porogaramu: kuri iPhone iba muri Keychain, kuri Android ikaba muri serivisi za Google Play. Bitabaye ibyo zakongera kuba ubuntu igihe cyose wongeye gushyiramo porogaramu. Iyi nyandiko nta makuru yawe irimo, kandi natwe ntituyihabwa. Uku kuyigeraho ni ngombwa kugira ngo porogaramu ikore ibyo ushaka (§ 25 (2) no. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Iyo utwandikiye",
+      "absaetze": [
+        "Iyo utwoherereje imeyili, dutunganya aderesi yawe n’ibirimo kugira ngo tugusubize. Ishingiro mu mategeko ni Art. 6 (1) (b) GDPR iyo birebana n’ibyo waguze, bitabaye ibyo ni Art. 6 (1) (f) GDPR. Inyungu zacu zemewe ni ugusubiza ibibazo no kunoza porogaramu.",
+        "Iyo ufunguye imeyili uri muri porogaramu, verisiyo ya porogaramu, ubwoko bw’igikoresho, sisitemu n’ururimi biba byamaze kuzuzwa. Iyo wisubiyeho ku byo waguze, ahubwo iba irimo izina ryawe kandi, niba uyitanze, na nimero ya komande. Ubona byose mbere kandi imeyili uyohereza ubwawe.",
+        "Isanduku yacu ya imeyili iri kuri Google (Gmail). Amakuru ashobora koherezwa muri USA. Ibisobanuro biri muri politiki y’ibanga ya Google (policies.google.com/privacy).",
+        "Dusiba ubutumwa iyo tutakibukeneye kandi nta gihe cyo kubika giteganywa n’amategeko. Ntutwoherereze impapuro z’amasaha zujujwe."
+      ]
+    },
+    {
+      "titel": "Igihe amakuru abikwa",
+      "absaetze": [
+        "Ibyo wanditse biguma ku gikoresho kugeza ubisibye. Ushobora gusiba impapuro z’amasaha, ahantu h’akazi na shifuti kimwe kimwe, cyangwa amakuru yose icyarimwe muri “Igenamiterere”. Iyo ukuyeho porogaramu, amakuru yayo na yo asibwa ku gikoresho. Hasigara gusa inyandiko y’impapuro z’amasaha z’ubuntu, reba “Kugura muri porogaramu”.",
+        "Ibi ntibireba kopi wakoze mbere: PDF zasangijwe, imeyili zoherejwe, fayili zo kubika na kopi z’igikoresho. Porogaramu isiba shifuti muri kalindari ya telefoni yawe iyo ufunze kalindari muri porogaramu cyangwa usibye amakuru yose. Iyo ukuyeho porogaramu gusa, ziguma muri kalindari."
+      ]
+    },
+    {
+      "titel": "Uburenganzira bwawe",
+      "absaetze": [
+        "Ufite uburenganzira bwo kubona amakuru yawe (Art. 15 GDPR), kuyakosoza (Art. 16), kuyasibisha (Art. 17), kugabanya itunganywa ryayo (Art. 18) no kuyimurira ahandi (Art. 20).",
+        "Ku biri muri porogaramu, ubu burenganzira ubukoresha ubwawe: urabireba, urabihindura, urabibika kandi urabisiba ku gikoresho cyawe. Ntidushobora kugufasha muri ibi kuko ntabyo dufite. Ku bindi byose, ubutumwa busanzwe kuri {email} burahagije."
+      ]
+    },
+    {
+      "titel": "Uburenganzira bwo kwanga",
+      "absaetze": [
+        "Niba dutunganya amakuru dushingiye ku nyungu zemewe (Art. 6 (1) (f) GDPR), ushobora kubyanga igihe cyose ku mpamvu zijyanye n’uko uhagaze by’umwihariko (Art. 21 GDPR). Ubutumwa busanzwe kuri {email} burahagije."
+      ]
+    },
+    {
+      "titel": "Uburenganzira bwo gutanga ikirego",
+      "absaetze": [
+        "Ushobora kurega ku rwego rushinzwe kurinda amakuru, urugero aho utuye cyangwa aho ukorera. Urwego rudushinzwe ni Komiseri wa Leta ya Rhineland-Palatinate ushinzwe kurinda amakuru n’ubwisanzure bwo kuyabona, Germany."
+      ]
+    },
+    {
+      "titel": "Impinduka",
+      "absaetze": [
+        "Tuvugurura iyi politiki iyo porogaramu cyangwa amategeko bihindutse. Verisiyo y’ubu uhora uyisanga hano muri porogaramu.",
+        "Yavuguruwe: Ukuboza 2026. Niba verisiyo z’indimi zitandukanye, hakurikizwa iy’ikidage, keretse itegeko ritegeka rivuze ukundi."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Aho bikurikizwa n’utanga porogaramu",
+      "absaetze": [
+        "Aya mabwiriza akurikizwa kuri porogaramu {app} no ku kugura verisiyo yuzuye. Utanga porogaramu ni:",
+        "{firma}\nNyir’ikigo: {inhaber}\n{strasse}\n{ort}\nGermany\nTelefoni: {telefon}\nImeyili: {email}",
+        "Porogaramu uyikura kuri App Store ya Apple cyangwa kuri Google Play. Amabwiriza y’iduka na yo arakurikizwa, no kuri App Store hakiyongeraho amasezerano asanzwe y’uruhushya ya Apple kuri porogaramu. Uburenganzira uhabwa n’amategeko nk’umuguzi bugumaho uko byagenda kose."
+      ]
+    },
+    {
+      "titel": "Icyo porogaramu ikora",
+      "absaetze": [
+        "Ukoresheje {app} wandika amasaha y’akazi, ugasaba ko yemezwa kandi ukayatanga nka PDF. Porogaramu ibara ikoresheje ibyo wandika. Genzura ibisobanuro byawe mbere yo gushyira umukono ku rupapuro rw’amasaha cyangwa kurutanga.",
+        "Ikigo cyawe n’aho ukorera ni bo bagena niba bemera umukono wo kuri telefoni. Porogaramu ntisimbura inama z’amategeko cyangwa iz’imisoro."
+      ]
+    },
+    {
+      "titel": "Gukoresha ku buntu na verisiyo yuzuye",
+      "absaetze": [
+        "Urupapuro rumwe rw’amasaha, ni ukuvuga icyumweru kimwe ahantu h’akazi hamwe, n’urupapuro rumwe rw’ubusa rwo gucapa ni ubuntu. Ushobora igihe cyose kureba, guhindura, gusangiza, kubika no gusiba ibyo wanditse.",
+        "Verisiyo yuzuye igurwa rimwe gusa, si ifatabuguzi. Ituma ukora impapuro z’amasaha uko ushaka kose kandi ugacapa impapuro z’ubusa uko ushaka kose. Ikora kuri konti y’iduka wayiguriyeho. Ntishobora kwimurwa hagati ya Apple na Google."
+      ]
+    },
+    {
+      "titel": "Kugura no kwishyura",
+      "absaetze": [
+        "Iduka rikwereka igiciro kirimo imisoro mbere y’uko ugura. Amasezerano akorwa iyo wemeje kugura mu iduka kandi iduka rikabyemera. Wishyura ukoresheje konti yawe y’iduka kandi inyemezabuguzi na yo ni ho iva.",
+        "Kuri App Store, Apple ikora nk’uhagarariye ugurisha. Niba uguze kuri Google Play mu Karere k’Ubukungu k’Uburayi, amabwiriza ya Google avuga ko amasezerano yo kugura uyagirana na Google Commerce Limited.",
+        "Verisiyo yuzuye ifungurwa ako kanya umaze kugura."
+      ]
+    },
+    {
+      "titel": "Amabwiriza yo kwisubiraho ku masezerano",
+      "absaetze": [
+        "Uburenganzira bwo kwisubiraho",
+        "Ufite uburenganzira bwo kwisubiraho kuri aya masezerano mu minsi 14 udatanze impamvu. Igihe cyo kwisubiraho kirangira nyuma y’iminsi 14 uhereye ku munsi amasezerano yakoreweho.",
+        "Kugira ngo ukoreshe uburenganzira bwo kwisubiraho, ugomba kutumenyesha ({firma}, {inhaber}, {strasse}, {ort}, Germany, telefoni: {telefon}, imeyili: {email}) icyemezo cyawe cyo kwisubiraho kuri aya masezerano mu magambo asobanutse neza (urugero ibaruwa yoherejwe mu iposita cyangwa imeyili). Ushobora gukoresha urugero rw’ifishi yo kwisubiraho ruri ku mugereka, ariko si itegeko.",
+        "Ushobora no gukoresha uburenganzira bwawe bwo kwisubiraho kuri interineti muri porogaramu muri “{einstellungen}” › “{widerruf}”. Nukoresha ubu buryo bwo kuri interineti, tuzakoherereza bidatinze, ku kintu gishobora kubikwa igihe kirekire (urugero kuri imeyili), icyemezo cy’uko twabyakiriye kirimo ibikubiye mu menyesha ryawe ryo kwisubiraho n’itariki n’isaha ryakiriweho.",
+        "Kugira ngo wubahirize igihe cyo kwisubiraho, birahagije ko wohereza imenyesha ryawe ryo gukoresha uburenganzira bwo kwisubiraho mbere y’uko icyo gihe kirangira.",
+        "Ingaruka zo kwisubiraho",
+        "Niwisubiraho kuri aya masezerano, tuzagusubiza amafaranga yose twakiriye avuye kuri wowe bidatinze kandi uko byagenda kose bitarenze iminsi 14 uhereye ku munsi twamenyesherejweho icyemezo cyawe cyo kwisubiraho kuri aya masezerano. Tuzayagusubiza dukoresheje uburyo bwo kwishyura wakoresheje ugura, keretse twumvikanye ubundi buryo ku buryo bugaragara; uko byagenda kose, nta kiguzi uzacibwa kubera uko gusubizwa."
+      ]
+    },
+    {
+      "titel": "Kwisubiraho kuri Apple no kuri Google",
+      "absaetze": [
+        "Wishyuriye mu iduka, bityo gusubizwa amafaranga na byo binyuramo. Birihuta cyane iyo usabiyeyo no gusubizwa amafaranga: kuri Apple ni reportaproblem.apple.com, kuri Google ni muri konti yawe ya Google Play. Niba bidakunze, twandikire tubikemure."
+      ]
+    },
+    {
+      "titel": "Urugero rw’ifishi yo kwisubiraho",
+      "absaetze": [
+        "Uzuza kandi wohereze iyi fishi gusa niba ushaka kwisubiraho ku masezerano.",
+        "Kuri {firma}, {inhaber}, {strasse}, {ort}, Germany, imeyili: {email}\nNjye/Twe (*) ndamenyesha/turamenyesha (*) ko nisubiyeho/twisubiyeho (*) ku masezerano yanjye/yacu (*) yo kugura ibicuruzwa bikurikira (*)/yo guhabwa serivisi ikurikira (*)\nByakomandwe ku wa (*)/byakiriwe ku wa (*)\nIzina ry’umuguzi/ry’abaguzi\nAderesi y’umuguzi/y’abaguzi\nUmukono w’umuguzi/w’abaguzi (gusa iyo iyi fishi yoherejwe ku rupapuro)\nItariki",
+        "(*) Siba ibidakenewe."
+      ]
+    },
+    {
+      "titel": "Uburenganzira bwo gukoresha",
+      "absaetze": [
+        "Ushobora gukoresha porogaramu ku bikoresho byawe ku giti cyawe no mu kazi. Ushobora kuyikopora, kuyihindura cyangwa kuyigurisha gusa aho amategeko abyemera. Impapuro zawe z’amasaha ni izawe."
+      ]
+    },
+    {
+      "titel": "Ivugurura n’inenge",
+      "absaetze": [
+        "Dutanga ivugurura rikenewe kugira ngo porogaramu ikore uko byumvikanyweho kandi ikomeze kuba yizewe. Rishyiremo rikigera mu iduka. Niba porogaramu ifite inenge, hakurikizwa uburenganzira uhabwa n’amategeko. Icyo gihe twandikire kuri {email}."
+      ]
+    },
+    {
+      "titel": "Amakuru yawe",
+      "absaetze": [
+        "Ibyo wanditse biri ku gikoresho cyawe, si iwacu. Ni yo mpamvu tudashobora kubigarura. Bibike buri gihe ukoresheje “{sichern}” kandi ubike impapuro zawe z’amasaha igihe cyose uzikeneye."
+      ]
+    },
+    {
+      "titel": "Uburyozwe",
+      "absaetze": [
+        "Turyozwa nta mbibi ibyakozwe ku bushake n’uburangare bukabije, ibyangiza ubuzima, umubiri cyangwa amagara, ibiteganywa n’itegeko ry’Ubudage ry’uburyozwe bw’ibicuruzwa, n’ibyo twatanzeho ingwate mu rugero rwayo.",
+        "Ku burangare bworoheje turyozwa gusa iyo twishe inshingano amasezerano atashobora kubahirizwa itahari kandi ushobora kwizera. Icyo gihe uburyozwe bugarukira ku byangiritse bisanzwe kandi byashoboraga guteganywa kuri ubu bwoko bw’amasezerano. Naho ubundi ntituryozwa uburangare bworoheje."
+      ]
+    },
+    {
+      "titel": "Impinduka",
+      "absaetze": [
+        "Niduhindura aya mabwiriza, verisiyo nshya ikurikizwa ku bizagurwa nyuma. Ku byo wamaze kugura, hakomeza gukurikizwa amabwiriza yariho icyo gihe."
+      ]
+    },
+    {
+      "titel": "Amategeko n’amakimbirane",
+      "absaetze": [
+        "Hakurikizwa amategeko y’Ubudage, hatarimo amasezerano y’Umuryango w’Abibumbye ku igurisha mpuzamahanga ry’ibicuruzwa. Niba utuye mu kindi gihugu, ugumana uburinzi uhabwa n’amategeko ategeka y’icyo gihugu.",
+        "Ntidutegetswe kwitabira uburyo bwo gukemura amakimbirane imbere y’urwego rwunga abaguzi kandi ntitubwitabira."
+      ]
+    },
+    {
+      "titel": "Itariki yavuguruweho",
+      "absaetze": [
+        "Ukuboza 2026. Niba verisiyo z’indimi zitandukanye, hakurikizwa iy’ikidage, keretse itegeko ritegeka rivuze ukundi."
+      ]
+    }
+  ]
+}

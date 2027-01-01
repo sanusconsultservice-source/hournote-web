@@ -1,0 +1,366 @@
+{
+  "name": "Sardu",
+  "ort": "sc_IT",
+  "untertitel": "Fògios de oras, firmados in su logu",
+  "zumInhalt": "Bae a su cuntenutu",
+  "sprache": "Limba",
+  "menue": "Pàginas",
+  "nav": {
+    "start": "Incumintzu",
+    "support": "Agiudu",
+    "datenschutz": "Riservadesa",
+    "impressum": "Notas legales",
+    "agb": "Cunditziones generales"
+  },
+  "start": {
+    "titel": "HourNote: cumpila, faghe firmare e imbia comente PDF su fògiu de oras",
+    "beschreibung": "HourNote est s’aplicatzione de sos fògios de oras pro chie traballat in logos diferentes. Inserta sas oras, faghe·las firmare in su logu e cumpartzi su PDF. 9,99 € una borta ebbia, sena abbonamentu.",
+    "h1": "Su fògiu tuo de oras, firmadu deretu",
+    "lead": "Inserta sas oras, faghe·las firmare in su telèfonu e imbia su fògiu prontu comente PDF. Pro chie traballat in logos diferentes.",
+    "kurz": [
+      "9,99 € una borta ebbia, sena abbonamentu",
+      "Su primu fògiu de oras est de badas",
+      "Datos in su telèfonu tuo, perunu contu"
+    ],
+    "bilder": {
+      "start": "Pàgina de incumintzu cun sas oras de custa chida",
+      "zettel": "Fògiu de oras cun sas dies e su totale de sa chida",
+      "unterschrift": "Firma cun su pòddighe",
+      "vorschau": "Anteprima de su PDF prontu"
+    },
+    "bilderHinweis": "Immàgines dae s’aplicatzione. Totu sos nùmenes e sas oras sunt imbentados.",
+    "wegTitel": "Comente funtzionat",
+    "weg": [
+      [
+        "Insertare",
+        "Cumintzu, fine e pàusa bastant. Sas dies uguales las cumpilas in una borta, e s’aplicatzione summat sas oras, fintzas in sos turnos de note. “Averìgua sa chida” t’ammustrat su chi mancat in antis de sa firma."
+      ],
+      [
+        "Fàghere firmare",
+        "Tue e su logu de traballu firmades cun su pòddighe in su telèfonu. A pustis su fògiu de oras est serradu."
+      ],
+      [
+        "Imbiare",
+        "Imbia su PDF pro posta eletrònica o WhatsApp, o imprenta·lu. Sa còpia tua est in s’archìviu."
+      ]
+    ],
+    "kannTitel": "Su chi HourNote ischit fàghere",
+    "kann": [
+      [
+        "orte",
+        "Prus logos de traballu",
+        "Inserta cada logu una borta e torra·lu a impreare semper. Una chida cun prus logos intrat in unu fògiu comunu o in prus fògios."
+      ],
+      [
+        "felder",
+        "Pro cada mestieri",
+        "Assistèntzia, fràigu, tècnica, limpiesa, vigilàntzia e àteros: ativa petzi sos campos chi ti serbint, pro esempru cummanda, materiale o tempus de biàgiu."
+      ],
+      [
+        "zwei",
+        "Duas còpias",
+        "Sa dita retzit totu sos datos. Su logu de traballu retzit unu fògiu sena distàntzia, nùmeru de personale, targa, gastos e fotografias."
+      ],
+      [
+        "belege",
+        "Gastos e fotografias",
+        "Sos gastos cun sa fotografia de sa retzida e sas fotografias de su traballu fatu sunt in su PDF pro sa dita tua."
+      ],
+      [
+        "team",
+        "Fògiu de iscuadra",
+        "Unu fògiu solu pro prus persones in su matessi logu, pro esempru in unu fràigu."
+      ],
+      [
+        "ueber",
+        "Oras in prus e magioratziones",
+        "Inserta sas oras prevìdidas e sas magioratziones dae su cuntratu tuo. S’aplicatzione contat tando sas oras in prus e sas oras cun magioratzione."
+      ],
+      [
+        "monat",
+        "Mese e annu",
+        "Oras prevìdidas, oras in prus, oras de note, de domìniga e de festa cun gràficu. Gasi est fàtzile a cunfrontare cun sa busta paga."
+      ],
+      [
+        "glocke",
+        "Ammentos",
+        "Si cheres, su telèfonu t’ammentat su turnu imbeniente, sas oras e sas firmas chi mancant e sas iscadèntzias de intrega."
+      ],
+      [
+        "papier",
+        "Fintzas in paperi",
+        "Imprenta unu fògiu bòidu e cumpila·lu a manu. Unu fògiu de paperi cumpiladu lu podes sarvare comente fotografia."
+      ]
+    ],
+    "planTitel": "Pranificare, rilevare, tènnere contu",
+    "plan": [
+      [
+        "zeit",
+        "Rilevamentu de su tempus",
+        "Cumintzu, pàusa e fine cun unu tocu. Unu rilevamentu in cursu sighit fintzas cando serras s’aplicatzione."
+      ],
+      [
+        "plan",
+        "Turnos",
+        "Sos tipos tuos de turnu cun colore e sigla. Dies e chidas intreas las còpias cun anteprima, e su pranu cumpilat in antis sos fògios de oras noos. Una chida tìpica la podes sarvare comente modellu e la torrare a insertare prus a tardu."
+      ],
+      [
+        "urlaub",
+        "Permissos",
+        "Su deretu tuo a sas fèrias, sas dies barigadas e su chi abarrat in unu logu ebbia. In prus recùperu de oras e sos tipos tuos de ausèntzia."
+      ],
+      [
+        "kalender",
+        "In su calendàriu",
+        "Si cheres, sos turnos tuos sunt fintzas in su calendàriu de su telèfonu. Si càmbias unu turnu, càmbiat fintzas s’eventu."
+      ],
+      [
+        "widget",
+        "In s’ischermu de incumintzu",
+        "Su widget ammustrat su turnu imbeniente, sas oras de custa chida e cantu mancat a sas oras prevìdidas."
+      ],
+      [
+        "versand",
+        "Imbiadu in presse",
+        "Destinatàriu, ogetu e testu sunt sarvados. Torras a bìdere su PDF e su destinatàriu e cunfirmas tue matessi cada imbiu."
+      ]
+    ],
+    "datenTitel": "Sos datos tuos sunt in su telèfonu tuo",
+    "datenText": "Perunu contu, perunu servidore nostru, peruna publitzidade e perunu sighimentu. Non podimus bìdere sos datos tuos. Dae su telèfonu essit petzi su chi cumpartzis, imprentas o sarvas tue matessi.",
+    "datenLink": "Leghe s’informativa de riservadesa",
+    "preisTitel": "9,99 € una borta ebbia, sena abbonamentu",
+    "frei": "Gratùitu",
+    "freiPunkte": [
+      "Su primu fògiu tuo de oras, cun firmas e PDF",
+      "Unu fògiu de oras bòidu de imprentare",
+      "Pranu de sos turnos, resumos e còpia de seguresa",
+      "Bìdere, cambiare, cumpartzire e cantzellare su chi as insertadu"
+    ],
+    "voll": "Versione cumpleta",
+    "preis": "9,99 €",
+    "einmalig": "una borta ebbia",
+    "vollPunkte": [
+      "Cantos fògios de oras cheres",
+      "Cantos logos de traballu a sa chida cheres",
+      "Cantos fògios bòidos de imprentare cheres",
+      "Unu pagamentu ebbia, no un’abbonamentu"
+    ],
+    "preisFuss": "Prètziu in Germània. In àteros paisos podet èssere diferente. Su prètziu giustu ti l’ammustrat sa butega in antis de sa còmpora.",
+    "mehr": "Pregontas fitianas e cuntatu"
+  },
+  "support": {
+    "titel": "Agiudu pro HourNote",
+    "beschreibung": "Agiudu pro HourNote: pregontas fitianas subra de còmpora, impreu e còpia de seguresa, e datos de cuntatu.",
+    "h1": "Agiudu",
+    "lead": "Inoghe agatas rispostas a sas pregontas fitianas. Si sa tua non b’est, iscrie·nos.",
+    "rolle": "Fundadore · Sanus Consult",
+    "motivation": "Isco pro esperièntzia cantu est infadosu a dipèndere dae sos fògios de paperi de sa dita. Carchi borta non bi nd’aiat, carchi borta mi tocaiat in antis de los chircare. Pro custu connosco sos puntos dèbiles de prima manu. Est pro custu chi apo fatu HourNote.",
+    "email": "Posta eletrònica",
+    "telefon": "Telèfonu",
+    "land": "Germània",
+    "hinweis": "Si b’at un’errore, nos agiudant su modellu de su dispositivu, sa versione de su sistema e una descritzione curtza de cando capitat. Pro praghere, no nos imbies fògios de oras cumpilados.",
+    "faqTitel": "Pregontas fitianas",
+    "faq": [
+      [
+        "Còmpora e prètziu",
+        [
+          [
+            "Cantu costat HourNote?",
+            "HourNote costat 9,99 € una borta ebbia. Pagas una borta e a pustis impreas sa versione cumpleta sena àteros gastos. No est un’abbonamentu. In antis podes proare s’aplicatzione de badas. Su prètziu balet pro sa Germània. In àteros paisos podet èssere diferente, e sa butega ti l’ammustrat in antis de sa còmpora."
+          ],
+          [
+            "Ite est de badas?",
+            "S’iscarrigamentu, su primu fògiu de oras tuo e unu fògiu bòidu de imprentare. Su primu fògiu cuberit una chida in unu logu de traballu, cun firmas e PDF."
+          ],
+          [
+            "Ite potzo impreare fintzas sena comporare?",
+            "Podes semper bìdere, cambiare, cumpartzire, sarvare e cantzellare totu su chi as insertadu. Su pranu de sos turnos, sas fèrias, sas istatìsticas, sos ammentos, su calendàriu e su widget puru abarrant de badas. Sa versione cumpleta bi cheret pro ogni àteru fògiu de oras, fintzas pro unu segundu logu de traballu in sa matessi chida, e pro àteros fògios bòidos de imprentare."
+          ],
+          [
+            "Tèngio unu telèfonu nou. Depo comporare torra?",
+            "Nono, si impreas su matessi contu in sa matessi butega. Aberi “Optziones” › “Versione cumpleta” e toca “Recùpera sa còmpora”. Sas còmporas non si podent mòvere intre Apple e Google."
+          ],
+          [
+            "Comente potzo àere su dinari meu in segus?",
+            "Sa còmpora si faghet in sa butega, duncas pregonta pro praghere su rimborsu a Apple in reportaproblem.apple.com o in su contu Google Play tuo. Si non funtzionat, iscrie·nos."
+          ]
+        ]
+      ],
+      [
+        "Fògios de oras e firma",
+        [
+          [
+            "Comente firmat su logu de traballu?",
+            "Dae su telèfonu tuo pro unu momentu. Sa persone iscriet su nùmene suo e firmat cun su pòddighe. Si su logu de traballu tuo firmat petzi in paperi, imprenta su fògiu e a pustis pone·lu in s’archìviu cun “Firmadu in paperi”."
+          ],
+          [
+            "S’impresa mea atzetat una firma in su telèfonu?",
+            "Lu detzidet s’impresa tua, duncas pregonta in antis de su primu incàrrigu. Si cheret una firma in paperi, podes imprentare ogni fògiu de oras."
+          ],
+          [
+            "Potzo ancora cambiare unu fògiu firmadu?",
+            "Eja, cun “Càmbia”. Sa versione firmada abarrat sarvada. Nde cumintzas una noa, chi ambas partes depent torrare a firmare. Gasi sa firma currispondet semper a sas oras de su fògiu."
+          ],
+          [
+            "Comente tratat s’aplicatzione sos turnos de note e sas pàusas?",
+            "Si sa fine est in antis de s’incumintzu, su turnu colat mesunote. Contat pro sa die chi est cumintzadu. Sas pàusas las insertas comente durada o cun sas oras, e sunt bogadas."
+          ],
+          [
+            "S’aplicatzione càlculat oras estraordinàrias e magioratziones?",
+            "Eja, cun sos valores chi insertas tue etotu dae su cuntratu tuo o dae su cuntratu colletivu. S’aplicatzione non proponet e non averiguat peruna tassa. Contat oras, no dinari. Nudda de custu essit in su PDF; su resumu est petzi pro tie."
+          ],
+          [
+            "Potzo iscatare una fotografia de unu fògiu de oras de paperi?",
+            "Eja. Pones sa fotografia suta de sa chida e de su logu de traballu giustos. S’aplicatzione no la leghet. Inserta sas oras tue etotu, gasi su totale e su resumu de su mese sunt giustos."
+          ],
+          [
+            "Comente imbio sos fògios de oras cun s’e-mail?",
+            "Suta de “Chida” › “Imbia cun posta eletrònica”. Sèbera sos fògios e su destinatàriu, e in antis de s’imbiu bides ite andat a chie. Pustis s’aberit su programma de posta tuo; s’e-mail l’imbias tue etotu. Sos destinatàrios los sarvas suta de “Optziones” › “Cuntatos”."
+          ],
+          [
+            "Depo torrare a insertare totu cada chida?",
+            "No. S’aplicatzione proponet sos logos, sos turnos e sas pàusas tuas abituales. Nudda est insertadu in antis chi toches sa proposta. Marca cun un’isteddu suta de “Cuntatos” su chi impreas a fitianu, gasi abarrat in artu in cada sèberu."
+          ],
+          [
+            "Pro cales mestieris est s’aplicatzione?",
+            "Pro totu sos chi depent fàghere cunfirmare sas oras issoro in logos diferentes. Sèbera su setore tuo in “Optziones”, e sos campos giustos sunt ativados. Cada campu lu podes fintzas cambiare a parte."
+          ],
+          [
+            "Potzo sarvare una chida tìpica?",
+            "Eja. Aberi unu fògiu de oras e toca “Sarva comente modellu de chida”. Sunt copiados petzi oras, pàusas e logos de traballu, mai firmas o retzidas. Suta de “Turnos” › “Modellos de chida” insertas torra sa chida. Sas oras contant comente traballadas petzi cando las as averiguadas."
+          ],
+          [
+            "Comente bido si mancat carchi cosa in su fògiu de oras?",
+            "Toca “Averìgua sa chida” in su fògiu de oras. T’ammustrat sos datos chi mancant, sas oras chi si subraponent e sas diferèntzias cun su pranu. Su chi pedit s’impresa tua l’insertas suta de “Optziones” › “Cuntatos” in s’ischeda de su datore de traballu."
+          ]
+        ]
+      ],
+      [
+        "Pranu de sos turnos e rilevamentu de su tempus",
+        [
+          [
+            "Comente funtzionat su pranu de sos turnos?",
+            "Aberi “Turnos” in sa pàgina de incumintzu e inserta sos turnos tuos. Cun “Còpia dies” còpias dies, chidas o unu ritmu intreu, fintzas prus bortas. S’aplicatzione impreat su pranu pro prenare sos fògios de oras noos. Si una die est andada in àtera manera, càmbia·la e bastat."
+          ],
+          [
+            "S’aplicatzione podet contare su tempus meu in s’ìnteri chi traballo?",
+            "Eja, cun “Misura su tempus” in sa pàgina de incumintzu. Toca a s’incumintzu, pro sas pàusas e a sa fine. Su tempus sighit fintzas si serras s’aplicatzione o torras a aviare su telèfonu. A sa fine averiguas totu e l’insertas in su fògiu de oras."
+          ],
+          [
+            "Comente tèngio contu de sas fèrias meas?",
+            "Aberi “Permissos” in su “Turnos” e inserta su deretu tuo. S’aplicatzione càlculat su chi abarrat. Su deretu l’agatas in su cuntratu tuo; s’aplicatzione non nde proponet perunu."
+          ],
+          [
+            "Chie bidet si inserto dies de maladia?",
+            "Petzi tue. S’informatzione est a voluntade e non s’ammustrat nen in su PDF, nen in su widget, nen in su calendàriu."
+          ],
+          [
+            "Comente andant sos turnos meos in su calendàriu de su telèfonu?",
+            "Ativa·lu suta de “Optziones” › “Calendàriu de su telèfonu tuo” e sèbera unu calendàriu. Si càmbias unu turnu in s’aplicatzione, càmbiat fintzas s’eventu. Sos càmbios fatos in su calendàriu non torrant in s’aplicatzione. Si su calendàriu tuo est sincronizadu cun unu contu, pro esempru de Apple o de Google, sos turnos arribant fintzas in cue."
+          ],
+          [
+            "B’at unu widget?",
+            "Eja, pro iPhone e Android. Mantene incarcadu s’ischermu printzipale e sèbera HourNote intre sos widget. Ammustrat su turnu imbeniente tuo e sas oras de sa chida. Totu custu lu bidet fintzas chie abbàidat s’ischermu printzipale tuo. Su logu de traballu si bidet in su widget petzi si l’ativas."
+          ],
+          [
+            "Potzo àere sas oras meas comente tabella?",
+            "Eja. Aberi “Istatìsticas” e toca “Cumpartzi comente tabella”. Sa tabella s’aberit in programmas comente Excel e Numbers e cuntenet cada turnu."
+          ]
+        ]
+      ],
+      [
+        "Datos e còpia de seguresa",
+        [
+          [
+            "Sos datos meos abarrant in su telèfonu?",
+            "Eja. Sos datos tuos sunt in su telèfonu tuo e no benint imbiados a nois. Non b’at ne contu ne serbidore nostru, duncas no los podimus bìdere. Essit petzi su chi cumpartzis, imprentas o sarvas tue etotu. Si su telèfonu tuo impreat sa còpia de seguresa de Apple o de Google, sos datos tuos bi podent èssere inclùdidos."
+          ],
+          [
+            "Potzo blocare s’aplicatzione?",
+            "Eja. In “Optziones” ativa Face ID, Touch ID, s’imprenta digitale o su còdighe de su dispositivu tuo. S’aplicatzione tando lu pedit cando l’aberis e a pustis de una pàusa."
+          ],
+          [
+            "Comente sarvo sos fògios de oras meos?",
+            "Toca “Faghe una còpia de sos datos” in “Optziones” e mantene su documentu in unu logu de cunfiàntzia. Su documentu no est tzifradu e cuntenet fintzas firmas e fotografias. Est bardadu petzi si pones una crae de intrada cando lu sarvas."
+          ],
+          [
+            "Comente colo a unu telèfonu nou?",
+            "Sarva sos datos tuos in su dispositivu betzu, move su documentu a su nou e toca in cue “Recùpera una còpia de seguresa” in “Optziones”. Si tenes sa versione cumpleta, in antis riprìstina in cue sa còmpora tua. Si nono torrat petzi su fògiu de badas."
+          ],
+          [
+            "Ite capitat si cantzello s’aplicatzione?",
+            "Tando sunt cantzellados dae su dispositivu fintzas sos datos tuos. In antis faghe una còpia de seguresa."
+          ]
+        ]
+      ],
+      [
+        "Dispositivos e limbas",
+        [
+          [
+            "In cales dispositivos funtzionat HourNote?",
+            "In iPhone e iPad cun sa versione 16 de su sistema o prus noa, e in dispositivos Android cun Android 8 o prus nou."
+          ],
+          [
+            "Potzo ismanniare su testu?",
+            "Eja, in sas optziones de su dispositivu tuo suta de ischermu o atzessibilidade. S’aplicatzione sighit cussa mannària."
+          ],
+          [
+            "No arribat perunu ammentu. Pro ite?",
+            "Ativa·los suta de “Optziones” › “Ammentos” e permite sas notìficas de s’aplicatzione in sas optziones de su dispositivu tuo. S’isparàmiu de sa bateria las podet tardare."
+          ],
+          [
+            "In cales limbas b’est HourNote?",
+            "In 98 limbas, sas matessi de custu situ. Sa limba de su PDF la sèberas a parte dae cussa de s’aplicatzione."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Pro cales mestieris est s’aplicatzione?",
+      "Pro totu sos chi depent fàghere cunfirmare sas oras issoro in logos diferentes. Sèbera su setore tuo in “Optziones”, e sos campos giustos sunt ativados. Cada campu lu podes fintzas cambiare a parte."
+    ],
+    "krank": [
+      "Chie bidet si inserto dies de maladia?",
+      "Petzi tue. S’informatzione est a voluntade e non s’ammustrat nen in su PDF, nen in su widget, nen in su calendàriu."
+    ],
+    "widgetOrt": "Su logu de traballu si bidet in su widget petzi si l’ativas."
+  },
+  "datenschutz": {
+    "titel": "Informativa de riservadesa de HourNote",
+    "beschreibung": "Informativa de riservadesa de s’aplicatzione HourNote e de custu situ.",
+    "h1": "Informativa de riservadesa",
+    "lead": "Balet pro s’aplicatzione HourNote e pro custu situ."
+  },
+  "impressum": {
+    "titel": "Informatziones legales de HourNote",
+    "beschreibung": "Informatziones legales de s’aplicatzione HourNote e de custu situ.",
+    "h1": "Notas legales",
+    "lead": "Balet pro s’aplicatzione HourNote e pro custu situ."
+  },
+  "agb": {
+    "titel": "HourNote: Cunditziones generales",
+    "beschreibung": "HourNote: Impreu de badas e versione cumpleta, Còmpora e pagamentu, Istrutziones subra de su deretu de retzessu, Modellu de retzessu.",
+    "h1": "Cunditziones generales"
+  },
+  "webDatenschutz": {
+    "titel": "Custu situ",
+    "absaetze": [
+      "Su situ est allogiadu in GitHub Pages, unu servìtziu de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Cando aberis una pàgina, GitHub tratat in sos registros de su servidore datos tecnicamente netzessàrios, intre àteros s’indiritzu IP tuo, s’ora, sa pàgina aberta, su navigadore e su sistema.",
+      "Custu est netzessàriu pro chi su situ siat disponìbile e seguru. Sa base giurìdica est s’interessu legìtimu nostru a custu (artìculu 6, paràgrafu 1, lìtera f) de su RGPD). Non podimus influentzare cantu sunt largos custos registros nen cantu tempus sunt mantesos. Sos datos podent èssere trasferidos a sos Istados Unidos. De prus in sa decraratzione de riservadesa de GitHub (docs.github.com/site-policy).",
+      "Su situ non ponet perunu cookie, non medit sas bìsitas e non càrrigat perunu caràtere, immàgine o script de àteros frunidores. Petzi cando tocas unu ligàmene a una pàgina esterna balent sas règulas de cussa pàgina."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Ligàmenes",
+    "absaetze": [
+      "Custu situ cuntenet ligàmenes a pàginas de àteros frunidores. De su cuntenutu issoro sunt responsàbiles issos. Cando sos ligàmenes sunt istados postos, non bi fiat perunu signale de violatzione de sa lege. Si nd’ischimus una, nche bogamus su ligàmene."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pàgina no agatada",
+    "text": "Custa pàgina no esistit o no esistit prus.",
+    "link": "A sa pàgina de incumintzu"
+  },
+  "storeApple": "Iscàrriga HourNote in s’App Store",
+  "storeGoogle": "Iscàrriga HourNote in Google Play"
+}

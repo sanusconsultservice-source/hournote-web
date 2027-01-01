@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Informoj laŭ § 5 DDG (germana leĝo pri ciferecaj servoj)",
+      "absaetze": [
+        "{firma}\nPosedanto: {inhaber}\n{strasse}\n{ort}\nGermanio"
+      ]
+    },
+    {
+      "titel": "Kontakto",
+      "absaetze": [
+        "Telefono: {telefon}\nRetpoŝto: {email}"
+      ]
+    },
+    {
+      "titel": "Aldonvalora imposto",
+      "absaetze": [
+        "Identiga numero por aldonvalora imposto laŭ § 27 a de la germana leĝo pri aldonvalora imposto: {ustId}"
+      ]
+    },
+    {
+      "titel": "Respondeca pri la enhavo laŭ § 18 al. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Solvado de konsumantaj disputoj",
+      "absaetze": [
+        "Ni estas nek devigataj nek pretaj partopreni en procedoj por solvado de disputoj antaŭ konsumanta arbitracia instanco."
+      ]
+    },
+    {
+      "titel": "Respondeco pri enhavo",
+      "absaetze": [
+        "La enhavo de ĉi tiu aplikaĵo estis zorge kreita. Tamen ni ne povas garantii, ke ĝi estas ĝusta, kompleta kaj aktuala.",
+        "{app} helpas al vi registri kaj sumigi laborhorojn. La aplikaĵo ne anstataŭas juran aŭ impostan konsiladon. Kontrolu viajn enskribojn, antaŭ ol vi subskribas aŭ pludonas horfolion."
+      ]
+    },
+    {
+      "titel": "Aŭtorrajto",
+      "absaetze": [
+        "La tekstoj, bildoj kaj programkodo de ĉi tiu aplikaĵo estas protektataj de la germana aŭtorrajta leĝo. Kopiado, prilaborado kaj disvastigo trans la limoj de la aŭtorrajto bezonas la skriban konsenton de la provizanto. Viaj propraj horfolioj apartenas al vi, kaj vi rajtas uzi ilin laŭplaĉe."
+      ]
+    },
+    {
+      "titel": "Lasta ĝisdatigo",
+      "absaetze": [
+        "Decembro 2026. Se la lingvaj versioj diferencas, validas la germana versio, krom se deviga juro diras alion."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Mallonge dirite",
+      "absaetze": [
+        "{app} konservas viajn horfoliojn sur via aparato. Ne ekzistas konto, kaj ni funkciigas neniun servilon por la aplikaĵo. Ni ne povas vidi viajn enskribojn.",
+        "Pludonata estas nur tio, kion vi mem kunhavigas, presas aŭ sekurkopias. La aplikaĵo enhavas neniun reklamon kaj neniun analizadon."
+      ]
+    },
+    {
+      "titel": "Respondeculo pri datumtraktado",
+      "absaetze": [
+        "{firma}\nPosedanto: {inhaber}\n{strasse}\n{ort}\nGermanio\nTelefono: {telefon}\nRetpoŝto: {email}",
+        "Ni respondecas pri la traktado, kiun ni mem faras, ekzemple kiam vi sendas al ni retmesaĝon. Pri la enskriboj en la aplikaĵo disponas nur vi."
+      ]
+    },
+    {
+      "titel": "Kiuj datumoj estas en la aplikaĵo",
+      "absaetze": [
+        "La aplikaĵo konservas nur, kion vi enskribas. Ĉiuj informoj estas nedevigaj. Por horfolio vi bezonas almenaŭ nomon, laborlokon kaj laborhorojn.",
+        "Profilo: nomo, profesia titolo, firmao, telefonnumero, persona numero kaj registra numero de veturilo.",
+        "Laborlokoj: nomo, adreso, telefonnumero, sekcio aŭ kostocentro, kontaktpersono kaj ties funkcio, horzono kaj distanco.",
+        "Horfolioj: dato, komenco, fino kaj paŭzoj, nomo de la deĵoro, notoj kaj la kampoj, kiujn vi ŝaltas, ekzemple veturita distanco, vojaĝtempo, tempo de deĵorpreteco, mendo, farita laboro kaj materialo.",
+        "Deĵorplano kaj ferioj: planitaj deĵoroj kun horoj kaj laborloko, liberaj tagoj, ferioj, libertempo por kromhoroj, viaj propraj specoj de foresto, via rajto je ferioj kaj viaj notoj pri ili. Al tio apartenas ankaŭ konservitaj ŝablonaj semajnoj.",
+        "Malsantagoj nur, se vi enskribas ilin. Tio estas informoj pri via sano. Ili servas nur al via propra superrigardo kaj aperas nek en la PDF nek en la fenestraĵo, en sciigoj aŭ en la kalendaro de via telefono.",
+        "Kontaktoj: nomo, rolo, telefonnumero kaj retadreso de dungantoj, kontaktpersonoj kaj ricevantoj, krome sekcioj kaj limdatoj por liveri. Ĉe dungantoj ankaŭ via persona numero, sekcio, posteno kaj kiujn informojn ili postulas sur la horfolio.",
+        "Tempomezurado kaj sendado: komenco kaj paŭzoj de kuranta mezurado, kaj kiam vi sendis kiun horfolion al kiu adreso.",
+        "Elspezoj kaj fotoj: dato, celo, sumo kaj valuto de elspezo, fotoj de kvitancoj, de via laboro kaj de paperaj horfolioj, kaj viaj priskriboj.",
+        "Teamo: nomoj kaj laborhoroj de la personoj, kiujn vi metas sur komunan horfolion.",
+        "Detaloj de la kontrakto: kontraktaj horoj, krompagoj kaj festotagoj, se vi enskribas ilin. La aplikaĵo uzas ilin nur por kalkuli vian propran superrigardon. Ili ne aperas en la PDF.",
+        "Subskriboj kun nomo, funkcio kaj dato.",
+        "Monata superrigardo: la horoj, kiujn vi enskribas el via salajrofolio.",
+        "Agordoj: ekzemple lingvo, aspekto, branĉo, deĵoroj kaj la horo de memorigoj."
+      ]
+    },
+    {
+      "titel": "Konservado sur via aparato",
+      "absaetze": [
+        "Ĉiuj enskriboj estas en la protektita memoro de la aplikaĵo sur via aparato. La aplikaĵo sendas ilin nek al ni nek al triaj. Ĝi funkcias sen interreto; nur la aĉeto bezonas konekton.",
+        "La aliro al ĉi tiu memoro necesas, por ke la aplikaĵo faru, kion vi petas de ĝi (§ 25 al. 2 n-ro 2 TDDDG).",
+        "Se vi uzas la aparatan sekurkopion de via operaciumo, ekzemple la iCloud-sekurkopion de Apple aŭ la sekurkopion en via Google-konto, la datumoj de la aplikaĵo povas esti inkluzivitaj kiel tiuj de aliaj aplikaĵoj. Ĉu ĉi tiu sekurkopio funkcias, tion vi decidas en la agordoj de via aparato. Validas la kondiĉoj de Apple aŭ Google. Ni ne havas aliron al ĝi.",
+        "La aplikaĵo ne havas propran pasvorton. Bonvolu protekti vian aparaton per ekranŝloso."
+      ]
+    },
+    {
+      "titel": "Subskriboj",
+      "absaetze": [
+        "Subskriboj estas konservataj kiel desegnitaj linioj, por ke ili aperu sur la horfolio. Premon kaj rapidecon la aplikaĵo ne registras. Ĝi ne komparas subskribojn kaj neniun identigas per ili.",
+        "Ĉiu subskribo apartenas al precize unu horfolio. La aplikaĵo ne proponas ĝin por alia."
+      ]
+    },
+    {
+      "titel": "Fotilo kaj fotoj",
+      "absaetze": [
+        "Foto venas en la aplikaĵon nur, se vi mem faras aŭ elektas ĝin. Por tio la aplikaĵo malfermas la fotilon aŭ la bildoelektilon de via aparato. Ĝi ne traserĉas viajn fotojn kaj vidas nur la bildon, kiun vi elektas.",
+        "Antaŭ la konservado la aplikaĵo malgrandigas la bildon kaj kreas ĝin denove. La loko kaj aliaj aldonaj informoj de la fotilo tiam malaperas. La aplikaĵo legas nenion el la bildo, ankaŭ ne horojn aŭ sumojn, kaj ne rekonas personojn.",
+        "La fotoj estas en la memoro de la aplikaĵo. Se vi forigas foton, elspezon aŭ la horfolion, la aplikaĵo forigas ankaŭ la apartenantan bildon. La originalo en via fotokolekto restas netuŝita."
+      ]
+    },
+    {
+      "titel": "Informoj pri aliaj homoj",
+      "absaetze": [
+        "Horfolio povas enhavi informojn pri aliaj, ekzemple nomon, funkcion kaj subskribon de la persono, kiu konfirmas viajn horojn. Enskribu nur, kion la horfolio bezonas. Pri ĉi tiuj informoj respondecas vi, ĉe profesia uzo eventuale ankaŭ via firmao.",
+        "Konservu nur kontaktojn, kiujn vi bezonas por viaj horfolioj, prefere profesiajn adresojn.",
+        "Se vi faras horfolion por teamo, sur ĝi estas nomoj kaj laborhoroj de viaj kolegoj. Antaŭe klarigu kun via firmao, ĉu vi rajtas tion, kaj donu la horfolion nur al tiuj, por kiuj ĝi estas destinita.",
+        "Fotu neniun sen konsento kaj nenion konfidencan, ekzemple klientajn dokumentojn aŭ lokojn, kie fotado estas malpermesita.",
+        "Ne enskribu informojn pri pacientoj, loĝantoj aŭ klientoj, kiuj ne apartenas sur horfolion."
+      ]
+    },
+    {
+      "titel": "Kiam vi kunhavigas, presas aŭ sekurkopias",
+      "absaetze": [
+        "Ĉe kunhavigo la aplikaĵo donas la finitan PDF al la aplikaĵo, kiun vi elektas, ekzemple retpoŝta programo aŭ WhatsApp. Ĉe presado ĝi iras al la presa servo de via aparato. De tiam validas la kondiĉoj de tiu provizanto kaj de la ricevanto.",
+        "Ĉe sendado per retpoŝto la aplikaĵo malfermas vian retpoŝtan programon kun ricevanto, temo, teksto kaj PDF. Sendi vi devas mem. La aplikaĵo ne havas aliron al via poŝtkesto kaj ne legas retmesaĝojn.",
+        "La ekzemplero por la laborloko enhavas nek veturitan distancon nek forestotempon, personan numeron, registran numeron, elspezojn aŭ fotojn. En la ekzemplero por via firmao ili estas inkluzivitaj. Se teamo estas sur la horfolio, ĝiaj nomoj kaj laborhoroj estas en ambaŭ ekzempleroj.",
+        "“Fari sekurkopion” kreas dosieron kun ĉiuj enskriboj, subskriboj kaj fotoj. Ĝi ne estas ĉifrita. Konservu ĝin en loko, kiun vi fidas. Ĝi estas protektita nur, se vi difinas pasvorton ĉe la sekurkopiado.",
+        "“Eksporti horojn por {lohnApp}” kreas dosieron por nia aplikaĵo por kontroli la salajron. Ĝi enhavas por ĉiu deĵoro la daton, horojn, paŭzojn, nomon de la deĵoro, laborlokon, horzonon kaj firmaon, krome identigilon el sensignifaj signoj, per kiu la alia aplikaĵo rekonas la deĵoron. Via nomo, subskriboj, fotoj, notoj kaj informoj pri la teamo ne estas inkluzivitaj. Ankaŭ ĉi tiu dosiero ne estas ĉifrita. Kien ĝi iras, tion decidas vi."
+      ]
+    },
+    {
+      "titel": "Permesoj kaj sciigoj",
+      "absaetze": [
+        "La aplikaĵo petas permeson por sciigoj nur, kiam vi ŝaltas memorigon. La memorigojn planas via aparato mem, sen servilo. La sciigo povas montri la deĵoron, la horon, la laborlokon kaj la dunganton. Laŭ la agordo de via aparato tio estas videbla sur la ŝlosekrano.",
+        "Fotilon kaj fotojn la aplikaĵo uzas nur, kiam vi aldonas foton. Laŭ la aparato vi estas demandata pri permeso uzi la fotilon. La aplikaĵo ne aliras vian lokon, vian mikrofonon aŭ la adresaron de via aparato.",
+        "Se vi ŝaltas tion, la aplikaĵo malfermiĝas nur per Face ID, Touch ID, fingrospuro aŭ la kodo de via aparato. La kontrolon faras la operaciumo. La aplikaĵo ekscias nur, ĉu ĝi sukcesis, kaj ne ricevas datumojn pri vizaĝo aŭ fingrospuro.",
+        "Kalendaro: la aplikaĵo petas aliron al via kalendaro nur, se vi ŝaltas tion. Ĝi enskribas tie viajn deĵorojn kaj ŝanĝas aŭ forigas nur eventojn, kiujn ĝi mem kreis. Laborloko kaj ferioj aldoniĝas nur, se vi elektas tion. Aliajn eventojn ĝi nek analizas nek sendas ien ajn. Se la kalendaro apartenas al konto, ekzemple ĉe Apple, Google aŭ via firmao, via aparato transdonas la deĵorojn ankaŭ tien. Kiu povas vidi tiun kalendaron, tiu tiam vidas ankaŭ ilin.",
+        "Fenestraĵo: se vi metas ĝin sur la hejmekranon, via sekva deĵoro, la horoj de la semajno kaj kuranta tempomezurado estas tie malferme videblaj, ankaŭ kiam la aplikaĵo estas ŝlosita. La laborlokon ĝi montras nur, se vi ŝaltas tion."
+      ]
+    },
+    {
+      "titel": "Neniu reklamo, neniu spurado",
+      "absaetze": [
+        "La aplikaĵo enhavas neniun reklamon, neniun analizadon kaj neniujn identigilojn, per kiuj oni povus rekoni vin. Ni kreas neniujn profilojn kaj faras neniujn aŭtomatajn decidojn."
+      ]
+    },
+    {
+      "titel": "App Store kaj Google Play",
+      "absaetze": [
+        "Vi ricevas la aplikaĵon el la App Store de Apple aŭ el Google Play. Ĉe elŝuto, pago kaj ĝisdatigo la funkciiganto de la vendejo traktas datumojn, ekzemple vian klientan konton, pagajn datumojn kaj la tempon. Pri tio respondecas la funkciiganto. Validas la deklaroj pri privateco de Apple (apple.com/legal/privacy) kaj Google (policies.google.com/privacy).",
+        "De la funkciigantoj ni ricevas vendajn raportojn kaj povas vidi informojn pri unuopaj mendoj, ekzemple mendonumeron, tempon, sumon kaj landon, ekzemple por trakti repagon. Pagajn datumojn kiel konto- aŭ kartonumerojn ni ne ricevas. La juraj bazoj estas Art. 6 al. 1 lit. b GDPR (kontrakto) kaj lit. c GDPR (impostaj devoj).",
+        "Se vi permesis ĉe via aparato, ke diagnozaj datumoj estu kunhavigataj kun programistoj, Apple kaj Google disponigas al ni raportojn pri kolapsoj. Ili enhavas teknikajn informojn kiel modelon de la aparato kaj version de la operaciumo, sed neniujn horfoliojn. La jura bazo estas nia legitima intereso pri bone funkcianta aplikaĵo (Art. 6 al. 1 lit. f GDPR). Vi povas malŝalti tion iam ajn en la agordoj de via aparato.",
+        "Se vi taksas la aplikaĵon, vi donas vian recenzon al Apple aŭ Google. La fenestro por tio povas aperi unufoje mem, kiam vi poste malfermas la arkivon. Vi povas malŝalti tion en la agordoj. La aplikaĵo ne ekscias, ĉu vi plenigis ĝin. Publikigitajn recenzojn ni povas legi kaj respondi kiel ĉiuj aliaj."
+      ]
+    },
+    {
+      "titel": "Aĉeto en la aplikaĵo",
+      "absaetze": [
+        "La unua horfolio en la aplikaĵo kaj unu malplena horfolio por presi estas senpagaj. La plenan version vi aĉetas per la App Store aŭ Google Play. La aplikaĵo demandas tie pri la prezo kaj ĉu vi aĉetis la plenan version. Ĉi tiu demando iras inter via aparato kaj Apple aŭ Google, ne tra nia servilo. Viaj horfolioj ne estas transdonataj.",
+        "Sur via aparato la aplikaĵo memoras, ĉu la plena versio estas aĉetita kaj ĉu la senpaga horfolio kaj la senpaga malplena horfolio estas uzitaj. Tio restas, eĉ se vi forigas ĉiujn datumojn, por ke via aĉeto ne perdiĝu. La noto pri la aĉeto malaperas, kiam vi forigas la aplikaĵon. La noto, ke la senpagaj horfolioj estas uzitaj, restas sur la aparato, eĉ se vi forigas la aplikaĵon: ĉe iPhone en la ŝlosilaro, ĉe Android ĉe la servoj de Google Play. Alie ili estus denove senpagaj post ĉiu reinstalo. Ĉi tiu noto enhavas neniujn informojn pri vi, kaj ni ne ricevas ĝin. Ĉi tiu aliro necesas, por ke la aplikaĵo faru, kion vi volas de ĝi (§ 25 al. 2 n-ro 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Kiam vi skribas al ni",
+      "absaetze": [
+        "Se vi sendas al ni retmesaĝon, ni traktas vian adreson kaj la enhavon por respondi. La jura bazo estas Art. 6 al. 1 lit. b GDPR, se temas pri via aĉeto, alie Art. 6 al. 1 lit. f GDPR. Nia legitima intereso estas respondi demandojn kaj plibonigi la aplikaĵon.",
+        "Se vi malfermas la retmesaĝon el la aplikaĵo, jam estas enskribitaj la versio de la aplikaĵo, modelo de la aparato, operaciumo kaj lingvo. Se vi retiriĝas de aĉeto, anstataŭe estas tie via nomo kaj, se vi indikas ĝin, la mendonumero. Vi antaŭe vidas ĉion kaj mem sendas la retmesaĝon.",
+        "Nia poŝtkesto estas ĉe Google (Gmail). Datumoj povas esti transdonataj al Usono. Detaloj estas en la deklaro pri privateco de Google (policies.google.com/privacy).",
+        "Mesaĝojn ni forigas, tuj kiam ni ne plu bezonas ilin kaj neniu laŭleĝa devo pri konservado validas. Bonvolu ne sendi al ni plenigitajn horfoliojn."
+      ]
+    },
+    {
+      "titel": "Kiom longe restas la datumoj",
+      "absaetze": [
+        "Viaj enskriboj restas sur la aparato, ĝis vi forigas ilin. Vi povas forigi unuopajn horfoliojn, laborlokojn kaj deĵorojn aŭ ĉiujn datumojn samtempe sub “Agordoj”. Se vi forigas la aplikaĵon, ankaŭ ĝiaj datumoj estas forigitaj de la aparato. Restas nur la noto pri la senpagaj horfolioj, vidu “Aĉeto en la aplikaĵo”.",
+        "Tio ne koncernas kopiojn, kiujn vi antaŭe faris: kunhavigitajn PDF-dosierojn, senditajn retmesaĝojn, sekurkopiajn dosierojn kaj aparatajn sekurkopiojn. Deĵorojn en la kalendaro de via telefono la aplikaĵo forigas, kiam vi malŝaltas la kalendaron en la aplikaĵo aŭ forigas ĉiujn datumojn. Se vi nur forigas la aplikaĵon, ili restas en la kalendaro."
+      ]
+    },
+    {
+      "titel": "Viaj rajtoj",
+      "absaetze": [
+        "Vi havas la rajton je informo (Art. 15 GDPR), korekto (Art. 16), forigo (Art. 17), limigo de la traktado (Art. 18) kaj porteblo de datumoj (Art. 20).",
+        "Por la enskriboj en la aplikaĵo vi mem rekte uzas ĉi tiujn rajtojn: vi vidas, ŝanĝas, sekurkopias kaj forigas ilin sur via aparato. Ni ne povas helpi pri tio, ĉar ni ne havas ilin. Por ĉio alia sufiĉas senforma mesaĝo al {email}."
+      ]
+    },
+    {
+      "titel": "Rajto kontraŭstari",
+      "absaetze": [
+        "Se ni traktas datumojn surbaze de legitima intereso (Art. 6 al. 1 lit. f GDPR), vi povas iam ajn kontraŭstari pro kialoj, kiuj rezultas el via aparta situacio (Art. 21 GDPR). Sufiĉas senforma mesaĝo al {email}."
+      ]
+    },
+    {
+      "titel": "Rajto plendi",
+      "absaetze": [
+        "Vi povas plendi ĉe aŭtoritato pri datumprotektado, ekzemple tie, kie vi loĝas aŭ laboras. Por ni kompetentas la Ŝtata Komisiito pri Datumprotektado kaj Informlibereco de Rejnlando-Palatinato, Germanio."
+      ]
+    },
+    {
+      "titel": "Ŝanĝoj",
+      "absaetze": [
+        "Ni ĝisdatigas ĉi tiun deklaron, kiam la aplikaĵo aŭ la juro ŝanĝiĝas. La aktualan version vi ĉiam trovas ĉi tie en la aplikaĵo.",
+        "Stato: decembro 2026. Se la lingvaj versioj diferencas, validas la germana versio, krom se deviga juro diras alion."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Valideco kaj provizanto",
+      "absaetze": [
+        "Ĉi tiuj kondiĉoj validas por la aplikaĵo {app} kaj por la aĉeto de la plena versio. La provizanto estas:",
+        "{firma}\nPosedanto: {inhaber}\n{strasse}\n{ort}\nGermanio\nTelefono: {telefon}\nRetpoŝto: {email}",
+        "Vi elŝutas la aplikaĵon el la App Store de Apple aŭ el Google Play. Krome validas la kondiĉoj de la koncerna vendejo, ĉe la App Store la norma permesila kontrakto de Apple por aplikaĵoj. Viaj laŭleĝaj rajtoj kiel konsumanto ĉiuokaze restas netuŝitaj."
+      ]
+    },
+    {
+      "titel": "Kion faras la aplikaĵo",
+      "absaetze": [
+        "Per {app} vi registras laborhorojn, konfirmigas ilin kaj pludonas ilin kiel PDF. La aplikaĵo kalkulas per tio, kion vi enskribas. Kontrolu viajn informojn, antaŭ ol vi subskribas aŭ pludonas horfolion.",
+        "Ĉu via firmao kaj via laborloko akceptas subskribon sur telefono, tion ili mem decidas. La aplikaĵo ne anstataŭas juran aŭ impostan konsiladon."
+      ]
+    },
+    {
+      "titel": "Senpaga uzo kaj plena versio",
+      "absaetze": [
+        "Senpagaj estas unu horfolio, do unu semajno ĉe unu laborloko, kaj unu malplena folio por presi. Kion vi enskribis, tion vi ĉiam povas vidi, ŝanĝi, kunhavigi, sekurkopii kaj forigi.",
+        "La plena versio estas unufoja aĉeto, ne abono. Per ĝi vi povas krei iom ajn da horfolioj kaj presi iom ajn da malplenaj folioj. Ĝi validas por la vendeja konto, per kiu vi aĉetis ĝin. Inter Apple kaj Google ĝi ne estas transigebla."
+      ]
+    },
+    {
+      "titel": "Aĉeto kaj pago",
+      "absaetze": [
+        "La vendejo montras al vi antaŭ la aĉeto la prezon kun impostoj. La kontrakto estiĝas, kiam vi konfirmas la aĉeton en la vendejo kaj la vendejo akceptas ĝin. Vi pagas per via vendeja konto kaj ricevas ankaŭ la kvitancon de tie.",
+        "En la App Store Apple peras la vendon. Se vi aĉetas ĉe Google Play en la Eŭropa Ekonomia Areo, vi laŭ la kondiĉoj de Google faras la aĉetkontrakton kun Google Commerce Limited.",
+        "La plena versio estas malŝlosita tuj post la aĉeto."
+      ]
+    },
+    {
+      "titel": "Instruo pri retiriĝo",
+      "absaetze": [
+        "Rajto retiriĝi",
+        "Vi havas la rajton retiriĝi de ĉi tiu kontrakto ene de dek kvar tagoj sen indiki kialojn. La limtempo por retiriĝo estas dek kvar tagoj ekde la tago de la kontraktiĝo.",
+        "Por uzi vian rajton retiriĝi, vi devas informi nin ({firma}, {inhaber}, {strasse}, {ort}, Germanio, telefono: {telefon}, retpoŝto: {email}) per klara deklaro (ekzemple poŝte sendita letero aŭ retmesaĝo) pri via decido retiriĝi de ĉi tiu kontrakto. Vi povas uzi por tio la aldonitan modelan formularon, kiu tamen ne estas deviga.",
+        "Vi povas uzi vian rajton retiriĝi ankaŭ enrete en la aplikaĵo sub “{einstellungen}” › “{widerruf}”. Se vi uzas ĉi tiun enretan funkcion, ni senprokraste sendos al vi sur daŭra datumportilo (ekzemple per retpoŝto) konfirmon pri ricevo kun la enhavo de la retiriĝa deklaro kaj la dato kaj horo de ĝia ricevo.",
+        "Por observi la limtempon de retiriĝo sufiĉas, ke vi sendu la sciigon pri la uzo de la rajto retiriĝi antaŭ la fino de la limtempo.",
+        "Sekvoj de la retiriĝo",
+        "Se vi retiriĝas de ĉi tiu kontrakto, ni devas repagi al vi ĉiujn pagojn, kiujn ni ricevis de vi, senprokraste kaj plej malfrue ene de dek kvar tagoj ekde la tago, en kiu via sciigo pri la retiriĝo atingis nin. Por ĉi tiu repago ni uzas la saman pagmanieron, kiun vi uzis ĉe la origina transakcio, krom se kun vi estis esprime interkonsentite alie; en neniu okazo ni postulos de vi pagon pro ĉi tiu repago."
+      ]
+    },
+    {
+      "titel": "Retiriĝo ĉe Apple kaj Google",
+      "absaetze": [
+        "Vi pagis per la vendejo, tial ankaŭ la repago iras tra ĝi. Plej rapide estas, se vi petas la repagon ankaŭ tie: ĉe Apple sub reportaproblem.apple.com, ĉe Google en via konto de Google Play. Se tio ne funkcias, skribu al ni, kaj ni prizorgos ĝin."
+      ]
+    },
+    {
+      "titel": "Modela formularo por retiriĝo",
+      "absaetze": [
+        "Se vi volas retiriĝi de la kontrakto, bonvolu plenigi ĉi tiun formularon kaj resendi ĝin.",
+        "Al {firma}, {inhaber}, {strasse}, {ort}, Germanio, retpoŝto: {email}\nPer ĉi tio mi/ni (*) retiriĝas de la kontrakto farita de mi/ni (*) pri la aĉeto de la sekvaj varoj (*)/pri la liverado de la sekva servo (*)\nMendita je (*)/ricevita je (*)\nNomo de la konsumanto(j)\nAdreso de la konsumanto(j)\nSubskribo de la konsumanto(j) (nur ĉe sciigo sur papero)\nDato",
+        "(*) Forstreku la neaplikeblan."
+      ]
+    },
+    {
+      "titel": "Rajto de uzo",
+      "absaetze": [
+        "Vi rajtas uzi la aplikaĵon sur viaj aparatoj private kaj profesie. Kopii, ŝanĝi aŭ revendi ĝin vi rajtas nur, kie la leĝo permesas tion. Viaj horfolioj apartenas al vi."
+      ]
+    },
+    {
+      "titel": "Ĝisdatigoj kaj difektoj",
+      "absaetze": [
+        "Ni disponigas la ĝisdatigojn, kiuj necesas, por ke la aplikaĵo funkciu kiel interkonsentite kaj restu sekura. Instalu ilin, tuj kiam ili estas en la vendejo. Se la aplikaĵo havas difekton, vi havas viajn laŭleĝajn rajtojn. Bonvolu tiam skribi al ni ĉe {email}."
+      ]
+    },
+    {
+      "titel": "Viaj datumoj",
+      "absaetze": [
+        "Viaj enskriboj estas sur via aparato, ne ĉe ni. Tial ni ne povas restaŭri ilin. Sekurkopiu ilin regule per “{sichern}” kaj konservu viajn horfoliojn tiel longe, kiel vi bezonas ilin."
+      ]
+    },
+    {
+      "titel": "Respondeco",
+      "absaetze": [
+        "Ni senlime respondecas pri intenco kaj kruda malzorgo, pri vundo de vivo, korpo aŭ sano, laŭ la germana leĝo pri produkta respondeco kaj en la amplekso de garantio, kiun ni donis.",
+        "Ĉe simpla malzorgo ni respondecas nur, se ni malobservas devon, sen kiu la kontrakto ne estas plenumebla kaj je kiu vi rajtas fidi. La respondeco tiam estas limigita al la damaĝo, kiu estas tipa kaj antaŭvidebla por tia kontrakto. Alie ni ne respondecas pri simpla malzorgo."
+      ]
+    },
+    {
+      "titel": "Ŝanĝoj",
+      "absaetze": [
+        "Se ni ŝanĝas ĉi tiujn kondiĉojn, la nova versio validas por postaj aĉetoj. Por jam farita aĉeto restas validaj la tiamaj kondiĉoj."
+      ]
+    },
+    {
+      "titel": "Juro kaj disputoj",
+      "absaetze": [
+        "Validas la germana juro sen la Konvencio de UN pri kontraktoj por internacia vendo de varoj. Se vi loĝas en alia lando, restas al vi la protekto, kiun donas al vi la devigaj reguloj de tiu lando.",
+        "Ni ne estas devigataj partopreni en procedoj por solvado de disputoj antaŭ konsumanta arbitracia instanco kaj ne partoprenas en ili."
+      ]
+    },
+    {
+      "titel": "Lasta ĝisdatigo",
+      "absaetze": [
+        "Decembro 2026. Se la lingvaj versioj diferencas, validas la germana versio, krom se deviga juro diras alion."
+      ]
+    }
+  ]
+}

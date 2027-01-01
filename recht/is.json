@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Upplýsingar samkvæmt § 5 DDG (þýsk lög um stafræna þjónustu)",
+      "absaetze": [
+        "{firma}\nEigandi: {inhaber}\n{strasse}\n{ort}\nÞýskaland"
+      ]
+    },
+    {
+      "titel": "Samskipti",
+      "absaetze": [
+        "Sími: {telefon}\nNetfang: {email}"
+      ]
+    },
+    {
+      "titel": "Virðisaukaskattur",
+      "absaetze": [
+        "Virðisaukaskattsnúmer samkvæmt § 27 a þýsku virðisaukaskattslaganna: {ustId}"
+      ]
+    },
+    {
+      "titel": "Ábyrgð á efni samkvæmt § 18 2. mgr. MStV (þýskur fjölmiðlasamningur)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Úrlausn neytendadeilna",
+      "absaetze": [
+        "Okkur er ekki skylt og við kjósum ekki að taka þátt í úrlausn deilumála fyrir úrskurðaraðila í neytendamálum."
+      ]
+    },
+    {
+      "titel": "Ábyrgð á efni",
+      "absaetze": [
+        "Efni þessa forrits var unnið af kostgæfni. Við getum þó ekki ábyrgst að það sé rétt, tæmandi og uppfært.",
+        "{app} hjálpar við að skrá og leggja saman vinnutíma. Forritið kemur ekki í stað lögfræði- eða skattaráðgjafar. Yfirfarðu upplýsingarnar þínar áður en þú undirritar tímaskýrslu eða lætur hana frá þér."
+      ]
+    },
+    {
+      "titel": "Höfundarréttur",
+      "absaetze": [
+        "Textar, myndir og forritskóði þessa forrits eru vernduð af þýskum höfundarrétti. Afritun, vinnsla og dreifing umfram mörk höfundarréttar krefst skriflegs samþykkis veitandans. Þínar eigin tímaskýrslur tilheyra þér og þú mátt nota þær að vild."
+      ]
+    },
+    {
+      "titel": "Staða",
+      "absaetze": [
+        "Desember 2026. Ef tungumálaútgáfum ber ekki saman gildir þýska útgáfan nema ófrávíkjanleg lög kveði á um annað."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Í stuttu máli",
+      "absaetze": [
+        "{app} geymir tímaskýrslurnar þínar í tækinu þínu. Enginn reikningur er til og við rekum engan netþjón fyrir forritið. Við getum ekki séð færslurnar þínar.",
+        "Aðeins það sem þú deilir, prentar eða afritar fer áfram. Í forritinu eru engar auglýsingar og engin greining."
+      ]
+    },
+    {
+      "titel": "Ábyrgðaraðili",
+      "absaetze": [
+        "{firma}\nEigandi: {inhaber}\n{strasse}\n{ort}\nÞýskaland\nSími: {telefon}\nNetfang: {email}",
+        "Við berum ábyrgð á vinnslu sem við framkvæmum, til dæmis þegar þú sendir okkur tölvupóst. Færslurnar í forritinu eru eingöngu í þínum höndum."
+      ]
+    },
+    {
+      "titel": "Hvaða gögn eru í forritinu",
+      "absaetze": [
+        "Forritið vistar aðeins það sem þú skráir. Allar upplýsingar eru valfrjálsar. Fyrir tímaskýrslu þarf að minnsta kosti nafn, vinnustað og vinnutíma.",
+        "Prófíll: nafn, starfsheiti, fyrirtæki, símanúmer, starfsmannanúmer og bílnúmer.",
+        "Vinnustaðir: heiti, heimilisfang, símanúmer, deild eða kostnaðarstaður, tengiliður og staða, tímabelti og vegalengd.",
+        "Tímaskýrslur: dagsetning, upphaf, lok og hlé, heiti vaktar, athugasemdir og reitirnir sem þú kveikir á, svo sem ferðavegalengd, ferðatími, bakvakt, verkefni, unnið verk og efni.",
+        "Vaktaplan og orlof: áætlaðar vaktir með tímum og vinnustað, frídagar, orlof, frí vegna yfirvinnu, þínar eigin tegundir fjarvista, orlofsréttur þinn og athugasemdir þínar um þetta. Hér teljast líka vistuð vikusniðmát.",
+        "Veikindadagar aðeins ef þú skráir þá. Þetta eru upplýsingar um heilsu þína. Þær eru aðeins fyrir þitt eigið yfirlit og birtast hvorki í PDF, græjunni, tilkynningum né dagatali símans.",
+        "Tengiliðir: nafn, hlutverk, símanúmer og netfang vinnuveitenda, tengiliða og viðtakenda, auk deilda og skilafresta. Hjá vinnuveitendum einnig starfsmannanúmerið þitt, deild, verkefni og þær upplýsingar sem krafist er á tímaskýrslunni.",
+        "Tímamæling og sending: upphaf og hlé mælingar í gangi og hvenær þú sendir hvaða tímaskýrslu á hvaða netfang.",
+        "Útgjöld og myndir: dagsetning, tilefni, upphæð og gjaldmiðill útgjalda, myndir af kvittunum, vinnu þinni og tímaskýrslum á pappír og myndatextarnir þínir.",
+        "Teymi: nöfn og vinnutími fólksins sem þú setur á sameiginlega tímaskýrslu.",
+        "Samningsupplýsingar: samningsbundnir tímar, álag og frídagar, ef þú skráir þá. Forritið reiknar aðeins yfirlitið þitt út frá þeim. Þær birtast ekki í PDF.",
+        "Undirskriftir með nafni, stöðu og dagsetningu.",
+        "Mánaðaryfirlit: tímarnir sem þú skráir af launaseðlinum þínum.",
+        "Stillingar: til dæmis tungumál, útlit, atvinnugrein, vaktir og tími áminninga."
+      ]
+    },
+    {
+      "titel": "Geymsla í tækinu",
+      "absaetze": [
+        "Allar færslur eru í varinni geymslu forritsins í tækinu þínu. Forritið sendir þær hvorki til okkar né þriðja aðila. Það virkar án nets, aðeins kaupin þurfa tengingu.",
+        "Aðgangur að þessari geymslu er nauðsynlegur til að forritið geri það sem þú biður það um (§ 25 2. mgr. nr. 2 TDDDG, þýsk lög).",
+        "Ef þú notar öryggisafrit stýrikerfisins, svo sem iCloud hjá Apple eða afrit á Google-reikningnum þínum, geta gögn forritsins verið í því eins og gögn annarra forrita. Hvort það afrit er virkt ákveður þú í stillingum tækisins. Skilmálar Apple eða Google gilda. Við höfum engan aðgang að því.",
+        "Forritið hefur ekkert eigið aðgangsorð. Verðu tækið þitt með skjálás."
+      ]
+    },
+    {
+      "titel": "Undirskriftir",
+      "absaetze": [
+        "Undirskriftir eru vistaðar sem teiknaðar línur svo þær birtist á tímaskýrslunni. Forritið skráir hvorki þrýsting né hraða. Það ber ekki saman undirskriftir og þekkir engan af þeim.",
+        "Hver undirskrift tilheyrir nákvæmlega einni tímaskýrslu. Forritið býður hana ekki fyrir neina aðra."
+      ]
+    },
+    {
+      "titel": "Myndavél og myndir",
+      "absaetze": [
+        "Mynd fer aðeins inn í forritið ef þú tekur hana eða velur hana. Til þess opnar forritið myndavél eða myndaval tækisins. Það leitar ekki í myndunum þínum og sér aðeins myndina sem þú velur.",
+        "Áður en myndin er vistuð minnkar forritið hana og býr hana til upp á nýtt. Staðsetning og aðrar viðbótarupplýsingar frá myndavélinni falla brott. Forritið les ekkert af myndinni, hvorki tíma né upphæðir, og ber ekki kennsl á fólk.",
+        "Myndirnar eru í geymslu forritsins. Ef þú eyðir mynd, útgjöldum eða tímaskýrslunni eyðir forritið líka myndinni sem fylgir. Frumritið í myndasafninu þínu helst ósnert."
+      ]
+    },
+    {
+      "titel": "Upplýsingar um annað fólk",
+      "absaetze": [
+        "Á tímaskýrslu geta verið upplýsingar um aðra, svo sem nafn, staða og undirskrift þess sem staðfestir tímana þína. Skráðu aðeins það sem tímaskýrslan þarf. Þú berð ábyrgð á þessum upplýsingum og við notkun í starfi hugsanlega fyrirtækið þitt líka.",
+        "Vistaðu aðeins tengiliði sem þú þarft fyrir tímaskýrslurnar, helst vinnunetföng.",
+        "Ef þú heldur tímaskýrslu fyrir teymi eru nöfn og vinnutími samstarfsfólks þíns á henni. Fáðu fyrst á hreint hjá fyrirtækinu hvort það má og láttu skýrsluna aðeins til þeirra sem hún er ætluð.",
+        "Ekki taka myndir af fólki án samþykkis þess eða af neinu sem er trúnaðarmál, svo sem skjölum viðskiptavina eða svæðum þar sem myndatökur eru bannaðar.",
+        "Ekki skrá upplýsingar um sjúklinga, íbúa eða viðskiptavini sem eiga ekki heima á tímaskýrslu."
+      ]
+    },
+    {
+      "titel": "Þegar þú deilir, prentar eða afritar",
+      "absaetze": [
+        "Þegar þú deilir afhendir forritið tilbúna PDF-skjalið forritinu sem þú velur, til dæmis tölvupóstforriti eða WhatsApp. Þegar þú prentar fer það til prentþjónustu tækisins. Upp frá því gilda skilmálar þess aðila og viðtakandans.",
+        "Þegar þú sendir í tölvupósti opnar forritið póstforritið þitt með viðtakanda, efni, texta og PDF. Þú þarft að senda póstinn þar. Forritið hefur engan aðgang að pósthólfinu þínu og les engan tölvupóst.",
+        "Eintakið fyrir vinnustaðinn inniheldur ekki ferðavegalengd, fjarverutíma, starfsmannanúmer, bílnúmer, útgjöld eða myndir. Eintakið fyrir fyrirtækið þitt inniheldur þau. Ef teymi er á tímaskýrslunni innihalda bæði eintökin nöfn þess og vinnutíma.",
+        "„Afrita gögn“ býr til skrá með öllum færslum, undirskriftum og myndum. Hún er ekki dulkóðuð. Geymdu hana á stað sem þú treystir. Hún er aðeins varin ef þú setur aðgangsorð þegar þú tekur afritið.",
+        "„Flytja út tíma fyrir {lohnApp}“ býr til skrá fyrir launayfirferðarforritið okkar. Fyrir hverja vakt inniheldur hún dagsetningu, tíma, hlé, heiti vaktar, vinnustað, tímabelti og fyrirtæki, auk auðkennis úr merkingarlausum stöfum sem hitt forritið þekkir vaktina á. Nafn þitt, undirskriftir, myndir, athugasemdir og upplýsingar um teymi eru ekki í henni. Þessi skrá er ekki heldur dulkóðuð. Þú ákveður hvert hún fer."
+      ]
+    },
+    {
+      "titel": "Heimildir og tilkynningar",
+      "absaetze": [
+        "Forritið biður ekki um leyfi fyrir tilkynningum fyrr en þú kveikir á áminningu. Tækið sér um áminningarnar án netþjóns. Í tilkynningunni geta vakt, tími, vinnustaður og vinnuveitandi komið fram. Eftir stillingum tækisins sést þetta á lásskjánum.",
+        "Forritið notar myndavélina og myndirnar aðeins þegar þú bætir við mynd. Sum tæki biðja þá um leyfi fyrir myndavélinni. Forritið notar hvorki staðsetningu, hljóðnema né tengiliðaskrá tækisins.",
+        "Ef þú kveikir á þessu opnast forritið aðeins með Face ID, Touch ID, fingrafari eða aðgangskóða tækisins. Stýrikerfið sér um athugunina. Forritið fær aðeins að vita hvort hún tókst og fær engin gögn um andlit eða fingraför.",
+        "Dagatal: forritið biður aðeins um aðgang að dagatalinu ef þú kveikir á þessu. Það skráir vaktirnar þínar þar og breytir eða eyðir aðeins viðburðum sem það bjó til. Vinnustað og orlofi er aðeins bætt við ef þú velur það. Það greinir ekki aðra viðburði og sendir þá ekki neitt. Ef dagatalið tilheyrir reikningi, til dæmis hjá Apple, Google eða fyrirtækinu þínu, flytur tækið vaktirnar líka þangað. Þá getur hver sem sér það dagatal séð þær.",
+        "Græja: ef þú setur hana á heimaskjáinn sjást næsta vakt, tímar vikunnar og tímamæling í gangi þar opinskátt, jafnvel þegar forritið er læst. Vinnustaðinn sýnir hún aðeins ef þú kveikir á því."
+      ]
+    },
+    {
+      "titel": "Engar auglýsingar, engin rakning",
+      "absaetze": [
+        "Í forritinu eru engar auglýsingar, engin greining og engin auðkenni sem hægt væri að þekkja þig á. Við búum ekki til prófíla og tökum engar sjálfvirkar ákvarðanir."
+      ]
+    },
+    {
+      "titel": "App Store og Google Play",
+      "absaetze": [
+        "Þú færð forritið úr App Store hjá Apple eða af Google Play. Við niðurhal, greiðslu og uppfærslur vinnur rekstraraðili verslunarinnar gögn eins og viðskiptareikninginn þinn, greiðsluupplýsingar og tíma. Hann ber ábyrgð á því. Persónuverndarstefnur Apple (apple.com/legal/privacy) og Google (policies.google.com/privacy) gilda.",
+        "Rekstraraðilarnir afhenda okkur söluskýrslur og við getum séð upplýsingar um einstakar pantanir svo sem pöntunarnúmer, tíma, upphæð og land, til dæmis til að afgreiða endurgreiðslu. Við fáum ekki greiðsluupplýsingar eins og reiknings- eða kortanúmer. Lagagrundvöllurinn er b-liður 1. mgr. 6. gr. almennu persónuverndarreglugerðarinnar (samningur) og c-liður sama ákvæðis (skattskyldur).",
+        "Ef þú hefur leyft tækinu að deila greiningargögnum með forritahönnuðum afhenda Apple og Google okkur hrunskýrslur. Þær innihalda tæknilegar upplýsingar eins og gerð tækis og útgáfu stýrikerfis en engar tímaskýrslur. Lagagrundvöllurinn er lögmætir hagsmunir okkar af því að forritið virki rétt (f-liður 1. mgr. 6. gr. almennu persónuverndarreglugerðarinnar). Þú getur slökkt á þessu hvenær sem er í stillingum tækisins.",
+        "Ef þú gefur appinu einkunn sendirðu umsögnina til Apple eða Google. Glugginn fyrir það getur birst einu sinni af sjálfu sér þegar þú opnar safnið síðar. Þú getur slökkt á því í stillingunum. Appið fær ekki að vita hvort þú fylltir hana út. Birtar umsagnir getum við lesið og svarað eins og allir aðrir."
+      ]
+    },
+    {
+      "titel": "Kaup í appinu",
+      "absaetze": [
+        "Fyrsta tímaskýrslan í appinu og ein auð tímaskýrsla til prentunar eru ókeypis. Heildarútgáfuna kaupirðu í App Store eða Google Play. Appið spyr þar um verðið og hvort heildarútgáfan hafi verið keypt. Sú fyrirspurn fer á milli tækisins þíns og Apple eða Google, ekki um netþjón hjá okkur. Tímaskýrslurnar þínar eru ekki sendar með.",
+        "Í tækinu man appið hvort heildarútgáfan hefur verið keypt og hvort ókeypis tímaskýrslan og ókeypis auða blaðið hafa verið notuð. Það helst líka þótt þú eyðir öllum gögnum, svo að kaupin glatist ekki. Skráningin um kaupin hverfur þegar þú fjarlægir appið. Skráningin um að ókeypis blöðin hafi verið notuð verður eftir í tækinu þótt þú fjarlægir appið: á iPhone í Keychain, á Android hjá þjónustu Google Play. Annars væru þau aftur ókeypis eftir hverja enduruppsetningu. Þessi skráning inniheldur engar upplýsingar um þig og við fáum hana ekki. Þessi aðgangur er nauðsynlegur til að appið geri það sem þú biður það um (§ 25 2. mgr. nr. 2 TDDDG, þýsk lög)."
+      ]
+    },
+    {
+      "titel": "Þegar þú skrifar okkur",
+      "absaetze": [
+        "Ef þú sendir okkur tölvupóst vinnum við netfangið þitt og innihaldið til að svara. Lagagrundvöllurinn er b-liður 1. mgr. 6. gr. almennu persónuverndarreglugerðarinnar ef málið snýst um kaupin þín, annars f-liður 1. mgr. 6. gr. Lögmætir hagsmunir okkar eru að svara fyrirspurnum og bæta appið.",
+        "Ef þú opnar tölvupóstinn úr appinu eru útgáfa appsins, gerð tækisins, stýrikerfið og tungumálið þegar fyllt út. Ef þú fellur frá kaupum er þar í staðinn nafnið þitt og pöntunarnúmerið ef þú skráir það. Þú sérð allt fyrir fram og það ert þú sem sendir póstinn.",
+        "Pósthólfið okkar er hjá Google (Gmail). Gögn geta þá farið til Bandaríkjanna. Meira um það er í persónuverndarstefnu Google (policies.google.com/privacy).",
+        "Við eyðum skilaboðum um leið og þeirra er ekki lengur þörf og enginn lögbundinn varðveislutími á við. Vinsamlegast sendu okkur ekki útfylltar tímaskýrslur."
+      ]
+    },
+    {
+      "titel": "Hve lengi gögnin haldast",
+      "absaetze": [
+        "Skráningarnar þínar haldast í tækinu þar til þú eyðir þeim. Þú getur eytt einstökum tímaskýrslum, vinnustöðum og vöktum hverju fyrir sig, og undir „Stillingar“ líka öllum gögnum í einu. Ef þú fjarlægir appið er gögnum þess líka eytt úr tækinu. Eftir verður aðeins skráningin um ókeypis tímaskýrslurnar, sjá „Kaup í appinu“.",
+        "Þetta á ekki við um afrit sem þú hefur gert áður: PDF-skjöl sem þú hefur deilt, sendan tölvupóst, afritaskrár og afrit af tækinu. Appið eyðir vöktum úr dagatali símans þegar þú slekkur á dagatalinu í appinu eða eyðir öllum gögnum. Ef þú fjarlægir aðeins appið verða þær eftir í dagatalinu."
+      ]
+    },
+    {
+      "titel": "Réttindi þín",
+      "absaetze": [
+        "Þú átt rétt á aðgangi (15. gr. almennu persónuverndarreglugerðarinnar), leiðréttingu (16. gr.), eyðingu (17. gr.), takmörkun á vinnslu (18. gr.) og flutningi eigin gagna (20. gr.).",
+        "Þessi réttindi nýtir þú beint hvað varðar skráningar í appinu: í tækinu þínu skoðar þú þær, breytir, tekur afrit og eyðir. Við getum ekki aðstoðað við það því að við höfum þær ekki. Fyrir allt annað nægja óformleg skilaboð á {email}."
+      ]
+    },
+    {
+      "titel": "Réttur til að andmæla",
+      "absaetze": [
+        "Ef við vinnum gögn á grundvelli lögmætra hagsmuna (f-liður 1. mgr. 6. gr. almennu persónuverndarreglugerðarinnar) getur þú hvenær sem er andmælt af ástæðum sem varða sérstakar aðstæður þínar (21. gr.). Óformleg skilaboð á {email} nægja."
+      ]
+    },
+    {
+      "titel": "Réttur til að kvarta",
+      "absaetze": [
+        "Þú getur kvartað til persónuverndaryfirvalda, til dæmis þar sem þú býrð eða vinnur. Hjá okkur er það persónuverndar- og upplýsingafrelsisfulltrúi sambandslandsins Rínarland-Pfalz í Þýskalandi."
+      ]
+    },
+    {
+      "titel": "Breytingar",
+      "absaetze": [
+        "Við aðlögum þessa stefnu þegar appið eða lögin breytast. Gildandi útgáfu finnur þú alltaf hér í appinu.",
+        "Staða: desember 2026. Ef tungumálaútgáfum ber ekki saman gildir þýska útgáfan, nema ófrávíkjanleg lög kveði á um annað."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Gildissvið og seljandi",
+      "absaetze": [
+        "Þessir skilmálar gilda um appið {app} og kaup á heildarútgáfunni. Seljandi er:",
+        "{firma}\nEigandi: {inhaber}\n{strasse}\n{ort}\nÞýskaland\nSími: {telefon}\nNetfang: {email}",
+        "Þú sækir appið í App Store hjá Apple eða í Google Play. Auk þess gilda skilmálar þeirrar verslunar og hjá App Store staðlaður leyfissamningur Apple fyrir öpp. Lögbundin réttindi þín sem neytandi haldast óskert í öllum tilvikum."
+      ]
+    },
+    {
+      "titel": "Hvað appið gerir",
+      "absaetze": [
+        "Með {app} skráir þú vinnutíma, færð hann staðfestan og sendir hann áfram sem PDF. Appið reiknar með því sem þú skráir. Farðu yfir upplýsingarnar áður en þú undirritar eða sendir tímaskýrslu.",
+        "Fyrirtækið þitt og vinnustaðurinn ákveða sjálf hvort þau viðurkenna undirskrift í símanum. Appið kemur ekki í stað lögfræði- eða skattaráðgjafar."
+      ]
+    },
+    {
+      "titel": "Ókeypis notkun og heildarútgáfa",
+      "absaetze": [
+        "Ein tímaskýrsla, það er ein vika á einum vinnustað, og eitt autt blað til prentunar eru ókeypis. Það sem þú hefur skráð getur þú alltaf skoðað, breytt, deilt, tekið afrit af og eytt.",
+        "Heildarútgáfan er einskiptiskaup, ekki áskrift. Með henni býrðu til eins margar tímaskýrslur og þú vilt og prentar eins mörg auð blöð og þú vilt. Hún gildir fyrir verslunarreikninginn sem þú keyptir með. Ekki er hægt að flytja hana á milli Apple og Google."
+      ]
+    },
+    {
+      "titel": "Kaup og greiðsla",
+      "absaetze": [
+        "Verslunin sýnir þér verðið með sköttum fyrir kaupin. Samningurinn kemst á þegar þú staðfestir kaupin í versluninni og verslunin samþykkir þau. Þú greiðir með verslunarreikningnum þínum og færð kvittunina líka þaðan.",
+        "Í App Store hefur Apple milligöngu um söluna. Ef þú kaupir í Google Play á Evrópska efnahagssvæðinu gerir þú kaupsamninginn við Google Commerce Limited samkvæmt skilmálum Google.",
+        "Heildarútgáfan opnast strax eftir kaupin."
+      ]
+    },
+    {
+      "titel": "Upplýsingar um rétt til að falla frá samningi",
+      "absaetze": [
+        "Réttur til að falla frá samningi",
+        "Þú hefur rétt til að falla frá þessum samningi innan 14 daga án þess að tilgreina ástæðu. Frestur til að falla frá samningi rennur út 14 dögum eftir daginn sem samningurinn var gerður.",
+        "Til að nýta réttinn til að falla frá samningi þarft þú að tilkynna okkur ({firma}, {inhaber}, {strasse}, {ort}, Þýskalandi, sími: {telefon}, netfang: {email}) um ákvörðun þína um að falla frá þessum samningi með ótvíræðri yfirlýsingu (t.d. bréfi sendu í pósti eða tölvupósti). Þú getur notað meðfylgjandi staðlað uppsagnareyðublað en það er ekki skylda.",
+        "Þú getur líka nýtt réttinn á netinu í appinu undir „{einstellungen}“ › „{widerruf}“. Ef þú notar þessa aðgerð á netinu sendum við þér án tafar staðfestingu á móttöku á varanlegum miðli (t.d. með tölvupósti) með innihaldi yfirlýsingarinnar og dagsetningu og tíma móttökunnar.",
+        "Til að halda frestinn nægir að þú sendir tilkynningu um að þú nýtir réttinn til að falla frá samningi áður en fresturinn rennur út.",
+        "Áhrif þess að falla frá samningi",
+        "Ef þú fellur frá þessum samningi endurgreiðum við þér allar greiðslur sem við höfum fengið frá þér, án ástæðulausrar tafar og í öllum tilvikum eigi síðar en 14 dögum eftir daginn sem okkur var tilkynnt um ákvörðun þína um að falla frá þessum samningi. Við endurgreiðum með sama greiðslumiðli og þú notaðir í upphaflegu viðskiptunum nema þú hafir sérstaklega samþykkt annað; í öllum tilvikum berð þú engan kostnað af þeirri endurgreiðslu."
+      ]
+    },
+    {
+      "titel": "Að falla frá kaupum hjá Apple og Google",
+      "absaetze": [
+        "Þú greiddir í gegnum verslunina og því fer endurgreiðslan líka í gegnum hana. Fljótlegast er að óska eftir henni þar líka: hjá Apple á reportaproblem.apple.com, hjá Google í Google Play-reikningnum þínum. Ef það tekst ekki skaltu skrifa okkur og við göngum í málið."
+      ]
+    },
+    {
+      "titel": "Staðlað uppsagnareyðublað",
+      "absaetze": [
+        "Fylltu út og sendu þetta eyðublað aðeins ef þú vilt falla frá samningnum.",
+        "Til {firma}, {inhaber}, {strasse}, {ort}, Þýskalandi, netfang: {email}\nÉg/Við (*) tilkynni/tilkynnum (*) hér með að ég fell/við föllum (*) frá samningi mínum/okkar (*) um kaup á eftirfarandi vörum (*)/um veitingu eftirfarandi þjónustu (*)\nPantað þann (*)/móttekið þann (*)\nNafn neytanda/neytenda\nHeimilisfang neytanda/neytenda\nUndirskrift neytanda/neytenda (aðeins ef þetta eyðublað er á pappír)\nDagsetning",
+        "(*) Strikið út það sem á ekki við."
+      ]
+    },
+    {
+      "titel": "Notkunarréttur",
+      "absaetze": [
+        "Þú mátt nota appið í tækjunum þínum í einkaerindum og í vinnu. Þú mátt aðeins afrita, breyta eða endurselja það að því marki sem lög leyfa. Tímaskýrslurnar þínar eru þín eign."
+      ]
+    },
+    {
+      "titel": "Uppfærslur og gallar",
+      "absaetze": [
+        "Við sjáum um þær uppfærslur sem þarf til að appið virki eins og um var samið og haldist öruggt. Settu þær upp um leið og þær eru komnar í verslunina. Ef appið er gallað gilda lögbundin réttindi þín. Skrifaðu okkur þá á {email}."
+      ]
+    },
+    {
+      "titel": "Gögnin þín",
+      "absaetze": [
+        "Skráningarnar þínar eru í tækinu þínu, ekki hjá okkur. Þess vegna getum við ekki endurheimt þær. Taktu reglulega afrit með „{sichern}“ og geymdu tímaskýrslurnar eins lengi og þú þarft á þeim að halda."
+      ]
+    },
+    {
+      "titel": "Ábyrgð",
+      "absaetze": [
+        "Við berum ótakmarkaða ábyrgð á ásetningi og stórfelldu gáleysi, á tjóni á lífi, líkama eða heilsu, samkvæmt þýskum lögum um skaðsemisábyrgð og að því marki sem við höfum veitt ábyrgð.",
+        "Við almennt gáleysi berum við aðeins ábyrgð ef við brjótum skyldu sem er forsenda þess að hægt sé að efna samninginn og þú mátt treysta á. Ábyrgðin takmarkast þá við tjón sem er dæmigert og fyrirsjáanlegt við slíkan samning. Að öðru leyti berum við ekki ábyrgð á almennu gáleysi."
+      ]
+    },
+    {
+      "titel": "Breytingar",
+      "absaetze": [
+        "Ef við breytum þessum skilmálum gildir nýja útgáfan um síðari kaup. Um kaup sem þegar hafa farið fram gilda áfram þeir skilmálar sem þá voru í gildi."
+      ]
+    },
+    {
+      "titel": "Lög og ágreiningur",
+      "absaetze": [
+        "Þýsk lög gilda, að undanskildum samningi Sameinuðu þjóðanna um alþjóðleg kaup á vörum. Ef þú býrð í öðru landi heldur þú þeirri vernd sem ófrávíkjanlegar reglur þar veita þér.",
+        "Okkur er ekki skylt að taka þátt í málsmeðferð fyrir úrskurðarnefnd neytenda og við tökum ekki þátt í henni."
+      ]
+    },
+    {
+      "titel": "Staða",
+      "absaetze": [
+        "Desember 2026. Ef tungumálaútgáfum ber ekki saman gildir þýska útgáfan nema ófrávíkjanleg lög kveði á um annað."
+      ]
+    }
+  ]
+}

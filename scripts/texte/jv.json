@@ -1,0 +1,366 @@
+{
+  "name": "Basa Jawa",
+  "ort": "jv_ID",
+  "untertitel": "Lembar jam kerja, ditandhatangani ing papan",
+  "zumInhalt": "Langsung menyang isi",
+  "sprache": "Basa",
+  "menue": "Kaca",
+  "nav": {
+    "start": "Ngarep",
+    "support": "Pitulungan",
+    "datenschutz": "Privasi",
+    "impressum": "Katrangan hukum",
+    "agb": "Sarat lan katentuan"
+  },
+  "start": {
+    "titel": "HourNote: isi, tandhatangani lan kirim lembar jam kerja awujud PDF",
+    "beschreibung": "HourNote iku aplikasi lembar jam kerja kanggo wong sing nyambut gawe ing papan kerja sing ganti-ganti. Isinen jam, njaluka tandha tangan ing papan lan bagekna PDF. 9,99 € sepisan, tanpa langganan.",
+    "h1": "Lembar jam kerja sampeyan, ditandhatangani ing papan",
+    "lead": "Isinen jam, njaluka tandha tangan ing ponsel lan kirimna lembar sing wis dadi awujud PDF. Kanggo wong sing nyambut gawe ing papan kerja sing ganti-ganti.",
+    "kurz": [
+      "9,99 € sepisan, tanpa langganan",
+      "Lembar jam kerja kapisan gratis",
+      "Data ana ing ponsel sampeyan, tanpa akun"
+    ],
+    "bilder": {
+      "start": "Kaca wiwitan karo jam minggu iki",
+      "zettel": "Lembar jam kerja karo dina lan gunggung saminggu",
+      "unterschrift": "Tandha tangan nganggo driji",
+      "vorschau": "Pratinjau PDF sing wis dadi"
+    },
+    "bilderHinweis": "Gambar saka aplikasi. Kabeh jeneng lan jam iku karangan.",
+    "wegTitel": "Carane lumaku",
+    "weg": [
+      [
+        "Isi",
+        "Wiwit, rampung lan ngaso wis cukup. Isinen dina sing padha bebarengan, lan aplikasi njumlahake jam, uga shift wengi. “Priksa minggu” nuduhake apa sing isih kurang sadurunge tandha tangan."
+      ],
+      [
+        "Njaluk tandha tangan",
+        "Sampeyan lan papan kerja tandha tangan nganggo driji ing ponsel. Sawise iku lembar dikunci."
+      ],
+      [
+        "Kirim",
+        "Kirimna PDF lewat email utawa WhatsApp, utawa cithaken. Salinan sampeyan dhewe tetep ana ing arsip."
+      ]
+    ],
+    "kannTitel": "Apa sing bisa ditindakake HourNote",
+    "kann": [
+      [
+        "orte",
+        "Papan kerja akeh",
+        "Isinen sepisan saben papan lan enggonen terus. Minggu kanthi papan kerja akeh bisa dadi siji lembar bareng utawa lembar kapisah."
+      ],
+      [
+        "felder",
+        "Kanggo kabeh bidang usaha",
+        "Perawatan, bangunan, pertukangan, resik-resik, keamanan lan liyane: uripna mung kolom sing sampeyan butuhake, contone pesenan, bahan utawa wektu lelungan."
+      ],
+      [
+        "zwei",
+        "Rong salinan",
+        "Perusahaan entuk kabeh katrangan. Papan kerja entuk lembar tanpa lelungan, nomer karyawan, plat nomer, ragad lan foto."
+      ],
+      [
+        "belege",
+        "Ragad lan foto",
+        "Ragad karo foto nota lan gambar gaweyan sing wis rampung melu ing PDF kanggo perusahaan sampeyan."
+      ],
+      [
+        "team",
+        "Lembar tim",
+        "Siji lembar kanggo wong akeh ing papan sing padha, contone ing proyek bangunan."
+      ],
+      [
+        "ueber",
+        "Lembur lan tambahan bayaran",
+        "Isinen jam target lan tambahan bayaran saka kontrak sampeyan. Aplikasi banjur ngitung lembur lan jam sing entuk tambahan."
+      ],
+      [
+        "monat",
+        "Sasi lan taun",
+        "Jam target, lembur lan jam wengi, dina Minggu lan dina preinan kanthi diagram. Kanthi mangkono gampang dibandhingake karo slip gaji."
+      ],
+      [
+        "glocke",
+        "Pangeling",
+        "Yen gelem, ponsel sampeyan ngelingake shift sabanjure, jam lan tandha tangan sing kurang sarta wates wektu nyerahake."
+      ],
+      [
+        "papier",
+        "Uga ing kertas",
+        "Cithaken lembar kosong lan isinen nganggo tangan. Lembar kertas sing wis diisi bisa disimpen minangka foto."
+      ]
+    ],
+    "planTitel": "Rancang, cathet, deleng",
+    "plan": [
+      [
+        "zeit",
+        "Cathetan wektu",
+        "Wiwit, ngaso lan rampung kanthi sepisan tutul. Cathetan sing lagi lumaku tetep ana sanajan aplikasi ditutup."
+      ],
+      [
+        "plan",
+        "Jadwal",
+        "Shift dhewe kanthi werna lan cekakan. Dina lan minggu wutuh disalin nganggo pratinjau, lan jadwal ngisi lembar anyar luwih dhisik. Simpen minggu sing biasa minangka cithakan lan enggonen maneh mengko."
+      ],
+      [
+        "urlaub",
+        "Cuti lan liyane",
+        "Jatah cuti, turahan taun kepungkur lan dina sing isih ana ing siji panggonan. Uga prei ganti lembur lan jinis ora mlebu dhewe."
+      ],
+      [
+        "kalender",
+        "Ing tanggalan",
+        "Yen gelem, shift sampeyan uga katon ing tanggalan ponsel. Yen shift diowahi, acarane uga owah."
+      ],
+      [
+        "widget",
+        "Ing layar utama",
+        "Widget nuduhake shift sabanjure, jam minggu iki lan kurang pira tekan jam target."
+      ],
+      [
+        "versand",
+        "Dikirim kanthi cepet",
+        "Panampa, judhul lan teks wis disimpen. Sampeyan weruh PDF lan panampa maneh lan negesake saben pangiriman dhewe."
+      ]
+    ],
+    "datenTitel": "Data sampeyan ana ing ponsel sampeyan",
+    "datenText": "Tanpa akun, tanpa server kita, tanpa iklan lan pelacakan. Kita ora bisa weruh isian sampeyan. Mung sing sampeyan bagekake, cithak utawa cadangake dhewe sing metu saka ponsel.",
+    "datenLink": "Waca kabijakan privasi",
+    "preisTitel": "9,99 € sepisan, tanpa langganan",
+    "frei": "Gratis",
+    "freiPunkte": [
+      "Lembar jam kerja kapisan sampeyan, kalebu tandha tangan lan PDF",
+      "Siji lembar kosong kanggo dicithak",
+      "Jadwal shift, statistik lan cadangan",
+      "Ndeleng, ngowahi, mbagekake lan mbusak sing wis diisi"
+    ],
+    "voll": "Versi lengkap",
+    "preis": "9,99 €",
+    "einmalig": "sepisan",
+    "vollPunkte": [
+      "Lembar jam kerja sakarepe akehe",
+      "Papan kerja sakarepe akehe saben minggu",
+      "Lembar kosong sakarepe akehe kanggo dicithak",
+      "Siji bayaran, tanpa langganan"
+    ],
+    "preisFuss": "Rega ing Jerman. Ing negara liya bisa beda. Toko nuduhake rega sing pas sadurunge sampeyan tuku.",
+    "mehr": "Pitakon sing kerep lan kontak"
+  },
+  "support": {
+    "titel": "Pitulungan kanggo HourNote",
+    "beschreibung": "Pitulungan kanggo HourNote: pitakon sing kerep bab tuku, cara nganggo lan cadangan, uga kontak.",
+    "h1": "Pitulungan",
+    "lead": "Ing kene ana wangsulan kanggo pitakon sing kerep. Yen pitakon sampeyan durung ana, tulisa marang kita.",
+    "rolle": "Pangadeg · Sanus Consult",
+    "motivation": "Saka pengalaman dhewe aku ngerti kepriye anyele yen gumantung ing lembar jam kerja kertas saka perusahaan. Kadhang ora ana, kadhang aku kudu njupuk dhisik. Mula masalah iki dakngerteni saka uripku dhewe. Merga saka iku aku mutusake nggawe HourNote.",
+    "email": "Email",
+    "telefon": "Telpon",
+    "land": "Jerman",
+    "hinweis": "Yen ana kaluputan, modhel piranti, versi sistem lan gambaran cendhak kapan kedadeyane bisa mbiyantu. Mangga aja ngirimi kita lembar jam kerja sing wis diisi.",
+    "faqTitel": "Pitakon sing kerep",
+    "faq": [
+      [
+        "Tuku lan rega",
+        [
+          [
+            "Pira regane HourNote?",
+            "HourNote regane 9,99 € sepisan. Sampeyan mbayar sepisan banjur nganggo versi lengkap tanpa ragad liya. Ora ana langganan. Sadurunge iku aplikasi bisa dicoba gratis. Rega iki lumaku kanggo Jerman. Ing negara liya bisa beda, lan toko nuduhake sadurunge sampeyan tuku."
+          ],
+          [
+            "Apa sing gratis?",
+            "Anggone ngundhuh, lembar jam kerja kapisan lan siji lembar kosong kanggo dicithak. Lembar jam kerja kapisan nyakup seminggu ing siji papan kerja, kalebu tandha tangan lan PDF."
+          ],
+          [
+            "Apa sing isih bisa dakenggo tanpa tuku?",
+            "Kabeh sing wis sampeyan isi tetep bisa dideleng, diowahi, dibagekake, dicadangake lan dibusak. Jadwal shift, cuti, statistik, pangeling, tanggalan lan widget uga tetep gratis. Versi lengkap dibutuhake kanggo saben lembar jam kerja sabanjure, kalebu papan kerja kapindho ing minggu sing padha, lan kanggo lembar kosong sabanjure sing dicithak."
+          ],
+          [
+            "Aku duwe ponsel anyar. Apa kudu tuku maneh?",
+            "Ora, angger sampeyan nganggo akun sing padha ing toko sing padha. Bukak “Setelan” › “Versi lengkap” lan tutul “Balekna tumbasan”. Tumbasan ora bisa dipindhah antarane Apple lan Google."
+          ],
+          [
+            "Kepriye carane njaluk dhuwitku bali?",
+            "Tumbasan diurus dening toko, mula mangga njaluk dhuwit bali marang Apple ing reportaproblem.apple.com utawa ing akun Google Play sampeyan. Yen ora kasil, tulisa marang kita."
+          ]
+        ]
+      ],
+      [
+        "Lembar jam kerja lan tandha tangan",
+        [
+          [
+            "Kepriye carane papan kerja tandha tangan?",
+            "Wenehna ponsel sampeyan sedhela. Wong iku ngisi jenenge lan tandha tangan nganggo driji. Yen papan kerja sampeyan mung tandha tangan ing kertas, cithaken lembar jam kerja banjur lebokna arsip nganggo “Ditandhatangani ing kertas”."
+          ],
+          [
+            "Apa perusahaanku nampa tandha tangan ing ponsel?",
+            "Iku gumantung perusahaan sampeyan, mula becike takona sadurunge penempatan kapisan. Yen kudu tandha tangan ing kertas, saben lembar jam kerja bisa dicithak."
+          ],
+          [
+            "Apa lembar jam kerja sing wis ditandhatangani isih bisa dakowahi?",
+            "Bisa, nganggo “Owahi”. Versi sing wis ditandhatangani tetep disimpen. Sampeyan miwiti versi anyar, sing kudu ditandhatangani maneh dening loro-lorone. Kanthi mangkono tandha tangan mesthi cocog karo jam ing lembar."
+          ],
+          [
+            "Kepriye carane aplikasi ngitung shift wengi lan ngaso?",
+            "Yen rampunge luwih esuk tinimbang wiwite, shift iku ngliwati tengah wengi. Shift diitung ing dina nalika diwiwiti. Ngaso diisi minangka suwene utawa nganggo jam, banjur dikurangake."
+          ],
+          [
+            "Apa aplikasi ngitung lembur lan tambahan bayaran?",
+            "Ya, nganggo angka sing sampeyan isi dhewe saka kontrak utawa prajanjian kerja bareng. Aplikasi ora ngusulake lan ora mriksa tarif. Sing diitung jam, dudu dhuwit. Kabeh iki ora katon ing PDF; ringkesane mung kanggo sampeyan."
+          ],
+          [
+            "Apa lembar jam kerja kertas bisa dakfoto?",
+            "Bisa. Foto iku sampeyan simpen ing minggu lan papan kerja sing bener. Aplikasi ora maca isine. Isinen jame dhewe supaya gunggung lan ringkesan sasi bener."
+          ],
+          [
+            "Kepriye carane ngirim lembar jam kerja lewat email?",
+            "Ing “Minggu” › “Kirim lewat email”. Pilih lembar jam kerja lan panampa, lan sadurunge ngirim sampeyan weruh apa sing dikirim marang sapa. Banjur program email sampeyan dibukak; sampeyan dhewe sing ngirim email. Simpen panampa ing “Setelan” › “Kontak”."
+          ],
+          [
+            "Apa aku kudu ngisi kabeh maneh saben minggu?",
+            "Ora. Aplikasi ngusulake papan kerja, shift lan ngaso sing biasane. Ora ana sing diisi nganti sampeyan nutul usule. Sing kerep dienggo tandhanana bintang ing “Kontak”, banjur katon paling ndhuwur ing saben pilihan."
+          ],
+          [
+            "Aplikasi iki kanggo gaweyan apa wae?",
+            "Kanggo kabeh wong sing kudu njaluk jame ditegesake ing papan kerja sing ganti-ganti. Pilih bidang usaha sampeyan ing “Setelan”, banjur kolom sing cocog diuripake. Saben kolom bisa diowahi dhewe-dhewe."
+          ],
+          [
+            "Apa minggu sing biasa bisa dakesimpen?",
+            "Bisa. Bukak lembar jam kerja lan tutul “Simpen minangka cithakan minggu”. Mung wektu, ngaso lan papan kerja sing disalin, ora tau tandha tangan utawa nota. Ing “Jadwal” › “Cithakan minggu” sampeyan ngisi minggu iku maneh. Wektune lagi diitung kerja sawise sampeyan priksa."
+          ],
+          [
+            "Kepriye supaya aku ngerti yen ana sing kurang ing lembar jam kerja?",
+            "Tutul “Priksa minggu” ing lembar jam kerja. Ing kono didhaptar katrangan sing kurang, wektu sing tumpang tindih lan bedane karo jadwal. Apa sing dadi sarat perusahaan, isinen ing “Setelan” › “Kontak” ing isian majikan."
+          ]
+        ]
+      ],
+      [
+        "Jadwal shift lan cathetan wektu",
+        [
+          [
+            "Kepriye carane jadwal shift lumaku?",
+            "Bukak “Jadwal” ing kaca wiwitan lan isinen shift sampeyan. Nganggo “Salin dina” sampeyan nyalin dina, minggu utawa pola wutuh, yen perlu ping pirang-pirang. Aplikasi nganggo jadwal iki kanggo ngisi lembar jam kerja anyar. Yen ana dina sing beda, owahana wae."
+          ],
+          [
+            "Apa aplikasi bisa nyathet wektu sajrone aku kerja?",
+            "Bisa, nganggo “Cathet wektu” ing kaca wiwitan. Tutul nalika wiwit, nalika ngaso lan nalika rampung. Wektune lumaku terus sanajan aplikasi ditutup utawa ponsel diuripake maneh. Pungkasane sampeyan mriksa kabeh lan nglebokake ing lembar jam kerja."
+          ],
+          [
+            "Kepriye carane ngerteni turahan cutiku?",
+            "Bukak “Cuti lan liyane” ing “Jadwal” lan isinen jatah sampeyan. Aplikasi ngitung turahane. Jatah iku ana ing kontrak sampeyan; aplikasi ora ngusulake."
+          ],
+          [
+            "Sapa sing weruh yen aku ngisi dina lara?",
+            "Mung sampeyan. Katrangan iki sukarela lan ora katon ing PDF, widget utawa tanggalan."
+          ],
+          [
+            "Kepriye supaya shiftku mlebu tanggalan ponsel?",
+            "Uripna ing “Setelan” › “Tanggalan ponsel sampeyan” lan pilihen tanggalan. Yen sampeyan ngowahi shift ing aplikasi, acarane uga owah. Owah-owahan ing tanggalan ora bali menyang aplikasi. Yen tanggalan sampeyan disinkronake karo akun, contone ing Apple utawa Google, shift uga katon ing kana."
+          ],
+          [
+            "Apa ana widget?",
+            "Ana, kanggo iPhone lan Android. Tutul lan tahan layar utama, banjur pilih HourNote ing antarane widget. Widget nuduhake shift sampeyan sabanjure lan jam ing minggu iku. Sapa wae sing ndeleng layar utama sampeyan uga bisa weruh. Papan kerja mung katon ing widget yen sampeyan uripake."
+          ],
+          [
+            "Apa jamku bisa daktampa awujud tabel?",
+            "Bisa. Bukak “Statistik” lan tutul “Bagekake minangka tabel”. Tabel iki bisa dibukak ing program kayata Excel lan Numbers lan isine kabeh shift."
+          ]
+        ]
+      ],
+      [
+        "Data lan cadangan",
+        [
+          [
+            "Apa dataku tetep ana ing ponsel?",
+            "Ya. Isian sampeyan disimpen ing ponsel lan ora dikirim marang kita. Ora ana akun lan ora ana server kita, mula kita ora bisa weruh. Mung sing sampeyan bagekake, cithak utawa cadangake dhewe sing metu. Yen ponsel sampeyan nganggo cadangan piranti saka Apple utawa Google, isian sampeyan bisa kalebu ing kono."
+          ],
+          [
+            "Apa aplikasi bisa dakkunci?",
+            "Bisa. Ing “Setelan”, uripna Face ID, Touch ID, sidik driji utawa kode piranti. Aplikasi banjur njaluk nalika dibukak lan sawise ditinggal."
+          ],
+          [
+            "Kepriye carane nyadangake lembar jam kerjaku?",
+            "Tutul “Cadangake data” ing “Setelan” lan simpenen file ing panggonan sing sampeyan percaya. File iki ora dienkripsi lan uga ngemot tandha tangan lan foto. File mung direksa yen sampeyan masang sandhi nalika nyadangake."
+          ],
+          [
+            "Kepriye carane pindhah menyang ponsel anyar?",
+            "Cadangna data ing piranti lawas, pindhahna file menyang piranti anyar lan tutul “Balekna cadangan” ing “Setelan” ing kana. Yen sampeyan duwe versi lengkap, balekna dhisik tumbasan sampeyan ing kana. Yen ora, mung lembar jam kerja gratis sing bali."
+          ],
+          [
+            "Apa sing kedadeyan yen aplikasi dakbusak?",
+            "Isian sampeyan uga dibusak saka piranti. Gawenen cadangan dhisik."
+          ]
+        ]
+      ],
+      [
+        "Piranti lan basa",
+        [
+          [
+            "HourNote lumaku ing piranti apa wae?",
+            "iPhone lan iPad kanthi sistem operasi versi 16 utawa luwih anyar, lan piranti Android kanthi Android 8 utawa luwih anyar."
+          ],
+          [
+            "Apa teks bisa digedhekake?",
+            "Bisa, ing setelan piranti ing bagean tampilan utawa aksesibilitas. Aplikasi ngetutake ukuran iku."
+          ],
+          [
+            "Aku ora nampa pangeling. Kena apa?",
+            "Uripna ing “Setelan” › “Pangeling” lan idinana notifikasi kanggo aplikasi ing setelan piranti. Mode irit baterai bisa njalari telat."
+          ],
+          [
+            "HourNote ana ing basa apa wae?",
+            "Ana ing 98 basa, padha karo situs web iki. Basa PDF dipilih kapisah saka basa aplikasi."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Aplikasi iki kanggo gaweyan apa wae?",
+      "Kanggo kabeh wong sing kudu njaluk jame ditegesake ing papan kerja sing ganti-ganti. Pilih bidang usaha sampeyan ing “Setelan”, banjur kolom sing cocog diuripake. Saben kolom bisa diowahi dhewe-dhewe."
+    ],
+    "krank": [
+      "Sapa sing weruh yen aku ngisi dina lara?",
+      "Mung sampeyan. Katrangan iki sukarela lan ora katon ing PDF, widget utawa tanggalan."
+    ],
+    "widgetOrt": "Papan kerja mung katon ing widget yen sampeyan uripake."
+  },
+  "datenschutz": {
+    "titel": "Kabijakan privasi HourNote",
+    "beschreibung": "Kabijakan privasi kanggo aplikasi HourNote lan situs web iki.",
+    "h1": "Kabijakan privasi",
+    "lead": "Lumaku kanggo aplikasi HourNote lan kanggo situs web iki."
+  },
+  "impressum": {
+    "titel": "Katrangan hukum HourNote",
+    "beschreibung": "Katrangan hukum aplikasi HourNote lan situs web iki.",
+    "h1": "Katrangan hukum",
+    "lead": "Lumaku kanggo aplikasi HourNote lan kanggo situs web iki."
+  },
+  "agb": {
+    "titel": "HourNote: Sarat lan katentuan",
+    "beschreibung": "HourNote: Gratis lan versi lengkap, Tuku lan mbayar, Katrangan bab pambatalan, Formulir conto pambatalan.",
+    "h1": "Sarat lan katentuan"
+  },
+  "webDatenschutz": {
+    "titel": "Situs web iki",
+    "absaetze": [
+      "Situs web iki ana ing GitHub Pages, layanan saka GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Yen sampeyan mbukak kaca, GitHub ngolah data sing dibutuhake kanthi teknis ing cathetan servere, contone alamat IP, wektu, kaca sing dibukak, browser lan sistem operasi.",
+      "Iki dibutuhake supaya situs web bisa dibukak lan aman. Dhasar hukume kapentingan kita sing sah ing bab iku (pasal 6 ayat 1 huruf f GDPR). Kita ora bisa nemtokake akehe cathetan iki lan sepira suwene disimpen. Data bisa dikirim menyang Amerika Serikat. Katrangan liyane ana ing kabijakan privasi GitHub (docs.github.com/site-policy).",
+      "Situs web iki ora nyelehake cookie, ora ngukur kunjungan lan ora njupuk huruf, gambar utawa skrip saka panyedhiya liya. Lagi yen sampeyan nutul tautan metu, sing lumaku aturan kaca kasebut."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Tautan",
+    "absaetze": [
+      "Situs web iki ngemot tautan menyang kacane panyedhiya liya. Sing tanggung jawab kanggo isine yaiku panyedhiya kasebut. Nalika tautan dipasang, ora katon ana pelanggaran hukum. Yen kita ngerti ana, tautane kita busak."
+    ]
+  },
+  "fehlt": {
+    "titel": "Kaca ora ketemu",
+    "text": "Kaca iki ora ana utawa wis ora ana maneh.",
+    "link": "Menyang kaca wiwitan"
+  },
+  "storeApple": "Undhuh HourNote ing App Store",
+  "storeGoogle": "Undhuh HourNote ing Google Play"
+}

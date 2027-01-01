@@ -1,0 +1,366 @@
+{
+  "name": "Euskara",
+  "ort": "eu_ES",
+  "untertitel": "Ordu-orriak, bertan sinatuta",
+  "zumInhalt": "Joan edukira",
+  "sprache": "Hizkuntza",
+  "menue": "Orriak",
+  "nav": {
+    "start": "Hasiera",
+    "support": "Laguntza",
+    "datenschutz": "Pribatutasuna",
+    "impressum": "Lege-oharra",
+    "agb": "Baldintza orokorrak"
+  },
+  "start": {
+    "titel": "HourNote: bete ordu-orria, sinatu eta bidali PDF gisa",
+    "beschreibung": "HourNote leku desberdinetan lan egiten dutenentzako ordu-orrien aplikazioa da. Sartu orduak, sinarazi bertan eta partekatu PDFa. 9,99 € behin bakarrik, harpidetzarik gabe.",
+    "h1": "Zure ordu-orria, bertan berehala sinatuta",
+    "lead": "Sartu orduak, sinarazi telefonoan eta bidali amaitutako orria PDF gisa. Leku desberdinetan lan egiten dutenentzat.",
+    "kurz": [
+      "9,99 € behin bakarrik, harpidetzarik gabe",
+      "Lehen ordu-orria doakoa da",
+      "Datuak zure telefonoan, konturik gabe"
+    ],
+    "bilder": {
+      "start": "Hasierako orria, aste honetako orduekin",
+      "zettel": "Ordu-orria, egunekin eta asteko guztizkoarekin",
+      "unterschrift": "Sinadura hatzarekin",
+      "vorschau": "Amaitutako PDFaren aurrebista"
+    },
+    "bilderHinweis": "Aplikazioko irudiak. Izen eta ordu guztiak asmatuak dira.",
+    "wegTitel": "Nola funtzionatzen duen",
+    "weg": [
+      [
+        "Sartu",
+        "Hasiera, amaiera eta atsedenaldia nahikoak dira. Bete berdinak diren egunak aldi berean, eta aplikazioak orduak batzen ditu, gaueko txandetan ere bai. «Egiaztatu astea» aukerak sinatu aurretik zer falta den erakusten dizu."
+      ],
+      [
+        "Sinarazi",
+        "Zuk eta zure lantokiak hatzarekin sinatzen duzue telefonoan. Ondoren, orria blokeatuta geratzen da."
+      ],
+      [
+        "Bidali",
+        "Bidali PDFa posta elektronikoz edo WhatsApp bidez, edo inprimatu. Zure kopia artxiboan geratzen da."
+      ]
+    ],
+    "kannTitel": "Zer egin dezakeen HourNotek",
+    "kann": [
+      [
+        "orte",
+        "Hainbat lantoki",
+        "Sartu bakoitza behin eta erabili beti. Hainbat lekutan egindako aste bat orri bakarrean edo orri bereizietan sartzen da."
+      ],
+      [
+        "felder",
+        "Sektore guztietarako",
+        "Zaintza, eraikuntza, teknika, garbiketa, segurtasuna eta gehiago: aktibatu behar dituzun eremuak bakarrik, adibidez eskaera, materiala edo bidaia-denbora."
+      ],
+      [
+        "zwei",
+        "Bi kopia",
+        "Enpresak datu guztiak jasotzen ditu. Lantokiak orri bat jasotzen du bidaiarik, langile-zenbakirik, matrikularik, gasturik edo argazkirik gabe."
+      ],
+      [
+        "belege",
+        "Gastuak eta argazkiak",
+        "Ordainagiriaren argazkia duten gastuak eta egindako lanaren irudiak zure enpresarentzako PDFari gehitzen zaizkio."
+      ],
+      [
+        "team",
+        "Talde-orria",
+        "Leku bereko hainbat pertsonarentzako orri bat, adibidez obra batean."
+      ],
+      [
+        "ueber",
+        "Aparteko orduak eta plusak",
+        "Sartu zure kontratuko adostutako orduak eta plusak. Aplikazioak aparteko orduak eta plusdun orduak zenbatzen ditu orduan."
+      ],
+      [
+        "monat",
+        "Hilabetea eta urtea",
+        "Adostutako orduak, aparteko orduak eta gaueko, igandeko eta jaiegunetako orduak, grafikoekin. Horrela erraza da nominarekin alderatzea."
+      ],
+      [
+        "glocke",
+        "Gogorarazpenak",
+        "Nahi baduzu, telefonoak hurrengo txanda, falta diren orduak eta sinadurak eta entregatzeko epeak gogorarazten dizkizu."
+      ],
+      [
+        "papier",
+        "Paperean ere bai",
+        "Inprimatu orri huts bat eta bete eskuz. Betetako paperezko orri bat argazki gisa gorde dezakezu."
+      ]
+    ],
+    "planTitel": "Planifikatu, erregistratu, kontsultatu",
+    "plan": [
+      [
+        "zeit",
+        "Denbora-erregistroa",
+        "Hasiera, atsedenaldia eta amaiera ukitu batekin. Martxan dagoen erregistroa gorde egiten da aplikazioa itxi arren."
+      ],
+      [
+        "plan",
+        "Txanda-egutegia",
+        "Zure txandak, kolore eta laburdurarekin. Kopiatu egunak eta aste osoak aurrebistarekin, eta egutegiak ordu-orri berriak aurrez betetzen ditu. Gorde ohiko aste bat txantiloi gisa eta erabili berriro geroago."
+      ],
+      [
+        "urlaub",
+        "Oporrak eta ordezko atsedena",
+        "Opor-eskubidea, aurreko urtetik geratutakoak eta geratzen direnak leku bakarrean. Gainera, aparteko orduen ordezko atsedena eta zure absentzia motak."
+      ],
+      [
+        "kalender",
+        "Egutegian",
+        "Nahi baduzu, zure txandak telefonoko egutegian ere agertzen dira. Txanda bat aldatzen baduzu, gertaera ere aldatzen da."
+      ],
+      [
+        "widget",
+        "Hasierako pantailan",
+        "Widgetak hurrengo txanda, aste honetako orduak eta adostutako orduetarako zenbat falta den erakusten ditu."
+      ],
+      [
+        "versand",
+        "Azkar bidalita",
+        "Hartzailea, gaia eta testua gordeta daude. PDFa eta hartzailea berriro ikusten dituzu, eta zuk zeuk berresten duzu bidalketa bakoitza."
+      ]
+    ],
+    "datenTitel": "Zure datuak zure telefonoan daude",
+    "datenText": "Konturik gabe, gure zerbitzaririk gabe, iragarkirik gabe eta jarraipenik gabe. Ezin dugu zuk sartutakoa ikusi. Telefonotik zuk zeuk partekatzen, inprimatzen edo segurtasun-kopian gordetzen duzuna bakarrik ateratzen da.",
+    "datenLink": "Irakurri pribatutasun-politika",
+    "preisTitel": "9,99 € behin bakarrik, harpidetzarik gabe",
+    "frei": "Doan",
+    "freiPunkte": [
+      "Zure lehen ordu-orria, sinadurekin eta PDFarekin",
+      "Inprimatzeko orri huts bat",
+      "Txanda-plana, laburpenak eta segurtasun-kopia",
+      "Sartutakoa ikusi, aldatu, partekatu eta ezabatzea"
+    ],
+    "voll": "Bertsio osoa",
+    "preis": "9,99 €",
+    "einmalig": "behin bakarrik",
+    "vollPunkte": [
+      "Nahi adina ordu-orri",
+      "Nahi adina lantoki astean",
+      "Inprimatzeko nahi adina orri huts",
+      "Ordainketa bakarra, harpidetzarik gabe"
+    ],
+    "preisFuss": "Alemaniako prezioa. Beste herrialde batzuetan desberdina izan daiteke. Dendak prezio zehatza erakusten dizu erosi aurretik.",
+    "mehr": "Ohiko galderak eta kontaktua"
+  },
+  "support": {
+    "titel": "HourNoterako laguntza",
+    "beschreibung": "HourNoterako laguntza: erosketari, erabilerari eta segurtasun-kopiari buruzko ohiko galderak, eta harremanetarako datuak.",
+    "h1": "Laguntza",
+    "lead": "Hemen daude ohiko galderen erantzunak. Zurea falta bada, idatzi guri.",
+    "rolle": "Sortzailea · Sanus Consult",
+    "motivation": "Esperientziaz dakit zein gogaikarria den enpresek ematen dituzten paperezko orrien mende egotea. Batzuetan ez zegoen orririk, beste batzuetan nik bilatu behar izaten nituen lehenik. Horregatik ezagutzen ditut puntu ahulak lehen eskutik. Horregatik erabaki nuen HourNote sortzea.",
+    "email": "Posta elektronikoa",
+    "telefon": "Telefonoa",
+    "land": "Alemania",
+    "hinweis": "Errore bat badago, gailuaren modeloak, sistema eragilearen bertsioak eta noiz gertatzen den azaltzen duen deskribapen labur batek laguntzen digute. Ez bidali guri betetako ordu-orririk, mesedez.",
+    "faqTitel": "Ohiko galderak",
+    "faq": [
+      [
+        "Erosketa eta prezioa",
+        [
+          [
+            "Zenbat balio du HourNotek?",
+            "HourNotek 9,99 € balio du behin bakarrik. Behin ordaintzen duzu, eta gero bertsio osoa erabiltzen duzu beste gasturik gabe. Ez dago harpidetzarik. Aurretik aplikazioa doan proba dezakezu. Prezioa Alemaniarako da. Beste herrialde batzuetan desberdina izan daiteke, eta dendak erosi aurretik erakusten dizu."
+          ],
+          [
+            "Zer da doakoa?",
+            "Deskarga, lehen ordu-orria eta inprimatzeko ordu-orri huts bat. Lehen ordu-orriak aste bat hartzen du lantoki batean, sinadurekin eta PDFarekin."
+          ],
+          [
+            "Zer erabil dezaket erosi gabe?",
+            "Sartu duzun guztia ikusi, aldatu, partekatu, segurtasun-kopian gorde eta ezaba dezakezu beti. Txanda-plana, oporrak, estatistikak, gogorarazpenak, egutegia eta widgeta ere doakoak dira. Bertsio osoa behar duzu hurrengo ordu-orri bakoitzerako, aste bereko bigarren lantokirako barne, eta inprimatzeko beste ordu-orri hutsetarako."
+          ],
+          [
+            "Telefono berria dut. Berriro erosi behar dut?",
+            "Ez, denda berean kontu bera erabiltzen baduzu. Ireki «Ezarpenak» › «Bertsio osoa» eta ukitu «Leheneratu erosketa». Erosketak ezin dira Appletik Googlera edo alderantziz eraman."
+          ],
+          [
+            "Nola berreskuratzen dut dirua?",
+            "Dendak kudeatzen du erosketa; beraz, eskatu itzulketa Appleri reportaproblem.apple.com helbidean, edo zure Google Play kontuan. Horrek funtzionatzen ez badu, idatzi guri."
+          ]
+        ]
+      ],
+      [
+        "Ordu-orriak eta sinadura",
+        [
+          [
+            "Nola sinatzen du lantokiak?",
+            "Eman telefonoa une batez. Pertsonak izena sartzen du eta hatzarekin sinatzen du. Zure lantokiak paperean bakarrik sinatzen badu, inprimatu ordu-orria eta gero gorde artxiboan «Paperean sinatuta» aukerarekin."
+          ],
+          [
+            "Onartuko du nire enpresak telefonoan egindako sinadura?",
+            "Hori zure enpresaren esku dago; hobe da lehen lanaren aurretik galdetzea. Paperean sinatzea eskatzen badu, ordu-orri guztiak inprima ditzakezu."
+          ],
+          [
+            "Alda dezaket sinatutako ordu-orri bat?",
+            "Bai, «Egin aldaketak» aukerarekin. Sinatutako bertsioa gorde egiten da. Berri bat hasten duzu, eta bi aldeek berriro sinatu behar dute. Horrela, sinadura beti bat dator orriko orduekin."
+          ],
+          [
+            "Nola tratatzen ditu aplikazioak gaueko txandak eta atsedenak?",
+            "Amaiera hasiera baino lehenago badago, txandak gauerdia pasatzen du. Hasi zen egunean zenbatzen da. Atsedenak iraupen gisa edo orduekin sartzen dituzu, eta kendu egiten dira."
+          ],
+          [
+            "Aparteko orduak eta plusak kalkulatzen ditu aplikazioak?",
+            "Bai, zure kontratutik edo hitzarmen kolektibotik zuk zeuk sartzen dituzun balioekin. Aplikazioak ez du baliorik proposatzen edo egiaztatzen. Orduak zenbatzen ditu, ez dirua. Ezer ez da PDFan agertzen; laburpena zuretzat bakarrik da."
+          ],
+          [
+            "Atera dezaket paperezko ordu-orri baten argazkia?",
+            "Bai. Argazkia dagokion astean eta lantokian gordetzen duzu. Aplikazioak ez du irakurtzen. Sartu orduak zuk zeuk, batura eta hileko laburpena zuzenak izan daitezen."
+          ],
+          [
+            "Nola bidaltzen ditut ordu-orriak posta elektronikoz?",
+            "«Astea» › «Bidali posta elektronikoz» atalean. Aukeratu ordu-orriak eta hartzailea; bidali aurretik ikusten duzu zer doakion nori. Gero zure posta-programa irekitzen da; mezua zuk zeuk bidaltzen duzu. Gorde hartzaileak «Ezarpenak» › «Kontaktuak eta gogokoak» atalean."
+          ],
+          [
+            "Dena berriro sartu behar al dut astero?",
+            "Ez. Aplikazioak ohiko lekuak, txandak eta atsedenaldiak proposatzen dizkizu. Ez da ezer idazten proposamena ukitu arte. Markatu izar batekin «Kontaktuak eta gogokoak» atalean askotan erabiltzen duzuna, eta lehena agertuko da aukera guztietan."
+          ],
+          [
+            "Zein lanbidetarako da aplikazioa?",
+            "Leku desberdinetan orduak berretsarazi behar dituztenentzat. Aukeratu zure sektorea «Ezarpenak» atalean eta eremu egokiak aktibatuko dira. Eremu bakoitza banaka alda dezakezu."
+          ],
+          [
+            "Gorde dezaket aste tipiko bat?",
+            "Bai. Ireki ordu-orri bat eta ukitu «Gorde aste-eredu gisa». Orduak, atsedenak eta lantokiak bakarrik kopiatzen dira, inoiz ez sinadurak edo ordainagiriak. «Txanda-egutegia» › «Aste-ereduak» atalean astea berriro sartzen duzu. Orduak lan egindakotzat zenbatzen dira zuk egiaztatu ondoren bakarrik."
+          ],
+          [
+            "Nola ohartzen naiz ordu-orrian zerbait falta dela?",
+            "Ukitu «Egiaztatu astea» ordu-orrian. Falta diren datuak, gainjartzen diren orduak eta planarekiko aldeak zerrendatzen ditu. Zure enpresak eskatzen duena «Ezarpenak» › «Kontaktuak eta gogokoak» atalean sartzen duzu, enpresaren sarreran."
+          ]
+        ]
+      ],
+      [
+        "Txanda-plana eta denbora-erregistroa",
+        [
+          [
+            "Nola funtzionatzen du txanda-planak?",
+            "Ireki «Txanda-egutegia» hasierako orrian eta sartu zure txandak. «Kopiatu egunak» aukerarekin egunak, asteak edo eredu oso bat kopiatzen dituzu, nahi baduzu hainbat aldiz. Aplikazioak plana erabiltzen du ordu-orri berriak aldez aurretik betetzeko. Egun bat desberdin joan bada, aldatu."
+          ],
+          [
+            "Neurtu dezake aplikazioak nire lan-denbora lanean nagoen bitartean?",
+            "Bai, hasierako orriko «Erregistratu denbora» aukerarekin. Ukitu hasieran, atsedenetan eta amaieran. Denborak aurrera jarraitzen du aplikazioa itxi edo telefonoa berrabiarazi arren. Amaieran dena egiaztatzen duzu eta ordu-orrian sartzen duzu."
+          ],
+          [
+            "Nola jarraitzen ditut nire oporrak?",
+            "Ireki «Oporrak eta ordezko atsedena» «Txanda-egutegia» atalean eta sartu zure eskubidea. Aplikazioak geratzen dena kalkulatzen du. Eskubidea zure kontratuan aurkituko duzu; aplikazioak ez du bat ere proposatzen."
+          ],
+          [
+            "Nork ikusten du gaixotasun-egunak sartzen baditut?",
+            "Zuk bakarrik. Datua borondatezkoa da, eta ez da agertzen PDFan, widgetean edo egutegian."
+          ],
+          [
+            "Nola sartzen dira nire txandak telefonoko egutegian?",
+            "Aktibatu «Ezarpenak» › «Zure telefonoko egutegia» atalean eta aukeratu egutegi bat. Aplikazioan txanda bat aldatzen baduzu, hitzordua ere aldatzen da. Egutegian egindako aldaketak ez dira aplikaziora itzultzen. Zure egutegia kontu batekin sinkronizatzen bada, adibidez Apple edo Google kontuarekin, txandak han ere agertzen dira."
+          ],
+          [
+            "Badago widgetik?",
+            "Bai, iPhonerako eta Androiderako. Eduki sakatuta hasierako pantaila eta aukeratu HourNote widgeten artean. Zure hurrengo txanda eta asteko orduak erakusten ditu. Zure hasierako pantaila ikusten duen edonork ere ikus dezake hori. Lantokia widgetean agertzen da zuk aktibatzen baduzu bakarrik."
+          ],
+          [
+            "Nire orduak taula gisa lor ditzaket?",
+            "Bai. Ireki «Estatistika» eta ukitu «Partekatu taula gisa». Taula Excel eta Numbers bezalako programetan irekitzen da, eta txanda guztiak ditu."
+          ]
+        ]
+      ],
+      [
+        "Datuak eta segurtasun-kopia",
+        [
+          [
+            "Nire datuak telefonoan geratzen dira?",
+            "Bai. Zure datuak telefonoan gordetzen dira eta ez zaizkigu bidaltzen. Ez dago konturik ezta gure zerbitzaririk ere; beraz, ezin ditugu ikusi. Zuk zeuk partekatzen, inprimatzen edo segurtasun-kopian gordetzen duzuna bakarrik ateratzen da. Zure telefonoak Appleren edo Googleren gailu-kopia erabiltzen badu, zure datuak hor sartuta egon daitezke."
+          ],
+          [
+            "Blokea dezaket aplikazioa?",
+            "Bai. «Ezarpenak» atalean, aktibatu Face ID, Touch ID, hatz-marka edo gailuaren kodea. Orduan, aplikazioak hori eskatzen du irekitzean eta etenaldi baten ondoren."
+          ],
+          [
+            "Nola egiten dut nire ordu-orrien segurtasun-kopia?",
+            "Ukitu «Egin datuen segurtasun-kopia» «Ezarpenak» atalean eta gorde fitxategia fidagarria zaizun leku batean. Fitxategia ez dago zifratuta, eta sinadurak eta argazkiak ere baditu. Kopia egitean pasahitz bat jartzen baduzu bakarrik dago babestuta."
+          ],
+          [
+            "Nola pasatzen naiz telefono berri batera?",
+            "Egin datuen segurtasun-kopia gailu zaharrean, eraman fitxategia berrira eta ukitu han «Leheneratu segurtasun-kopia» «Ezarpenak» atalean. Bertsio osoa baduzu, leheneratu han erosketa lehenik. Bestela, doako ordu-orria bakarrik itzuliko da."
+          ],
+          [
+            "Zer gertatzen da aplikazioa ezabatzen badut?",
+            "Zure datuak gailutik ere ezabatzen dira. Egin segurtasun-kopia bat lehenik."
+          ]
+        ]
+      ],
+      [
+        "Gailuak eta hizkuntzak",
+        [
+          [
+            "Zein gailutan dabil HourNote?",
+            "Sistema eragilearen 16. bertsioa edo berriagoa duten iPhone eta iPadetan, eta Android 8 edo berriagoa duten Android gailuetan."
+          ],
+          [
+            "Handiago jar dezaket testua?",
+            "Bai, zure gailuaren ezarpenetan, pantaila edo irisgarritasuna atalean. Aplikazioak tamaina horri jarraitzen dio."
+          ],
+          [
+            "Ez dut gogorarazpenik jasotzen. Zergatik?",
+            "Aktibatu «Ezarpenak» › «Abisuak» atalean eta baimendu aplikazioaren jakinarazpenak gailuaren ezarpenetan. Bateria-aurrezteak atzeratu egin ditzake."
+          ],
+          [
+            "Zein hizkuntzatan dago HourNote?",
+            "98 hizkuntzatan, webgune honetan dauden berberetan. PDFaren hizkuntza aplikazioarenetik bereizita aukeratzen duzu."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Zein lanbidetarako da aplikazioa?",
+      "Leku desberdinetan orduak berretsarazi behar dituztenentzat. Aukeratu zure sektorea «Ezarpenak» atalean eta eremu egokiak aktibatuko dira. Eremu bakoitza banaka alda dezakezu."
+    ],
+    "krank": [
+      "Nork ikusten du gaixotasun-egunak sartzen baditut?",
+      "Zuk bakarrik. Datua borondatezkoa da, eta ez da agertzen PDFan, widgetean edo egutegian."
+    ],
+    "widgetOrt": "Lantokia widgetean agertzen da zuk aktibatzen baduzu bakarrik."
+  },
+  "datenschutz": {
+    "titel": "HourNoteren pribatutasun-politika",
+    "beschreibung": "HourNote aplikazioaren eta webgune honen pribatutasun-politika.",
+    "h1": "Pribatutasun-politika",
+    "lead": "HourNote aplikaziorako eta webgune honetarako balio du."
+  },
+  "impressum": {
+    "titel": "HourNoteren lege-oharra",
+    "beschreibung": "HourNote aplikazioaren eta webgune honen lege-oharra.",
+    "h1": "Lege-oharra",
+    "lead": "HourNote aplikaziorako eta webgune honetarako balio du."
+  },
+  "agb": {
+    "titel": "HourNote: Baldintza orokorrak",
+    "beschreibung": "HourNote: Doako erabilera eta bertsio osoa, Erosketa eta ordainketa, Atzera egiteari buruzko argibideak, Atzera egiteko formularioaren eredua.",
+    "h1": "Baldintza orokorrak"
+  },
+  "webDatenschutz": {
+    "titel": "Webgune hau",
+    "absaetze": [
+      "Webgunea GitHub Pages-en dago, GitHub, Inc. enpresaren zerbitzu batean, 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, AEB. Orri bat irekitzen duzunean, GitHubek teknikoki beharrezkoak diren datuak tratatzen ditu bere erregistroetan, besteak beste zure IP helbidea, ordua, irekitako orria, nabigatzailea eta sistema eragilea.",
+      "Hori beharrezkoa da webgunea eskuragarri eta segurua izan dadin. Oinarri juridikoa horretan dugun interes legitimoa da (DBEOren 6. artikuluko 1. paragrafoaren f) letra). Ez dugu eraginik erregistro horien neurrian edo iraupenean. Datuak AEBetara transferitu daitezke. Informazio gehiago GitHuben pribatutasun-politikan (docs.github.com/site-policy).",
+      "Webguneak ez du cookierik jartzen, ez du bisitarik neurtzen eta ez du beste hornitzaileen letra-tiporik, irudirik edo scriptik kargatzen. Kanpoko orri baterako esteka bat ukitzen duzunean bakarrik aplikatzen dira orri horren arauak."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Estekak",
+    "absaetze": [
+      "Webgune honek beste hornitzaile batzuen orrietarako estekak ditu. Haien edukiaren arduradunak hornitzaile horiek dira. Estekak jartzean ez zen legez kontrako ezer nabarmentzen. Halakorik dagoela jakiten badugu, esteka kenduko dugu."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ez da orria aurkitu",
+    "text": "Orri hau ez dago edo jada ez dago.",
+    "link": "Hasierako orrira"
+  },
+  "storeApple": "Deskargatu HourNote App Storetik",
+  "storeGoogle": "Deskargatu HourNote Google Playtik"
+}

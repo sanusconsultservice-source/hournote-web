@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Informazzjoni skont § 5 DDG (l-Att Ġermaniż dwar is-Servizzi Diġitali)",
+      "absaetze": [
+        "{firma}\nSid: {inhaber}\n{strasse}\n{ort}\nIl-Ġermanja"
+      ]
+    },
+    {
+      "titel": "Kuntatt",
+      "absaetze": [
+        "Telefown: {telefon}\nEmail: {email}"
+      ]
+    },
+    {
+      "titel": "VAT",
+      "absaetze": [
+        "Numru ta’ identifikazzjoni tal-VAT skont § 27 a tal-Att Ġermaniż dwar il-VAT: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsabbli għall-kontenut skont § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Riżoluzzjoni ta’ tilwim tal-konsumatur",
+      "absaetze": [
+        "M’aħniex obbligati u lanqas lesti li nieħdu sehem fi proċedimenti għar-riżoluzzjoni tat-tilwim quddiem bord ta’ arbitraġġ tal-konsumatur."
+      ]
+    },
+    {
+      "titel": "Responsabbiltà għall-kontenut",
+      "absaetze": [
+        "Il-kontenut ta’ din l-app inħoloq bir-reqqa. Madankollu, ma nistgħux niggarantixxu li huwa korrett, sħiħ jew aġġornat.",
+        "{app} tgħinek tirreġistra u tgħodd is-sigħat tax-xogħol. L-app ma tiħux post parir legali jew dwar it-taxxa. Iċċekkja dak li daħħalt qabel tiffirma folja tas-sigħat jew tgħaddiha."
+      ]
+    },
+    {
+      "titel": "Drittijiet tal-awtur",
+      "absaetze": [
+        "It-testi, l-istampi u l-kodiċi tal-programm ta’ din l-app huma protetti mil-liġi Ġermaniża dwar id-drittijiet tal-awtur. L-ikkupjar, l-editjar u d-distribuzzjoni tagħhom lil hinn mil-limiti tal-liġi dwar id-drittijiet tal-awtur jeħtieġu l-kunsens bil-miktub tal-fornitur. Il-folji tas-sigħat tiegħek huma tiegħek u tista’ tużahom kif trid."
+      ]
+    },
+    {
+      "titel": "L-aħħar aġġornament",
+      "absaetze": [
+        "Diċembru 2026. Jekk il-verżjonijiet lingwistiċi jvarjaw, tapplika l-verżjoni Ġermaniża sakemm il-liġi mandatorja ma tgħidx mod ieħor."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Fil-qosor",
+      "absaetze": [
+        "{app} taħżen il-folji tas-sigħat tiegħek fuq l-apparat tiegħek. M’hemm l-ebda kont u aħna ma nħaddmu l-ebda server għall-app. Ma nistgħux naraw dak li ddaħħal.",
+        "Jingħadda biss dak li taqsam, tipprinta jew tagħmel kopja ta’ riżerva tiegħu int stess. L-app ma fihiex reklamar u lanqas analitika."
+      ]
+    },
+    {
+      "titel": "Kontrollur",
+      "absaetze": [
+        "{firma}\nSid: {inhaber}\n{strasse}\n{ort}\nIl-Ġermanja\nTelefown: {telefon}\nEmail: {email}",
+        "Aħna responsabbli għall-ipproċessar li nwettqu aħna stess, pereżempju meta tibagħtilna email. Dak li ddaħħal fl-app huwa f’idejk biss."
+      ]
+    },
+    {
+      "titel": "Liema data hemm fl-app",
+      "absaetze": [
+        "L-app taħżen biss dak li ddaħħal. Id-dettalji kollha huma volontarji. Għal folja tas-sigħat għandek bżonn tal-inqas isem, post tax-xogħol u sigħat tax-xogħol.",
+        "Profil: isem, titlu tax-xogħol, kumpanija, numru tat-telefown, numru tal-persunal u pjanċa tal-vettura.",
+        "Postijiet tax-xogħol: isem, indirizz, numru tat-telefown, dipartiment jew ċentru tal-ispejjeż, persuna ta’ kuntatt u l-pożizzjoni tagħha, żona tal-ħin u distanza.",
+        "Folji tas-sigħat: data, bidu, tmiem u waqfiet, isem ix-xift, noti u l-kaxxi li tixgħel, bħal distanza tal-ivvjaġġar, ħin tal-ivvjaġġar, ħin on call, kompitu, xogħol magħmul u materjali.",
+        "Skeda tax-xiftijiet u vaganzi: xiftijiet ippjanati b’ħinijiet u post tax-xogħol, jiem liberi, vaganzi, ħin liberu minflok sahra, tipi ta’ assenza tiegħek, id-dritt għall-vaganzi tiegħek u n-noti tiegħek dwarhom. Dan jinkludi wkoll mudelli tal-ġimgħa ssejvjati.",
+        "Jiem ta’ mard biss jekk iddaħħalhom. Dawn huma dettalji dwar saħħtek. Iservu biss għall-ħarsa ġenerali tiegħek u ma jidhrux fil-PDF, fil-widget, fin-notifiki jew fil-kalendarju tat-telefown tiegħek.",
+        "Kuntatti: isem, rwol, numru tat-telefown u indirizz tal-email ta’ min iħaddem, ta’ persuni ta’ kuntatt u ta’ riċevituri, flimkien ma’ dipartimenti u skadenzi għas-sottomissjoni. Għal min iħaddem, ukoll in-numru tal-persunal, id-dipartiment u l-impjieg tiegħek u liema dettalji jitlob fuq il-folja tas-sigħat.",
+        "Reġistrazzjoni tal-ħin u tibgħat: il-bidu u l-waqfiet ta’ reġistrazzjoni għaddejja, u meta bgħatt liema folja tas-sigħat lil liema indirizz.",
+        "Spejjeż u ritratti: data, skop, ammont u munita ta’ spiża, ritratti ta’ rċevuti, tax-xogħol tiegħek u ta’ folji tas-sigħat tal-karta, u d-deskrizzjonijiet tiegħek.",
+        "Tim: l-ismijiet u s-sigħat tax-xogħol tan-nies li tpoġġi fuq folja tas-sigħat komuni.",
+        "Dettalji tal-kuntratt: sigħat tal-kuntratt, żidiet u festi pubbliċi, jekk iddaħħalhom. L-app tużahom biss biex tikkalkula l-ħarsa ġenerali tiegħek. Ma jidhrux fil-PDF.",
+        "Firem b’isem, rwol u data.",
+        "Ħarsa lejn ix-xahar: is-sigħat li ddaħħal mill-karta tal-paga tiegħek.",
+        "Settings: pereżempju lingwa, dehra, industrija, xiftijiet u l-ħin għat-tfakkiriet."
+      ]
+    },
+    {
+      "titel": "Ħażna fuq l-apparat tiegħek",
+      "absaetze": [
+        "Dak kollu li ddaħħal jinżamm fil-ħażna protetta tal-app fuq l-apparat tiegħek. L-app ma tibagħtu la lilna u lanqas lil terzi. Taħdem mingħajr l-internet; ix-xiri biss jeħtieġ konnessjoni.",
+        "L-aċċess għal din il-ħażna huwa meħtieġ biex l-app tagħmel dak li titlobha (§ 25 (2) nru 2 TDDDG).",
+        "Jekk tuża l-kopja ta’ riżerva tal-apparat tas-sistema operattiva tiegħek, bħall-kopja ta’ riżerva iCloud ta’ Apple jew il-kopja ta’ riżerva fil-kont Google tiegħek, id-data tal-app tista’ tkun inkluża bħal dik ta’ apps oħra. Tiddeċiedi fis-settings tal-apparat tiegħek jekk din il-kopja ta’ riżerva ssirx. Japplikaw it-termini ta’ Apple jew Google. Aħna m’għandniex aċċess għaliha.",
+        "L-app m’għandhiex password tagħha. Jekk jogħġbok ipproteġi l-apparat tiegħek b’lokk tal-iskrin."
+      ]
+    },
+    {
+      "titel": "Firem",
+      "absaetze": [
+        "Il-firem jinħażnu bħala linji mpinġija biex jidhru fuq il-folja tas-sigħat. L-app ma tirreġistrax pressjoni jew veloċità. Ma tqabbilx firem u ma tidentifika lil ħadd permezz tagħhom.",
+        "Kull firma tappartjeni għal folja tas-sigħat waħda biss. L-app ma toffrihiex għal xi waħda oħra."
+      ]
+    },
+    {
+      "titel": "Kamera u ritratti",
+      "absaetze": [
+        "Ritratt jidħol fl-app biss jekk tieħdu jew tagħżlu int stess. Għal dan l-app tiftaħ il-kamera jew l-għażla tar-ritratti tal-apparat tiegħek. Ma tfittixx fir-ritratti tiegħek u tara biss ir-ritratt li tagħżel.",
+        "Qabel tissejvja, l-app iċċekken ir-ritratt u toħolqu mill-ġdid. Il-post u dettalji żejda oħra miżjuda mill-kamera jitneħħew. L-app ma taqra xejn mir-ritratt, lanqas ħinijiet jew ammonti, u ma tidentifikax nies.",
+        "Ir-ritratti jinżammu fil-ħażna tal-app. Jekk tħassar ritratt, spiża jew il-folja tas-sigħat, l-app tħassar ukoll ir-ritratt li jappartjeni għaliha. L-oriġinal fil-librerija tar-ritratti tiegħek ma jintmessx."
+      ]
+    },
+    {
+      "titel": "Dettalji dwar nies oħra",
+      "absaetze": [
+        "Folja tas-sigħat jista’ jkun fiha dettalji dwar oħrajn, bħall-isem, ir-rwol u l-firma tal-persuna li tikkonferma s-sigħat tiegħek. Daħħal biss dak li teħtieġ il-folja tas-sigħat. Int responsabbli għal dawn id-dettalji, u għal użu professjonali possibbilment il-kumpanija tiegħek ukoll.",
+        "Issejvja biss kuntatti li għandek bżonn għall-folji tas-sigħat tiegħek, idealment indirizzi tax-xogħol.",
+        "Jekk iżżomm folja tas-sigħat għal tim, fiha l-ismijiet u s-sigħat tax-xogħol tal-kollegi tiegħek. Iċċekkja minn qabel mal-kumpanija tiegħek li tista’ tagħmel dan, u għaddi l-folja tas-sigħat biss lil dawk li hija maħsuba għalihom.",
+        "Tiħux ritratti ta’ ħadd mingħajr il-kunsens tiegħu jew ta’ xi ħaġa kunfidenzjali, bħal dokumenti tal-klijenti jew żoni fejn ir-ritratti huma pprojbiti.",
+        "Iddaħħalx dettalji dwar pazjenti, residenti jew klijenti li ma jappartjenux fuq folja tas-sigħat."
+      ]
+    },
+    {
+      "titel": "Meta taqsam, tipprinta jew tagħmel kopja ta’ riżerva",
+      "absaetze": [
+        "Meta taqsam, l-app tgħaddi l-PDF lest lill-app li tagħżel, pereżempju app tal-email jew WhatsApp. Meta tipprinta, imur għand is-servizz tal-ipprintjar tal-apparat tiegħek. Minn hemm ’il quddiem japplikaw it-termini ta’ dak il-fornitur u tar-riċevitur.",
+        "Meta tibgħat bl-email, l-app tiftaħ il-programm tal-email tiegħek b’riċevitur, suġġett, test u PDF. Trid tibgħatha int stess. L-app m’għandhiex aċċess għall-kaxxa postali tiegħek u ma taqra l-ebda email.",
+        "Il-kopja għall-post tax-xogħol ma fihiex distanza tal-ivvjaġġar, ħin barra mid-dar, numru tal-persunal, pjanċa tal-vettura, spejjeż jew ritratti. Il-kopja għall-kumpanija tiegħek tinkludihom. Jekk hemm tim fuq il-folja tas-sigħat, iż-żewġ kopji fihom l-ismijiet u s-sigħat tax-xogħol tiegħu.",
+        "“Agħmel kopja ta’ riżerva” joħloq fajl b’dak kollu li daħħalt, bil-firem u bir-ritratti. Mhuwiex kriptat. Żommu f’post li tafda. Huwa protett biss jekk tissettja password meta tagħmel il-kopja ta’ riżerva.",
+        "“Esporta s-sigħat għal {lohnApp}” joħloq fajl għall-app tagħna biex tiċċekkja l-paga. Għal kull xift fih id-data, il-ħinijiet, il-waqfiet, l-isem tax-xift, il-post tax-xogħol, iż-żona tal-ħin u l-kumpanija, flimkien ma’ identifikatur magħmul minn karattri bla tifsira li bih l-app l-oħra tagħraf ix-xift. Ismek, il-firem, ir-ritratti, in-noti u d-dettalji tat-tim mhumiex inklużi. Lanqas dan il-fajl mhuwiex kriptat. Int tiddeċiedi fejn imur."
+      ]
+    },
+    {
+      "titel": "Permessi u notifiki",
+      "absaetze": [
+        "L-app titlob permess biex tibgħat notifiki biss meta tixgħel tfakkira. L-apparat tiegħek jiskeda t-tfakkiriet waħdu, mingħajr server. In-notifika tista’ turi x-xift, il-ħin, il-post tax-xogħol u min iħaddem. Skont is-settings tal-apparat tiegħek dan jidher fuq l-iskrin imsakkar.",
+        "L-app tuża l-kamera u r-ritratti biss meta żżid ritratt. Skont l-apparat tiegħek, tintalab permess biex tintuża l-kamera. L-app ma taċċessax il-post fejn tinsab, il-mikrofonu tiegħek jew il-ktieb tal-indirizzi tal-apparat tiegħek.",
+        "Jekk tixgħel dan, l-app tinfetaħ biss b’Face ID, Touch ID, marka tas-saba’ jew il-kodiċi tal-apparat tiegħek. Il-kontroll isir mis-sistema operattiva. L-app issir taf biss jekk għaddiex u ma tirċievi l-ebda data tal-wiċċ jew tal-marki tas-swaba’.",
+        "Kalendarju: l-app titlob aċċess għall-kalendarju tiegħek biss jekk tixgħel dan. Iddaħħal ix-xiftijiet tiegħek hemm u tbiddel jew tħassar biss avvenimenti li ħolqot hi stess. Il-post tax-xogħol u l-vaganzi jiżdiedu biss jekk tagħżel hekk. Ma tevalwax avvenimenti oħra u ma tibgħathom imkien. Jekk il-kalendarju jappartjeni għal kont, pereżempju ma’ Apple, Google jew il-kumpanija tiegħek, l-apparat tiegħek jittrasferixxi x-xiftijiet hemm ukoll. Kull min jista’ jara dak il-kalendarju mbagħad jista’ jarahom ukoll.",
+        "Widget: jekk tpoġġih fuq l-iskrin ewlieni tiegħek, ix-xift li jmiss, is-sigħat tal-ġimgħa u reġistrazzjoni tal-ħin għaddejja jidhru hemm b’mod miftuħ, anke meta l-app tkun imsakkra. Juri l-post tax-xogħol biss jekk tixgħel dan."
+      ]
+    },
+    {
+      "titel": "L-ebda reklamar, l-ebda traċċar",
+      "absaetze": [
+        "L-app ma fihiex reklamar, analitika jew identifikaturi li jistgħu jintużaw biex jagħrfuk. Ma noħolqu l-ebda profil u ma nieħdu l-ebda deċiżjoni awtomatizzata."
+      ]
+    },
+    {
+      "titel": "App Store u Google Play",
+      "absaetze": [
+        "Tikseb l-app mill-App Store ta’ Apple jew minn Google Play. Meta tniżżel, tħallas u taġġorna, l-operatur tal-ħanut jipproċessa data bħall-kont tal-klijent, id-dettalji tal-ħlas u l-ħin. L-operatur huwa responsabbli għal dan. Japplikaw il-politiki tal-privatezza ta’ Apple (apple.com/legal/privacy) u Google (policies.google.com/privacy).",
+        "L-operaturi jagħtuna rapporti tal-bejgħ, u nistgħu naraw dettalji ta’ ordnijiet individwali bħan-numru tal-ordni, il-ħin, l-ammont u l-pajjiż, pereżempju biex nittrattaw rifużjoni. Ma nirċevux dettalji tal-ħlas bħal numri ta’ kont jew kards. Il-bażijiet legali huma l-Artikolu 6(1)(b) GDPR (kuntratt) u (c) GDPR (obbligi tat-taxxa).",
+        "Jekk ippermettejt lill-apparat tiegħek jaqsam data dijanjostika mal-iżviluppaturi tal-apps, Apple u Google jipprovdulna rapporti dwar ħsarat tal-app. Fihom dettalji tekniċi bħall-mudell tal-apparat u l-verżjoni tas-sistema operattiva, iżda l-ebda folja tas-sigħat. Il-bażi legali hija l-interess leġittimu tagħna f’app li taħdem sew (l-Artikolu 6(1)(f) GDPR). Tista’ titfi dan fis-settings tal-apparat tiegħek meta trid.",
+        "Jekk tagħti klassifikazzjoni lill-app, tissottometti r-reċensjoni tiegħek lil Apple jew Google. It-tieqa għal dan tista’ tidher waħedha darba, meta tiftaħ l-arkivju aktar tard. Tista’ titfi dan fis-settings. L-app ma ssirx taf jekk lestejtx ir-reċensjoni. Nistgħu naqraw u nirrispondu reċensjonijiet ippubblikati bħal kulħadd."
+      ]
+    },
+    {
+      "titel": "Xiri fl-app",
+      "absaetze": [
+        "L-ewwel folja tas-sigħat fl-app u folja tas-sigħat vojta waħda biex tipprinta huma bla ħlas. Tixtri l-verżjoni sħiħa mill-App Store jew minn Google Play. L-app titlob hemm il-prezz u jekk xtrajtx il-verżjoni sħiħa. Din it-talba ssir bejn l-apparat tiegħek u Apple jew Google, mhux permezz ta’ server tagħna. Il-folji tas-sigħat tiegħek ma jintbagħtux.",
+        "Fuq l-apparat tiegħek, l-app tiftakar jekk il-verżjoni sħiħa nxtratx u jekk il-folja tas-sigħat bla ħlas u l-folja tas-sigħat vojta bla ħlas intużawx. Dan jinżamm anke jekk tħassar id-data kollha, biex ix-xirja tiegħek ma tintilifx. In-nota dwar ix-xirja tisparixxi meta tneħħi l-app. In-nota li l-folji tas-sigħat bla ħlas intużaw tibqa’ fuq l-apparat anke jekk tneħħi l-app: fil-Keychain fuq iPhone, għand is-servizzi ta’ Google Play fuq Android. Inkella jerġgħu jkunu bla ħlas wara kull installazzjoni mill-ġdid. Din in-nota ma fiha l-ebda informazzjoni dwarek, u aħna ma nirċevuhiex. Dan l-aċċess huwa meħtieġ biex l-app tagħmel dak li tridha tagħmel (§ 25 (2) nru 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Meta tiktbilna",
+      "absaetze": [
+        "Jekk tibagħtilna email, nipproċessaw l-indirizz tiegħek u l-kontenut biex nirrispondu. Il-bażi legali hija l-Artikolu 6(1)(b) GDPR jekk tikkonċerna x-xirja tiegħek, inkella l-Artikolu 6(1)(f) GDPR. L-interess leġittimu tagħna huwa li nirrispondu l-mistoqsijiet u ntejbu l-app.",
+        "Jekk tiftaħ l-email minn ġewwa l-app, il-verżjoni tal-app, il-mudell tal-apparat, is-sistema operattiva u l-lingwa jkunu diġà mimlija. Jekk tirtira minn xirja, minflok ikun fiha ismek u, jekk tagħtih, in-numru tal-ordni. Tara kollox minn qabel u tibgħat l-email int stess.",
+        "Il-kaxxa postali tagħna hija ospitata minn Google (Gmail). Id-data tista’ tiġi ttrasferita lejn l-Istati Uniti. Id-dettalji jinsabu fil-politika tal-privatezza ta’ Google (policies.google.com/privacy).",
+        "Inħassru l-messaġġi hekk kif ma jkollniex bżonnhom aktar u ma japplika l-ebda perjodu legali ta’ żamma. Jekk jogħġbok tibgħatilniex folji tas-sigħat mimlija."
+      ]
+    },
+    {
+      "titel": "Kemm iddum tinżamm id-data",
+      "absaetze": [
+        "Dak li ddaħħal jibqa’ fuq l-apparat sakemm tħassru. Tista’ tħassar folji tas-sigħat, postijiet tax-xogħol u xiftijiet individwali, jew id-data kollha f’daqqa taħt “Settings”. Jekk tneħħi l-app, id-data tagħha titħassar mill-apparat ukoll. Tibqa’ biss in-nota dwar il-folji tas-sigħat bla ħlas, ara “Xiri fl-app”.",
+        "Dan ma jaffettwax kopji li għamilt qabel: PDFs maqsuma, emails mibgħuta, fajls ta’ kopja ta’ riżerva u kopji ta’ riżerva tal-apparat. L-app tħassar ix-xiftijiet mill-kalendarju tat-telefown tiegħek meta titfi l-kalendarju fl-app jew tħassar id-data kollha. Jekk tneħħi biss l-app, jibqgħu fil-kalendarju."
+      ]
+    },
+    {
+      "titel": "Id-drittijiet tiegħek",
+      "absaetze": [
+        "Għandek id-dritt ta’ aċċess (l-Artikolu 15 GDPR), rettifika (l-Artikolu 16), tħassir (l-Artikolu 17), restrizzjoni tal-ipproċessar (l-Artikolu 18) u portabbiltà tad-data (l-Artikolu 20).",
+        "Dawn id-drittijiet għal dak li ddaħħal fl-app teżerċitahom direttament int stess: tarah, tbiddlu, tagħmel kopja ta’ riżerva tiegħu u tħassru fuq l-apparat tiegħek. Ma nistgħux ngħinu f’dan għax ma għandniehx. Għall-bqija kollha, messaġġ informali lil {email} huwa biżżejjed."
+      ]
+    },
+    {
+      "titel": "Dritt ta’ oġġezzjoni",
+      "absaetze": [
+        "Jekk nipproċessaw data abbażi ta’ interess leġittimu (l-Artikolu 6(1)(f) GDPR), tista’ toġġezzjona meta trid għal raġunijiet relatati mas-sitwazzjoni partikolari tiegħek (l-Artikolu 21 GDPR). Messaġġ informali lil {email} huwa biżżejjed."
+      ]
+    },
+    {
+      "titel": "Dritt li tressaq ilment",
+      "absaetze": [
+        "Tista’ tressaq ilment quddiem awtorità tal-protezzjoni tad-data, pereżempju fejn tgħix jew taħdem. L-awtorità responsabbli għalina hija l-Kummissarju tal-Istat għall-Protezzjoni tad-Data u l-Libertà tal-Informazzjoni ta’ Rhineland-Palatinate, il-Ġermanja."
+      ]
+    },
+    {
+      "titel": "Bidliet",
+      "absaetze": [
+        "Naġġornaw din il-politika meta tinbidel l-app jew il-liġi. Il-verżjoni attwali dejjem issibha hawn fl-app.",
+        "L-aħħar aġġornament: Diċembru 2026. Jekk il-verżjonijiet lingwistiċi jvarjaw, tapplika l-verżjoni Ġermaniża sakemm il-liġi mandatorja ma tgħidx mod ieħor."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Kamp ta’ applikazzjoni u fornitur",
+      "absaetze": [
+        "Dawn it-termini japplikaw għall-app {app} u għax-xiri tal-verżjoni sħiħa. Il-fornitur huwa:",
+        "{firma}\nSid: {inhaber}\n{strasse}\n{ort}\nIl-Ġermanja\nTelefown: {telefon}\nEmail: {email}",
+        "Tniżżel l-app mill-App Store ta’ Apple jew minn Google Play. Japplikaw ukoll it-termini tal-ħanut stess, u għall-App Store il-ftehim ta’ liċenzja standard ta’ Apple għall-apps. Id-drittijiet legali tiegħek bħala konsumatur jibqgħu mhux affettwati f’kull każ."
+      ]
+    },
+    {
+      "titel": "X’tagħmel l-app",
+      "absaetze": [
+        "B’{app} tirreġistra s-sigħat tax-xogħol, tikseb konferma tagħhom u tgħaddihom bħala PDF. L-app tikkalkula b’dak li ddaħħal. Iċċekkja d-dettalji tiegħek qabel tiffirma jew tgħaddi folja tas-sigħat.",
+        "Il-kumpanija tiegħek u l-post tax-xogħol tiegħek jiddeċiedu huma stess jekk jaċċettawx firma fuq telefown. L-app ma tiħux post parir legali jew dwar it-taxxa."
+      ]
+    },
+    {
+      "titel": "Użu bla ħlas u verżjoni sħiħa",
+      "absaetze": [
+        "Folja tas-sigħat waħda, jiġifieri ġimgħa waħda f’post tax-xogħol wieħed, u folja vojta waħda biex tipprinta huma bla ħlas. Dejjem tista’ tara, tbiddel, taqsam, tagħmel kopja ta’ riżerva u tħassar dak li daħħalt.",
+        "Il-verżjoni sħiħa hija xirja ta’ darba, mhux abbonament. Tippermettilek toħloq kemm trid folji tas-sigħat u tipprinta kemm trid folji vojta. Tapplika għall-kont tal-ħanut li xtrajtha bih. Ma tistax tiġi ttrasferita bejn Apple u Google."
+      ]
+    },
+    {
+      "titel": "Xiri u ħlas",
+      "absaetze": [
+        "Il-ħanut jurik il-prezz bit-taxxi inklużi qabel ma tixtri. Il-kuntratt jiġi konkluż meta tikkonferma x-xirja fil-ħanut u l-ħanut jaċċettaha. Tħallas permezz tal-kont tal-ħanut tiegħek u minn hemm tirċievi wkoll l-irċevuta.",
+        "Fl-App Store, Apple taġixxi bħala aġent għall-bejgħ. Jekk tixtri fuq Google Play fiż-Żona Ekonomika Ewropea, it-termini ta’ Google jgħidu li tikkonkludi l-kuntratt tax-xiri ma’ Google Commerce Limited.",
+        "Il-verżjoni sħiħa tinfetaħ immedjatament wara x-xirja."
+      ]
+    },
+    {
+      "titel": "Struzzjonijiet dwar l-irtirar",
+      "absaetze": [
+        "Dritt ta’ rtirar",
+        "Għandek id-dritt li tirtira minn dan il-kuntratt fi żmien 14-il jum mingħajr ma tagħti l-ebda raġuni. Il-perjodu ta’ rtirar jiskadi wara 14-il jum mill-jum tal-konklużjoni tal-kuntratt.",
+        "Biex teżerċita d-dritt ta’ rtirar, trid tinfurmana ({firma}, {inhaber}, {strasse}, {ort}, il-Ġermanja, telefown: {telefon}, email: {email}) bid-deċiżjoni tiegħek li tirtira minn dan il-kuntratt permezz ta’ dikjarazzjoni inekwivoka (eż. ittra mibgħuta bil-posta jew email). Tista’ tuża l-formola mudell ta’ rtirar mehmuża, iżda mhux obbligatorju.",
+        "Tista’ wkoll teżerċita d-dritt ta’ rtirar tiegħek online fl-app taħt “{einstellungen}” › “{widerruf}”. Jekk tuża din il-funzjoni online, nibagħtulek mingħajr dewmien, fuq mezz durabbli (eż. bl-email), konferma li rċevejnieha, inkluż il-kontenut tad-dikjarazzjoni ta’ rtirar u d-data u l-ħin li fihom waslet.",
+        "Biex tirrispetta l-iskadenza għall-irtirar, huwa biżżejjed li tibgħat il-komunikazzjoni tiegħek dwar l-eżerċizzju tad-dritt ta’ rtirar qabel ma jkun skada l-perjodu ta’ rtirar.",
+        "Effetti tal-irtirar",
+        "Jekk tirtira minn dan il-kuntratt, aħna nirrimborżawlek il-pagamenti kollha li rċevejna mingħandek mingħajr dewmien żejjed u fi kwalunkwe każ mhux aktar tard minn 14-il jum mill-jum li fih niġu infurmati bid-deċiżjoni tiegħek li tirtira minn dan il-kuntratt. Inwettqu dan ir-rimborż bl-istess mezz ta’ ħlas li tkun użajt għat-tranżazzjoni inizjali, sakemm ma tkunx qbilt espressament mod ieħor; fi kwalunkwe każ, ma tħallas l-ebda tariffa minħabba dan ir-rimborż."
+      ]
+    },
+    {
+      "titel": "Irtirar ma’ Apple u Google",
+      "absaetze": [
+        "Ħallast permezz tal-ħanut, għalhekk ir-rifużjoni wkoll tgħaddi minnu. L-aktar malajr hu jekk titlob ir-rifużjoni hemm ukoll: ma’ Apple fuq reportaproblem.apple.com, ma’ Google fil-kont Google Play tiegħek. Jekk dan ma jaħdimx, iktbilna u nieħdu ħsiebha aħna."
+      ]
+    },
+    {
+      "titel": "Formola mudell ta’ rtirar",
+      "absaetze": [
+        "Imla u rritorna din il-formola biss jekk tixtieq tirtira mill-kuntratt.",
+        "Lil {firma}, {inhaber}, {strasse}, {ort}, il-Ġermanja, email: {email}\nJien/Aħna (*) b’dan navża/navżaw (*) li nirtira/nirtiraw (*) mill-kuntratt tiegħi/tagħna (*) tal-bejgħ tal-oġġetti li ġejjin (*)/għall-forniment tas-servizz li ġej (*)\nOrdnat fi (*)/riċevut fi (*)\nIsem il-konsumatur(i)\nIndirizz tal-konsumatur(i)\nFirma tal-konsumatur(i) (biss jekk din il-formola tintbagħat fuq il-karta)\nData",
+        "(*) Ħassar fejn ma japplikax."
+      ]
+    },
+    {
+      "titel": "Dritt tal-użu",
+      "absaetze": [
+        "Tista’ tuża l-app fuq l-apparati tiegħek privatament u għax-xogħol. Tista’ tikkupjaha, timmodifikaha jew terġa’ tbigħha biss fejn tippermetti l-liġi. Il-folji tas-sigħat tiegħek huma tiegħek."
+      ]
+    },
+    {
+      "titel": "Aġġornamenti u difetti",
+      "absaetze": [
+        "Nipprovdu l-aġġornamenti meħtieġa biex l-app taħdem kif miftiehem u tibqa’ sigura. Installahom hekk kif ikunu fil-ħanut. Jekk l-app ikollha difett, japplikaw id-drittijiet legali tiegħek. F’dak il-każ jekk jogħġbok iktbilna fuq {email}."
+      ]
+    },
+    {
+      "titel": "Id-data tiegħek",
+      "absaetze": [
+        "Dak li ddaħħal qiegħed fuq l-apparat tiegħek, mhux għandna. Għalhekk ma nistgħux nirrestawrawh. Agħmel kopja ta’ riżerva tiegħu regolarment b’“{sichern}” u żomm il-folji tas-sigħat tiegħek sakemm ikollok bżonnhom."
+      ]
+    },
+    {
+      "titel": "Responsabbiltà",
+      "absaetze": [
+        "Aħna responsabbli mingħajr limitazzjoni għal intenzjoni u negliġenza gravi, għal ħsara lill-ħajja, lill-ġisem jew lis-saħħa, skont l-Att Ġermaniż dwar ir-Responsabbiltà għall-Prodotti u sa fejn tajna garanzija.",
+        "F’każijiet ta’ negliġenza sempliċi aħna responsabbli biss jekk niksru dmir li mingħajru l-kuntratt ma jistax jiġi sodisfatt u li tista’ sserraħ fuqu. Ir-responsabbiltà mbagħad hija limitata għall-ħsara li hija tipika u prevedibbli għal dan it-tip ta’ kuntratt. Inkella m’aħniex responsabbli għal negliġenza sempliċi."
+      ]
+    },
+    {
+      "titel": "Bidliet",
+      "absaetze": [
+        "Jekk nibdlu dawn it-termini, il-verżjoni l-ġdida tapplika għal xirjiet aktar tard. Għal xirja li diġà għamilt, jibqgħu japplikaw it-termini li kienu fis-seħħ dak iż-żmien."
+      ]
+    },
+    {
+      "titel": "Liġi u tilwim",
+      "absaetze": [
+        "Tapplika l-liġi Ġermaniża, bl-esklużjoni tal-Konvenzjoni tan-Nazzjonijiet Uniti dwar Kuntratti għall-Bejgħ Internazzjonali ta’ Oġġetti. Jekk tgħix f’pajjiż ieħor, iżżomm il-protezzjoni li jagħtuk ir-regoli mandatorji ta’ dak il-pajjiż.",
+        "M’aħniex obbligati nieħdu sehem fi proċedimenti għar-riżoluzzjoni tat-tilwim quddiem bord ta’ arbitraġġ tal-konsumatur u ma niħdux sehem fihom."
+      ]
+    },
+    {
+      "titel": "L-aħħar aġġornament",
+      "absaetze": [
+        "Diċembru 2026. Jekk il-verżjonijiet lingwistiċi jvarjaw, tapplika l-verżjoni Ġermaniża sakemm il-liġi mandatorja ma tgħidx mod ieħor."
+      ]
+    }
+  ]
+}

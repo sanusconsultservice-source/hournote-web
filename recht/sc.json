@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Informatziones segundu su § 5 DDG (lege tedesca subra de sos servìtzios digitales)",
+      "absaetze": [
+        "{firma}\nTitulare: {inhaber}\n{strasse}\n{ort}\nGermània"
+      ]
+    },
+    {
+      "titel": "Cuntatu",
+      "absaetze": [
+        "Telèfonu: {telefon}\nE-mail: {email}"
+      ]
+    },
+    {
+      "titel": "IVA",
+      "absaetze": [
+        "Nùmeru de identificatzione IVA segundu su § 27 a de sa lege tedesca subra de s’IVA: {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsàbile de su cuntenutu segundu su § 18 par. 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Risolutzione de sas brigas cun sos consumidores",
+      "absaetze": [
+        "No semus ne obligados ne dispostos a leare parte a una protzedura de risolutzione de sas brigas in antis de un’organismu de cuntzìliu pro sos consumidores."
+      ]
+    },
+    {
+      "titel": "Responsabilidade pro su cuntenutu",
+      "absaetze": [
+        "Su cuntenutu de custa aplicatzione est istadu fatu cun contivìgiu. Ma non podimus garantire chi siat giustu, cumpletu e atualizadu.",
+        "{app} t’agiudat a registrare e summare sas oras de traballu. S’aplicatzione non sostituit unu cussìgiu legale o fiscale. Averìgua sos datos tuos in antis de firmare unu fògiu de oras o de lu dare a àtere."
+      ]
+    },
+    {
+      "titel": "Deretos de autore",
+      "absaetze": [
+        "Sos testos, sas immàgines e su còdighe de programma de custa aplicatzione sunt bardados dae su deretu de autore tedescu. Pro los copiare, modificare e distribuire foras de sos lìmites de su deretu de autore bi cheret su permissu iscritu de su frunidore. Sos fògios de oras tuos sunt tuos e los podes impreare comente boles."
+      ]
+    },
+    {
+      "titel": "Situatzione",
+      "absaetze": [
+        "Nadale 2026. Si sas versiones de limba sunt diferentes, balet sa versione tedesca, si una lege imperativa non narat àtera cosa."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "In curtzu",
+      "absaetze": [
+        "{app} sarvat sos fògios de oras tuos in su dispositivu tuo. Non b’at contu e non tenimus serbidore pro s’aplicatzione. Non podimus bìdere sos datos tuos.",
+        "Essit petzi su chi cumpartzis, imprentas o sarvas tue etotu. S’aplicatzione non cuntenet ne publitzidade ne anàlisi de s’impreu."
+      ]
+    },
+    {
+      "titel": "Responsàbile",
+      "absaetze": [
+        "{firma}\nTitulare: {inhaber}\n{strasse}\n{ort}\nGermània\nTelèfonu: {telefon}\nE-mail: {email}",
+        "Semus responsàbiles de sos tratamentos chi faghimus nois etotu, pro esempru cando nos imbias un’e-mail. Sos datos in s’aplicatzione sunt petzi in manos tuas."
+      ]
+    },
+    {
+      "titel": "Cales datos b’at in s’aplicatzione",
+      "absaetze": [
+        "S’aplicatzione sarvat petzi su chi insertas. Totu sos datos sunt voluntàrios. Pro unu fògiu de oras bi cherent a su mancu unu nùmene, unu logu de traballu e sas oras de traballu.",
+        "Profilu: nùmene, mestieri, impresa, nùmeru de telèfonu, nùmeru de matrìcula e targa.",
+        "Logos de traballu: nùmene, indiritzu, nùmeru de telèfonu, repartu o tzentru de costu, persone de cuntatu e funtzione sua, fusu oràriu e distàntzia.",
+        "Fògios de oras: data, incumintzu, fine e pàusas, nùmene de su turnu, notas e sos campos chi ativas, comente distàntzia, tempus de biàgiu, reperibilidade, cumanda, traballu fatu e materiale.",
+        "Pranu de sos turnos e fèrias: turnos in programa cun oras e logu de traballu, dies lìberas, vacàntzias, recùperu de oras, sas castas de ausèntzia tuas, su deretu a sas fèrias e sas notas tuas. B’at fintzas sas chidas tìpicas sarvadas.",
+        "Sas dies de maladia petzi si las insertas. Sunt datos subra de sa salude tua. Serbint petzi a su resumu tuo e no essint ne in su PDF ne in su widget, in sas notìficas o in su calendàriu de su telèfonu.",
+        "Cuntatos: nùmene, rolu, nùmeru de telèfonu e indiritzu e-mail de datores de traballu, persones de cuntatu e destinatàrios, e fintzas repartos e iscadèntzias de cunsigna. Pro sos datores de traballu, fintzas su nùmeru de matrìcula tuo, su repartu, sa cumanda e sos datos chi pedint in su fògiu de oras.",
+        "Registratzione de su tempus e imbiu: incumintzu e pàusas de una registratzione in cursu, e cando as imbiadu cale fògiu de oras a cale indiritzu.",
+        "Gastos e fotografias: data, iscopu, importu e moneda de unu gastu, fotografias de retzidas, de su traballu tuo e de fògios de oras de paperi, e sas didascalias tuas.",
+        "Iscuadra: nùmenes e oras de traballu de sas persones chi insertas in unu fògiu comunu.",
+        "Datos de su cuntratu: oras prevìdidas, magioratziones e dies de festa, si los insertas. S’aplicatzione los impreat petzi pro calculare su resumu tuo. No essint in su PDF.",
+        "Firmas cun nùmene, funtzione e data.",
+        "Resumu de su mese: sas oras chi insertas dae sa busta paga tua.",
+        "Optziones: pro esempru limba, aspetu, setore, turnos e s’ora de sos ammentos."
+      ]
+    },
+    {
+      "titel": "Sarvamentu in su dispositivu tuo",
+      "absaetze": [
+        "Totu sos datos sunt in s’ispàtziu bardadu de s’aplicatzione in su dispositivu tuo. S’aplicatzione no los imbiat ne a nois ne a àtere. Funtzionat sena internet; petzi sa còmpora tenet bisòngiu de una connessione.",
+        "S’atzessu a custu ispàtziu est netzessàriu pro chi s’aplicatzione fatzat su chi li pedis (§ 25 par. 2 n. 2 TDDDG).",
+        "Si impreas sa còpia de seguresa de su sistema tuo, comente sa còpia iCloud de Apple o sa de su contu Google tuo, sos datos de s’aplicatzione bi podent èssere inclùdidos comente sos de sas àteras aplicatziones. Detzides tue in sas optziones de su dispositivu si est ativa. Balent sas cunditziones de Apple o de Google. Nois no b’amus perunu atzessu.",
+        "S’aplicatzione non tenet una crae de intrada sua. Barda pro praghere su dispositivu tuo cun su blocu de s’ischermu."
+      ]
+    },
+    {
+      "titel": "Firmas",
+      "absaetze": [
+        "Sas firmas sunt sarvadas comente lìnias disinnadas pro chi essant in su fògiu de oras. S’aplicatzione non registrat ne pressione ne lestresa. Non cunfrontat sas firmas e non reconnoschet a nemos dae issas.",
+        "Ogni firma apartenet a unu fògiu de oras ebbia. S’aplicatzione no la proponet pro perunu àteru."
+      ]
+    },
+    {
+      "titel": "Fotocàmera e fotografias",
+      "absaetze": [
+        "Una fotografia intrat in s’aplicatzione petzi si l’iscatas o la sèberas tue etotu. Pro custu s’aplicatzione aberit sa fotocàmera o su sèberu de immàgines de su dispositivu tuo. Non chircat in sas fotografias tuas e bidet petzi s’immàgine chi sèberas.",
+        "In antis de la sarvare, s’aplicatzione mìnimat s’immàgine e la torrat a creare. Su logu e sos àteros datos annantos dae sa fotocàmera isparint. S’aplicatzione non leghet nudda dae s’immàgine, nemmancu oras o importos, e non reconnoschet a nemos.",
+        "Sas fotografias sunt in s’ispàtziu de s’aplicatzione. Si cantzellas una fotografia, unu gastu o su fògiu de oras, s’aplicatzione cantzellat fintzas s’immàgine currispondente. S’originale in sa galleria tua non benit tocadu."
+      ]
+    },
+    {
+      "titel": "Datos subra de àteras persones",
+      "absaetze": [
+        "Unu fògiu de oras podet cuntènnere datos subra de àteras persones, comente su nùmene, sa funtzione e sa firma de chie cunfirmat sas oras tuas. Inserta petzi su chi serbit a su fògiu. De custos datos ses responsàbile tue, e pro s’impreu professionale podet dare chi siat responsàbile fintzas s’impresa tua.",
+        "Sarva petzi sos cuntatos chi ti serbint pro sos fògios de oras, mègius cun indiritzos professionales.",
+        "Si mantenes unu fògiu de oras pro un’iscuadra, in intro b’at nùmenes e oras de traballu de sos collegas tuos. Craresche in antis cun s’impresa tua si lu podes fàghere, e dae su fògiu petzi a chie lu depet tènnere.",
+        "Non fotografes a nemos sena su permissu suo e nudda de cunfidentziale, comente documentos de clientes o logos in ue sas fotografias sunt proibidas.",
+        "No insertes datos subra de patzientes, residentes o clientes chi non serbint in unu fògiu de oras."
+      ]
+    },
+    {
+      "titel": "Cando cumpartzis, imprentas o sarvas",
+      "absaetze": [
+        "Cando cumpartzis, s’aplicatzione daet su PDF prontu a s’aplicatzione chi sèberas, pro esempru un’aplicatzione de posta o WhatsApp. Cando imprentas, andat a su servìtziu de imprenta de su dispositivu tuo. Dae tando balent sas cunditziones de cussu frunidore e de su destinatàriu.",
+        "Cando imbias cun s’e-mail, s’aplicatzione aberit su programma de posta tuo cun destinatàriu, ogetu, testu e PDF. Lu depes imbiare tue etotu. S’aplicatzione non tenet perunu atzessu a sa casella tua e non leghet peruna e-mail.",
+        "Sa còpia pro su logu de traballu non cuntenet distàntzia, tempus foras de domo, nùmeru de matrìcula, targa, gastos o fotografias. Sa còpia pro s’impresa tua los cuntenet. Si in su fògiu b’at un’iscuadra, sas duas còpias nde cuntenent sos nùmenes e sas oras de traballu.",
+        "“Faghe una còpia de sos datos” creat unu documentu cun totu sos datos, sas firmas e sas fotografias. No est tzifradu. Mantene·lu in unu logu de cunfiàntzia. Est bardadu petzi si pones una crae de intrada cando lu sarvas.",
+        "“Esporta sas oras pro {lohnApp}” creat unu documentu pro s’aplicatzione nostra chi averìguat sa paga. Pro ogni turnu cuntenet data, oras, pàusas, nùmene de su turnu, logu de traballu, fusu oràriu e impresa, e un’identificadore de caràteres sena significadu chi permitit a s’àtera aplicatzione de reconnòschere su turnu. Su nùmene tuo, sas firmas, sas fotografias, sas notas e sos datos de s’iscuadra non bi sunt. Nemmancu custu documentu est tzifradu. Detzides tue in ue andat."
+      ]
+    },
+    {
+      "titel": "Permissos e notìficas",
+      "absaetze": [
+        "S’aplicatzione pedit su permissu de imbiare notìficas petzi cando ativas un’ammentu. Su dispositivu programmat sos ammentos a solu, sena serbidore. Sa notìfica podet ammustrare su turnu, s’ora, su logu de traballu e su datore de traballu. Segundu sas optziones de su dispositivu, custu si bidet in s’ischermu de blocu.",
+        "S’aplicatzione impreat sa fotocàmera e sas fotografias petzi cando annanghes una fotografia. Segundu su dispositivu, t’at a èssere pedidu su permissu de impreare sa fotocàmera. S’aplicatzione no atzedet ne a su logu tuo, ne a su micròfonu, ne a sa rubrica de su dispositivu tuo.",
+        "Si l’ativas, s’aplicatzione s’aberit petzi cun Face ID, Touch ID, un’imprenta digitale o su còdighe de su dispositivu tuo. S’averiguatzione la faghet su sistema. S’aplicatzione ischit petzi si est andada bene e non retzit perunu datu de sa cara o de s’imprenta.",
+        "Calendàriu: s’aplicatzione pedit s’atzessu a su calendàriu tuo petzi si l’ativas. Bi insertat sos turnos tuos e càmbiat o cantzellat petzi sos eventos chi at creadu issa etotu. Su logu de traballu e sas fèrias s’annanghent petzi si lu boles. Non analizat sos àteros eventos e no los imbiat a perunu logu. Si su calendàriu apartenet a unu contu, pro esempru de Apple, de Google o de s’impresa tua, su dispositivu bi imbiat fintzas sos turnos. Chie podet bìdere cussu calendàriu tando bidet fintzas sos turnos.",
+        "Widget: si lu pones in s’ischermu printzipale, su turnu imbeniente tuo, sas oras de sa chida e una registratzione in cursu si bident in cue a craru, fintzas cando s’aplicatzione est blocada. Ammustrat su logu de traballu petzi si l’ativas."
+      ]
+    },
+    {
+      "titel": "Peruna publitzidade, peruna sighidura",
+      "absaetze": [
+        "S’aplicatzione non cuntenet ne publitzidade, ne anàlisi de s’impreu, ne identificadores chi permitint de ti reconnòschere. Non creamus profilos e non leamus detzisiones automatizadas."
+      ]
+    },
+    {
+      "titel": "App Store e Google Play",
+      "absaetze": [
+        "S’aplicatzione arribat dae s’App Store de Apple o dae Google Play. Cando iscàrrigas, pagas e atualizas, su gestore de sa butega tratat datos comente su contu de cliente tuo, sos datos de pagamentu e s’ora. De custu est responsàbile su gestore. Balent sas informativas de riservadesa de Apple (apple.com/legal/privacy) e de Google (policies.google.com/privacy).",
+        "Sos gestores nos daent raportos de sas bèndidas, e podimus bìdere datos de cumandas singulas comente nùmeru de cumanda, ora, importu e istadu, pro esempru pro unu rimborsu. Non retzimus datos de pagamentu comente nùmeros de contu o de carta. Sas bases giurìdicas sunt s’artìculu 6, paràgrafu 1, lìtera b) de su RGPD (cuntratu) e lìtera c) de su RGPD (òbligos fiscales).",
+        "Si as permìtidu a su dispositivu tuo de cumpartzire datos diagnòsticos cun sos isvilupadores, Apple e Google nos daent raportos de sos errores. Cuntenent datos tècnicos comente su modellu de su dispositivu e sa versione de su sistema, ma perunu fògiu de oras. Sa base giurìdica est s’interesse legìtimu nostru pro un’aplicatzione chi funtzionet bene (artìculu 6, paràgrafu 1, lìtera f) de su RGPD). Lu podes disativare cando boles in sas optziones de su dispositivu.",
+        "Si valutas s’aplicatzione, imbias sa valutatzione tua a Apple o a Google. Sa ventana pro custu podet essire a solu una borta, cando aberis prus a tardu s’archìviu. La podes disativare in sas optziones. S’aplicatzione no ischit si l’as acabada. Sas valutatziones publicadas las podimus lèghere e lis rispòndere comente totus."
+      ]
+    },
+    {
+      "titel": "Còmpora in s’aplicatzione",
+      "absaetze": [
+        "Su primu fògiu de oras in s’aplicatzione e unu fògiu bòidu de imprentare sunt de badas. Sa versione cumpleta la còmporas in s’App Store o in Google Play. S’aplicatzione in cue pregontat su prètziu e si as comporadu sa versione cumpleta. Custa rechesta colat intre su dispositivu tuo e Apple o Google, no in unu serbidore nostru. Sos fògios de oras tuos no sunt imbiados.",
+        "In su dispositivu tuo, s’aplicatzione s’ammentat si sa versione cumpleta est istada comporada e si su fògiu de oras de badas e su fògiu bòidu de badas sunt istados impreados. Custu abarrat fintzas si cantzellas totu sos datos, pro chi sa còmpora tua non si perdat. Sa nota subra de sa còmpora isparit cando bogas s’aplicatzione. Sa nota chi sos fògios de badas sunt istados impreados abarrat in su dispositivu fintzas si bogas s’aplicatzione: in su Keychain in iPhone, in sos servìtzios Google Play in Android. Si nono diant èssere torra de badas a pustis de ogni installatzione noa. Custa nota non cuntenet peruna informatzione subra de tie, e nois no la retzimus. Custu atzessu est netzessàriu pro chi s’aplicatzione fatzat su chi boles (§ 25 par. 2 n. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Cando nos iscries",
+      "absaetze": [
+        "Si nos imbias un’e-mail, tratamus s’indiritzu tuo e su cuntenutu pro rispòndere. Sa base giurìdica est s’artìculu 6, paràgrafu 1, lìtera b) de su RGPD si si tratat de sa còmpora tua, si nono s’artìculu 6, paràgrafu 1, lìtera f) de su RGPD. S’interesse legìtimu nostru est de rispòndere a sas pregontas e de megiorare s’aplicatzione.",
+        "Si aberis s’e-mail dae s’aplicatzione, sa versione de s’aplicatzione, su modellu de su dispositivu, su sistema e sa limba bi sunt giai iscritos. Si retzedis dae una còmpora, b’at imbetzes su nùmene tuo e, si lu daes, su nùmeru de òrdine. Bides totu in antis e imbias s’e-mail tue etotu.",
+        "Sa casella nostra est in Google (Gmail). Sos datos podent èssere tramudados a sos Istados Unidos. Sos detàllios sunt in s’informativa de riservadesa de Google (policies.google.com/privacy).",
+        "Cantzellamus sos messàgios cando no nos serbint prus e non b’at perunu tèrmine legale de cunservatzione. Pro praghere no nos imbies fògios de oras prenos."
+      ]
+    },
+    {
+      "titel": "Cantu tempus abarrant sos datos",
+      "absaetze": [
+        "Sos datos tuos abarrant in su dispositivu finas a cando no los cantzellas. Podes cantzellare fògios de oras, logos de traballu e turnos unu a unu, o totu sos datos in una borta suta de “Optziones”. Si bogas s’aplicatzione, sunt cantzellados dae su dispositivu fintzas sos datos suos. Abarrat petzi sa nota subra de sos fògios de oras de badas, abbàida “Còmpora in s’aplicatzione”.",
+        "Custu non tocat sas còpias chi as fatu in antis: PDF cumpartzidos, e-mail imbiadas, documentos de seguresa e còpias de seguresa de su dispositivu. S’aplicatzione cantzellat sos turnos dae su calendàriu de su telèfonu cando disativas su calendàriu in s’aplicatzione o cantzellas totu sos datos. Si bogas petzi s’aplicatzione, abarrant in su calendàriu."
+      ]
+    },
+    {
+      "titel": "Sos deretos tuos",
+      "absaetze": [
+        "Tenes su deretu de atzessu (artìculu 15 de su RGPD), de retìfica (artìculu 16), de cantzelladura (artìculu 17), de limitatzione de su tratamentu (artìculu 18) e de portabilidade de sos datos (artìculu 20).",
+        "Pro sos datos in s’aplicatzione esertzitas custos deretos tue etotu: los bides, los càmbias, nde faghes una còpia e los cantzellas in su dispositivu tuo. Nois non ti podimus agiudare in custu, ca no los tenimus. Pro totu su restu bastat unu messàgiu sena forma a {email}."
+      ]
+    },
+    {
+      "titel": "Deretu de opositzione",
+      "absaetze": [
+        "Si tratamus datos subra de sa base de un’interesse legìtimu (artìculu 6, paràgrafu 1, lìtera f) de su RGPD), ti podes opònnere cando boles pro resones ligadas a sa situatzione particulare tua (artìculu 21 de su RGPD). Bastat unu messàgiu sena forma a {email}."
+      ]
+    },
+    {
+      "titel": "Deretu de reclamu",
+      "absaetze": [
+        "Podes fàghere reclamu a un’autoridade de protetzione de sos datos, pro esempru in ue istas o traballas. S’autoridade cumpetente pro nois est su cummissàriu regionale pro sa protetzione de sos datos e sa libertade de informatzione de sa Renània-Palatinadu, in Germània."
+      ]
+    },
+    {
+      "titel": "Càmbios",
+      "absaetze": [
+        "Atualizamus custa informativa cando càmbiat s’aplicatzione o sa lege. Sa versione atuale l’agatas semper inoghe in s’aplicatzione.",
+        "Situatzione: nadale 2026. Si sas versiones de limba sunt diferentes, balet sa versione tedesca, si una lege imperativa non narat àtera cosa."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Àmbitu e frunidore",
+      "absaetze": [
+        "Custas cunditziones balent pro s’aplicatzione {app} e pro sa còmpora de sa versione cumpleta. Su frunidore est:",
+        "{firma}\nTitulare: {inhaber}\n{strasse}\n{ort}\nGermània\nTelèfonu: {telefon}\nE-mail: {email}",
+        "Iscàrrigas s’aplicatzione dae s’App Store de Apple o dae Google Play. Balent fintzas sas cunditziones de sa butega, e pro s’App Store su cuntratu de lissèntzia istandard de Apple pro sas aplicatziones. Sos deretos legales tuos de consumidore abarrant in ogni casu comente sunt."
+      ]
+    },
+    {
+      "titel": "Su chi faghet s’aplicatzione",
+      "absaetze": [
+        "Cun {app} registras sas oras de traballu, las faghes cunfirmare e las daes comente PDF. S’aplicatzione càlculat cun su chi insertas. Averìgua sos datos tuos in antis de firmare unu fògiu de oras o de lu dare a àtere.",
+        "S’impresa tua e su logu de traballu detzident issos etotu si atzetant una firma in su telèfonu. S’aplicatzione non sostituit unu cussìgiu legale o fiscale."
+      ]
+    },
+    {
+      "titel": "Impreu de badas e versione cumpleta",
+      "absaetze": [
+        "Unu fògiu de oras, est a nàrrere una chida in unu logu de traballu, e unu fògiu bòidu de imprentare sunt de badas. Su chi as insertadu lu podes semper bìdere, cambiare, cumpartzire, sarvare e cantzellare.",
+        "Sa versione cumpleta est una còmpora de una borta sola, no un’abbonamentu. Cun issa podes creare cantos fògios de oras e imprentare cantos fògios bòidos boles. Balet pro su contu de sa butega cun su cale l’as comporada. Non si podet mòvere intre Apple e Google."
+      ]
+    },
+    {
+      "titel": "Còmpora e pagamentu",
+      "absaetze": [
+        "Sa butega t’ammustrat su prètziu cun sas tassas in antis de sa còmpora. Su cuntratu est serradu cando cunfirmas sa còmpora in sa butega e sa butega l’atzetat. Pagas cun su contu tuo de sa butega e dae in cue retzis fintzas sa retzida.",
+        "In s’App Store, Apple faghet sa bèndida comente intermediàriu. Si còmporas in Google Play in s’Ispàtziu econòmicu europeu, sas cunditziones de Google narant chi su cuntratu de còmpora lu serras cun Google Commerce Limited.",
+        "Sa versione cumpleta est isblocada deretu a pustis de sa còmpora."
+      ]
+    },
+    {
+      "titel": "Istrutziones subra de su deretu de retzessu",
+      "absaetze": [
+        "Deretu de retzessu",
+        "Tenes su deretu de retzèdere dae custu cuntratu intro de 14 dies sena dare peruna resone. Su tèrmine de retzessu est de 14 dies dae sa die de sa cunclusione de su cuntratu.",
+        "Pro esertzitare su deretu de retzessu, nos depes informare ({firma}, {inhaber}, {strasse}, {ort}, Germània, telèfonu: {telefon}, e-mail: {email}) de sa detzisione tua de retzèdere dae custu cuntratu cun una decraratzione crara (pro esempru una lìtera imbiada cun sa posta o un’e-mail). Podes impreare su modellu de retzessu alligongiadu, ma no est obligatòriu.",
+        "Podes esertzitare su deretu de retzessu fintzas in lìnia, in s’aplicatzione suta de “{einstellungen}” › “{widerruf}”. Si impreas custa funtzione, t’imbiamus sena tardàntzia, in unu suportu durèvole (pro esempru cun s’e-mail), una cunfirma de retzida cun su cuntenutu de sa decraratzione de retzessu e cun sa data e s’ora de s’arribu suo.",
+        "Pro rispetare su tèrmine de retzessu, bastat chi imbies sa comunicatzione subra de s’esertzìtziu de su deretu de retzessu in antis de s’iscadèntzia de su tèrmine de retzessu.",
+        "Efetos de su retzessu",
+        "Si retzedis dae custu cuntratu, ti depimus torrare totu sos pagamentos chi amus retzidu dae tie, sena tardàntzia e a su prus a tardu intro de 14 dies dae sa die chi semus istados informados de sa detzisione tua de retzèdere dae custu cuntratu. Pro su rimborsu impreamus su matessi mèdiu de pagamentu chi as impreadu pro sa transatzione initziale, francu si nos semus postos de acordu craramente in àtera manera; in perunu casu custu rimborsu t’at a costare carchi cosa."
+      ]
+    },
+    {
+      "titel": "Retzessu cun Apple e Google",
+      "absaetze": [
+        "As pagadu in sa butega, duncas fintzas su rimborsu colat dae in cue. Sa manera prus lestra est de lu pregontare fintzas in cue: a Apple in reportaproblem.apple.com, a Google in su contu Google Play tuo. Si non funtzionat, iscrie·nos e nde tenimus contivìgiu nois."
+      ]
+    },
+    {
+      "titel": "Modellu de retzessu",
+      "absaetze": [
+        "Si boles retzèdere dae su cuntratu, prena custu mòdulu e torra·nos·lu a imbiare.",
+        "A {firma}, {inhaber}, {strasse}, {ort}, Germània, e-mail: {email}\nCun custa deo/nois (*) retzedo/retzedimus (*) dae su cuntratu serradu dae mene/nois (*) pro sa còmpora de sos benes chi sighint (*)/pro sa frunidura de su servìtziu chi sighit (*)\nOrdinadu su (*)/retzidu su (*)\nNùmene de su consumidore/de sos consumidores\nIndiritzu de su consumidore/de sos consumidores\nFirma de su consumidore/de sos consumidores (petzi si custu mòdulu est imbiadu in paperi)\nData",
+        "(*) Cantzella su chi no serbit."
+      ]
+    },
+    {
+      "titel": "Deretu de impreu",
+      "absaetze": [
+        "Podes impreare s’aplicatzione in sos dispositivos tuos in privadu e pro traballu. La podes copiare, modificare o torrare a bèndere petzi in ue sa lege lu permitit. Sos fògios de oras tuos sunt tuos."
+      ]
+    },
+    {
+      "titel": "Atualizatziones e difetos",
+      "absaetze": [
+        "Frunimus sas atualizatziones netzessàrias pro chi s’aplicatzione funtzionet comente postu de acordu e abarret segura. Installa·las cando sunt in sa butega. Si s’aplicatzione tenet unu difetu, balent sos deretos legales tuos. In custu casu iscrie·nos pro praghere a {email}."
+      ]
+    },
+    {
+      "titel": "Sos datos tuos",
+      "absaetze": [
+        "Sos datos tuos sunt in su dispositivu tuo. Nois no los tenimus. Pro custu no los podimus ripristinare. Faghe·nde una còpia a s’ispissu cun “{sichern}” e mantene sos fògios de oras tuos finas a cando ti serbint."
+      ]
+    },
+    {
+      "titel": "Responsabilidade",
+      "absaetze": [
+        "Semus responsàbiles sena lìmites pro s’intentzione e sa negligèntzia grave, pro sos dannos a sa vida, a su corpus o a sa salude, segundu sa lege tedesca subra de sa responsabilidade pro sos produtos e in sa mesura de una garantzia chi amus dadu.",
+        "In casu de negligèntzia simpre semus responsàbiles petzi si non rispetamus un’òbligu sena su cale su cuntratu non si podet cumprire e in su cale ti podes fidare. Sa responsabilidade tando est limitada a su dannu tìpicu e prevedìbile pro custa casta de cuntratu. Pro su restu no semus responsàbiles pro sa negligèntzia simpre."
+      ]
+    },
+    {
+      "titel": "Càmbios",
+      "absaetze": [
+        "Si cambiamus custas cunditziones, sa versione noa balet pro sas còmporas de pustis. Pro una còmpora giai fata sighint a bàlere sas cunditziones de cussu momentu."
+      ]
+    },
+    {
+      "titel": "Deretu e brigas",
+      "absaetze": [
+        "Balet su deretu tedescu, sena sa cunventzione de s’ONU subra de sa bèndida internatzionale de mertzes. Si istas in un’àteru istadu, mantenes sa protetzione chi ti daent sas règulas imperativas de cussu istadu.",
+        "No semus obligados a leare parte a una protzedura de risolutzione de sas brigas in antis de un’organismu de cuntzìliu pro sos consumidores e non bi leamus parte."
+      ]
+    },
+    {
+      "titel": "Situatzione",
+      "absaetze": [
+        "Nadale 2026. Si sas versiones de limba sunt diferentes, balet sa versione tedesca, si una lege imperativa non narat àtera cosa."
+      ]
+    }
+  ]
+}

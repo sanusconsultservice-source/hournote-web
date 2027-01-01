@@ -1,0 +1,366 @@
+{
+  "name": "Norsk nynorsk",
+  "ort": "nn_NO",
+  "untertitel": "Timelister, underskrivne på staden",
+  "zumInhalt": "Gå til innhaldet",
+  "sprache": "Språk",
+  "menue": "Sider",
+  "nav": {
+    "start": "Start",
+    "support": "Hjelp",
+    "datenschutz": "Personvern",
+    "impressum": "Utgivaropplysningar",
+    "agb": "Vilkår"
+  },
+  "start": {
+    "titel": "HourNote: fyll ut timelista, få henne underskriven og send henne som PDF",
+    "beschreibung": "HourNote er timelisteappen for deg som arbeider på skiftande stader. Før inn timar, få dei underskrivne på staden og del PDF-en. 9,99 € éin gong, utan abonnement.",
+    "h1": "Timelista di, underskriven med ein gong",
+    "lead": "Før inn timane, få dei underskrivne på telefonen og send den ferdige lista som PDF. For deg som arbeider på skiftande stader.",
+    "kurz": [
+      "9,99 € éin gong, utan abonnement",
+      "Den første timelista er gratis",
+      "Data på telefonen din, ingen konto"
+    ],
+    "bilder": {
+      "start": "Startside med timane denne veka",
+      "zettel": "Timeliste med dagane og summen for veka",
+      "unterschrift": "Underskrift med fingeren",
+      "vorschau": "Førehandsvising av den ferdige PDF-en"
+    },
+    "bilderHinweis": "Bilete frå appen. Alle namn og tider er oppdikta.",
+    "wegTitel": "Slik fungerer det",
+    "weg": [
+      [
+        "Før inn",
+        "Start, slutt og pause er nok. Like dagar fyller du ut på éin gong, og appen reknar saman timane, òg ved nattevakter. «Kontroller veka» viser deg kva som manglar før underskrifta."
+      ],
+      [
+        "Få underskrift",
+        "Du og arbeidsstaden skriv under med fingeren på telefonen. Etterpå er timelista låst."
+      ],
+      [
+        "Send",
+        "Send PDF-en på e-post eller WhatsApp, eller skriv han ut. Ditt eige eksemplar ligg i arkivet."
+      ]
+    ],
+    "kannTitel": "Kva HourNote kan",
+    "kann": [
+      [
+        "orte",
+        "Fleire arbeidsstader",
+        "Før inn kvar stad éin gong og bruk han igjen heile tida. Ei veke med fleire stader får plass på ei felles timeliste eller på fleire."
+      ],
+      [
+        "felder",
+        "For alle bransjar",
+        "Omsorg, bygg, teknikk, reinhald, vakthald og meir: Slå berre på dei felta du treng, til dømes oppdrag, materiale eller reisetid."
+      ],
+      [
+        "zwei",
+        "To eksemplar",
+        "Firmaet får alle opplysningar. Arbeidsstaden får ei liste utan reiselengd, tilsettnummer, registreringsnummer, utlegg og bilete."
+      ],
+      [
+        "belege",
+        "Utlegg og bilete",
+        "Utlegg med bilete av kvitteringa og bilete av det utførte arbeidet kjem med i PDF-en til firmaet ditt."
+      ],
+      [
+        "team",
+        "Teamliste",
+        "Éi liste for fleire personar på same staden, til dømes på ein byggjeplass."
+      ],
+      [
+        "ueber",
+        "Overtid og tillegg",
+        "Før inn avtalte timar og tillegg frå avtalen din. Då tel appen overtid og timar med tillegg."
+      ],
+      [
+        "monat",
+        "Månad og år",
+        "Avtalte timar, overtid, natt-, sundags- og heilagdagstimar med diagram. Då er det lett å samanlikne med lønsslippen."
+      ],
+      [
+        "glocke",
+        "Påminningar",
+        "Om du vil, minner telefonen deg på den neste vakta, på timar og underskrifter som manglar, og på leveringsfristar."
+      ],
+      [
+        "papier",
+        "Òg på papir",
+        "Skriv ut ei tom timeliste og fyll henne ut for hand. Ei utfylt liste på papir kan du ta vare på som bilete."
+      ]
+    ],
+    "planTitel": "Planlegg, registrer, hald oversikt",
+    "plan": [
+      [
+        "zeit",
+        "Tidsregistrering",
+        "Start, pause og slutt med eitt trykk. Ei registrering som går, held fram òg når du lukkar appen."
+      ],
+      [
+        "plan",
+        "Vaktplan",
+        "Eigne vakttypar med farge og kortnamn. Dagar og heile veker kopierer du med førehandsvising, og planen fyller ut nye timelister på førehand. Ei vanleg veke kan du lagre som mal og leggje inn igjen seinare."
+      ],
+      [
+        "urlaub",
+        "Ferie og avspasering",
+        "Ferien du har krav på, overførte dagar og dei som er att, samla på éin stad. I tillegg avspasering og eigne typar fråvær."
+      ],
+      [
+        "kalender",
+        "I kalenderen",
+        "Om du vil, står vaktene dine òg i kalenderen på telefonen. Endrar du ei vakt, blir hendinga òg endra."
+      ],
+      [
+        "widget",
+        "På heimskjermen",
+        "Widgeten viser den neste vakta, timane denne veka og kor mykje som manglar til dei avtalte timane."
+      ],
+      [
+        "versand",
+        "Raskt sendt",
+        "Mottakar, emne og tekst er lagra. Du ser PDF-en og mottakaren ein gong til og stadfestar kvar sending sjølv."
+      ]
+    ],
+    "datenTitel": "Dataa dine ligg på telefonen din",
+    "datenText": "Ingen konto, ingen server hos oss, inga reklame og inga sporing. Vi kan ikkje sjå dataa dine. Det einaste som forlèt telefonen, er det du sjølv deler, skriv ut eller sikrar.",
+    "datenLink": "Les personvernerklæringa",
+    "preisTitel": "9,99 € éin gong, utan abonnement",
+    "frei": "Gratis",
+    "freiPunkte": [
+      "Den første timelista di, med underskrifter og PDF",
+      "Éi tom timeliste til å skrive ut",
+      "Vaktplan, oversikter og tryggingskopi",
+      "Sjå på, endre, dele og slette det du har ført inn"
+    ],
+    "voll": "Fullversjon",
+    "preis": "9,99 €",
+    "einmalig": "éin gong",
+    "vollPunkte": [
+      "Så mange timelister du vil",
+      "Så mange arbeidsstader per veke du vil",
+      "Så mange tomme timelister til å skrive ut du vil",
+      "Éi betaling, ikkje noko abonnement"
+    ],
+    "preisFuss": "Pris i Tyskland. I andre land kan han vere ein annan. Den nøyaktige prisen viser butikken deg før kjøpet.",
+    "mehr": "Vanlege spørsmål og kontakt"
+  },
+  "support": {
+    "titel": "Hjelp til HourNote",
+    "beschreibung": "Hjelp til HourNote: vanlege spørsmål om kjøp, bruk og tryggingskopi, og kontaktopplysningar.",
+    "h1": "Hjelp",
+    "lead": "Her finn du svar på vanlege spørsmål. Manglar ditt, skriv du til oss.",
+    "rolle": "Grunnleggjar · Sanus Consult",
+    "motivation": "Eg veit frå eiga erfaring kor tungvint det er å vere avhengig av papirlistene frå firmaet. Av og til fanst det ingen, av og til måtte eg leite etter dei først. Difor kjenner eg dei svake punkta frå første hand. Det er grunnen til at eg laga HourNote.",
+    "email": "E-post",
+    "telefon": "Telefon",
+    "land": "Tyskland",
+    "hinweis": "Ved feil hjelper det oss med einingsmodell, versjon av operativsystemet og ei kort skildring av når feilen oppstår. Ikkje send oss utfylte timelister.",
+    "faqTitel": "Vanlege spørsmål",
+    "faq": [
+      [
+        "Kjøp og pris",
+        [
+          [
+            "Kva kostar HourNote?",
+            "HourNote kostar 9,99 € éin gong. Du betaler éin gong og bruker så fullversjonen utan fleire kostnader. Det er ikkje noko abonnement. Først kan du prøve appen gratis. Prisen gjeld for Tyskland. I andre land kan han vere ein annan, og butikken viser deg han før kjøpet."
+          ],
+          [
+            "Kva er gratis?",
+            "Nedlastinga, den første timelista di og éi tom timeliste til å skrive ut. Den første timelista gjeld éi veke på éin arbeidsstad, med underskrifter og PDF."
+          ],
+          [
+            "Kva kan eg framleis bruke utan å kjøpe?",
+            "Du kan alltid sjå på, endre, dele, sikre og slette alt du har ført inn. Vaktplan, ferie, statistikk, påminningar, kalender og widget er òg framleis gratis. Fullversjonen treng du for kvar timeliste til, òg for ein arbeidsstad nummer to i same veka, og for fleire tomme timelister til å skrive ut."
+          ],
+          [
+            "Eg har ny telefon. Må eg kjøpe på nytt?",
+            "Nei, så lenge du bruker same konto i same butikk. Opne «Innstillingar» › «Fullversjon» og trykk på «Gjenopprett kjøp». Kjøp kan ikkje flyttast mellom Apple og Google."
+          ],
+          [
+            "Korleis får eg pengane tilbake?",
+            "Butikken står for kjøpet, så be om refusjon hos Apple på reportaproblem.apple.com eller i Google Play-kontoen din. Går det ikkje, skriv du til oss."
+          ]
+        ]
+      ],
+      [
+        "Timelister og underskrift",
+        [
+          [
+            "Korleis skriv arbeidsstaden under?",
+            "Gi frå deg telefonen ein augeblink. Personen skriv inn namnet sitt og skriv under med fingeren. Skriv arbeidsstaden din berre under på papir, skriv du ut timelista og legg ho etterpå i arkivet med «Underskriven på papir»."
+          ],
+          [
+            "Godtek firmaet mitt ei underskrift på telefonen?",
+            "Det avgjer firmaet ditt, så det er best å spørje før det første oppdraget. Krev dei underskrift på papir, kan du skrive ut kvar timeliste."
+          ],
+          [
+            "Kan eg framleis endre ei underskriven timeliste?",
+            "Ja, med «Endre». Den underskrivne versjonen blir teken vare på. Du byrjar på ein ny, som begge partar må skrive under på att. Slik stemmer underskrifta alltid med timane på lista."
+          ],
+          [
+            "Korleis handterer appen nattevakter og pausar?",
+            "Er slutten tidlegare enn starten, går vakta over midnatt. Ho tel på den dagen ho byrja. Pausar fører du inn som lengd eller med klokkeslett, og dei blir trekte frå."
+          ],
+          [
+            "Reknar appen ut overtid og tillegg?",
+            "Ja, med verdiane du sjølv fører inn frå avtalen eller tariffavtalen din. Appen føreslår og kontrollerer ingen satsar. Han tel timar, ikkje pengar. Ingenting av dette kjem med i PDF-en, oversikta er berre til deg."
+          ],
+          [
+            "Kan eg ta bilete av ei timeliste på papir?",
+            "Ja. Du legg biletet under rett veke og arbeidsstad. Appen les det ikkje. Før inn timane sjølv, så summen og månadsoversikta stemmer."
+          ],
+          [
+            "Korleis sender eg timelister på e-post?",
+            "Under «Veke» › «Send på e-post». Vel timelister og ein mottakar, og før sending ser du kva som går til kven. Så opnar e-postprogrammet ditt seg, du sender e-posten sjølv. Mottakarar lagrar du under «Innstillingar» › «Kontaktar»."
+          ],
+          [
+            "Må eg føre inn alt på nytt kvar veke?",
+            "Nei. Appen føreslår dei vanlege arbeidsstadene, vaktene og pausane dine. Ingenting blir ført inn før du trykkjer på framlegget. Merk det du bruker ofte, med ei stjerne under «Kontaktar», så står det først i kvart val."
+          ],
+          [
+            "Kva yrke er appen for?",
+            "For alle som må få timane sine stadfesta på skiftande stader. Vel bransjen din i «Innstillingar», så blir felta som passar, slått på. Kvart felt kan du òg endre for seg."
+          ],
+          [
+            "Kan eg lagre ei vanleg veke?",
+            "Ja. Opne ei timeliste og trykk på «Lagre som vekemal». Berre tider, pausar og arbeidsstader blir kopierte, aldri underskrifter eller kvitteringar. Under «Vaktplan» › «Vekemalar» fører du inn veka igjen. Tidene tel først som arbeidde når du har kontrollert dei."
+          ],
+          [
+            "Korleis merkar eg at noko manglar på timelista?",
+            "Trykk på «Kontroller veka» i timelista. Der står opplysningar som manglar, tider som overlappar, og avvik frå planen. Kva firmaet ditt krev, fører du inn under «Innstillingar» › «Kontaktar» hos arbeidsgivaren."
+          ]
+        ]
+      ],
+      [
+        "Vaktplan og tidsregistrering",
+        [
+          [
+            "Korleis fungerer vaktplanen?",
+            "Opne «Vaktplan» på startsida og før inn vaktene dine. Med «Kopier dagar» overfører du dagar, veker eller eit heilt mønster, fleire gonger om du vil. Appen bruker planen til å fylle ut nye timelister. Blei ein dag annleis, endrar du han berre."
+          ],
+          [
+            "Kan appen måle arbeidstida medan eg arbeider?",
+            "Ja, med «Registrer tid» på startsida. Trykk ved start, ved pausar og ved slutt. Tida går òg om du lukkar appen eller startar telefonen på nytt. Til slutt kontrollerer du alt og fører det inn på timelista."
+          ],
+          [
+            "Korleis held eg oversikt over ferien min?",
+            "Opne «Ferie og avspasering» i «Vaktplan» og før inn kor mange dagar du har krav på. Appen reknar ut kva som er att. Talet finn du i avtalen din, appen føreslår ikkje noko."
+          ],
+          [
+            "Kven ser det når eg fører inn sjukedagar?",
+            "Berre du. Opplysninga er frivillig og står verken i PDF-en, i widgeten eller i kalenderen."
+          ],
+          [
+            "Korleis kjem vaktene mine inn i kalenderen på telefonen?",
+            "Slå det på under «Innstillingar» › «Kalenderen på telefonen din» og vel ein kalender. Endrar du ei vakt i appen, blir hendinga òg endra. Endringar du gjer i kalenderen, kjem ikkje tilbake til appen. Blir kalenderen din synkronisert med ein konto, til dømes hos Apple eller Google, kjem vaktene òg dit."
+          ],
+          [
+            "Finst det ein widget?",
+            "Ja, for iPhone og Android. Hald fingeren på heimskjermen og vel HourNote blant widgetane. Han viser den neste vakta di og timane i veka. Det kan òg andre sjå når dei ser på heimskjermen din. Arbeidsstaden er berre synleg i widgeten om du slår det på."
+          ],
+          [
+            "Kan eg få timane mine som tabell?",
+            "Ja. Opne «Statistikk» og trykk på «Del som tabell». Tabellen kan opnast i program som Excel og Numbers og inneheld kvar vakt."
+          ]
+        ]
+      ],
+      [
+        "Data og tryggingskopi",
+        [
+          [
+            "Blir dataa mine verande på telefonen?",
+            "Ja. Oppføringane dine er lagra på telefonen og blir ikkje sende til oss. Det finst ingen konto og ingen server hos oss, så vi kan ikkje sjå dei. Berre det du sjølv deler, skriv ut eller sikrar, blir gitt vidare. Bruker telefonen din tryggingskopi av eininga hos Apple eller Google, kan oppføringane dine vere med der."
+          ],
+          [
+            "Kan eg låse appen?",
+            "Ja. Slå på Face ID, Touch ID, fingeravtrykk eller einingskoden din i «Innstillingar». Då spør appen om det når du opnar han, og etter ein pause."
+          ],
+          [
+            "Korleis tek eg tryggingskopi av timelistene mine?",
+            "Trykk på «Tryggingskopier data» i «Innstillingar» og ta vare på fila ein stad du stolar på. Fila er ikkje kryptert og inneheld òg underskrifter og bilete. Ho er berre verna om du vel eit passord når du lagar kopien."
+          ],
+          [
+            "Korleis flyttar eg til ein ny telefon?",
+            "Lag ein tryggingskopi på den gamle eininga, overfør fila til den nye og trykk på «Gjenopprett tryggingskopi» i «Innstillingar» der. Har du fullversjonen, gjenopprettar du kjøpet der først. Elles kjem berre den gratis timelista tilbake."
+          ],
+          [
+            "Kva skjer om eg slettar appen?",
+            "Då blir oppføringane dine òg sletta frå eininga. Lag ein tryggingskopi først."
+          ]
+        ]
+      ],
+      [
+        "Einingar og språk",
+        [
+          [
+            "Kva einingar fungerer HourNote på?",
+            "iPhone og iPad med versjon 16 av operativsystemet eller nyare, og Android-einingar med Android 8 eller nyare."
+          ],
+          [
+            "Kan eg gjere teksten større?",
+            "Ja, i innstillingane på eininga under skjerm eller tilgjenge. Appen følgjer den storleiken."
+          ],
+          [
+            "Eg får ingen påminningar. Kvifor?",
+            "Slå dei på under «Innstillingar» › «Påminningar», og tillat varsel for appen i innstillingane på eininga. Batterisparing kan forseinke dei."
+          ],
+          [
+            "Kva språk finst HourNote på?",
+            "På 98 språk, dei same som på denne nettsida. Språket i PDF-en vel du uavhengig av språket i appen."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Kva yrke er appen for?",
+      "For alle som må få timane sine stadfesta på skiftande stader. Vel bransjen din i «Innstillingar», så blir felta som passar, slått på. Kvart felt kan du òg endre for seg."
+    ],
+    "krank": [
+      "Kven ser det når eg fører inn sjukedagar?",
+      "Berre du. Opplysninga er frivillig og står verken i PDF-en, i widgeten eller i kalenderen."
+    ],
+    "widgetOrt": "Arbeidsstaden er berre synleg i widgeten om du slår det på."
+  },
+  "datenschutz": {
+    "titel": "Personvernerklæring for HourNote",
+    "beschreibung": "Personvernerklæring for appen HourNote og denne nettsida.",
+    "h1": "Personvernerklæring",
+    "lead": "Gjeld for appen HourNote og for denne nettsida."
+  },
+  "impressum": {
+    "titel": "Utgivaropplysningar for HourNote",
+    "beschreibung": "Utgivaropplysningar for appen HourNote og denne nettsida.",
+    "h1": "Utgivaropplysningar",
+    "lead": "Gjeld for appen HourNote og for denne nettsida."
+  },
+  "agb": {
+    "titel": "HourNote: Vilkår",
+    "beschreibung": "HourNote: Gratis bruk og fullversjon, Kjøp og betaling, Opplysningar om angrerett, Mønster for angreskjema.",
+    "h1": "Vilkår"
+  },
+  "webDatenschutz": {
+    "titel": "Denne nettsida",
+    "absaetze": [
+      "Nettsida ligg hos GitHub Pages, ei teneste frå GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Når du opnar ei side, behandlar GitHub i serverloggane sine opplysningar som er teknisk nødvendige, mellom anna IP-adressa di, tidspunktet, sida du opna, nettlesaren og operativsystemet.",
+      "Det er nødvendig for at nettsida skal vere tilgjengeleg og trygg. Det rettslege grunnlaget er den rettkomne interessa vår i dette (GDPR artikkel 6 nr. 1 bokstav f). Vi har ikkje noka påverknad på kor omfattande desse loggane er, eller kor lenge dei blir lagra. Data kan bli overførte til USA. Meir om dette står i personvernerklæringa til GitHub (docs.github.com/site-policy).",
+      "Nettsida set ingen informasjonskapslar, måler ikkje besøk og lastar ikkje skrifter, bilete eller skript frå andre leverandørar. Først når du trykkjer på ei lenkje til ei ekstern side, gjeld reglane til den sida."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Lenkjer",
+    "absaetze": [
+      "Denne nettsida inneheld lenkjer til sider frå andre leverandørar. Dei er sjølve ansvarlege for innhaldet der. Då lenkjene blei lagde inn, var det ikkje teikn til lovbrot. Får vi vite om eit, fjernar vi lenkja."
+    ]
+  },
+  "fehlt": {
+    "titel": "Fann ikkje sida",
+    "text": "Denne sida finst ikkje, eller ho finst ikkje lenger.",
+    "link": "Til startsida"
+  },
+  "storeApple": "Last ned HourNote i App Store",
+  "storeGoogle": "Last ned HourNote på Google Play"
+}

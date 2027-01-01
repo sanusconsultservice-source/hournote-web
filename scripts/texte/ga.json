@@ -1,0 +1,366 @@
+{
+  "name": "Gaeilge",
+  "ort": "ga_IE",
+  "untertitel": "Bileoga ama, sínithe ar an láthair",
+  "zumInhalt": "Téigh go dtí an t-ábhar",
+  "sprache": "Teanga",
+  "menue": "Leathanaigh",
+  "nav": {
+    "start": "Baile",
+    "support": "Cabhair",
+    "datenschutz": "Príobháideachas",
+    "impressum": "Fógra dlíthiúil",
+    "agb": "Téarmaí úsáide"
+  },
+  "start": {
+    "titel": "HourNote: líon isteach, sínigh agus seol an bhileog ama mar PDF",
+    "beschreibung": "Is aip bileog ama é HourNote do dhaoine a oibríonn in áiteanna éagsúla. Cuir isteach d’uaireanta, faigh síniú ar an láthair agus roinn an PDF. 9,99 € uair amháin, gan síntiús.",
+    "h1": "Do bhileog ama, sínithe ansin láithreach",
+    "lead": "Cuir isteach d’uaireanta, faigh síniú ar an bhfón agus seol an bhileog chríochnaithe mar PDF. Do dhaoine a oibríonn in áiteanna éagsúla.",
+    "kurz": [
+      "9,99 € uair amháin, gan síntiús",
+      "Tá an chéad bhileog ama saor in aisce",
+      "Sonraí ar d’fhón, gan chuntas"
+    ],
+    "bilder": {
+      "start": "Leathanach baile le huaireanta na seachtaine seo",
+      "zettel": "Bileog ama leis na laethanta agus suim na seachtaine",
+      "unterschrift": "Síniú leis an méar",
+      "vorschau": "Réamhamharc ar an PDF críochnaithe"
+    },
+    "bilderHinweis": "Íomhánna ón aip. Tá gach ainm agus am cumtha.",
+    "wegTitel": "Conas a oibríonn sé",
+    "weg": [
+      [
+        "Cuir isteach",
+        "Is leor tús, deireadh agus sos. Líon isteach laethanta atá mar an gcéanna in éineacht, agus suimíonn an aip na huaireanta, fiú i gcás sealanna oíche. Taispeánann “Seiceáil an tseachtain” duit cad atá ar iarraidh sula síníonn tú."
+      ],
+      [
+        "Faigh síniú",
+        "Síníonn tusa agus d’ionad oibre leis an méar ar an bhfón. Ina dhiaidh sin glasáiltear an bhileog."
+      ],
+      [
+        "Seol",
+        "Seol an PDF trí ríomhphost nó WhatsApp, nó priontáil é. Fanann do chóip sa chartlann."
+      ]
+    ],
+    "kannTitel": "Cad is féidir le HourNote a dhéanamh",
+    "kann": [
+      [
+        "orte",
+        "Roinnt ionad oibre",
+        "Cuir gach ceann isteach uair amháin agus úsáid i gcónaí é. Luíonn seachtain ag roinnt áiteanna ar bhileog choiteann nó ar bhileoga ar leith."
+      ],
+      [
+        "felder",
+        "Do gach tionscal",
+        "Cúram, foirgníocht, innealtóireacht, glantachán, slándáil agus tuilleadh: cuir ar siúl na réimsí a theastaíonn uait amháin, mar shampla jab, ábhair nó am taistil."
+      ],
+      [
+        "zwei",
+        "Dhá chóip",
+        "Faigheann an chuideachta na sonraí go léir. Faigheann an t-ionad oibre bileog gan taisteal, uimhir foirne, uimhirphláta, costais ná grianghraif."
+      ],
+      [
+        "belege",
+        "Costais agus grianghraif",
+        "Cuirtear costais le grianghraf den admháil agus íomhánna den obair chríochnaithe leis an PDF do do chuideachta."
+      ],
+      [
+        "team",
+        "Bileog foirne",
+        "Bileog amháin do roinnt daoine san áit chéanna, mar shampla ar láithreán tógála."
+      ],
+      [
+        "ueber",
+        "Ragobair agus préimheanna",
+        "Cuir isteach uaireanta conartha agus préimheanna ó do chonradh. Ríomhann an aip an ragobair agus na huaireanta le préimh ansin."
+      ],
+      [
+        "monat",
+        "Mí agus bliain",
+        "Uaireanta conartha, ragobair agus uaireanta oíche, Domhnaigh agus saoire poiblí le cairteacha. Ar an mbealach sin is furasta iad a chur i gcomparáid le do dhuillín pá."
+      ],
+      [
+        "glocke",
+        "Meabhrúcháin",
+        "Más mian leat, cuireann d’fhón an chéad seal eile, uaireanta agus sínithe atá ar iarraidh agus spriocdhátaí i gcuimhne duit."
+      ],
+      [
+        "papier",
+        "Ar pháipéar freisin",
+        "Priontáil bileog bhán agus líon isteach de láimh í. Is féidir leat bileog pháipéir líonta a shábháil mar ghrianghraf."
+      ]
+    ],
+    "planTitel": "Pleanáil, taifead, féach",
+    "plan": [
+      [
+        "zeit",
+        "Taifeadadh ama",
+        "Tús, sos agus deireadh le tapáil amháin. Coinnítear taifeadadh atá ar siúl fiú má dhúnann tú an aip."
+      ],
+      [
+        "plan",
+        "Uainchlár",
+        "Do shealanna féin le dath agus cód. Cóipeáil laethanta agus seachtainí iomlána le réamhamharc, agus líonann an t-uainchlár bileoga nua roimh ré. Sábháil seachtain thipiciúil mar theimpléad agus úsáid arís níos déanaí í."
+      ],
+      [
+        "urlaub",
+        "Saoire agus cúiteamh",
+        "Teidlíocht saoire, laethanta tugtha anonn agus laethanta fágtha in aon áit amháin. Saoire chúitimh as ragobair agus do chineálacha féin neamhláithreachta freisin."
+      ],
+      [
+        "kalender",
+        "San fhéilire",
+        "Más mian leat, bíonn na sealanna i bhféilire d’fhóin freisin. Má athraíonn tú seal, athraíonn an t-imeacht freisin."
+      ],
+      [
+        "widget",
+        "Ar an scáileán baile",
+        "Taispeánann an ghiuirléid an chéad seal eile, uaireanta na seachtaine seo agus cé mhéad atá fágtha go dtí na huaireanta conartha."
+      ],
+      [
+        "versand",
+        "Seolta go tapa",
+        "Tá faighteoir, ábhar agus téacs sábháilte. Feiceann tú an PDF agus an faighteoir arís agus deimhníonn tú féin gach seoladh."
+      ]
+    ],
+    "datenTitel": "Tá do shonraí ar d’fhón",
+    "datenText": "Gan chuntas, gan freastalaí dár gcuid, gan fógraíocht agus gan rianú. Ní féidir linn do shonraí a fheiceáil. Ní fhágann an fón ach a roinneann, a phriontálann nó a chúltacaíonn tú féin.",
+    "datenLink": "Léigh an beartas príobháideachais",
+    "preisTitel": "9,99 € uair amháin, gan síntiús",
+    "frei": "Saor in aisce",
+    "freiPunkte": [
+      "Do chéad bhileog ama, le sínithe agus PDF",
+      "Bileog ama bhán amháin le priontáil",
+      "Uainchlár, forbhreathnuithe agus cúltaca",
+      "Féach ar a bhfuil curtha isteach agat, athraigh, roinn agus scrios é"
+    ],
+    "voll": "Leagan iomlán",
+    "preis": "9,99 €",
+    "einmalig": "uair amháin",
+    "vollPunkte": [
+      "An méid bileog ama is mian leat",
+      "An méid ionad oibre sa tseachtain is mian leat",
+      "An méid bileog bhán le priontáil is mian leat",
+      "Íocaíocht amháin, gan síntiús"
+    ],
+    "preisFuss": "Praghas sa Ghearmáin. Is féidir leis a bheith difriúil i dtíortha eile. Taispeánann an siopa an praghas cruinn duit sula gceannaíonn tú.",
+    "mehr": "Ceisteanna coitianta agus teagmháil"
+  },
+  "support": {
+    "titel": "Cabhair le HourNote",
+    "beschreibung": "Cabhair le HourNote: ceisteanna coitianta faoi cheannach, úsáid agus cúltaca, agus sonraí teagmhála.",
+    "h1": "Cabhair",
+    "lead": "Anseo gheobhaidh tú freagraí ar cheisteanna coitianta. Má tá do cheist ar iarraidh, scríobh chugainn.",
+    "rolle": "Bunaitheoir · Sanus Consult",
+    "motivation": "Tá a fhios agam ó mo thaithí féin cé chomh míthaitneamhach is atá sé a bheith ag brath ar bhileoga páipéir ó chuideachtaí. Uaireanta ní raibh aon bhileoga ann, uaireanta bhí orm iad a fháil mé féin ar dtús. Mar sin tá aithne phearsanta agam ar na laigí. Sin é an fáth ar shocraigh mé HourNote a chruthú.",
+    "email": "Ríomhphost",
+    "telefon": "Fón",
+    "land": "An Ghearmáin",
+    "hinweis": "I gcás earráide, cabhraíonn samhail an ghléis, leagan an chórais oibriúcháin agus cur síos gairid ar cathain a tharlaíonn sí linn. Ná seol bileoga ama líonta chugainn, le do thoil.",
+    "faqTitel": "Ceisteanna coitianta",
+    "faq": [
+      [
+        "Ceannach agus praghas",
+        [
+          [
+            "Cé mhéad a chosnaíonn HourNote?",
+            "Cosnaíonn HourNote 9,99 € uair amháin. Íocann tú uair amháin agus úsáideann tú an leagan iomlán ina dhiaidh sin gan aon chostais eile. Níl aon síntiús ann. Is féidir leat an aip a thriail saor in aisce roimhe sin. Baineann an praghas leis an nGearmáin. Is féidir leis a bheith difriúil i dtíortha eile, agus taispeánann an siopa duit é sula gceannaíonn tú."
+          ],
+          [
+            "Cad atá saor in aisce?",
+            "An íoslódáil, do chéad bhileog ama agus bileog ama bhán amháin le priontáil. Clúdaíonn an chéad bhileog ama seachtain amháin ag ionad oibre amháin, le sínithe agus PDF."
+          ],
+          [
+            "Cad is féidir liom a úsáid gan ceannach?",
+            "Is féidir leat gach rud a chuir tú isteach a fheiceáil, a athrú, a roinnt, a chúltacú agus a scriosadh i gcónaí. Fanann an t-uainchlár, saoire, staitisticí, meabhrúcháin, an féilire agus an ghiuirléid saor in aisce freisin. Teastaíonn an leagan iomlán do gach bileog ama eile, an dara hionad oibre sa tseachtain chéanna san áireamh, agus do bhileoga ama bána eile le priontáil."
+          ],
+          [
+            "Tá fón nua agam. An gcaithfidh mé ceannach arís?",
+            "Ní chaithfidh, fad is a úsáideann tú an cuntas céanna sa siopa céanna. Oscail “Socruithe” › “Leagan iomlán” agus tapáil “Athchóirigh an ceannach”. Ní féidir ceannacháin a bhogadh idir Apple agus Google."
+          ],
+          [
+            "Conas a fhaighim aisíocaíocht?",
+            "Is é an siopa a láimhseálann an ceannach, mar sin iarr aisíocaíocht ar Apple ag reportaproblem.apple.com nó i do chuntas Google Play. Mura n-oibríonn sé sin, scríobh chugainn."
+          ]
+        ]
+      ],
+      [
+        "Bileoga ama agus sínithe",
+        [
+          [
+            "Conas a shíníonn an t-ionad oibre?",
+            "Tabhair d’fhón ar láimh ar feadh nóiméid. Cuireann an duine a ainm isteach agus síníonn le méar. Mura síníonn d’ionad oibre ach ar pháipéar, priontáil an bhileog ama agus cuir sa chartlann ansin í le “Sínithe ar pháipéar”."
+          ],
+          [
+            "An nglacfaidh mo chuideachta le síniú ar fhón?",
+            "Braitheann sé sin ar do chuideachta, mar sin is fearr ceist a chur roimh do chéad sannadh. Má éilíonn sí síniú ar pháipéar, is féidir leat gach bileog ama a phriontáil."
+          ],
+          [
+            "An féidir liom bileog ama shínithe a athrú fós?",
+            "Is féidir, le “Athraigh”. Coimeádtar an leagan sínithe. Cuireann tú tús le leagan nua a chaithfidh an dá thaobh a shíniú arís. Ar an mbealach sin meaitseálann an síniú na huaireanta ar an mbileog ama i gcónaí."
+          ],
+          [
+            "Conas a láimhseálann an aip sealanna oíche agus sosanna?",
+            "Má tá an deireadh níos luaithe ná an tús, téann an seal thar mheán oíche. Áirítear don lá a thosaigh sé é. Cuireann tú sosanna isteach mar fhad nó le hamanna, agus baintear as iad."
+          ],
+          [
+            "An ríomhann an aip ragobair agus préimheanna?",
+            "Ríomhann, leis na luachanna a chuireann tú féin isteach ó do chonradh nó ó do chomhaontú comhchoiteann. Ní mholann ná ní sheiceálann an aip aon rátaí. Comhaireann sí uaireanta, ní airgead. Ní bhíonn aon chuid de seo sa PDF; duitse amháin atá an forbhreathnú."
+          ],
+          [
+            "An féidir liom grianghraf a thógáil de bhileog ama pháipéir?",
+            "Is féidir. Cuireann tú an grianghraf faoin tseachtain agus faoin ionad oibre cheart. Ní léann an aip é. Cuir isteach na huaireanta tú féin ionas go mbeidh an t-iomlán agus an forbhreathnú míosúil ceart."
+          ],
+          [
+            "Conas a sheolaim bileoga ama trí ríomhphost?",
+            "Faoi “Seachtain” › “Seol le ríomhphost”. Roghnaigh bileoga ama agus faighteoir, agus sula seolann tú feiceann tú cad a théann chuig cé. Osclaíonn do chlár ríomhphoist ansin; seolann tú féin an ríomhphost. Sábháil faighteoirí faoi “Socruithe” › “Teagmhálacha”."
+          ],
+          [
+            "An gcaithfidh mé gach rud a chur isteach as an nua gach seachtain?",
+            "Ní chaitheann. Molann an aip do ghnáthionaid oibre, do shealanna agus do shosanna duit. Ní thaifeadtar aon rud go dtí go dtapálann tú an moladh. Cuir réalta leis an rud a úsáideann tú go minic faoi “Teagmhálacha”, agus beidh sé ar barr i ngach rogha."
+          ],
+          [
+            "Cé na gairmeacha a bhfuil an aip dóibh?",
+            "D’aon duine a gcaithfear a uaireanta a dheimhniú in áiteanna éagsúla. Roghnaigh do thionscal faoi “Socruithe”, agus cuirtear na réimsí cuí ar siúl. Is féidir leat gach réimse a athrú leis féin."
+          ],
+          [
+            "An féidir liom gnáthsheachtain a shábháil?",
+            "Is féidir. Oscail bileog ama agus tapáil “Sábháil mar theimpléad seachtaine”. Ní chóipeáiltear ach amanna, sosanna agus ionaid oibre, riamh sínithe ná admhálacha. Faoi “Uainchlár” › “Teimpléid seachtaine” cuireann tú an tseachtain isteach arís. Ní áirítear na hamanna mar uaireanta oibrithe go dtí go seiceálann tú iad."
+          ],
+          [
+            "Conas a thugaim faoi deara go bhfuil rud éigin ar iarraidh ar an mbileog ama?",
+            "Tapáil “Seiceáil an tseachtain” sa bhileog ama. Liostaíonn sé sonraí atá ar iarraidh, amanna a fhorluíonn agus difríochtaí ón uainchlár. Cuireann tú isteach a n-éilíonn do chuideachta faoi “Socruithe” › “Teagmhálacha” in iontráil an fhostóra."
+          ]
+        ]
+      ],
+      [
+        "Uainchlár agus taifeadadh ama",
+        [
+          [
+            "Conas a oibríonn an t-uainchlár?",
+            "Oscail “Uainchlár” ar an leathanach baile agus cuir isteach do shealanna. Le “Cóipeáil laethanta” aistríonn tú laethanta, seachtainí nó patrún iomlán, roinnt uaireanta más mian leat. Úsáideann an aip an t-uainchlár chun bileoga ama nua a réamhlíonadh. Má bhí lá difriúil, níl le déanamh ach é a athrú."
+          ],
+          [
+            "An féidir leis an aip m’obair a thaifeadadh fad is atá sí ar siúl?",
+            "Is féidir, le “Taifead am” ar an leathanach baile. Tapáil ag an tús, do shosanna agus ag an deireadh. Leanann an t-am ar aghaidh fiú má dhúnann tú an aip nó má atosaíonn tú d’fhón. Ag an deireadh seiceálann tú gach rud agus cuireann tú isteach sa bhileog ama é."
+          ],
+          [
+            "Conas a choinním súil ar mo shaoire?",
+            "Oscail “Saoire agus cúiteamh” faoi “Uainchlár” agus cuir isteach do theidlíocht. Ríomhann an aip cad atá fágtha. Tá an teidlíocht i do chonradh; ní mholann an aip ceann."
+          ],
+          [
+            "Cé a fheiceann é má chuirim laethanta breoiteachta isteach?",
+            "Tusa amháin. Tá an sonra deonach agus ní bhíonn sé sa PDF, sa ghiuirléid ná san fhéilire."
+          ],
+          [
+            "Conas a théann mo shealanna isteach i bhféilire m’fhóin?",
+            "Cuir ar siúl é faoi “Socruithe” › “Féilire d’fhóin” agus roghnaigh féilire. Má athraíonn tú seal san aip, athraíonn an imeacht freisin. Ní thagann athruithe a dhéantar san fhéilire ar ais isteach san aip. Má shioncrónaítear d’fhéilire le cuntas, mar shampla ag Apple nó Google, bíonn na sealanna ansin freisin."
+          ],
+          [
+            "An bhfuil giuirléid ann?",
+            "Tá, do iPhone agus Android. Tapáil agus coinnigh an scáileán baile agus roghnaigh HourNote i measc na ngiuirléidí. Taispeánann sí do chéad seal eile agus uaireanta na seachtaine. Feicfidh aon duine a fhéachann ar do scáileán baile é seo freisin. Ní bhíonn an t-ionad oibre sa ghiuirléid ach má chuireann tú é sin ar siúl."
+          ],
+          [
+            "An féidir liom m’uaireanta a fháil mar thábla?",
+            "Is féidir. Oscail “Staitisticí” agus tapáil “Roinn mar scarbhileog”. Osclaíonn an tábla i gcláir mar Excel agus Numbers agus tá na sealanna go léir ann."
+          ]
+        ]
+      ],
+      [
+        "Sonraí agus cúltaca",
+        [
+          [
+            "An bhfanann mo shonraí ar m’fhón?",
+            "Fanann. Stóráiltear d’iontrálacha ar d’fhón agus ní sheoltar chugainn iad. Níl aon chuntas ná freastalaí dár gcuid ann, mar sin ní féidir linn iad a fheiceáil. Ní chuirtear ar aghaidh ach a roinneann, a phriontálann nó a chúltacaíonn tú féin. Má úsáideann d’fhón cúltaca gléis Apple nó Google, d’fhéadfadh d’iontrálacha a bheith ann."
+          ],
+          [
+            "An féidir liom an aip a ghlasáil?",
+            "Is féidir. Faoi “Socruithe”, cuir Face ID, Touch ID, méarlorg nó paschód do ghléis ar siúl. Iarrann an aip é ansin nuair a osclaíonn tú í agus tar éis sosa."
+          ],
+          [
+            "Conas a chúltacaím mo bhileoga ama?",
+            "Tapáil “Cúltacaigh sonraí” faoi “Socruithe” agus coinnigh an comhad in áit a bhfuil muinín agat aisti. Níl an comhad criptithe agus tá sínithe agus grianghraif ann freisin. Níl sé cosanta ach má shocraíonn tú pasfhocal agus an cúltaca á dhéanamh."
+          ],
+          [
+            "Conas a bhogaim chuig fón nua?",
+            "Cúltacaigh do shonraí ar an seanghléas, aistrigh an comhad chuig an gceann nua agus tapáil “Athchóirigh cúltaca” faoi “Socruithe” ansin. Má tá an leagan iomlán agat, athchóirigh do cheannach ansin ar dtús. Seachas sin ní thagann ar ais ach an bhileog ama saor in aisce."
+          ],
+          [
+            "Cad a tharlaíonn má scriosaim an aip?",
+            "Scriostar d’iontrálacha ón ngléas freisin. Déan cúltaca ar dtús."
+          ]
+        ]
+      ],
+      [
+        "Gléasanna agus teangacha",
+        [
+          [
+            "Cé na gléasanna a ritheann HourNote orthu?",
+            "Gléasanna iPhone agus iPad le leagan 16 den chóras oibriúcháin nó níos déanaí, agus gléasanna Android le Android 8 nó níos déanaí."
+          ],
+          [
+            "An féidir liom an téacs a mhéadú?",
+            "Is féidir, i socruithe do ghléis faoin scáileán nó faoin inrochtaineacht. Leanann an aip an méid sin."
+          ],
+          [
+            "Ní fhaighim aon mheabhrúcháin. Cén fáth?",
+            "Cuir ar siúl iad faoi “Socruithe” › “Meabhrúcháin” agus ceadaigh fógraí don aip i socruithe do ghléis. Is féidir le coigilteoir ceallra moill a chur orthu."
+          ],
+          [
+            "Cé na teangacha ina bhfuil HourNote ar fáil?",
+            "I 98 teanga, na cinn chéanna atá ar an suíomh gréasáin seo. Roghnaíonn tú teanga an PDF ar leithligh ó theanga na haipe."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Cé na gairmeacha a bhfuil an aip dóibh?",
+      "D’aon duine a gcaithfear a uaireanta a dheimhniú in áiteanna éagsúla. Roghnaigh do thionscal faoi “Socruithe”, agus cuirtear na réimsí cuí ar siúl. Is féidir leat gach réimse a athrú leis féin."
+    ],
+    "krank": [
+      "Cé a fheiceann é má chuirim laethanta breoiteachta isteach?",
+      "Tusa amháin. Tá an sonra deonach agus ní bhíonn sé sa PDF, sa ghiuirléid ná san fhéilire."
+    ],
+    "widgetOrt": "Ní bhíonn an t-ionad oibre sa ghiuirléid ach má chuireann tú é sin ar siúl."
+  },
+  "datenschutz": {
+    "titel": "Beartas príobháideachais HourNote",
+    "beschreibung": "Beartas príobháideachais don aip HourNote agus don suíomh gréasáin seo.",
+    "h1": "Beartas príobháideachais",
+    "lead": "Baineann sé leis an aip HourNote agus leis an suíomh gréasáin seo."
+  },
+  "impressum": {
+    "titel": "Fógra dlíthiúil HourNote",
+    "beschreibung": "Fógra dlíthiúil don aip HourNote agus don suíomh gréasáin seo.",
+    "h1": "Fógra dlíthiúil",
+    "lead": "Baineann sé leis an aip HourNote agus leis an suíomh gréasáin seo."
+  },
+  "agb": {
+    "titel": "HourNote: Téarmaí úsáide",
+    "beschreibung": "HourNote: Úsáid saor in aisce agus leagan iomlán, Ceannach agus íocaíocht, Faisnéis maidir leis an gceart tarraingt siar, Foirm shamplach um tharraingt siar.",
+    "h1": "Téarmaí úsáide"
+  },
+  "webDatenschutz": {
+    "titel": "An suíomh gréasáin seo",
+    "absaetze": [
+      "Tá an suíomh gréasáin óstáilte ag GitHub Pages, seirbhís de chuid GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, SAM. Nuair a osclaíonn tú leathanach, próiseálann GitHub na sonraí is gá go teicniúil ina loganna, lena n-áirítear do sheoladh IP, an t-am, an leathanach a osclaíodh, an brabhsálaí agus an córas oibriúcháin.",
+      "Tá sé seo riachtanach ionas go mbeidh an suíomh gréasáin ar fáil agus slán. Is é an bunús dlí ná ár leas dlisteanach ann (Airteagal 6(1)(f) GDPR). Níl aon tionchar againn ar raon ná ar fhad stórála na loganna seo. D’fhéadfaí sonraí a aistriú go SAM. Tá tuilleadh eolais i ráiteas príobháideachais GitHub (docs.github.com/site-policy).",
+      "Ní shocraíonn an suíomh gréasáin fianáin, ní chomhaireann sé cuairteanna agus ní lódálann sé clónna, íomhánna ná scripteanna ó sholáthraithe eile. Ní bhíonn rialacha leathanaigh sheachtraigh i bhfeidhm ach nuair a thapálann tú nasc chuig an leathanach sin."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Naisc",
+    "absaetze": [
+      "Tá naisc chuig leathanaigh soláthraithe eile ar an suíomh gréasáin seo. Tá na soláthraithe sin freagrach as a n-ábhar. Ní raibh aon sáruithe dlí le feiceáil nuair a cuireadh na naisc leis. Má chloisimid fúthu, bainimid an nasc."
+    ]
+  },
+  "fehlt": {
+    "titel": "Níor aimsíodh an leathanach",
+    "text": "Níl an leathanach seo ann nó níl sé ann a thuilleadh.",
+    "link": "Chuig an leathanach baile"
+  },
+  "storeApple": "Íoslódáil HourNote ón App Store",
+  "storeGoogle": "Íoslódáil HourNote ó Google Play"
+}

@@ -1,0 +1,366 @@
+{
+  "name": "Hausa",
+  "ort": "ha_NG",
+  "untertitel": "Takardun awoyi, da sa hannu a wurin",
+  "zumInhalt": "Tsallaka zuwa abun ciki",
+  "sprache": "Harshe",
+  "menue": "Shafuka",
+  "nav": {
+    "start": "Shafin farko",
+    "support": "Taimako",
+    "datenschutz": "Sirri",
+    "impressum": "Bayanan mai wallafawa",
+    "agb": "Sharuɗɗa da ƙa’idoji"
+  },
+  "start": {
+    "titel": "HourNote: ku cika, ku sa a sa hannu ku aika takardar awoyi a matsayin PDF",
+    "beschreibung": "HourNote manhajar takardun awoyi ce ga mutanen da suke aiki a wurare dabam-dabam. Ku shigar da awoyi, ku sa a sa hannu a wurin ku raba PDF. 9,99 € sau ɗaya, babu biyan wata-wata.",
+    "h1": "Takardar awoyinku, da sa hannu nan take",
+    "lead": "Ku shigar da awoyi, ku sa a sa hannu a waya ku aika takardar da aka gama a matsayin PDF. Ga masu aiki a wurare dabam-dabam.",
+    "kurz": [
+      "9,99 € sau ɗaya, babu biyan wata-wata",
+      "Takardar awoyi ta farko kyauta",
+      "Bayanai a wayarku, babu asusu"
+    ],
+    "bilder": {
+      "start": "Shafin farko da awoyin wannan makon",
+      "zettel": "Takardar awoyi da ranaku da jimillar mako",
+      "unterschrift": "Sa hannu da yatsa",
+      "vorschau": "Samfotin PDF da aka gama"
+    },
+    "bilderHinweis": "Hotuna daga manhajar. Duk sunaye da awoyi na ƙage ne.",
+    "wegTitel": "Yadda yake aiki",
+    "weg": [
+      [
+        "Shigarwa",
+        "Farawa, ƙarewa da ɗan hutu sun isa. Ku cika ranaku iri ɗaya lokaci guda, manhajar tana haɗa awoyi, har da na shiftin dare. “Duba mako” yana nuna muku abin da ya rage kafin sa hannu."
+      ],
+      [
+        "Samun sa hannu",
+        "Ku da wurin aikinku kuna sa hannu da yatsa a waya. Bayan haka ana kulle takardar."
+      ],
+      [
+        "Aikawa",
+        "Ku aika PDF ta imel ko WhatsApp, ko ku buga shi. Kwafinku yana nan a ma’ajiya."
+      ]
+    ],
+    "kannTitel": "Abin da HourNote yake iya yi",
+    "kann": [
+      [
+        "orte",
+        "Wuraren aiki da yawa",
+        "Ku shigar da kowanne sau ɗaya, ku yi amfani da shi akai-akai. Mako a wurare da yawa yana shiga takarda ɗaya ko takardu dabam-dabam."
+      ],
+      [
+        "felder",
+        "Ga kowane fanni",
+        "Kula da marasa lafiya, gini, fasaha, tsaftacewa, tsaro da sauransu: ku kunna filayen da kuke buƙata kawai, misali aiki, kayan aiki ko lokacin tafiya."
+      ],
+      [
+        "zwei",
+        "Kwafi biyu",
+        "Kamfani yana karɓar duk bayanai. Wurin aiki yana karɓar takarda ba tare da tafiya, lambar ma’aikaci, lambar mota, kuɗaɗe da hotuna ba."
+      ],
+      [
+        "belege",
+        "Kuɗaɗe da hotuna",
+        "Kuɗaɗe da hoton rasit da hotunan aikin da aka gama ana ƙara su a PDF na kamfaninku."
+      ],
+      [
+        "team",
+        "Takardar tawaga",
+        "Takarda ɗaya ga mutane da yawa a wuri ɗaya, misali a wurin gini."
+      ],
+      [
+        "ueber",
+        "Awoyin ƙari da ƙarin kuɗi",
+        "Ku shigar da awoyin yarjejeniya da ƙarin kuɗi daga kwantiraginku. Sannan manhajar tana ƙidaya awoyin ƙari da awoyi masu ƙarin kuɗi."
+      ],
+      [
+        "monat",
+        "Wata da shekara",
+        "Awoyin yarjejeniya, awoyin ƙari da awoyin dare, na Lahadi da na hutun jama’a da zane-zane. Ta haka ana iya kwatanta su da takardar albashi cikin sauƙi."
+      ],
+      [
+        "glocke",
+        "Tunatarwa",
+        "Idan kuna so, wayarku tana tunatar da ku shifti na gaba, awoyi da sa hannun da suka ɓace da wa’adin miƙawa."
+      ],
+      [
+        "papier",
+        "A takarda ma",
+        "Ku buga takarda fanko ku cika ta da hannu. Za ku iya ajiye takardar da aka cika a matsayin hoto."
+      ]
+    ],
+    "planTitel": "Tsarawa, rubutawa, dubawa",
+    "plan": [
+      [
+        "zeit",
+        "Rubuta lokaci",
+        "Farawa, ɗan hutu da ƙarewa da taɓawa ɗaya. Rubutawar da take gudana tana nan ko da kun rufe manhajar."
+      ],
+      [
+        "plan",
+        "Jadawalin shifti",
+        "Shiftinku da launi da gajarta. Kuna kwafa ranaku da cikakkun makonni da samfoti, kuma jadawalin yana cika sababbin takardu tun da wuri. Ku ajiye mako na yau da kullum a matsayin samfuri ku sake amfani da shi daga baya."
+      ],
+      [
+        "urlaub",
+        "Hutun shekara da lokacin hutu",
+        "Haƙƙin hutu, ranakun da suka rage daga bara da ragowar ranaku a wuri ɗaya. Haka kuma hutu a madadin awoyin ƙari da ire-iren rashin halartarku."
+      ],
+      [
+        "kalender",
+        "A kalanda",
+        "Idan kuna so, shiftinku suna bayyana a kalandar wayarku ma. Idan kun canza shifti, taron ma yana canzawa."
+      ],
+      [
+        "widget",
+        "A fuskar farko",
+        "Widget yana nuna shiftinku na gaba, awoyin wannan makon da nawa ya rage zuwa awoyin yarjejeniya."
+      ],
+      [
+        "versand",
+        "Aikawa da sauri",
+        "An ajiye mai karɓa, taken saƙo da rubutu. Kuna sake ganin PDF da mai karɓa ku tabbatar da kowace aikawa da kanku."
+      ]
+    ],
+    "datenTitel": "Bayananku suna wayarku",
+    "datenText": "Babu asusu, babu sabar namu, babu talla kuma babu bin diddigi. Ba za mu iya ganin abubuwan da kuka shigar ba. Abin da kuka raba, kuka buga ko kuka yi kwafin ajiyarsa da kanku ne kawai yake barin wayar.",
+    "datenLink": "Ku karanta manufar sirri",
+    "preisTitel": "9,99 € sau ɗaya, babu biyan wata-wata",
+    "frei": "Kyauta",
+    "freiPunkte": [
+      "Takardar awoyinku ta farko, da sa hannu da PDF",
+      "Takarda fanko ɗaya don bugawa",
+      "Jadawalin shifti, ƙididdiga da kwafin ajiya",
+      "Dubawa, canzawa, rabawa da goge abubuwan da kuka shigar"
+    ],
+    "voll": "Cikakkiyar siga",
+    "preis": "9,99 €",
+    "einmalig": "sau ɗaya",
+    "vollPunkte": [
+      "Kowane adadin takardun awoyi",
+      "Kowane adadin wuraren aiki a mako",
+      "Kowane adadin takardu fanko don bugawa",
+      "Biya ɗaya, babu biyan wata-wata"
+    ],
+    "preisFuss": "Farashi a Jamus. A wasu ƙasashe zai iya bambanta. Kantin yana nuna muku ainihin farashin kafin ku saya.",
+    "mehr": "Tambayoyin da ake yawan yi da tuntuɓa"
+  },
+  "support": {
+    "titel": "Taimakon HourNote",
+    "beschreibung": "Taimakon HourNote: tambayoyin da ake yawan yi game da saye, amfani da kwafin ajiya, da bayanan tuntuɓa.",
+    "h1": "Taimako",
+    "lead": "A nan za ku sami amsoshin tambayoyin da ake yawan yi. Idan naku ba ya nan, ku rubuta mana.",
+    "rolle": "Wanda ya kafa · Sanus Consult",
+    "motivation": "Na san daga gogewata yadda yake ba da haushi a dogara da takardun da kamfanoni suke bayarwa. Wani lokaci babu takardu, wani lokaci dole in fara neman su. Shi ya sa na san raunin da kaina. Saboda haka na yanke shawarar ƙirƙirar HourNote.",
+    "email": "Imel",
+    "telefon": "Waya",
+    "land": "Jamus",
+    "hinweis": "Idan akwai kuskure, samfurin na’ura, sigar tsarin aiki da taƙaitaccen bayani kan lokacin da yake faruwa suna taimaka mana. Don Allah kada ku aiko mana da takardun awoyi da aka cika.",
+    "faqTitel": "Tambayoyin da ake yawan yi",
+    "faq": [
+      [
+        "Saye da farashi",
+        [
+          [
+            "Nawa ne HourNote?",
+            "HourNote yana da farashin 9,99 € sau ɗaya. Kuna biya sau ɗaya sannan ku yi amfani da cikakkiyar siga ba tare da ƙarin kuɗi ba. Babu biyan wata-wata. Kafin haka kuna iya gwada manhajar kyauta. Farashin na Jamus ne. A wasu ƙasashe zai iya bambanta, kuma kantin yana nuna muku shi kafin ku saya."
+          ],
+          [
+            "Me yake kyauta?",
+            "Saukewa, takardar awoyinku ta farko da takardar awoyi fanko ɗaya don bugawa. Takardar awoyi ta farko ta shafi mako ɗaya a wurin aiki ɗaya, da sa hannu da PDF."
+          ],
+          [
+            "Me zan iya amfani da shi har yanzu ba tare da saye ba?",
+            "Koyaushe kuna iya duba, canza, raba, yin kwafin ajiya da goge duk abin da kuka shigar. Jadawalin shifti, hutu, ƙididdiga, tunatarwa, kalanda da widget ma suna nan kyauta. Kuna buƙatar cikakkiyar siga don kowace ƙarin takardar awoyi, har da wurin aiki na biyu a mako ɗaya, da ƙarin takardun awoyi fanko don bugawa."
+          ],
+          [
+            "Ina da sabuwar waya. Dole in sake saye?",
+            "A’a, muddin kuna amfani da asusu ɗaya a kanti ɗaya. Ku buɗe “Saituna” › “Cikakkiyar siga” ku taɓa “Dawo da saye”. Ba za a iya motsa saye tsakanin Apple da Google ba."
+          ],
+          [
+            "Ta yaya zan sami mayar da kuɗi?",
+            "Kantin yana kula da saye, don haka ku nemi a mayar da kuɗi daga Apple a reportaproblem.apple.com ko a asusunku na Google Play. Idan hakan bai yi aiki ba, ku rubuta mana."
+          ]
+        ]
+      ],
+      [
+        "Takardun awoyi da sa hannu",
+        [
+          [
+            "Yaya wurin aiki yake sa hannu?",
+            "Ku miƙa wayarku na ɗan lokaci. Mutumin zai shigar da sunansa ya sa hannu da yatsa. Idan wurin aikinku yana sa hannu a takarda kawai, ku buga takardar awoyi sannan ku sa ta a ma’ajiya da “An sa hannu a takarda”."
+          ],
+          [
+            "Kamfanina zai karɓi sa hannu a waya?",
+            "Hakan ya rage ga kamfaninku, don haka ya fi kyau ku tambaya kafin aikinku na farko. Idan yana buƙatar sa hannu a takarda, kuna iya buga kowace takardar awoyi."
+          ],
+          [
+            "Har yanzu zan iya canza takardar awoyi da aka sa wa hannu?",
+            "E, da “Yi canje-canje”. Ana adana sigar da aka sa wa hannu. Za ku fara sabuwa, wadda ɓangarorin biyu za su sake sa wa hannu. Ta haka sa hannun koyaushe ya dace da awoyin da suke takardar."
+          ],
+          [
+            "Yaya manhajar take kula da shiftin dare da ƙananan hutu?",
+            "Idan ƙarewa yana kafin farawa, shiftin ya wuce tsakar dare. Ana ƙidaya shi a ranar da ya fara. Kuna shigar da ƙananan hutu a matsayin tsawon lokaci ko da lokuta, kuma ana cire su."
+          ],
+          [
+            "Manhajar tana lissafa awoyin ƙari da ƙarin kuɗi?",
+            "E, da adadin da kuka shigar da kanku daga kwantiraginku ko yarjejeniyar ma’aikata. Manhajar ba ta ba da shawara ko duba adadi ba. Tana ƙidaya awoyi, ba kuɗi ba. Babu ɗaya daga cikin wannan da yake bayyana a PDF; taƙaitawar don ku kawai ce."
+          ],
+          [
+            "Zan iya ɗaukar hoton takardar awoyi ta takarda?",
+            "E. Kuna sa hoton a ƙarƙashin mako da wurin aikin da suka dace. Manhajar ba ta karanta shi. Ku shigar da awoyin da kanku domin jimillar da taƙaitawar wata su zama daidai."
+          ],
+          [
+            "Ta yaya zan aika takardun awoyi ta imel?",
+            "A ƙarƙashin “Mako” › “Aika ta imel”. Ku zaɓi takardun awoyi da mai karɓa, kuma kafin aikawa kuna ganin abin da zai je wa kowa. Sannan manhajar imel ɗinku tana buɗewa; kuna aika imel ɗin da kanku. Ku ajiye masu karɓa a ƙarƙashin “Saituna” › “Mutane”."
+          ],
+          [
+            "Dole in sake shigar da komai kowane mako?",
+            "A’a. Manhajar tana ba ku shawarar wuraren aiki, shifti da ƙananan hutu da aka saba. Ba a shigar da komai sai kun taɓa shawarar. Ku sa tauraro a abin da kuke yawan amfani da shi a ƙarƙashin “Mutane”, sannan zai fito farko a kowane zaɓi."
+          ],
+          [
+            "Waɗanne sana’o’i manhajar take yi wa aiki?",
+            "Ga duk wanda yake buƙatar a tabbatar da awoyinsa a wurare dabam-dabam. Ku zaɓi fanninku a ƙarƙashin “Saituna”, sannan filayen da suka dace za su kunna. Kuna iya canza kowane fili ɗaya ɗaya."
+          ],
+          [
+            "Zan iya ajiye mako na yau da kullum?",
+            "E. Ku buɗe takardar awoyi ku taɓa “Ajiye a matsayin samfurin mako”. Ana kwafa lokuta, ƙananan hutu da wuraren aiki kawai, ba sa hannu ko rasit ba. A ƙarƙashin “Jadawalin shifti” › “Samfuran mako” kuna sake shigar da makon. Ana ƙidaya lokutan a matsayin aiki ne kawai bayan kun duba su."
+          ],
+          [
+            "Ta yaya zan san idan wani abu ya ɓace a takardar awoyi?",
+            "Ku taɓa “Duba mako” a takardar awoyi. Yana jera bayanan da suka ɓace, lokutan da suka haɗu da bambance-bambance da jadawalin. Kuna shigar da abin da kamfaninku yake buƙata a ƙarƙashin “Saituna” › “Mutane” a shigarwar mai ɗaukar aiki."
+          ]
+        ]
+      ],
+      [
+        "Jadawalin shifti da rubuta lokaci",
+        [
+          [
+            "Yaya jadawalin shifti yake aiki?",
+            "Ku buɗe “Jadawalin shifti” a shafin farko ku shigar da shiftinku. Da “Kwafin ranaku” kuna kwafa ranaku, makonni ko duka tsari, sau da yawa idan kuna so. Manhajar tana amfani da jadawalin don cika sababbin takardun awoyi tun da wuri. Idan wata rana ta bambanta, ku canza ta kawai."
+          ],
+          [
+            "Manhajar za ta iya ƙidaya lokacin aikina yayin da nake yi?",
+            "E, da “Rikodin lokaci” a shafin farko. Ku taɓa a farko, lokacin ƙananan hutu da a ƙarshe. Lokacin yana ci gaba ko da kun rufe manhajar ko kun sake kunna wayarku. A ƙarshe kuna duba komai ku shigar da shi a takardar awoyi."
+          ],
+          [
+            "Ta yaya zan bibiyi hutuna?",
+            "Ku buɗe “Hutun shekara da lokacin hutu” a “Jadawalin shifti” ku shigar da haƙƙinku. Manhajar tana lissafa abin da ya rage. Za ku sami haƙƙin a kwantiraginku; manhajar ba ta ba da shawarar ɗaya ba."
+          ],
+          [
+            "Wa yake gani idan na shigar da ranakun rashin lafiya?",
+            "Ku kaɗai. Bayanin na zaɓi ne kuma ba ya bayyana a PDF, a widget ko a kalanda."
+          ],
+          [
+            "Yaya shiftina suke shiga kalandar wayata?",
+            "Ku kunna shi a ƙarƙashin “Saituna” › “Kalandar wayarku” ku zaɓi kalanda. Idan kun canza shifti a manhajar, taron ma yana canzawa. Canje-canjen da aka yi a kalanda ba sa komawa manhajar. Idan ana daidaita kalandarku da wani asusu, misali na Apple ko Google, shiftin za su bayyana a can ma."
+          ],
+          [
+            "Akwai widget?",
+            "E, na iPhone da Android. Ku taɓa ku riƙe fuskar farko ku zaɓi HourNote a cikin widget. Yana nuna shiftinku na gaba da awoyin mako. Duk wanda ya kalli fuskar farko ta wayarku zai iya ganin wannan ma. Ana ganin wurin aiki a widget ne kawai idan kun kunna shi."
+          ],
+          [
+            "Zan iya samun awoyina a matsayin tebur?",
+            "E. Ku buɗe “Ƙididdiga” ku taɓa “Raba a matsayin maƙunsar bayanai”. Teburin yana buɗewa a manhajoji kamar Excel da Numbers kuma yana ɗauke da duk shifti."
+          ]
+        ]
+      ],
+      [
+        "Bayanai da kwafin ajiya",
+        [
+          [
+            "Bayanaina suna nan a wayata?",
+            "E. Ana adana abubuwan da kuka shigar a wayarku kuma ba a aika mana da su. Babu asusu kuma babu sabar namu, don haka ba za mu iya ganin su ba. Abin da kuka raba, kuka buga ko kuka yi kwafin ajiyarsa da kanku ne kawai yake fita. Idan wayarku tana amfani da kwafin ajiyar na’ura na Apple ko Google, abubuwan da kuka shigar za su iya kasancewa a ciki."
+          ],
+          [
+            "Zan iya kulle manhajar?",
+            "E. A “Saituna”, ku kunna Face ID, Touch ID, hoton yatsa ko lambar sirrin na’urarku. Sannan manhajar tana neman sa lokacin da kuka buɗe ta da bayan ɗan lokaci."
+          ],
+          [
+            "Ta yaya zan yi kwafin ajiyar takardun awoyina?",
+            "Ku taɓa “Yi kwafin ajiya” a “Saituna” ku ajiye fayil ɗin a wurin da kuka amince da shi. Ba a ɓoye fayil ɗin da sirri ba kuma yana ɗauke da sa hannu da hotuna ma. Yana da kariya ne kawai idan kun saita kalmar sirri lokacin yin kwafin ajiya."
+          ],
+          [
+            "Ta yaya zan koma sabuwar waya?",
+            "Ku yi kwafin ajiyar bayananku a tsohuwar na’urar, ku tura fayil ɗin zuwa sabuwar ku taɓa “Dawo da kwafin ajiya” a “Saituna” a can. Idan kuna da cikakkiyar siga, ku fara dawo da sayenku a can. In ba haka ba takardar awoyi ta kyauta ce kawai za ta dawo."
+          ],
+          [
+            "Me zai faru idan na goge manhajar?",
+            "Ana goge abubuwan da kuka shigar daga na’urar ma. Ku fara yin kwafin ajiya."
+          ]
+        ]
+      ],
+      [
+        "Na’urori da harsuna",
+        [
+          [
+            "A waɗanne na’urori HourNote yake aiki?",
+            "iPhone da iPad masu siga ta 16 ko sama na tsarin aiki, da na’urorin Android masu Android 8 ko sama."
+          ],
+          [
+            "Zan iya ƙara girman rubutu?",
+            "E, a saitunan na’urarku a ƙarƙashin allo ko sauƙin amfani. Manhajar tana bin wannan girman."
+          ],
+          [
+            "Ba na samun tunatarwa. Me ya sa?",
+            "Ku kunna su a ƙarƙashin “Saituna” › “Tunatarwa” ku yarda da sanarwa ga manhajar a saitunan na’urarku. Ajiyar batiri tana iya jinkirta su."
+          ],
+          [
+            "A waɗanne harsuna HourNote yake?",
+            "A harsuna 98, iri ɗaya da na wannan shafin yanar gizo. Kuna zaɓar harshen PDF daban da harshen manhajar."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Waɗanne sana’o’i manhajar take yi wa aiki?",
+      "Ga duk wanda yake buƙatar a tabbatar da awoyinsa a wurare dabam-dabam. Ku zaɓi fanninku a ƙarƙashin “Saituna”, sannan filayen da suka dace za su kunna. Kuna iya canza kowane fili ɗaya ɗaya."
+    ],
+    "krank": [
+      "Wa yake gani idan na shigar da ranakun rashin lafiya?",
+      "Ku kaɗai. Bayanin na zaɓi ne kuma ba ya bayyana a PDF, a widget ko a kalanda."
+    ],
+    "widgetOrt": "Ana ganin wurin aiki a widget ne kawai idan kun kunna shi."
+  },
+  "datenschutz": {
+    "titel": "Manufar sirri ta HourNote",
+    "beschreibung": "Manufar sirri ta manhajar HourNote da wannan shafin yanar gizo.",
+    "h1": "Manufar sirri",
+    "lead": "Tana aiki ga manhajar HourNote da wannan shafin yanar gizo."
+  },
+  "impressum": {
+    "titel": "Bayanan doka na HourNote",
+    "beschreibung": "Bayanan doka na manhajar HourNote da wannan shafin yanar gizo.",
+    "h1": "Bayanan mai wallafawa",
+    "lead": "Suna aiki ga manhajar HourNote da wannan shafin yanar gizo."
+  },
+  "agb": {
+    "titel": "HourNote: Sharuɗɗa da ƙa’idoji",
+    "beschreibung": "HourNote: Amfani kyauta da cikakkiyar siga, Saye da biya, Umarni kan janyewa, Fom ɗin misali na janyewa.",
+    "h1": "Sharuɗɗa da ƙa’idoji"
+  },
+  "webDatenschutz": {
+    "titel": "Wannan shafin yanar gizo",
+    "absaetze": [
+      "Ana ɗaukar nauyin shafin yanar gizon a GitHub Pages, hidimar GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Amurka. Idan kun buɗe shafi, GitHub yana sarrafa bayanan da fasaha take buƙata a rajistarsa, har da adireshin IP ɗinku, lokaci, shafin da aka buɗe, burauza da tsarin aiki.",
+      "Wannan ya zama dole domin shafin yanar gizon ya kasance a samu kuma cikin tsaro. Tushen shari’a shi ne halalcin sha’awarmu ga haka (Art. 6 (1) (f) GDPR). Ba mu da iko kan yawan waɗannan rajistoci ko tsawon lokacinsu. Ana iya tura bayanai zuwa Amurka. Ƙarin bayani yana manufar sirri ta GitHub (docs.github.com/site-policy).",
+      "Shafin yanar gizon ba ya sa kukis, ba ya auna ziyara kuma ba ya loda nau’in rubutu, hotuna ko shirye-shirye daga wasu masu bayarwa. Ƙa’idojin wani shafi suna aiki ne kawai idan kun taɓa hanyar haɗi zuwa shafin waje."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Hanyoyin haɗi",
+    "absaetze": [
+      "Wannan shafin yanar gizo yana ɗauke da hanyoyin haɗi zuwa shafukan wasu masu bayarwa. Waɗannan masu bayarwa ne suke da alhakin abin da yake cikinsu. Lokacin da aka sa hanyoyin haɗin, ba a ga wata keta doka ba. Idan muka san da ita, muna cire hanyar haɗin."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ba a sami shafin ba",
+    "text": "Wannan shafin ba ya nan ko ya daina kasancewa.",
+    "link": "Zuwa shafin farko"
+  },
+  "storeApple": "Ku sauke HourNote daga App Store",
+  "storeGoogle": "Ku sauke HourNote daga Google Play"
+}

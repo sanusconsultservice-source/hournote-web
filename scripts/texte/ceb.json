@@ -1,0 +1,366 @@
+{
+  "name": "Cebuano",
+  "ort": "ceb_PH",
+  "untertitel": "Mga timesheet, pirmahan dayon didto",
+  "zumInhalt": "Adto sa sulod",
+  "sprache": "Pinulongan",
+  "menue": "Mga pahina",
+  "nav": {
+    "start": "Home",
+    "support": "Tabang",
+    "datenschutz": "Pribasiya",
+    "impressum": "Legal nga pahibalo",
+    "agb": "Mga kondisyon sa paggamit"
+  },
+  "start": {
+    "titel": "HourNote: sulati, pirmahi ug ipadala ang timesheet isip PDF",
+    "beschreibung": "Ang HourNote mao ang app sa timesheet para sa mga tawo nga nagtrabaho sa lain-laing trabahoan. Isulod ang mga oras, papirmahi dayon didto ug i-share ang PDF. 9,99 € kausa ra, walay subscription.",
+    "h1": "Imong timesheet, gipirmahan dayon didto",
+    "lead": "Isulod ang mga oras, papirmahi sa telepono ug ipadala ang nahuman nga timesheet isip PDF. Para sa mga tawo nga nagtrabaho sa lain-laing trabahoan.",
+    "kurz": [
+      "9,99 € kausa ra, walay subscription",
+      "Libre ang unang timesheet",
+      "Ang data naa sa imong telepono, walay account"
+    ],
+    "bilder": {
+      "start": "Start page uban ang mga oras karong semanaha",
+      "zettel": "Timesheet uban ang mga adlaw ug total sa semana",
+      "unterschrift": "Pirma gamit ang tudlo",
+      "vorschau": "Preview sa nahuman nga PDF"
+    },
+    "bilderHinweis": "Mga hulagway gikan sa app. Tinumotumo ang tanang ngalan ug oras.",
+    "wegTitel": "Giunsa kini paglihok",
+    "weg": [
+      [
+        "Isulod",
+        "Igo na ang sugod, katapusan ug pahulay. Sulati sa usa ka higayon ang parehas nga mga adlaw, ug ang app ang mosuma sa mga oras, apil ang mga shift sa gabii. Ang “Susiha ang semana” mopakita kung unsay kulang sa dili pa nimo pirmahan."
+      ],
+      [
+        "Papirmahi",
+        "Ikaw ug ang imong trabahoan mopirma sa telepono gamit ang tudlo. Unya ma-lock ang timesheet."
+      ],
+      [
+        "Ipadala",
+        "Ipadala ang PDF pinaagi sa email o WhatsApp, o iimprinta kini. Magpabilin sa archive ang imong kopya."
+      ]
+    ],
+    "kannTitel": "Unsay mahimo sa HourNote",
+    "kann": [
+      [
+        "orte",
+        "Daghang trabahoan",
+        "Isulod ang matag usa kausa ra ug gamita kini kanunay. Ang usa ka semana nga naay daghang trabahoan maigo sa usa ka timesheet o sa bulag nga mga timesheet."
+      ],
+      [
+        "felder",
+        "Para sa tanang industriya",
+        "Pag-atiman, konstruksyon, panday, paglimpyo, seguridad ug uban pa: i-on lang ang mga field nga imong gikinahanglan, pananglitan trabaho, materyales o oras sa biyahe."
+      ],
+      [
+        "zwei",
+        "Duha ka kopya",
+        "Ang kompanya makadawat sa tanang detalye. Ang trabahoan makadawat og timesheet nga walay biyahe, numero sa empleyado, plaka, gasto ug mga litrato."
+      ],
+      [
+        "belege",
+        "Mga gasto ug litrato",
+        "Ang mga gasto uban ang litrato sa resibo ug mga hulagway sa nahuman nga trabaho maapil sa PDF para sa imong kompanya."
+      ],
+      [
+        "team",
+        "Timesheet sa team",
+        "Usa ka timesheet para sa daghang tawo sa samang lugar, pananglitan sa konstruksyon."
+      ],
+      [
+        "ueber",
+        "Overtime ug dugang bayad",
+        "Isulod ang gikasabotan nga oras ug dugang bayad gikan sa imong kontrata. Unya ang app ang moihap sa overtime ug sa mga oras nga naay dugang bayad."
+      ],
+      [
+        "monat",
+        "Bulan ug tuig",
+        "Gikasabotan nga oras, overtime ug mga oras sa gabii, Domingo ug holiday uban ang mga tsart. Sa ingon, sayon silang itandi sa payslip."
+      ],
+      [
+        "glocke",
+        "Mga pahinumdom",
+        "Kung gusto nimo, pahinumdoman ka sa imong telepono sa sunod nga shift, sa kulang nga oras ug pirma ug sa mga dedlayn sa pagsumite."
+      ],
+      [
+        "papier",
+        "Pwede usab sa papel",
+        "Pag-imprinta og blangko nga timesheet ug sulati kini sa kamot. Ang nasulatan nga papel matago nimo isip litrato."
+      ]
+    ],
+    "planTitel": "Pagplano, pagtala, pagtan-aw",
+    "plan": [
+      [
+        "zeit",
+        "Pagtala sa oras",
+        "Sugod, pahulay ug katapusan sa usa ka tap. Magpabilin ang nagdagan nga pagtala bisan kung isira nimo ang app."
+      ],
+      [
+        "plan",
+        "Iskedyul",
+        "Imong kaugalingong mga shift uban ang kolor ug mubo nga ngalan. Kopyahon nimo ang mga adlaw ug tibuok semana uban ang preview, ug ang iskedyul mosulat daan sa mga bag-ong timesheet. I-save ang tipikal nga semana isip template ug gamita kini pag-usab sa ulahi."
+      ],
+      [
+        "urlaub",
+        "Mga bakasyon",
+        "Katungod sa bakasyon, nahibilin gikan sa miaging tuig ug nahibiling mga adlaw sa usa ka lugar. Dugang ang pahulay baylo sa overtime ug imong kaugalingong mga klase sa pagkaabsent."
+      ],
+      [
+        "kalender",
+        "Sa kalendaryo",
+        "Kung gusto nimo, makita usab ang imong mga shift sa kalendaryo sa imong telepono. Kung usbon nimo ang shift, mausab usab ang event."
+      ],
+      [
+        "widget",
+        "Sa home screen",
+        "Ang widget mopakita sa imong sunod nga shift, sa mga oras karong semanaha ug kung pila pa ang kulang hangtod sa gikasabotan nga oras."
+      ],
+      [
+        "versand",
+        "Paspas nga ipadala",
+        "Na-save na ang padad-an, subject ug teksto. Makita pag-usab nimo ang PDF ug ang padad-an ug ikaw mismo ang mokumpirma sa matag pagpadala."
+      ]
+    ],
+    "datenTitel": "Ang imong data naa sa imong telepono",
+    "datenText": "Walay account, wala kamiy server, walay advertising ug walay tracking. Dili namo makita ang imong mga gisulod. Ang mogawas ra sa telepono mao ang imong gi-share, giimprinta o gi-backup.",
+    "datenLink": "Basaha ang patakaran sa pribasiya",
+    "preisTitel": "9,99 € kausa ra, walay subscription",
+    "frei": "Libre",
+    "freiPunkte": [
+      "Imong unang timesheet, uban ang mga pirma ug PDF",
+      "Usa ka blangko nga timesheet nga maimprinta",
+      "Iskedyul sa shift, statistics ug backup",
+      "Pagtan-aw, pag-usab, pag-share ug pagpapas sa imong mga gisulod"
+    ],
+    "voll": "Kompletong bersyon",
+    "preis": "9,99 €",
+    "einmalig": "kausa ra",
+    "vollPunkte": [
+      "Bisan pila ka timesheet",
+      "Bisan pila ka trabahoan kada semana",
+      "Bisan pila ka blangko nga timesheet nga iimprinta",
+      "Kausa ra mobayad, walay subscription"
+    ],
+    "preisFuss": "Presyo sa Alemanya. Mahimong lahi kini sa ubang nasod. Ipakita sa store ang eksaktong presyo sa dili pa ka mopalit.",
+    "mehr": "Kasagarang mga pangutana ug kontak"
+  },
+  "support": {
+    "titel": "Tabang para sa HourNote",
+    "beschreibung": "Tabang para sa HourNote: kasagarang mga pangutana bahin sa pagpalit, paggamit ug backup, ug ang kontak.",
+    "h1": "Tabang",
+    "lead": "Dinhi makita nimo ang mga tubag sa kasagarang mga pangutana. Kung wala ang imo, sulati kami.",
+    "rolle": "Founder · Sanus Consult",
+    "motivation": "Nahibalo ko gikan sa kaugalingong kasinatian kung unsa ka hasol ang mosalig sa mga papel nga gihatag sa mga kompanya. Usahay walay papel, usahay kinahanglan pa nakong pangitaon. Busa nahibalo ko mismo sa mga problema niini. Mao kana ang hinungdan nga nakadesisyon ko sa paghimo sa HourNote.",
+    "email": "Email",
+    "telefon": "Telepono",
+    "land": "Alemanya",
+    "hinweis": "Kung naay sayop, makatabang kanamo ang modelo sa device, ang bersyon sa operating system ug ang mubo nga paghulagway kung kanus-a kini mogawas. Palihog ayaw kami padad-i og nasulatan nga mga timesheet.",
+    "faqTitel": "Kasagarang mga pangutana",
+    "faq": [
+      [
+        "Pagpalit ug presyo",
+        [
+          [
+            "Pila ang HourNote?",
+            "Ang HourNote 9,99 € kausa ra. Kausa ka mobayad ug gamiton nimo ang kompletong bersyon nga walay dugang gasto. Walay subscription. Sa dili pa niana, masulayan nimo ang app nga libre. Ang presyo para sa Alemanya. Mahimong lahi kini sa ubang nasod, ug ipakita kini sa store sa dili pa ka mopalit."
+          ],
+          [
+            "Unsay libre?",
+            "Ang pag-download, imong unang timesheet ug usa ka blangko nga timesheet nga maimprinta. Ang unang timesheet para sa usa ka semana sa usa ka trabahoan, uban ang mga pirma ug PDF."
+          ],
+          [
+            "Unsa pay magamit nako kung dili mopalit?",
+            "Makita, mausab, ma-share, ma-backup ug mapapas nimo kanunay ang tanan nga imong gisulod. Magpabilin usab nga libre ang iskedyul sa shift, bakasyon, statistics, mga pahinumdom, kalendaryo ug widget. Gikinahanglan nimo ang kompletong bersyon para sa matag sunod nga timesheet, apil ang ikaduhang trabahoan sa samang semana, ug para sa dugang blangko nga mga timesheet nga iimprinta."
+          ],
+          [
+            "Naa koy bag-ong telepono. Kinahanglan ba ko mopalit pag-usab?",
+            "Dili, basta samang account sa samang store ang imong gamiton. Ablihi ang “Mga setting” › “Kompletong bersyon” ug i-tap ang “Ibalik ang gipalit”. Dili mabalhin ang gipalit tali sa Apple ug Google."
+          ],
+          [
+            "Unsaon nako pagbawi sa akong kwarta?",
+            "Ang store ang nagdumala sa pagpalit, busa palihog pangayo og refund sa Apple sa reportaproblem.apple.com o sa imong Google Play account. Kung dili kini mogana, sulati kami."
+          ]
+        ]
+      ],
+      [
+        "Mga timesheet ug pirma",
+        [
+          [
+            "Unsaon pagpirma sa trabahoan?",
+            "Itunol kadali ang imong telepono. Isulod sa tawo ang iyang ngalan ug mopirma gamit ang tudlo. Kung sa papel ra mopirma ang imong trabahoan, iimprinta ang timesheet ug ibutang dayon sa archive gamit ang “Napirmahan sa papel”."
+          ],
+          [
+            "Dawaton ba sa akong kompanya ang pirma sa telepono?",
+            "Naa na kana sa imong kompanya, busa mas maayong mangutana sa dili pa ang imong unang trabaho. Kung kinahanglan nila ang pirma sa papel, maimprinta nimo ang matag timesheet."
+          ],
+          [
+            "Mausab pa ba nako ang napirmahan nga timesheet?",
+            "Oo, gamit ang “Usbon”. Magpabilin ang napirmahang bersyon. Magsugod ka og bag-o, nga kinahanglang pirmahan pag-usab sa duha ka kiliran. Sa ingon, motugma kanunay ang pirma sa mga oras sa timesheet."
+          ],
+          [
+            "Unsaon sa app ang mga shift sa gabii ug mga pahulay?",
+            "Kung mas sayo ang katapusan kay sa sugod, molapas ang shift sa tungang gabii. Maihap kini sa adlaw nga nagsugod kini. Isulod nimo ang mga pahulay isip gidugayon o uban ang oras, ug ikunhod sila."
+          ],
+          [
+            "Kwentahon ba sa app ang overtime ug mga dugang bayad?",
+            "Oo, gamit ang mga kantidad nga ikaw mismo ang nagsulod gikan sa imong kontrata o collective agreement. Walay isugyot o susihon ang app nga porsyento. Oras ang giihap niini, dili kwarta. Walay makita niini sa PDF; para lang nimo ang kinatibuk-ang tan-aw."
+          ],
+          [
+            "Malitratohan ba nako ang timesheet nga papel?",
+            "Oo. Ibutang nimo ang litrato sa husto nga semana ug trabahoan. Dili kini basahon sa app. Ikaw ang mosulod sa mga oras aron husto ang total ug ang tan-aw sa bulan."
+          ],
+          [
+            "Unsaon nako pagpadala og mga timesheet pinaagi sa email?",
+            "Sa “Semana” › “Ipadala sa email”. Pagpili og mga timesheet ug padad-an, ug sa dili pa ipadala makita nimo kung unsay moadto kang kinsa. Unya moabli ang imong email program; ikaw mismo ang mopadala sa email. I-save ang mga padad-an sa “Mga setting” › “Kontak”."
+          ],
+          [
+            "Kinahanglan ba nakong isulod pag-usab ang tanan kada semana?",
+            "Dili. Mosugyot ang app sa kasagarang mga trabahoan, shift ug pahulay. Walay masulod hangtod i-tap nimo ang sugyot. Markahi og bituon ang kanunay nimong gamiton sa “Kontak”, ug una kini nga makita sa matag pilianan."
+          ],
+          [
+            "Para sa unsang mga trabaho ang app?",
+            "Para sa tanan nga kinahanglang magpakumpirma sa ilang mga oras sa lain-laing trabahoan. Pilia ang imong industriya sa “Mga setting”, ug ma-on ang haom nga mga field. Mausab nimo ang matag field."
+          ],
+          [
+            "Ma-save ba nako ang usa ka tipikal nga semana?",
+            "Oo. Ablihi ang timesheet ug i-tap ang “I-save isip template sa semana”. Mga oras, pahulay ug trabahoan ra ang makopya, dili gyud ang mga pirma o resibo. Sa “Iskedyul” › “Mga template sa semana” isulod nimo pag-usab ang semana. Maihap lang nga natrabaho ang mga oras kung imo na silang masusi."
+          ],
+          [
+            "Unsaon nako pagkahibalo kung naay kulang sa timesheet?",
+            "I-tap ang “Susiha ang semana” sa timesheet. Ilista niini ang kulang nga mga detalye, nagsapaw nga oras ug mga kalainan sa iskedyul. Isulod nimo ang kinahanglan sa imong kompanya sa “Mga setting” › “Kontak” diha sa employer."
+          ]
+        ]
+      ],
+      [
+        "Iskedyul sa shift ug pagtala sa oras",
+        [
+          [
+            "Giunsa paglihok ang iskedyul sa shift?",
+            "Ablihi ang “Iskedyul” sa start page ug isulod ang imong mga shift. Gamit ang “Kopyahon ang mga adlaw” makopya nimo ang mga adlaw, semana o tibuok pattern, pila ka beses kung gusto nimo. Gamiton sa app ang iskedyul aron sulatan daan ang mga bag-ong timesheet. Kung lahi ang nahitabo sa usa ka adlaw, usba lang kini."
+          ],
+          [
+            "Maorasan ba sa app ang akong trabaho samtang nagtrabaho ko?",
+            "Oo, gamit ang “Irekord ang oras” sa start page. Pag-tap sa sugod, sa mga pahulay ug sa katapusan. Padayon ang oras bisan kung isira nimo ang app o i-restart ang telepono. Sa katapusan susihon nimo ang tanan ug isulod kini sa timesheet."
+          ],
+          [
+            "Unsaon nako pagsubay sa akong bakasyon?",
+            "Ablihi ang “Mga bakasyon” sa “Iskedyul” ug isulod ang imong katungod sa bakasyon. Kwentahon sa app kung pila pa ang nahibilin. Makita nimo ang gidaghanon sa imong kontrata; walay isugyot ang app."
+          ],
+          [
+            "Kinsay makakita kung isulod nako ang mga adlaw nga nasakit?",
+            "Ikaw ra. Boluntaryo kini ug dili makita sa PDF, sa widget o sa kalendaryo."
+          ],
+          [
+            "Unsaon pagsulod sa akong mga shift sa kalendaryo sa akong telepono?",
+            "I-on kini sa “Mga setting” › “Kalendaryo sa imong telepono” ug pagpili og kalendaryo. Kung usbon nimo ang shift sa app, mausab usab ang event. Ang mga kausaban nga gihimo sa kalendaryo dili mobalik sa app. Kung ang imong kalendaryo na-sync sa usa ka account, pananglitan sa Apple o Google, makita usab didto ang mga shift."
+          ],
+          [
+            "Naa bay widget?",
+            "Oo, para sa iPhone ug Android. I-tap ug pugngi ang home screen ug pilia ang HourNote sa mga widget. Ipakita niini ang imong sunod nga shift ug ang mga oras sa semana. Makita usab kini sa bisan kinsa nga motan-aw sa imong home screen. Makita lang ang trabahoan sa widget kung i-on nimo kini."
+          ],
+          [
+            "Makuha ba nako ang akong mga oras isip talaan?",
+            "Oo. Ablihi ang “Estadistika” ug i-tap ang “I-share isip spreadsheet”. Ang talaan moabli sa mga programa sama sa Excel ug Numbers ug naay tanang shift."
+          ]
+        ]
+      ],
+      [
+        "Data ug backup",
+        [
+          [
+            "Magpabilin ba sa akong telepono ang akong data?",
+            "Oo. Gitago sa imong telepono ang imong mga gisulod ug wala kini ipadala kanamo. Walay account ug wala kamiy server, busa dili namo kini makita. Ang imo rang i-share, iimprinta o i-backup ang mogawas. Kung mogamit ang imong telepono sa device backup sa Apple o Google, mahimong apil niini ang imong mga gisulod."
+          ],
+          [
+            "Ma-lock ba nako ang app?",
+            "Oo. Sa “Mga setting”, i-on ang Face ID, Touch ID, fingerprint o ang passcode sa imong device. Unya pangayoon kini sa app kung ablihan nimo ug human sa pahulay."
+          ],
+          [
+            "Unsaon nako pag-backup sa akong mga timesheet?",
+            "I-tap ang “I-backup ang data” sa “Mga setting” ug itago ang file sa lugar nga imong gisaligan. Wala naka-encrypt ang file ug naay sulod usab nga mga pirma ug litrato. Protektado lang kini kung magbutang ka og password sa pag-backup."
+          ],
+          [
+            "Unsaon nako pagbalhin sa bag-ong telepono?",
+            "I-backup ang imong data sa daang device, ibalhin ang file sa bag-o ug i-tap didto ang “Ibalik ang backup” sa “Mga setting”. Kung naa kay kompletong bersyon, ibalik una didto ang imong gipalit. Kung dili, ang libre ra nga timesheet ang mobalik."
+          ],
+          [
+            "Unsay mahitabo kung papason nako ang app?",
+            "Mapapas usab sa device ang imong mga gisulod. Pag-backup una."
+          ]
+        ]
+      ],
+      [
+        "Mga device ug pinulongan",
+        [
+          [
+            "Unsang mga device ang pwede sa HourNote?",
+            "Mga iPhone ug iPad nga naay bersyon 16 sa operating system o mas bag-o, ug mga Android device nga naay Android 8 o mas bag-o."
+          ],
+          [
+            "Mapadako ba nako ang teksto?",
+            "Oo, sa mga setting sa imong device sa display o accessibility. Mosunod ang app niana nga gidak-on."
+          ],
+          [
+            "Wala koy nadawat nga mga pahinumdom. Ngano?",
+            "I-on sila sa “Mga setting” › “Mga pahinumdom” ug tugoti ang mga notification para sa app sa mga setting sa imong device. Mahimo silang malangan tungod sa battery saver."
+          ],
+          [
+            "Sa unsang mga pinulongan magamit ang HourNote?",
+            "Sa 98 ka pinulongan, sama sa kining website. Pilion nimo ang pinulongan sa PDF nga bulag sa pinulongan sa app."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Para sa unsang mga trabaho ang app?",
+      "Para sa tanan nga kinahanglang magpakumpirma sa ilang mga oras sa lain-laing trabahoan. Pilia ang imong industriya sa “Mga setting”, ug ma-on ang haom nga mga field. Mausab nimo ang matag field."
+    ],
+    "krank": [
+      "Kinsay makakita kung isulod nako ang mga adlaw nga nasakit?",
+      "Ikaw ra. Boluntaryo kini ug dili makita sa PDF, sa widget o sa kalendaryo."
+    ],
+    "widgetOrt": "Makita lang ang trabahoan sa widget kung i-on nimo kini."
+  },
+  "datenschutz": {
+    "titel": "Patakaran sa pribasiya sa HourNote",
+    "beschreibung": "Patakaran sa pribasiya para sa HourNote app ug kining website.",
+    "h1": "Patakaran sa pribasiya",
+    "lead": "Para sa HourNote app ug kining website."
+  },
+  "impressum": {
+    "titel": "Legal nga pahibalo sa HourNote",
+    "beschreibung": "Legal nga pahibalo sa HourNote app ug kining website.",
+    "h1": "Legal nga pahibalo",
+    "lead": "Para sa HourNote app ug kining website."
+  },
+  "agb": {
+    "titel": "HourNote: Mga kondisyon sa paggamit",
+    "beschreibung": "HourNote: Libre nga paggamit ug kompletong bersyon, Pagpalit ug bayad, Mga instruksyon sa pagbawi, Sampol nga porma sa pagbawi.",
+    "h1": "Mga kondisyon sa paggamit"
+  },
+  "webDatenschutz": {
+    "titel": "Kining website",
+    "absaetze": [
+      "Ang website naa sa GitHub Pages, serbisyo sa GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Kung moabli ka og pahina, iproseso sa GitHub sa mga log niini ang teknikal nga gikinahanglan nga data, apil ang imong IP address, oras, giablihan nga pahina, browser ug operating system.",
+      "Gikinahanglan kini aron magamit ug luwas ang website. Ang legal nga basehan mao ang among lehitimong interes niini (Art. 6 (1) (f) GDPR). Wala kamiy impluwensya sa gidaghanon ug gidugayon niini nga mga log. Mahimong ibalhin ang data sa USA. Ang dugang naa sa patakaran sa pribasiya sa GitHub (docs.github.com/site-policy).",
+      "Walay cookies nga ibutang ang website, dili kini mosukod sa mga bisita ug dili mo-load og mga font, hulagway o script gikan sa uban. Kung mo-tap ka lang og link padulong sa gawas nga pahina, ang mga lagda niadto nga pahina ang sundon."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Mga link",
+    "absaetze": [
+      "Naay mga link kining website padulong sa mga pahina sa uban. Sila ang responsable sa sulod niini. Sa pagbutang sa mga link, walay nakita nga paglapas sa balaod. Kung mahibaloan namo nga naa, tangtangon namo ang link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Wala makit-i ang pahina",
+    "text": "Wala o wala na kining pahina.",
+    "link": "Adto sa start page"
+  },
+  "storeApple": "I-download ang HourNote sa App Store",
+  "storeGoogle": "I-download ang HourNote sa Google Play"
+}

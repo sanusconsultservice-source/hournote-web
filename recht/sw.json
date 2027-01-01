@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Taarifa kwa mujibu wa § 5 DDG (Sheria ya Ujerumani ya Huduma za Kidijitali)",
+      "absaetze": [
+        "{firma}\nMmiliki: {inhaber}\n{strasse}\n{ort}\nUjerumani"
+      ]
+    },
+    {
+      "titel": "Mawasiliano",
+      "absaetze": [
+        "Simu: {telefon}\nBarua pepe: {email}"
+      ]
+    },
+    {
+      "titel": "Kodi ya ongezeko la thamani",
+      "absaetze": [
+        "Namba ya utambulisho wa VAT kwa mujibu wa § 27 a ya Sheria ya VAT ya Ujerumani: {ustId}"
+      ]
+    },
+    {
+      "titel": "Anayewajibika kwa maudhui kwa mujibu wa § 18 (2) MStV (mkataba wa vyombo vya habari wa majimbo ya Ujerumani)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Utatuzi wa migogoro ya watumiaji",
+      "absaetze": [
+        "Hatulazimiki wala hatuko tayari kushiriki katika mashauri ya utatuzi wa migogoro mbele ya bodi ya usuluhishi ya watumiaji."
+      ]
+    },
+    {
+      "titel": "Dhima ya maudhui",
+      "absaetze": [
+        "Maudhui ya programu hii yaliandaliwa kwa uangalifu. Hata hivyo hatuwezi kuhakikisha kuwa ni sahihi, kamili na ya sasa.",
+        "{app} inasaidia kurekodi na kujumlisha muda wa kazi. Programu haichukui nafasi ya ushauri wa kisheria au wa kodi. Kagua maingizo yako kabla ya kusaini au kupeleka karatasi ya saa."
+      ]
+    },
+    {
+      "titel": "Hakimiliki",
+      "absaetze": [
+        "Maandishi, picha na msimbo wa programu hii vinalindwa na sheria ya hakimiliki ya Ujerumani. Kunakili, kuhariri na kusambaza nje ya mipaka ya sheria ya hakimiliki kunahitaji idhini ya maandishi ya mtoa huduma. Karatasi zako za saa ni zako na unaweza kuzitumia upendavyo."
+      ]
+    },
+    {
+      "titel": "Hali ya",
+      "absaetze": [
+        "Desemba 2026. Kama matoleo ya lugha yanatofautiana, toleo la Kijerumani ndilo linalotumika, isipokuwa sheria ya lazima ielekeze vinginevyo."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Kwa ufupi",
+      "absaetze": [
+        "{app} inahifadhi karatasi zako za saa kwenye kifaa chako. Hakuna akaunti na hatuna seva ya programu. Hatuwezi kuona maingizo yako.",
+        "Kinachotoka ni kile tu unachoshiriki, kuchapisha au kuhifadhi nakala mwenyewe. Programu haina matangazo wala uchanganuzi."
+      ]
+    },
+    {
+      "titel": "Mdhibiti wa data",
+      "absaetze": [
+        "{firma}\nMmiliki: {inhaber}\n{strasse}\n{ort}\nUjerumani\nSimu: {telefon}\nBarua pepe: {email}",
+        "Tunawajibika kwa uchakataji tunaoufanya sisi wenyewe, kwa mfano unapotutumia barua pepe. Maingizo kwenye programu yako mikononi mwako pekee."
+      ]
+    },
+    {
+      "titel": "Ni data gani iliyomo kwenye programu",
+      "absaetze": [
+        "Programu inahifadhi tu unachoweka. Maelezo yote ni ya hiari. Karatasi ya saa inahitaji angalau jina, mahali pa kazi na muda wa kazi.",
+        "Wasifu: jina, cheo cha kazi, kampuni, namba ya simu, namba ya mfanyakazi na namba ya gari.",
+        "Mahali pa kazi: jina, anwani, namba ya simu, idara au kituo cha gharama, mtu wa kuwasiliana naye na cheo, ukanda wa saa na umbali.",
+        "Karatasi za saa: tarehe, mwanzo, mwisho na mapumziko, jina la zamu, vidokezo na sehemu unazowasha, kama umbali wa safari, muda wa safari, muda wa kuwa tayari kuitwa, agizo, kazi iliyofanywa na vifaa.",
+        "Ratiba ya zamu na likizo: zamu zilizopangwa pamoja na nyakati na mahali pa kazi, siku za mapumziko, likizo, muda wa fidia wa saa za ziada, aina zako za kutokuwepo kazini, haki yako ya likizo na vidokezo vyako kuhusu hayo. Hii inajumuisha pia violezo vya wiki vilivyohifadhiwa.",
+        "Siku za ugonjwa tu ukiziweka. Haya ni maelezo kuhusu afya yako. Ni kwa ajili ya muhtasari wako tu na hayaonekani kwenye PDF, kwenye wijeti, kwenye arifa wala kwenye kalenda ya simu.",
+        "Anwani: jina, nafasi, namba ya simu na barua pepe za waajiri, watu wa kuwasiliana nao na wapokeaji, pamoja na idara na tarehe za mwisho za kuwasilisha. Kwa waajiri pia namba yako ya mfanyakazi, idara, agizo na maelezo wanayohitaji kwenye karatasi ya saa.",
+        "Urekodi wa muda na utumaji: mwanzo na mapumziko ya urekodi unaoendelea, na lini ulituma karatasi ipi ya saa kwa anwani ipi.",
+        "Gharama na picha: tarehe, sababu, kiasi na sarafu ya gharama, picha za risiti, za kazi yako na za karatasi za saa za karatasi halisi, na maelezo yako ya picha.",
+        "Timu: majina na muda wa kazi wa watu unaowaweka kwenye karatasi ya saa ya pamoja.",
+        "Maelezo ya mkataba: saa za mkataba, nyongeza na sikukuu, ukiziweka. Programu inahesabu kutokana nayo muhtasari wako tu. Hayaonekani kwenye PDF.",
+        "Saini pamoja na jina, cheo na tarehe.",
+        "Muhtasari wa mwezi: saa unazoweka kutoka hati yako ya mshahara.",
+        "Mipangilio: kwa mfano lugha, mwonekano, sekta, zamu na muda wa vikumbusho."
+      ]
+    },
+    {
+      "titel": "Uhifadhi kwenye kifaa",
+      "absaetze": [
+        "Maingizo yote yako kwenye hifadhi iliyolindwa ya programu kwenye kifaa chako. Programu haiyatumi kwetu wala kwa wahusika wengine. Inafanya kazi bila intaneti; kununua tu ndiko kunakohitaji muunganisho.",
+        "Ufikiaji wa hifadhi hii ni muhimu ili programu ifanye unachoiomba (§ 25 (2) namba 2 TDDDG, sheria ya Ujerumani).",
+        "Ukitumia nakala rudufu ya kifaa ya mfumo wako wa uendeshaji, kama iCloud ya Apple au nakala kwenye akaunti yako ya Google, data ya programu inaweza kujumuishwa humo kama ya programu nyingine. Kama nakala hiyo imewashwa, unaamua kwenye mipangilio ya kifaa. Masharti ya Apple au Google yanatumika. Sisi hatuna ufikiaji wake.",
+        "Programu haina nenosiri lake. Tafadhali linda kifaa chako kwa kufuli ya skrini."
+      ]
+    },
+    {
+      "titel": "Sahihi",
+      "absaetze": [
+        "Saini zinahifadhiwa kama mistari iliyochorwa ili zionekane kwenye karatasi ya saa. Programu hairekodi mgandamizo wala kasi. Hailinganishi saini wala kumtambua mtu kwa saini.",
+        "Kila saini ni ya karatasi moja tu ya saa. Programu haiitoi kwa karatasi nyingine yoyote."
+      ]
+    },
+    {
+      "titel": "Kamera na picha",
+      "absaetze": [
+        "Picha inaingia kwenye programu tu ukiipiga au kuichagua mwenyewe. Kwa hili programu inafungua kamera au kichaguzi cha picha cha kifaa chako. Haipekui picha zako na inaona tu picha unayoichagua.",
+        "Kabla ya kuhifadhi, programu inapunguza picha na kuiunda upya. Mahali na maelezo mengine ya ziada ya kamera yanaondolewa. Programu haisomi chochote kwenye picha, hata nyakati au viwango, na haitambui watu.",
+        "Picha ziko kwenye hifadhi ya programu. Ukifuta picha, gharama au karatasi ya saa, programu inafuta pia picha inayohusika. Picha halisi kwenye maktaba yako ya picha haiguswi."
+      ]
+    },
+    {
+      "titel": "Maelezo kuhusu watu wengine",
+      "absaetze": [
+        "Karatasi ya saa inaweza kuwa na maelezo kuhusu wengine, kama jina, cheo na saini ya mtu anayethibitisha saa zako. Weka tu kile ambacho karatasi inahitaji. Unawajibika kwa maelezo haya, na kwa matumizi ya kikazi huenda kampuni yako pia.",
+        "Hifadhi tu anwani unazohitaji kwa karatasi zako za saa, ikiwezekana anwani za kikazi.",
+        "Ukiweka karatasi ya saa ya timu, ina majina na muda wa kazi wa wenzako. Fafanua kwanza na kampuni yako kama unaruhusiwa, na upeleke karatasi kwa wale tu inaowahusu.",
+        "Usipige picha watu bila idhini yao wala chochote cha siri, kama hati za wateja au maeneo ambako kupiga picha kumekatazwa.",
+        "Usiweke maelezo kuhusu wagonjwa, wakazi au wateja yasiyostahili kuwa kwenye karatasi ya saa."
+      ]
+    },
+    {
+      "titel": "Unaposhiriki, kuchapisha au kuhifadhi nakala",
+      "absaetze": [
+        "Unaposhiriki, programu inakabidhi PDF iliyo tayari kwa programu unayochagua, kwa mfano programu ya barua pepe au WhatsApp. Unapochapisha, inakwenda kwenye huduma ya uchapishaji ya kifaa chako. Kuanzia hapo yanatumika masharti ya mtoa huduma huyo na ya mpokeaji.",
+        "Unapotuma kwa barua pepe, programu inafungua programu yako ya barua pepe ikiwa na mpokeaji, mada, maandishi na PDF. Lazima utume mwenyewe. Programu haina ufikiaji wa kisanduku chako cha barua na haisomi barua pepe.",
+        "Nakala ya mahali pa kazi haina umbali wa safari, muda wa kuwa mbali, namba ya mfanyakazi, namba ya gari, gharama wala picha. Nakala ya kampuni yako inazo. Kama kuna timu kwenye karatasi ya saa, nakala zote mbili zina majina na muda wake wa kazi.",
+        "“Hifadhi nakala ya data” inaunda faili yenye maingizo yote, saini na picha. Haijasimbwa. Iweke mahali unapopaamini. Inalindwa tu ukiweka nenosiri wakati wa kuhifadhi nakala.",
+        "“Hamisha saa kwenda {lohnApp}” inaunda faili kwa programu yetu ya kukagua mshahara. Kwa kila zamu ina tarehe, nyakati, mapumziko, jina la zamu, mahali pa kazi, ukanda wa saa na kampuni, pamoja na kitambulisho cha herufi zisizo na maana ambacho programu nyingine inatambua zamu kwacho. Jina lako, saini, picha, vidokezo na maelezo ya timu havimo. Faili hii pia haijasimbwa. Unaamua wewe inakwenda wapi."
+      ]
+    },
+    {
+      "titel": "Ruhusa na arifa",
+      "absaetze": [
+        "Programu inaomba ruhusa ya arifa tu unapowasha kikumbusho. Kifaa chenyewe ndicho kinachopanga vikumbusho, bila seva. Arifa inaweza kuonyesha zamu, muda, mahali pa kazi na mwajiri. Kulingana na mipangilio ya kifaa, hii inaonekana kwenye skrini iliyofungwa.",
+        "Programu inatumia kamera na picha tu unapoongeza picha. Kulingana na kifaa, utaombwa ruhusa ya kamera. Programu haifikii mahali ulipo, maikrofoni yako wala kitabu cha anwani cha kifaa.",
+        "Ukiwasha hili, programu inafunguka tu kwa Face ID, Touch ID, alama ya kidole au nambari ya siri ya kifaa. Mfumo wa uendeshaji ndio unaofanya ukaguzi. Programu inajua tu kama umefaulu na haipokei data yoyote ya uso au alama ya kidole.",
+        "Kalenda: programu inaomba ufikiaji wa kalenda tu ukiwasha hili. Inaweka zamu zako humo na kubadilisha au kufuta tu matukio iliyoyaunda yenyewe. Mahali pa kazi na likizo vinaongezwa tu ukichagua hivyo. Haichambui matukio mengine wala kuyatuma popote. Kama kalenda ni ya akaunti, kwa mfano ya Apple, Google au kampuni yako, kifaa kinahamishia zamu huko pia. Hapo yeyote anayeona kalenda hiyo anaweza kuziona.",
+        "Wijeti: ukiiweka kwenye skrini ya mwanzo, zamu yako inayofuata, saa za wiki na urekodi wa muda unaoendelea vinaonekana wazi hapo, hata programu ikiwa imefungwa. Inaonyesha mahali pa kazi tu ukiwasha hilo."
+      ]
+    },
+    {
+      "titel": "Hakuna matangazo, hakuna ufuatiliaji",
+      "absaetze": [
+        "Programu haina matangazo, uchanganuzi wala vitambulisho vinavyoweza kutumiwa kukutambua. Hatuundi wasifu na hatufanyi maamuzi ya kiotomatiki."
+      ]
+    },
+    {
+      "titel": "App Store na Google Play",
+      "absaetze": [
+        "Unapata programu kutoka App Store ya Apple au Google Play. Unapopakua, kulipa na kusasisha, mwendeshaji wa duka anachakata data kama akaunti yako ya mteja, maelezo ya malipo na muda. Yeye ndiye anayewajibika kwa hilo. Sera za faragha za Apple (apple.com/legal/privacy) na Google (policies.google.com/privacy) zinatumika.",
+        "Waendeshaji wanatupa ripoti za mauzo, na kwa maagizo ya mtu mmoja mmoja tunaweza kuona maelezo kama namba ya agizo, muda, kiasi na nchi, kwa mfano ili kushughulikia urudishaji wa pesa. Hatupokei maelezo ya malipo kama namba za akaunti au kadi. Misingi ya kisheria ni Kifungu cha 6 (1) (b) GDPR (mkataba) na (c) GDPR (wajibu wa kodi).",
+        "Kama umeruhusu kifaa chako kushiriki data ya uchunguzi na watengenezaji wa programu, Apple na Google wanatupa ripoti za kuanguka kwa programu. Zina maelezo ya kiufundi kama aina ya kifaa na toleo la mfumo wa uendeshaji, lakini hazina karatasi za saa. Msingi wa kisheria ni maslahi yetu halali ya kuwa na programu inayofanya kazi vizuri (Kifungu cha 6 (1) (f) GDPR). Unaweza kuzima hili wakati wowote kwenye mipangilio ya kifaa chako.",
+        "Ukitathmini programu, unatoa maoni yako kwa Apple au Google. Dirisha la hilo linaweza kujitokeza lenyewe mara moja unapofungua kumbukumbu baadaye. Unaweza kulizima kwenye mipangilio. Programu haijui kama ulijaza. Maoni yaliyochapishwa tunaweza kuyasoma na kuyajibu kama mtu mwingine yeyote."
+      ]
+    },
+    {
+      "titel": "Ununuzi ndani ya programu",
+      "absaetze": [
+        "Karatasi ya kwanza ya saa kwenye programu na karatasi moja tupu ya kuchapisha ni bure. Toleo kamili unalinunua kupitia App Store au Google Play. Programu huuliza hapo bei na kama umenunua toleo kamili. Ombi hilo hupita kati ya kifaa chako na Apple au Google, si kupitia seva yetu. Karatasi zako za saa hazitumwi.",
+        "Kwenye kifaa programu hukumbuka kama toleo kamili limenunuliwa na kama karatasi ya saa ya bure na karatasi tupu ya bure zimetumika. Hilo hubaki hata ukifuta data yote, ili ununuzi wako usipotee. Alama ya ununuzi hutoweka unapoondoa programu. Alama kwamba karatasi za bure zimetumika hubaki kwenye kifaa hata ukiondoa programu: kwenye iPhone ndani ya Keychain, kwenye Android kwenye huduma za Google Play. Vinginevyo zingekuwa bure tena kila baada ya kusakinisha upya. Alama hii haina taarifa kukuhusu, na sisi hatuipati. Ufikiaji huu ni wa lazima ili programu ifanye unachoiomba (§ 25 (2) namba 2 TDDDG, sheria ya Ujerumani)."
+      ]
+    },
+    {
+      "titel": "Unapotuandikia",
+      "absaetze": [
+        "Ukitutumia barua pepe, tunachakata anwani yako na yaliyomo ili tujibu. Msingi wa kisheria ni Kifungu cha 6 (1) (b) GDPR ikiwa inahusu ununuzi wako, vinginevyo Kifungu cha 6 (1) (f) GDPR. Maslahi yetu halali ni kujibu maswali na kuboresha programu.",
+        "Ukifungua barua pepe kutoka kwenye programu, toleo la programu, modeli ya kifaa, mfumo wa uendeshaji na lugha tayari vimejazwa. Ukijiondoa kwenye ununuzi, badala yake kuna jina lako na, ukiiweka, namba ya agizo. Unaona kila kitu kabla na unatuma barua pepe mwenyewe.",
+        "Kisanduku chetu cha barua kiko kwa Google (Gmail). Data inaweza kufika Marekani. Zaidi kuhusu hilo yako kwenye sera ya faragha ya Google (policies.google.com/privacy).",
+        "Tunafuta ujumbe mara usipohitajika tena na ikiwa hakuna muda wa kisheria wa kuuhifadhi. Tafadhali usitutumie karatasi za saa zilizojazwa."
+      ]
+    },
+    {
+      "titel": "Data hubaki kwa muda gani",
+      "absaetze": [
+        "Maingizo yako hubaki kwenye kifaa hadi uyafute. Karatasi za saa, mahali pa kazi na zamu unaweza kufuta moja moja, na chini ya “Mipangilio” pia data yote kwa pamoja. Ukiondoa programu, data zake pia hufutwa kwenye kifaa. Hubaki tu alama kuhusu karatasi za saa za bure, tazama “Ununuzi ndani ya programu”.",
+        "Hilo halihusu nakala ulizotengeneza awali: PDF ulizoshiriki, barua pepe ulizotuma, faili za nakala rudufu na nakala za kifaa. Zamu kwenye kalenda ya simu programu huzifuta unapozima kalenda kwenye programu au kufuta data yote. Ukiondoa programu tu, hubaki kwenye kalenda."
+      ]
+    },
+    {
+      "titel": "Haki zako",
+      "absaetze": [
+        "Una haki ya kufikia data (Kifungu cha 15 GDPR), kuisahihisha (Kifungu cha 16), kuifuta (Kifungu cha 17), kuwekea uchakataji mipaka (Kifungu cha 18) na kuhamisha data (Kifungu cha 20).",
+        "Haki hizi kwa maingizo ya kwenye programu unazitumia moja kwa moja mwenyewe: kwenye kifaa chako unayatazama, kuyabadilisha, kuyawekea nakala rudufu na kuyafuta. Sisi hatuwezi kusaidia kwa hilo kwa sababu hatunayo. Kwa mengine yote ujumbe wa kawaida kwa {email} unatosha."
+      ]
+    },
+    {
+      "titel": "Haki ya kupinga",
+      "absaetze": [
+        "Tukichakata data kwa msingi wa maslahi halali (Kifungu cha 6 (1) (f) GDPR), unaweza kupinga wakati wowote kwa sababu zinazotokana na hali yako mahususi (Kifungu cha 21 GDPR). Ujumbe wa kawaida kwa {email} unatosha."
+      ]
+    },
+    {
+      "titel": "Haki ya kulalamika",
+      "absaetze": [
+        "Unaweza kulalamika kwa mamlaka ya ulinzi wa data, kwa mfano mahali unapoishi au unapofanya kazi. Kwetu sisi anayehusika ni Kamishna wa Jimbo wa Ulinzi wa Data na Uhuru wa Habari wa Rhineland-Palatinate, Ujerumani."
+      ]
+    },
+    {
+      "titel": "Mabadiliko",
+      "absaetze": [
+        "Tunarekebisha sera hii programu au sheria inapobadilika. Toleo linalotumika utalipata hapa kwenye programu kila wakati.",
+        "Hali: Desemba 2026. Ikiwa matoleo ya lugha yanatofautiana, toleo la Kijerumani ndilo linalotumika, isipokuwa sheria ya lazima iseme vinginevyo."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Matumizi na mtoa huduma",
+      "absaetze": [
+        "Masharti haya yanahusu programu ya {app} na ununuzi wa toleo kamili. Mtoa huduma ni:",
+        "{firma}\nMmiliki: {inhaber}\n{strasse}\n{ort}\nUjerumani\nSimu: {telefon}\nBarua pepe: {email}",
+        "Unapakua programu kutoka App Store ya Apple au Google Play. Pia masharti ya duka hilo yanatumika, na kwa App Store mkataba wa kawaida wa leseni wa Apple kwa programu. Haki zako za kisheria kama mtumiaji zinabaki bila kuguswa kwa hali yoyote."
+      ]
+    },
+    {
+      "titel": "Programu inafanya nini",
+      "absaetze": [
+        "Kwa {app} unarekodi saa za kazi, unaomba zithibitishwe na kuzituma kama PDF. Programu hukokotoa kwa unachoingiza. Kagua taarifa zako kabla ya kusaini au kutuma karatasi ya saa.",
+        "Kampuni yako na mahali pako pa kazi huamua wenyewe kama watakubali sahihi kwenye simu. Programu haichukui nafasi ya ushauri wa kisheria au wa kodi."
+      ]
+    },
+    {
+      "titel": "Matumizi ya bure na toleo kamili",
+      "absaetze": [
+        "Karatasi moja ya saa, yaani wiki moja mahali pamoja pa kazi, na karatasi moja tupu ya kuchapisha ni bure. Ulichoingiza unaweza kukitazama, kukibadilisha, kukishiriki, kukiwekea nakala rudufu na kukifuta wakati wowote.",
+        "Toleo kamili ni ununuzi wa mara moja, si usajili. Kwa hilo unatengeneza karatasi za saa na kuchapisha karatasi tupu kadiri unavyotaka. Linatumika kwa akaunti ya duka uliyonunulia. Haliwezi kuhamishwa kati ya Apple na Google."
+      ]
+    },
+    {
+      "titel": "Ununuzi na malipo",
+      "absaetze": [
+        "Duka hukuonyesha bei pamoja na kodi kabla ya ununuzi. Mkataba unafungwa unapothibitisha ununuzi dukani na duka kuukubali. Unalipa kupitia akaunti yako ya duka na kupata risiti kutoka huko.",
+        "Kwenye App Store Apple ndiyo wakala wa mauzo. Ukinunua kupitia Google Play katika Eneo la Kiuchumi la Ulaya, kwa mujibu wa masharti ya Google unafunga mkataba wa ununuzi na Google Commerce Limited.",
+        "Toleo kamili hufunguliwa mara tu baada ya ununuzi."
+      ]
+    },
+    {
+      "titel": "Maelezo kuhusu haki ya kujiondoa",
+      "absaetze": [
+        "Haki ya kujiondoa",
+        "Una haki ya kujiondoa kwenye mkataba huu ndani ya siku 14 bila kutoa sababu yoyote. Muda wa kujiondoa unaisha siku 14 baada ya siku ya kufunga mkataba.",
+        "Ili kutumia haki ya kujiondoa, lazima utujulishe ({firma}, {inhaber}, {strasse}, {ort}, Ujerumani, simu: {telefon}, barua pepe: {email}) uamuzi wako wa kujiondoa kwenye mkataba huu kwa tamko lililo wazi (k.m. barua iliyotumwa kwa posta au barua pepe). Unaweza kutumia fomu ya mfano ya kujiondoa iliyoambatishwa, lakini si lazima.",
+        "Unaweza pia kutumia haki yako ya kujiondoa mtandaoni kwenye programu chini ya “{einstellungen}” › “{widerruf}”. Ukitumia huduma hii ya mtandaoni, tutakutumia bila kuchelewa kwenye chombo cha kudumu (k.m. kwa barua pepe) uthibitisho wa kupokea wenye yaliyomo kwenye tamko la kujiondoa pamoja na tarehe na saa lilipopokelewa.",
+        "Ili kuzingatia muda wa kujiondoa, inatosha utume taarifa yako ya kutumia haki ya kujiondoa kabla muda wa kujiondoa haujaisha.",
+        "Matokeo ya kujiondoa",
+        "Ukijiondoa kwenye mkataba huu, tutakurudishia malipo yote tuliyopokea kutoka kwako, bila kuchelewa kusiko na sababu na kwa hali yoyote si zaidi ya siku 14 tangu siku tuliyojulishwa uamuzi wako wa kujiondoa kwenye mkataba huu. Tutarudisha kwa njia ileile ya malipo uliyotumia kwenye muamala wa awali, isipokuwa umekubali waziwazi vinginevyo; kwa hali yoyote, hutatozwa ada yoyote kwa sababu ya marejesho hayo."
+      ]
+    },
+    {
+      "titel": "Kujiondoa kwa Apple na Google",
+      "absaetze": [
+        "Ulilipa kupitia duka, kwa hiyo marejesho pia hupitia huko. Ni haraka zaidi ukiomba huko pia: kwa Apple kwenye reportaproblem.apple.com, kwa Google kwenye akaunti yako ya Google Play. Isipofanikiwa, tuandikie nasi tutalishughulikia."
+      ]
+    },
+    {
+      "titel": "Fomu ya mfano ya kujiondoa",
+      "absaetze": [
+        "Jaza na urudishe fomu hii ikiwa tu unataka kujiondoa kwenye mkataba.",
+        "Kwa {firma}, {inhaber}, {strasse}, {ort}, Ujerumani, barua pepe: {email}\nKwa hii mimi/sisi (*) natoa/tunatoa (*) taarifa kwamba najiondoa/tunajiondoa (*) kwenye mkataba wangu/wetu (*) wa ununuzi wa bidhaa zifuatazo (*)/wa utoaji wa huduma ifuatayo (*)\nIliagizwa tarehe (*)/ilipokelewa tarehe (*)\nJina la mtumiaji/watumiaji\nAnwani ya mtumiaji/watumiaji\nSahihi ya mtumiaji/watumiaji (ikiwa tu fomu hii ni ya karatasi)\nTarehe",
+        "(*) Futa isiyohusika."
+      ]
+    },
+    {
+      "titel": "Haki ya matumizi",
+      "absaetze": [
+        "Unaruhusiwa kutumia programu kwenye vifaa vyako kwa matumizi binafsi na kwa kazi. Unaruhusiwa kuinakili, kuibadilisha au kuiuza tena pale tu sheria inaporuhusu. Karatasi zako za saa ni mali yako."
+      ]
+    },
+    {
+      "titel": "Masasisho na kasoro",
+      "absaetze": [
+        "Tunatoa masasisho yanayohitajika ili programu ifanye kazi kama ilivyokubaliwa na ibaki salama. Yasakinishe mara yanapokuwa dukani. Programu ikiwa na kasoro, haki zako za kisheria zinatumika. Ikitokea hivyo tuandikie kwa {email}."
+      ]
+    },
+    {
+      "titel": "Data yako",
+      "absaetze": [
+        "Maingizo yako yako kwenye kifaa chako, si kwetu. Kwa hiyo hatuwezi kuyarejesha. Yawekee nakala rudufu mara kwa mara kwa “{sichern}” na utunze karatasi zako za saa kwa muda wote unaozihitaji."
+      ]
+    },
+    {
+      "titel": "Dhima",
+      "absaetze": [
+        "Tunawajibika bila kikomo kwa makosa ya makusudi na uzembe mkubwa, kwa madhara kwa uhai, mwili au afya, kwa mujibu wa Sheria ya Ujerumani ya Dhima ya Bidhaa na kwa kiasi tulichotoa dhamana.",
+        "Kwa uzembe wa kawaida tunawajibika tu tukivunja wajibu ambao bila huo mkataba hauwezi kutimizwa na ambao una haki ya kuutegemea. Hapo dhima yetu ina mipaka ya hasara ambayo ni ya kawaida na inayotabirika kwa mkataba wa aina hii. Vinginevyo hatuwajibiki kwa uzembe wa kawaida."
+      ]
+    },
+    {
+      "titel": "Mabadiliko",
+      "absaetze": [
+        "Tukibadilisha masharti haya, toleo jipya linatumika kwa manunuzi ya baadaye. Kwa ununuzi uliokwisha kufanyika, masharti yaliyokuwepo wakati huo yanaendelea kutumika."
+      ]
+    },
+    {
+      "titel": "Sheria na migogoro",
+      "absaetze": [
+        "Sheria ya Ujerumani inatumika, isipokuwa Mkataba wa Umoja wa Mataifa kuhusu Mauzo ya Kimataifa ya Bidhaa. Ukiishi katika nchi nyingine, unabaki na ulinzi unaopewa na sheria za lazima za huko.",
+        "Hatulazimiki kushiriki katika taratibu za utatuzi wa migogoro mbele ya bodi ya usuluhishi wa watumiaji, na hatushiriki."
+      ]
+    },
+    {
+      "titel": "Hali ya",
+      "absaetze": [
+        "Desemba 2026. Kama matoleo ya lugha yanatofautiana, toleo la Kijerumani ndilo linalotumika, isipokuwa sheria ya lazima ielekeze vinginevyo."
+      ]
+    }
+  ]
+}

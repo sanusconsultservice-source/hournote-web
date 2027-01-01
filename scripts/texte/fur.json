@@ -1,0 +1,366 @@
+{
+  "name": "Furlan",
+  "ort": "fur_IT",
+  "untertitel": "Sfueis des oris, firmâts sul puest",
+  "zumInhalt": "Va al contignût",
+  "sprache": "Lenghe",
+  "menue": "Pagjinis",
+  "nav": {
+    "start": "Inizi",
+    "support": "Jutori",
+    "datenschutz": "Riservatece",
+    "impressum": "Notis legâls",
+    "agb": "Cundizions gjenerâls"
+  },
+  "start": {
+    "titel": "HourNote: compile, fâs firmâ e mande come PDF il sfuei des oris",
+    "beschreibung": "HourNote e je la aplicazion dai sfueis des oris par cui che al lavore in puescj diferents. Inserìs lis oris, fasilis firmâ sul puest e condivît il PDF. 9,99 € une volte sole, cence abonament.",
+    "h1": "Il to sfuei des oris, firmât daurman",
+    "lead": "Inserìs lis oris, fasilis firmâ sul telefon e mande il sfuei pront come PDF. Par cui che al lavore in puescj diferents.",
+    "kurz": [
+      "9,99 € une volte sole, cence abonament",
+      "Il prin sfuei des oris al è gratuit",
+      "Dâts sul to telefon, nissun cont"
+    ],
+    "bilder": {
+      "start": "Pagjine iniziâl cu lis oris di cheste setemane",
+      "zettel": "Sfuei des oris cu lis zornadis e il totâl de setemane",
+      "unterschrift": "Firme cul dêt",
+      "vorschau": "Anteprime dal PDF pront"
+    },
+    "bilderHinweis": "Imagjins de aplicazion. Ducj i nons e lis oris a son inventâts.",
+    "wegTitel": "Cemût che al funzione",
+    "weg": [
+      [
+        "Inserî",
+        "Inizi, fin e pause a bastin. Lis zornadis compagnis tu lis compilis intune volte, e la aplicazion e sume lis oris, ancje tai turnis di gnot. “Controle la setemane” ti mostre ce che al mancje prime de firme."
+      ],
+      [
+        "Fâ firmâ",
+        "Tu e il puest di lavôr o firmais cul dêt sul telefon. Dopo il sfuei des oris al è sierât."
+      ],
+      [
+        "Mandâ",
+        "Mande il PDF par pueste eletroniche o WhatsApp, o stampilu. La tô copie e je tal archivi."
+      ]
+    ],
+    "kannTitel": "Ce che HourNote e sa fâ",
+    "kann": [
+      [
+        "orte",
+        "Plui puescj di lavôr",
+        "Inserìs ogni puest une volte e tornilu a doprâ simpri. Une setemane cun plui puescj e jentre intun sfuei comun o in plui sfueis."
+      ],
+      [
+        "felder",
+        "Par ogni mistîr",
+        "Assistence, edilizie, tecniche, netisie, vuardianie e altris: ative dome i cjamps che ti coventin, par esempli ordin, materiâl o timp di viaç."
+      ],
+      [
+        "zwei",
+        "Dôs copiis",
+        "La dite e ricêf ducj i dâts. Il puest di lavôr al ricêf un sfuei cence distance, numar di personâl, targhe, spesis e fotos."
+      ],
+      [
+        "belege",
+        "Spesis e fotos",
+        "Lis spesis cu la foto de ricevude e lis fotos dal lavôr fat a son tal PDF pe tô dite."
+      ],
+      [
+        "team",
+        "Sfuei di scuadre",
+        "Un sfuei sôl par plui personis tal stes puest, par esempli suntun cantîr."
+      ],
+      [
+        "ueber",
+        "Oris in plui e maiorazions",
+        "Inserìs lis oris previodudis e lis maiorazions dal to contrat. La aplicazion e conte alore lis oris in plui e lis oris cun maiorazion."
+      ],
+      [
+        "monat",
+        "Mês e an",
+        "Oris previodudis, oris in plui, oris di gnot, di domenie e di fieste cun grafic. Cussì al è facil di confrontâ cu la buste paie."
+      ],
+      [
+        "glocke",
+        "Promemoriis",
+        "Se tu vuelis, il telefon ti vise dal prossim turni, des oris e des firmis che a mancjin e des scjadencis di consegne."
+      ],
+      [
+        "papier",
+        "Ancje su cjarte",
+        "Stampe un sfuei vueit e compililu a man. Un sfuei di cjarte compilât tu puedis salvâlu come foto."
+      ]
+    ],
+    "planTitel": "Planificâ, rilevâ, tignî cont",
+    "plan": [
+      [
+        "zeit",
+        "Rilevament dal timp",
+        "Inizi, pause e fin cuntun toc. Un rilevament in cors al va indevant ancje cuant che tu sieris la aplicazion."
+      ],
+      [
+        "plan",
+        "Turnis",
+        "I tiei tips di turni cun colôr e sigle. Zornadis e setemanis interiis tu lis copiis cun anteprime, e il plan al compile in anticip i gnûfs sfueis des oris. Une setemane tipiche tu puedis salvâle come model e tornâ a inserîle plui indenant."
+      ],
+      [
+        "urlaub",
+        "Permès",
+        "Il to dirit aes feriis, lis zornadis puartadis indevant e ce che al reste intun puest sôl. In plui recupar di oris e i tiei tips di assence."
+      ],
+      [
+        "kalender",
+        "Tal calendari",
+        "Se tu vuelis, i tiei turnis a son ancje tal calendari dal telefon. Se tu cambiis un turni, al cambie ancje l’event."
+      ],
+      [
+        "widget",
+        "Te schermade iniziâl",
+        "Il widget al mostre il prossim turni, lis oris di cheste setemane e trop che al mancje aes oris previodudis."
+      ],
+      [
+        "versand",
+        "Mandât in presse",
+        "Destinatari, ogjet e test a son salvâts. Tu tornis a viodi il PDF e il destinatari e tu confermis tu stes ogni spedizion."
+      ]
+    ],
+    "datenTitel": "I tiei dâts a son sul to telefon",
+    "datenText": "Nissun cont, nissun servidôr nestri, nissune publicitât e nissun olmâ. No podìn viodi i tiei dâts. Dal telefon al jes dome ce che tu condividis, tu stampis o tu salvis tu stes.",
+    "datenLink": "Lei la informative su la riservatece",
+    "preisTitel": "9,99 € une volte sole, cence abonament",
+    "frei": "Gratuit",
+    "freiPunkte": [
+      "Il to prin sfuei des oris, cun firmis e PDF",
+      "Un sfuei des oris vueit di stampâ",
+      "Plan dai turnis, strucs e copie di sigurece",
+      "Viodi, cambiâ, condividi e eliminâ ce che tu âs inserît"
+    ],
+    "voll": "Version complete",
+    "preis": "9,99 €",
+    "einmalig": "une volte sole",
+    "vollPunkte": [
+      "Trops sfueis des oris che tu vuelis",
+      "Trops puescj di lavôr ae setemane che tu vuelis",
+      "Trops sfueis vueits di stampâ che tu vuelis",
+      "Un paiament sôl, no un abonament"
+    ],
+    "preisFuss": "Presit in Gjermanie. In altris paîs al pues jessi diferent. Il presit esat ti lu mostre la buteghe prime de compre.",
+    "mehr": "Domandis frecuentis e contat"
+  },
+  "support": {
+    "titel": "Jutori par HourNote",
+    "beschreibung": "Jutori par HourNote: domandis frecuentis su compre, ûs e copie di sigurece, e dâts di contat.",
+    "h1": "Jutori",
+    "lead": "Chi tu cjatis rispuestis aes domandis frecuentis. Se la tô no je, scrivinus.",
+    "rolle": "Fondadôr · Sanus Consult",
+    "motivation": "O sai par esperience trop che al è fastidiôs dipendi dai sfueis di cjarte de dite. Cualchi volte no ’nd jere, cualchi volte mi tocjave prime cirîju. Par chest o cognòs i ponts debii di prime man. Par chest o ai fat HourNote.",
+    "email": "Pueste eletroniche",
+    "telefon": "Telefon",
+    "land": "Gjermanie",
+    "hinweis": "In câs di erôr nus judin il model dal dispositîf, la version dal sisteme e une descrizion curte di cuant che al capite. Par plasê, no sta mandânus sfueis des oris compilâts.",
+    "faqTitel": "Domandis frecuentis",
+    "faq": [
+      [
+        "Compre e presit",
+        [
+          [
+            "Trop costie HourNote?",
+            "HourNote e coste 9,99 € une volte sole. Tu paiis une volte e dopo tu dopris la version complete cence altris spesis. Nol è un abonament. Prime tu puedis provâ la aplicazion gratis. Il presit al vâl pe Gjermanie. In altris paîs al pues jessi diferent, e la buteghe ti lu mostre prime de compre."
+          ],
+          [
+            "Ce isal gratuit?",
+            "Il discjamament, il to prin sfuei des oris e un sfuei vueit di stampâ. Il prin sfuei al cuvierç une setemane intun puest di lavôr, cun firmis e PDF."
+          ],
+          [
+            "Ce puedio doprâ ancje cence comprâ?",
+            "Tu puedis simpri viodi, cambiâ, condividi, salvâ e eliminâ dut ce che tu âs inserît. Ancje il plan dai turnis, lis feriis, lis statistichis, i promemoriis, il calendari e il widget a restin gratuits. La version complete e covente par ogni altri sfuei des oris, ancje par un secont puest di lavôr te stesse setemane, e par altris sfueis vueits di stampâ."
+          ],
+          [
+            "O ai un telefon gnûf. Aio di comprâ ancjemò?",
+            "No, se tu dopris il stes cont te stesse buteghe. Vierç “Impostazions” › “Version complete” e tocje “Ripristine la compre”. Lis compris no si puedin spostâ jenfri Apple e Google."
+          ],
+          [
+            "Cemût puedio vê i miei bêçs indaûr?",
+            "La compre si fâs te buteghe, duncje domande par plasê il rimbors a Apple su reportaproblem.apple.com o tal to cont Google Play. Se nol funzione, scrivinus."
+          ]
+        ]
+      ],
+      [
+        "Sfueis des oris e firme",
+        [
+          [
+            "Cemût firmial il puest di lavôr?",
+            "Da il to telefon par un moment. La persone e scrîf il so non e e firme cul dêt. Se il to puest di lavôr al firme dome su cjarte, stampe il sfuei e dopo metilu tal archivi cun “Firmât su cjarte”."
+          ],
+          [
+            "La mê imprese acetie une firme sul telefon?",
+            "Lu decît la tô imprese, duncje domande prin dal prin incaric. Se e vûl une firme su cjarte, tu puedis stampâ ogni sfuei des oris."
+          ],
+          [
+            "Puedio ancjemò cambiâ un sfuei firmât?",
+            "Sì, cun “Cambie”. La version firmade e reste salvade. Tu scomencis une gnove, che ducj i doi a àn di firmâ di gnûf. Cussì la firme e corispuint simpri aes oris dal sfuei."
+          ],
+          [
+            "Cemût tratie la aplicazion i turnis di gnot e lis pausis?",
+            "Se la fin e je prin dal inizi, il turni al passe la mieze gnot. Al conte pal dì che al è scomençât. Lis pausis tu lis inserissis come durade o cu lis oris, e a vegnin gjavadis."
+          ],
+          [
+            "La aplicazion calcolie oris straordenariis e maiorazions?",
+            "Sì, cui valôrs che tu inserissis tu dal to contrat o dal contrat coletîf. La aplicazion no propon e no controle nissune tarife. E conte oris, no bêçs. Nuie di chest al ven fûr tal PDF; il struc al è dome par te."
+          ],
+          [
+            "Puedio fâ une foto di un sfuei des oris di cjarte?",
+            "Sì. Tu metis la foto sot de setemane e dal puest di lavôr juscj. La aplicazion no le lei. Inserìs tu lis oris, cussì il totâl e il struc dal mês a son juscj."
+          ],
+          [
+            "Cemût mandio i sfueis des oris par e-mail?",
+            "Sot di “Setemane” › “Mande par pueste eletroniche”. Sielç i sfueis e il destinatari, e prin de spedizion tu viodis ce che al va a cui. Dopo si vierç il to program di pueste; la e-mail tu le mandis tu. I destinataris tu ju salvis sot di “Impostazions” › “Contats”."
+          ],
+          [
+            "Aio di tornâ a inserî dut ogni setemane?",
+            "No. La aplicazion e propon i tiei puescj, turnis e pausis abituâi. Nuie al ven inserît prime che tu tocjis la propueste. Segne cuntune stele sot di “Contats” ce che tu dopris dispès, cussì al reste insom di ogni sielte."
+          ],
+          [
+            "Par cuâi mistîrs ise la aplicazion?",
+            "Par ducj chei che a àn di fâ confermâ lis lôr oris in puescj diferents. Sielç il to setôr in “Impostazions”, e i cjamps juscj a vegnin ativâts. Ogni cjamp tu puedis ancjemò cambiâlu par so cont."
+          ],
+          [
+            "Puedio salvâ une setemane tipiche?",
+            "Sì. Vierç un sfuei des oris e tocje “Salve come model di setemane”. A vegnin copiâts dome oris, pausis e puescj di lavôr, mai firmis o ricevudis. Sot di “Turnis” › “Modei di setemane” tu tornis a inserî la setemane. Lis oris a contin come lavoradis dome cuant che tu lis âs controladis."
+          ],
+          [
+            "Cemût viodio se al mancje alc tal sfuei des oris?",
+            "Tocje “Controle la setemane” tal sfuei des oris. Ti mostre i dâts che a mancjin, lis oris che si soreponin e lis diferencis cul plan. Ce che la tô imprese e domande tu lu inserissis sot di “Impostazions” › “Contats” te schede dal dadôr di lavôr."
+          ]
+        ]
+      ],
+      [
+        "Plan dai turnis e rilevament dal timp",
+        [
+          [
+            "Cemût funzional il plan dai turnis?",
+            "Vierç “Turnis” te pagjine iniziâl e inserìs i tiei turnis. Cun “Copie zornadis” tu copiis dîs, setemanis o un ritmi intîr, ancje plui voltis. La aplicazion e dopre il plan par jemplâ i gnûfs sfueis des oris. Se une zornade e je lade in altre maniere, cambiile e vonde."
+          ],
+          [
+            "La aplicazion puedie contâ il gno timp intant che o lavori?",
+            "Sì, cun “Misure il timp” te pagjine iniziâl. Tocje al inizi, pes pausis e ae fin. Il timp al va indevant ancje se tu sieris la aplicazion o tu tornis a inviâ il telefon. Ae fin tu controlis dut e tu lu inserissis tal sfuei des oris."
+          ],
+          [
+            "Cemût tegnio cont des mês feriis?",
+            "Vierç “Permès” tal “Turnis” e inserìs il to dirit. La aplicazion e calcole ce che al reste. Il dirit tu lu cjatis tal to contrat; la aplicazion no propon nissun dirit."
+          ],
+          [
+            "Cui viodial se o inserìs zornadis di malatie?",
+            "Dome tu. La informazion e je volontarie e no compâr ni tal PDF, ni tal widget, ni tal calendari."
+          ],
+          [
+            "Cemût vano i miei turnis tal calendari dal telefon?",
+            "Ativilu sot di “Impostazions” › “Calendari dal to telefon” e sielç un calendari. Se tu cambiis un turni te aplicazion, al cambie ancje l’event. I cambiaments fats tal calendari no tornin te aplicazion. Se il to calendari al è sincronizât cuntun cont, par esempli di Apple o di Google, i turnis a rivin ancje là."
+          ],
+          [
+            "Isal un widget?",
+            "Sì, par iPhone e Android. Ten fracade la schermade principâl e sielç HourNote jenfri i widget. Al mostre il to turni che al ven e lis oris de setemane. Ancje cui che al cjale la tô schermade principâl al pues viodilu. Il puest di lavôr si viôt tal widget dome se tu lu ativis."
+          ],
+          [
+            "Puedio vê lis mês oris come tabele?",
+            "Sì. Vierç “Statistichis” e tocje “Condivît come tabele”. La tabele si vierç in programs come Excel e Numbers e e conten ogni turni."
+          ]
+        ]
+      ],
+      [
+        "Dâts e copie di sigurece",
+        [
+          [
+            "I miei dâts restino sul telefon?",
+            "Sì. I tiei dâts a son sul to telefon e no nus vegnin mandâts. Nol è ni cont ni servidôr nestri, duncje no podìn viodiju. Al va fûr dome ce che tu condividis, tu stampis o tu salvis tu. Se il to telefon al dopre la copie di sigurece di Apple o di Google, i tiei dâts a puedin jessi includûts li."
+          ],
+          [
+            "Puedio blocâ la aplicazion?",
+            "Sì. In “Impostazions” ative Face ID, Touch ID, la impronte digjitâl o il codiç dal to dispositîf. La aplicazion alore lu domande cuant che tu le vierzis e dopo di une pause."
+          ],
+          [
+            "Cemût salvio i miei sfueis des oris?",
+            "Tocje “Fâs une copie dai dâts” in “Impostazions” e ten il file intun puest di fiducie. Il file nol è cifrât e al à dentri ancje firmis e fotos. Al è protet dome se tu metis une password cuant che tu lu salvis."
+          ],
+          [
+            "Cemût passio a un telefon gnûf?",
+            "Salve i tiei dâts sul dispositîf vecjo, sposte il file su chel gnûf e tocje li “Ripristine une copie di sigurece” in “Impostazions”. Se tu âs la version complete, prin ripristine li la tô compre. Se no al torne dome il sfuei gratuit."
+          ],
+          [
+            "Ce sucedial se o elimini la aplicazion?",
+            "Alore a vegnin eliminâts dal dispositîf ancje i tiei dâts. Prin fâs une copie di sigurece."
+          ]
+        ]
+      ],
+      [
+        "Dispositîfs e lenghis",
+        [
+          [
+            "Su cuâi dispositîfs funzionie HourNote?",
+            "Su iPhone e iPad cu la version 16 dal sisteme o plui gnove, e su dispositîfs Android cun Android 8 o plui gnûf."
+          ],
+          [
+            "Puedio ingrandî il test?",
+            "Sì, tes impostazions dal to dispositîf sot di visôr o acessibilitât. La aplicazion e va daûr di chê grandece."
+          ],
+          [
+            "Nol rive nissun promemorie. Parcè?",
+            "Ativiju sot di “Impostazions” › “Promemoriis” e permet lis notifichis de aplicazion tes impostazions dal to dispositîf. Il sparagn de batarie lis pues tardâ."
+          ],
+          [
+            "In ce lenghis ise HourNote?",
+            "In 98 lenghis, lis stessis di chest sît. La lenghe dal PDF tu la sielzis par so cont rispiet a chê de aplicazion."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Par cuâi mistîrs ise la aplicazion?",
+      "Par ducj chei che a àn di fâ confermâ lis lôr oris in puescj diferents. Sielç il to setôr in “Impostazions”, e i cjamps juscj a vegnin ativâts. Ogni cjamp tu puedis ancjemò cambiâlu par so cont."
+    ],
+    "krank": [
+      "Cui viodial se o inserìs zornadis di malatie?",
+      "Dome tu. La informazion e je volontarie e no compâr ni tal PDF, ni tal widget, ni tal calendari."
+    ],
+    "widgetOrt": "Il puest di lavôr si viôt tal widget dome se tu lu ativis."
+  },
+  "datenschutz": {
+    "titel": "Informative su la riservatece di HourNote",
+    "beschreibung": "Informative su la riservatece de aplicazion HourNote e di chest sît.",
+    "h1": "Informative su la riservatece",
+    "lead": "E vâl pe aplicazion HourNote e par chest sît."
+  },
+  "impressum": {
+    "titel": "Informazions legâls di HourNote",
+    "beschreibung": "Informazions legâls de aplicazion HourNote e di chest sît.",
+    "h1": "Notis legâls",
+    "lead": "A valin pe aplicazion HourNote e par chest sît."
+  },
+  "agb": {
+    "titel": "HourNote: Cundizions gjenerâls",
+    "beschreibung": "HourNote: Ûs gratuit e version complete, Compre e paiament, Istruzions sul dirit di recès, Model di recès.",
+    "h1": "Cundizions gjenerâls"
+  },
+  "webDatenschutz": {
+    "titel": "Chest sît",
+    "absaetze": [
+      "Il sît al è ospitât li di GitHub Pages, un servizi di GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Cuant che tu vierzis une pagjine, GitHub al trate tai regjistris dal so servidôr dâts tecnicamentri necessaris, tra chei altris la tô direzion IP, la ore, la pagjine vierte, il navigadôr e il sisteme.",
+      "Al è necessari par che il sît al sedi disponibil e sigûr. La base juridiche e je il nestri interès legjitim a chest (articul 6, paragraf 1, letare f) dal RGPD). No podìn influençâ trop larcs che a son chescj regjistris ni trop timp che a vegnin tignûts. I dâts a puedin jessi trasferîts tai Stâts Unîts. Di plui te declarazion su la riservatece di GitHub (docs.github.com/site-policy).",
+      "Il sît nol met nissun cookie, nol misure lis visitis e nol cjame nissun caratar, imagjin o script di altris furnidôrs. Dome cuant che tu tocjis un leam a une pagjine esterne a valin lis regulis di chê pagjine."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Leams",
+    "absaetze": [
+      "Chest sît al conten leams a pagjinis di altris furnidôrs. Dal lôr contignût a son responsabii lôr. Cuant che i leams a son stâts metûts, nol jere nissun segnâl di violazion de leç. Se o vignìn a savênt di une, o gjavìn il leam."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pagjine no cjatade",
+    "text": "Cheste pagjine no esist o no esist plui.",
+    "link": "Ae pagjine iniziâl"
+  },
+  "storeApple": "Discjame HourNote te App Store",
+  "storeGoogle": "Discjame HourNote in Google Play"
+}

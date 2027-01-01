@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Informācija saskaņā ar § 5 DDG (Vācijas Digitālo pakalpojumu likums)",
+      "absaetze": [
+        "{firma}\nĪpašnieks: {inhaber}\n{strasse}\n{ort}\nVācija"
+      ]
+    },
+    {
+      "titel": "Kontaktinformācija",
+      "absaetze": [
+        "Tālrunis: {telefon}\nE-pasts: {email}"
+      ]
+    },
+    {
+      "titel": "Pievienotās vērtības nodoklis",
+      "absaetze": [
+        "PVN identifikācijas numurs saskaņā ar Vācijas Apgrozījuma nodokļa likuma § 27 a: {ustId}"
+      ]
+    },
+    {
+      "titel": "Atbildīgais par saturu saskaņā ar § 18 2. daļu MStV (Vācijas Valsts mediju līgums)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Patērētāju strīdu izšķiršana",
+      "absaetze": [
+        "Mums nav pienākuma un mēs nevēlamies piedalīties strīdu izšķiršanas procedūrās patērētāju strīdu izšķiršanas iestādē."
+      ]
+    },
+    {
+      "titel": "Atbildība par saturu",
+      "absaetze": [
+        "Šīs lietotnes saturs ir veidots rūpīgi. Tomēr nevaram garantēt, ka tas ir pareizs, pilnīgs un aktuāls.",
+        "{app} palīdz fiksēt un saskaitīt darba laiku. Lietotne neaizstāj juridisku vai nodokļu konsultāciju. Pārbaudiet savus datus, pirms parakstāt vai nododat darba laika lapu."
+      ]
+    },
+    {
+      "titel": "Autortiesības",
+      "absaetze": [
+        "Šīs lietotnes tekstus, attēlus un programmas kodu aizsargā Vācijas autortiesības. To pavairošanai, apstrādei un izplatīšanai ārpus autortiesību robežām vajadzīga piedāvātāja rakstiska piekrišana. Jūsu pašu darba laika lapas pieder jums, un varat tās izmantot pēc saviem ieskatiem."
+      ]
+    },
+    {
+      "titel": "Stāvoklis",
+      "absaetze": [
+        "2026. gada decembris. Ja valodu versijas atšķiras, spēkā ir versija vācu valodā, ja vien obligātās tiesību normas nenosaka citādi."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Īsumā",
+      "absaetze": [
+        "{app} glabā jūsu darba laika lapas jūsu ierīcē. Nav konta, un mums nav lietotnes servera. Jūsu ierakstus mēs nevaram redzēt.",
+        "Tālāk nonāk tikai tas, ko paši kopīgojat, izdrukājat vai dublējat. Lietotnē nav ne reklāmas, ne analītikas."
+      ]
+    },
+    {
+      "titel": "Pārzinis",
+      "absaetze": [
+        "{firma}\nĪpašnieks: {inhaber}\n{strasse}\n{ort}\nVācija\nTālrunis: {telefon}\nE-pasts: {email}",
+        "Mēs atbildam par apstrādi, ko veicam paši, piemēram, kad nosūtāt mums e-pastu. Ieraksti lietotnē ir tikai jūsu rokās."
+      ]
+    },
+    {
+      "titel": "Kādi dati ir lietotnē",
+      "absaetze": [
+        "Lietotne saglabā tikai to, ko ievadāt. Visi dati ir brīvprātīgi. Darba laika lapai vajadzīgs vismaz vārds, darba vieta un darba laiks.",
+        "Profils: vārds, amats, uzņēmums, tālruņa numurs, darbinieka numurs un automašīnas numurs.",
+        "Darba vietas: nosaukums, adrese, tālruņa numurs, nodaļa vai izmaksu centrs, kontaktpersona un amats, laika josla un attālums.",
+        "Darba laika lapas: datums, sākums, beigas un pārtraukumi, maiņas nosaukums, piezīmes un lauki, kurus ieslēdzat, piemēram, ceļa attālums, ceļa laiks, dežūra, pasūtījums, paveiktais darbs un materiāli.",
+        "Maiņu grafiks un atvaļinājums: plānotās maiņas ar laikiem un darba vietu, brīvās dienas, atvaļinājums, brīvais laiks par virsstundām, jūsu pašu prombūtnes veidi, jums pienākošais atvaļinājums un jūsu piezīmes par to. Te ietilpst arī saglabātie nedēļu paraugi.",
+        "Slimības dienas tikai tad, ja tās ievadāt. Tie ir dati par jūsu veselību. Tie kalpo tikai jūsu pārskatam un neparādās ne PDF failā, ne logrīkā, ne paziņojumos, ne tālruņa kalendārā.",
+        "Kontakti: darba devēju, kontaktpersonu un saņēmēju vārdi, lomas, tālruņa numuri un e-pasta adreses, kā arī nodaļas un iesniegšanas termiņi. Darba devējiem arī jūsu darbinieka numurs, nodaļa, pasūtījums un dati, ko tie prasa darba laika lapā.",
+        "Laika uzskaite un sūtīšana: notiekošās uzskaites sākums un pārtraukumi, kā arī tas, kad kuru darba laika lapu uz kuru adresi nosūtījāt.",
+        "Izdevumi un fotoattēli: izdevumu datums, mērķis, summa un valūta, čeku, jūsu darba un papīra darba laika lapu fotoattēli un jūsu paraksti pie tiem.",
+        "Komanda: to cilvēku vārdi un darba laiks, kurus ievadāt kopīgā darba laika lapā.",
+        "Līguma dati: līguma stundas, piemaksas un svētku dienas, ja tos ievadāt. Lietotne no tiem aprēķina tikai jūsu pārskatu. PDF failā tie neparādās.",
+        "Paraksti ar vārdu, amatu un datumu.",
+        "Mēneša pārskats: stundas, ko ievadāt no sava algas aprēķina.",
+        "Iestatījumi: piemēram, valoda, izskats, nozare, maiņas un atgādinājumu laiks."
+      ]
+    },
+    {
+      "titel": "Glabāšana ierīcē",
+      "absaetze": [
+        "Visi ieraksti atrodas lietotnes aizsargātajā krātuvē jūsu ierīcē. Lietotne tos nesūta ne mums, ne trešajām personām. Tā darbojas bez interneta, savienojums vajadzīgs tikai pirkumam.",
+        "Piekļuve šai krātuvei ir nepieciešama, lai lietotne darītu to, ko no tās prasāt (§ 25 2. daļas 2. punkts TDDDG, Vācijas likums).",
+        "Ja izmantojat savas operētājsistēmas ierīces dublēšanu, piemēram, Apple iCloud vai kopiju savā Google kontā, tajā var būt iekļauti lietotnes dati tāpat kā citu lietotņu dati. To, vai šī dublēšana ir ieslēgta, nosakāt ierīces iestatījumos. Ir spēkā Apple vai Google noteikumi. Mums tai nav piekļuves.",
+        "Lietotnei nav savas paroles. Lūdzu, aizsargājiet ierīci ar ekrāna bloķēšanu."
+      ]
+    },
+    {
+      "titel": "Paraksti",
+      "absaetze": [
+        "Parakstus saglabā kā zīmētas līnijas, lai tie parādītos darba laika lapā. Lietotne neieraksta spiedienu vai ātrumu. Tā parakstus nesalīdzina un pēc tiem nevienu neatpazīst.",
+        "Katrs paraksts pieder tieši vienai darba laika lapai. Nevienai citai lietotne to nepiedāvā."
+      ]
+    },
+    {
+      "titel": "Kamera un fotoattēli",
+      "absaetze": [
+        "Fotoattēls nonāk lietotnē tikai tad, ja to paši uzņemat vai izvēlaties. Tam lietotne atver jūsu ierīces kameru vai attēlu atlasītāju. Tā nepārmeklē jūsu fotoattēlus un redz tikai izvēlēto attēlu.",
+        "Pirms saglabāšanas lietotne attēlu samazina un izveido no jauna. Atrašanās vieta un citi papildu kameras dati tiek noņemti. Lietotne no attēla neko nenolasa, arī laikus vai summas, un neatpazīst cilvēkus.",
+        "Fotoattēli atrodas lietotnes krātuvē. Ja izdzēšat fotoattēlu, izdevumu vai darba laika lapu, lietotne izdzēš arī saistīto attēlu. Oriģināls jūsu fotoattēlu bibliotēkā netiek skarts."
+      ]
+    },
+    {
+      "titel": "Dati par citām personām",
+      "absaetze": [
+        "Darba laika lapā var būt dati par citiem, piemēram, tās personas vārds, amats un paraksts, kas apstiprina jūsu stundas. Ievadiet tikai to, kas lapai vajadzīgs. Par šiem datiem atbildat jūs, bet profesionālas lietošanas gadījumā, iespējams, arī jūsu uzņēmums.",
+        "Saglabājiet tikai kontaktus, kas vajadzīgi darba laika lapām, vislabāk darba adreses.",
+        "Ja pildāt komandas darba laika lapu, tajā ir jūsu kolēģu vārdi un darba laiks. Iepriekš noskaidrojiet ar uzņēmumu, vai to drīkstat, un nododiet lapu tikai tiem, kam tā paredzēta.",
+        "Nefotografējiet cilvēkus bez viņu piekrišanas un neko konfidenciālu, piemēram, klientu dokumentus vai vietas, kur fotografēt aizliegts.",
+        "Neievadiet datus par pacientiem, iemītniekiem vai klientiem, kuriem darba laika lapā nav vietas."
+      ]
+    },
+    {
+      "titel": "Kad kopīgojat, drukājat vai dublējat",
+      "absaetze": [
+        "Kopīgojot lietotne nodod gatavo PDF jūsu izvēlētajai lietotnei, piemēram, e-pasta lietotnei vai WhatsApp. Drukājot tas nonāk jūsu ierīces drukas pakalpojumā. No tā brīža ir spēkā šī piedāvātāja un saņēmēja noteikumi.",
+        "Sūtot pa e-pastu, lietotne atver jūsu e-pasta programmu ar saņēmēju, tematu, tekstu un PDF. Nosūtīšana jāveic jums pašiem. Lietotnei nav piekļuves jūsu pastkastei, un tā e-pastus nelasa.",
+        "Darba vietai paredzētajā eksemplārā nav ceļa attāluma, prombūtnes laika, darbinieka numura, automašīnas numura, izdevumu un fotoattēlu. Jūsu uzņēmumam paredzētajā eksemplārā tie ir. Ja lapā ir komanda, abos eksemplāros ir tās locekļu vārdi un darba laiks.",
+        "„Dublēt datus” izveido failu ar visiem ierakstiem, parakstiem un fotoattēliem. Tas nav šifrēts. Glabājiet to vietā, kurai uzticaties. Tas ir aizsargāts tikai tad, ja, veidojot kopiju, iestatāt paroli.",
+        "„Eksportēt stundas uz {lohnApp}” izveido failu mūsu algas pārbaudes lietotnei. Par katru maiņu tajā ir datums, laiki, pārtraukumi, maiņas nosaukums, darba vieta, laika josla un uzņēmums, kā arī kods no nenozīmīgām zīmēm, pēc kura otra lietotne atpazīst maiņu. Jūsu vārda, parakstu, fotoattēlu, piezīmju un komandas datu tajā nav. Arī šis fails nav šifrēts. Kur tas nonāk, lemjat jūs."
+      ]
+    },
+    {
+      "titel": "Atļaujas un paziņojumi",
+      "absaetze": [
+        "Paziņojumu atļauju lietotne lūdz tikai tad, kad ieslēdzat atgādinājumu. Atgādinājumus plāno pati ierīce, bez servera. Paziņojumā var būt norādīta maiņa, laiks, darba vieta un darba devējs. Atkarībā no ierīces iestatījumiem tas ir redzams bloķētajā ekrānā.",
+        "Kameru un fotoattēlus lietotne izmanto tikai tad, kad pievienojat fotoattēlu. Atkarībā no ierīces jums tiks lūgta kameras atļauja. Lietotne nepiekļūst jūsu atrašanās vietai, mikrofonam vai ierīces adrešu grāmatai.",
+        "Ja to ieslēdzat, lietotni var atvērt tikai ar Face ID, Touch ID, pirksta nospiedumu vai ierīces kodu. Pārbaudi veic operētājsistēma. Lietotne uzzina tikai to, vai tā izdevās, un nesaņem sejas vai pirksta nospieduma datus.",
+        "Kalendārs: piekļuvi kalendāram lietotne lūdz tikai tad, ja to ieslēdzat. Tā ieraksta tur jūsu maiņas un maina vai dzēš tikai pašas izveidotus notikumus. Darba vietu un atvaļinājumu pievieno tikai tad, ja to izvēlaties. Citus notikumus tā neanalizē un nekur nesūta. Ja kalendārs pieder kontam, piemēram, Apple, Google vai jūsu uzņēmuma, ierīce pārnes maiņas arī tur. Tad tās var redzēt ikviens, kas redz šo kalendāru.",
+        "Logrīks: ja to ievietojat sākuma ekrānā, tur atklāti redzama jūsu nākamā maiņa, nedēļas stundas un notiekošā laika uzskaite, arī tad, kad lietotne ir bloķēta. Darba vietu tas rāda tikai tad, ja to ieslēdzat."
+      ]
+    },
+    {
+      "titel": "Bez reklāmas, bez izsekošanas",
+      "absaetze": [
+        "Lietotnē nav reklāmas, analītikas un identifikatoru, pēc kuriem jūs varētu atpazīt. Mēs neveidojam profilus un nepieņemam automatizētus lēmumus."
+      ]
+    },
+    {
+      "titel": "App Store un Google Play",
+      "absaetze": [
+        "Lietotni iegūstat Apple App Store vai Google Play veikalā. Lejupielādējot, maksājot un atjauninot, veikala uzturētājs apstrādā tādus datus kā jūsu klienta konts, maksājuma dati un laiks. Par to atbild tas. Ir spēkā Apple (apple.com/legal/privacy) un Google (policies.google.com/privacy) privātuma politika.",
+        "Uzturētāji mums sniedz pārdošanas pārskatus, un atsevišķiem pasūtījumiem varam redzēt tādus datus kā pasūtījuma numurs, laiks, summa un valsts, piemēram, lai apstrādātu naudas atmaksu. Maksājuma datus, piemēram, kontu vai karšu numurus, nesaņemam. Juridiskais pamats ir VDAR 6. panta 1. punkta b) apakšpunkts (līgums) un c) apakšpunkts (nodokļu pienākumi).",
+        "Ja esat atļāvuši ierīcei kopīgot diagnostikas datus ar lietotņu izstrādātājiem, Apple un Google mums sniedz avāriju pārskatus. Tajos ir tehniski dati, piemēram, ierīces modelis un operētājsistēmas versija, bet ne darba laika lapas. Juridiskais pamats ir mūsu leģitīmā interese, lai lietotne darbotos pareizi (VDAR 6. panta 1. punkta f) apakšpunkts). To jebkurā laikā varat izslēgt ierīces iestatījumos.",
+        "Ja novērtējat lietotni, atsauksmi iesniedzat Apple vai Google. Logs tam var vienreiz parādīties pats, kad vēlāk atverat arhīvu. To varat izslēgt iestatījumos. Lietotne neuzzina, vai atsauksme ir aizpildīta. Publicētās atsauksmes varam lasīt un uz tām atbildēt tāpat kā visi citi."
+      ]
+    },
+    {
+      "titel": "Pirkums lietotnē",
+      "absaetze": [
+        "Pirmā darba laika lapa lietotnē un viena tukša lapa drukāšanai ir bez maksas. Pilno versiju pērkat App Store vai Google Play. Lietotne tur vaicā cenu un to, vai pilnā versija ir iegādāta. Šis pieprasījums notiek starp jūsu ierīci un Apple vai Google, nevis caur mūsu serveri. Jūsu darba laika lapas netiek pārsūtītas.",
+        "Ierīcē lietotne atceras, vai pilnā versija ir nopirkta un vai bezmaksas darba laika lapa un bezmaksas tukšā lapa ir izmantota. Tas paliek arī tad, ja dzēšat visus datus, lai jūsu pirkums nepazustu. Piezīme par pirkumu pazūd, kad noņemat lietotni. Piezīme, ka bezmaksas lapas ir izmantotas, paliek ierīcē arī pēc lietotnes noņemšanas: iPhone ierīcē Keychain, Android ierīcē Google Play pakalpojumos. Citādi pēc katras atkārtotas instalēšanas tās atkal būtu bez maksas. Šajā piezīmē nav datu par jums, un mēs to nesaņemam. Šī piekļuve ir nepieciešama, lai lietotne darītu to, ko no tās prasāt (TDDDG § 25 2. daļas 2. punkts, Vācijas likums)."
+      ]
+    },
+    {
+      "titel": "Kad mums rakstāt",
+      "absaetze": [
+        "Ja nosūtāt mums e-pastu, apstrādājam jūsu adresi un saturu, lai atbildētu. Juridiskais pamats ir VDAR 6. panta 1. punkta b) apakšpunkts, ja runa ir par jūsu pirkumu, citādi VDAR 6. panta 1. punkta f) apakšpunkts. Mūsu leģitīmā interese ir atbildēt uz jautājumiem un uzlabot lietotni.",
+        "Ja e-pastu atverat no lietotnes, jau ir ierakstīta lietotnes versija, ierīces modelis, operētājsistēma un valoda. Ja atsakāties no pirkuma, tā vietā ir jūsu vārds un, ja to norādāt, pasūtījuma numurs. Visu redzat iepriekš un e-pastu nosūtāt paši.",
+        "Mūsu pastkaste ir pie Google (Gmail). Dati var nonākt ASV. Vairāk par to ir Google konfidencialitātes politikā (policies.google.com/privacy).",
+        "Ziņas dzēšam, tiklīdz tās vairs nav vajadzīgas un nav likumā noteikta glabāšanas termiņa. Lūdzu, nesūtiet mums aizpildītas darba laika lapas."
+      ]
+    },
+    {
+      "titel": "Cik ilgi dati paliek",
+      "absaetze": [
+        "Jūsu ieraksti paliek ierīcē, līdz tos dzēšat. Atsevišķas darba laika lapas, darba vietas un maiņas varat dzēst pa vienai, bet sadaļā „Iestatījumi” arī visus datus uzreiz. Ja noņemat lietotni, no ierīces tiek dzēsti arī tās dati. Paliek tikai piezīme par bezmaksas darba laika lapām, skatiet „Pirkums lietotnē”.",
+        "Tas neskar kopijas, ko izveidojāt iepriekš: kopīgotus PDF, nosūtītus e-pastus, dublējuma failus un ierīces kopijas. Maiņas tālruņa kalendārā lietotne dzēš, kad lietotnē izslēdzat kalendāru vai dzēšat visus datus. Ja tikai noņemat lietotni, tās paliek kalendārā."
+      ]
+    },
+    {
+      "titel": "Jūsu tiesības",
+      "absaetze": [
+        "Jums ir tiesības piekļūt datiem (VDAR 15. pants), tos labot (16. pants), dzēst (17. pants), ierobežot apstrādi (18. pants) un tiesības uz datu pārnesamību (20. pants).",
+        "Šīs tiesības attiecībā uz ierakstiem lietotnē īstenojat tieši paši: savā ierīcē tos skatāt, maināt, dublējat un dzēšat. Mēs ar to palīdzēt nevaram, jo mums to nav. Visam pārējam pietiek ar brīvas formas ziņu uz {email}."
+      ]
+    },
+    {
+      "titel": "Tiesības iebilst",
+      "absaetze": [
+        "Ja apstrādājam datus, pamatojoties uz leģitīmu interesi (VDAR 6. panta 1. punkta f) apakšpunkts), varat jebkurā laikā iebilst, balstoties uz iemesliem saistībā ar jūsu īpašo situāciju (VDAR 21. pants). Pietiek ar brīvas formas ziņu uz {email}."
+      ]
+    },
+    {
+      "titel": "Tiesības iesniegt sūdzību",
+      "absaetze": [
+        "Varat sūdzēties datu aizsardzības iestādē, piemēram, tur, kur dzīvojat vai strādājat. Par mums atbild Reinzemes-Pfalcas federālās zemes datu aizsardzības un informācijas brīvības pilnvarotais Vācijā."
+      ]
+    },
+    {
+      "titel": "Izmaiņas",
+      "absaetze": [
+        "Šo politiku pielāgojam, kad mainās lietotne vai tiesību akti. Spēkā esošo versiju vienmēr atradīsiet šeit, lietotnē.",
+        "Redakcija: 2026. gada decembris. Ja valodu versijas atšķiras, spēkā ir versija vācu valodā, ja vien obligātās tiesību normas nenosaka citādi."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Darbības joma un nodrošinātājs",
+      "absaetze": [
+        "Šie noteikumi attiecas uz lietotni {app} un pilnās versijas pirkumu. Nodrošinātājs ir:",
+        "{firma}\nĪpašnieks: {inhaber}\n{strasse}\n{ort}\nVācija\nTālrunis: {telefon}\nE-pasts: {email}",
+        "Lietotni lejupielādējat no Apple App Store vai Google Play. Papildus ir spēkā attiecīgā veikala noteikumi, bet App Store gadījumā Apple standarta licences līgums lietotnēm. Jūsu likumīgās patērētāja tiesības jebkurā gadījumā paliek neskartas."
+      ]
+    },
+    {
+      "titel": "Ko dara lietotne",
+      "absaetze": [
+        "Ar {app} reģistrējat darba laiku, lūdzat to apstiprināt un nododat tālāk kā PDF. Lietotne rēķina ar to, ko ievadāt. Pārbaudiet savus datus, pirms parakstāt vai nododat darba laika lapu.",
+        "Jūsu uzņēmums un darba vieta paši lemj, vai atzīst parakstu tālrunī. Lietotne neaizstāj juridisku vai nodokļu konsultāciju."
+      ]
+    },
+    {
+      "titel": "Bezmaksas lietošana un pilnā versija",
+      "absaetze": [
+        "Viena darba laika lapa, tas ir, viena nedēļa vienā darba vietā, un viena tukša lapa drukāšanai ir bez maksas. Ievadīto vienmēr varat skatīt, mainīt, kopīgot, dublēt un dzēst.",
+        "Pilnā versija ir vienreizējs pirkums, nevis abonements. Ar to veidojat neierobežoti daudz darba laika lapu un drukājat neierobežoti daudz tukšu lapu. Tā ir spēkā veikala kontam, ar kuru pirkāt. Starp Apple un Google to pārnest nevar."
+      ]
+    },
+    {
+      "titel": "Pirkums un samaksa",
+      "absaetze": [
+        "Cenu ar nodokļiem veikals parāda pirms pirkuma. Līgums ir noslēgts, kad veikalā apstiprināt pirkumu un veikals to pieņem. Maksājat ar savu veikala kontu un no turienes saņemat arī kvīti.",
+        "App Store veikalā Apple ir pārdošanas starpnieks. Ja Eiropas Ekonomikas zonā pērkat Google Play, saskaņā ar Google noteikumiem pirkuma līgumu slēdzat ar Google Commerce Limited.",
+        "Pilnā versija tiek atbloķēta uzreiz pēc pirkuma."
+      ]
+    },
+    {
+      "titel": "Informācija par atteikuma tiesībām",
+      "absaetze": [
+        "Atteikuma tiesības",
+        "Jums ir tiesības 14 dienu laikā atteikties no šā līguma, neminot iemeslu. Atteikuma tiesību izmantošanas termiņš beigsies pēc 14 dienām no līguma noslēgšanas dienas.",
+        "Lai izmantotu atteikuma tiesības, jums mūs ({firma}, {inhaber}, {strasse}, {ort}, Vācija, tālrunis: {telefon}, e-pasts: {email}) ar nepārprotamu paziņojumu (piemēram, pa pastu nosūtītu vēstuli vai e-pastu) ir jāinformē par savu lēmumu atteikties no šā līguma. Jūs varat izmantot pievienoto atteikuma veidlapas paraugu, bet tas nav obligāti.",
+        "Atteikuma tiesības varat izmantot arī tiešsaistē lietotnē sadaļā „{einstellungen}” › „{widerruf}”. Ja izmantosiet šo tiešsaistes funkciju, mēs nekavējoties pastāvīgā informācijas nesējā (piemēram, pa e-pastu) nosūtīsim jums saņemšanas apstiprinājumu ar atteikuma paziņojuma saturu un tā saņemšanas datumu un laiku.",
+        "Lai atteikuma termiņš būtu ievērots, pietiek, ja savu paziņojumu par atteikuma tiesību izmantošanu nosūtīsiet pirms atteikuma termiņa beigām.",
+        "Atteikuma sekas",
+        "Ja jūs atteiksieties no šā līguma, mēs jums atmaksāsim visus no jums saņemtos maksājumus bez nepamatotas kavēšanās un jebkurā gadījumā ne vēlāk kā 14 dienu laikā no dienas, kad tikām informēti par jūsu lēmumu atteikties no šā līguma. Atmaksāšana tiks veikta, izmantojot tādu pašu maksāšanas līdzekli, kādu jūs izmantojāt sākotnējam darījumam, ja vien nepārprotami nevienojāmies citādi; jebkurā gadījumā no jums netiks iekasēta maksa par šādu atmaksāšanu."
+      ]
+    },
+    {
+      "titel": "Atteikums Apple un Google veikalā",
+      "absaetze": [
+        "Maksājāt veikalā, tāpēc arī atmaksa notiek caur to. Ātrāk būs, ja to pieprasīsiet arī tur: Apple vietnē reportaproblem.apple.com, Google savā Google Play kontā. Ja tas neizdodas, rakstiet mums, un mēs par to parūpēsimies."
+      ]
+    },
+    {
+      "titel": "Atteikuma veidlapas paraugs",
+      "absaetze": [
+        "Aizpildiet un nosūtiet šo veidlapu tikai tad, ja vēlaties atteikties no līguma.",
+        "Adresāts: {firma}, {inhaber}, {strasse}, {ort}, Vācija, e-pasts: {email}\nAr šo es/mēs (*) paziņoju/paziņojam (*), ka atsakos/atsakāmies (*) no mana/mūsu (*) noslēgtā līguma par šādu preču iegādi (*)/par šāda pakalpojuma sniegšanu (*)\nPasūtīts (*)/saņemts (*)\nPatērētāja(-u) vārds, uzvārds\nPatērētāja(-u) adrese\nPatērētāja(-u) paraksts (tikai tad, ja šī veidlapa ir papīra formā)\nDatums",
+        "(*) Nevajadzīgo svītrot."
+      ]
+    },
+    {
+      "titel": "Lietošanas tiesības",
+      "absaetze": [
+        "Lietotni savās ierīcēs drīkstat lietot privāti un darbam. Kopēt, mainīt vai pārdot tālāk to drīkstat tikai tiktāl, ciktāl to atļauj likums. Jūsu darba laika lapas pieder jums."
+      ]
+    },
+    {
+      "titel": "Atjauninājumi un trūkumi",
+      "absaetze": [
+        "Nodrošinām atjauninājumus, kas vajadzīgi, lai lietotne darbotos, kā norunāts, un būtu droša. Instalējiet tos, tiklīdz tie ir veikalā. Ja lietotnei ir trūkums, ir spēkā jūsu likumīgās tiesības. Tādā gadījumā rakstiet mums uz {email}."
+      ]
+    },
+    {
+      "titel": "Jūsu dati",
+      "absaetze": [
+        "Jūsu ieraksti ir jūsu ierīcē, nevis pie mums. Tāpēc atjaunot tos nevaram. Regulāri dublējiet tos ar „{sichern}” un glabājiet darba laika lapas tik ilgi, cik tās ir vajadzīgas."
+      ]
+    },
+    {
+      "titel": "Atbildība",
+      "absaetze": [
+        "Neierobežoti atbildam par nodomu un rupju neuzmanību, par kaitējumu dzīvībai, ķermenim vai veselībai, saskaņā ar Vācijas Produktatbildības likumu un tiktāl, ciktāl esam devuši garantiju.",
+        "Vieglas neuzmanības gadījumā atbildam tikai tad, ja pārkāpjam pienākumu, bez kura līgumu nevar izpildīt un uz kuru drīkstat paļauties. Tad atbildība ir ierobežota ar kaitējumu, kas šādam līgumam ir tipisks un paredzams. Citādi par vieglu neuzmanību neatbildam."
+      ]
+    },
+    {
+      "titel": "Izmaiņas",
+      "absaetze": [
+        "Ja šos noteikumus mainām, jaunā redakcija attiecas uz vēlākiem pirkumiem. Jau veiktam pirkumam joprojām ir spēkā noteikumi, kas bija spēkā tobrīd."
+      ]
+    },
+    {
+      "titel": "Tiesības un strīdi",
+      "absaetze": [
+        "Piemērojamas ir Vācijas tiesības, izņemot ANO Konvenciju par starptautiskajiem preču pirkuma–pārdevuma līgumiem. Ja dzīvojat citā valstī, saglabājat aizsardzību, ko jums dod turienes obligātās normas.",
+        "Mums nav pienākuma piedalīties strīdu izšķiršanas procedūrās patērētāju strīdu izšķiršanas iestādē, un mēs tajās nepiedalāmies."
+      ]
+    },
+    {
+      "titel": "Stāvoklis",
+      "absaetze": [
+        "2026. gada decembris. Ja valodu versijas atšķiras, spēkā ir versija vācu valodā, ja vien obligātās tiesību normas nenosaka citādi."
+      ]
+    }
+  ]
+}

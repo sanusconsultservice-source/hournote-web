@@ -1,0 +1,366 @@
+{
+  "name": "Soomaali",
+  "ort": "so_SO",
+  "untertitel": "Warqado saacadeed, goobta lagu saxiixay",
+  "zumInhalt": "U bood nuxurka",
+  "sprache": "Luqadda",
+  "menue": "Bogag",
+  "nav": {
+    "start": "Bogga hore",
+    "support": "Caawimo",
+    "datenschutz": "Asturnaanta",
+    "impressum": "Ogeysiis sharciyeed",
+    "agb": "Shuruudaha iyo xaaladaha"
+  },
+  "start": {
+    "titel": "HourNote: buuxi warqadda saacadaha, ha la saxiixo oo PDF ahaan u dir",
+    "beschreibung": "HourNote waa appka warqadaha saacadaha ee dadka ka shaqeeya goobo kala duwan. Geli saacadaha, goobta ha lagu saxiixo oo wadaag PDF-ka. 9,99 € hal mar, rukun la’aan.",
+    "h1": "Warqaddaada saacadaha, isla goobta lagu saxiixay",
+    "lead": "Geli saacadaha, taleefanka ha lagu saxiixo oo warqadda dhammaystiran PDF ahaan u dir. Waa dadka ka shaqeeya goobo kala duwan.",
+    "kurz": [
+      "9,99 € hal mar, rukun la’aan",
+      "Warqadda saacadaha ee ugu horreysa waa bilaash",
+      "Xogtu taleefankaaga, akoon la’aan"
+    ],
+    "bilder": {
+      "start": "Bogga hore oo leh saacadaha toddobaadkan",
+      "zettel": "Warqadda saacadaha oo leh maalmaha iyo wadarta toddobaadka",
+      "unterschrift": "Saxiix farta lagu sameeyay",
+      "vorschau": "Horudhaca PDF-ka dhammaystiran"
+    },
+    "bilderHinweis": "Sawirro appka ka mid ah. Magacyada iyo saacadaha oo dhan waa la male-awaalay.",
+    "wegTitel": "Sida ay u shaqayso",
+    "weg": [
+      [
+        "Gelinta",
+        "Bilowga, dhammaadka iyo nasashada ayaa ku filan. Maalmaha isku midka ah hal mar buuxi, appkuna saacadaha wuu isku darayaa, xitaa shiftiyada habeenkii. “Hubi toddobaadka” wuxuu ku tusayaa waxa maqan ka hor saxiixa."
+      ],
+      [
+        "Saxiixa",
+        "Adiga iyo goobta shaqadaada farta ayaad taleefanka ku saxiixaysaan. Kadib warqaddu way xirantahay."
+      ],
+      [
+        "Dirista",
+        "PDF-ka ku dir iimayl ama WhatsApp, ama daabac. Koobigaagu wuxuu ku harayaa kaydka hore."
+      ]
+    ],
+    "kannTitel": "Waxa HourNote qaban karo",
+    "kann": [
+      [
+        "orte",
+        "Goobo shaqo oo badan",
+        "Mid kasta hal mar geli oo mar walba isticmaal. Toddobaad goobo dhowr ah leh wuxuu galayaa hal warqad oo wadaag ah ama warqado kala gaar ah."
+      ],
+      [
+        "felder",
+        "Qaybaha shaqada oo dhan",
+        "Daryeelka, dhismaha, farsamada, nadaafadda, ilaalada iyo kuwo kale: daar oo keliya meelaha aad u baahan tahay, tusaale ahaan shaqada, agabka ama wakhtiga safarka."
+      ],
+      [
+        "zwei",
+        "Laba nuqul",
+        "Shirkaddaadu waxay helaysaa faahfaahinta oo dhan. Goobta shaqadu waxay helaysaa warqad aan lahayn safarka, lambarka shaqaalaha, taarikada, kharashaadka iyo sawirrada."
+      ],
+      [
+        "belege",
+        "Kharashaadka iyo sawirrada",
+        "Kharashaadka oo leh sawirka rasiidhka iyo sawirrada shaqada dhammaatay waxaa lagu lifaaqaa PDF-ka shirkaddaada."
+      ],
+      [
+        "team",
+        "Warqadda kooxda",
+        "Hal warqad oo ay leeyihiin dhowr qof oo isku goob ah, tusaale ahaan goob dhisme."
+      ],
+      [
+        "ueber",
+        "Saacadaha dheeraadka ah iyo mushaharka dheeraadka ah",
+        "Geli saacadaha la rabo iyo mushaharka dheeraadka ah ee qandaraaskaaga. Appku markaas wuxuu xisaabinayaa saacadaha dheeraadka ah iyo saacadaha leh mushahar dheeraad ah."
+      ],
+      [
+        "monat",
+        "Bisha iyo sannadka",
+        "Saacadaha la rabo, saacadaha dheeraadka ah iyo saacadaha habeenkii, Axadda iyo ciidaha oo leh jaantusyo. Sidaas ayay u fududahay in lala barbardhigo warqadda mushaharka."
+      ],
+      [
+        "glocke",
+        "Xusuusinnada",
+        "Haddii aad rabto, taleefanku wuxuu ku xusuusinayaa shiftiga xiga, saacadaha iyo saxiixyada maqan iyo waqtiyada dhiibista."
+      ],
+      [
+        "papier",
+        "Waraaq ahaanna",
+        "Daabac warqad madhan oo gacanta ku buuxi. Warqad waraaq ah oo buuxda waxaad ku kaydin kartaa sawir ahaan."
+      ]
+    ],
+    "planTitel": "Qorshee, qor, eeg",
+    "plan": [
+      [
+        "zeit",
+        "Duubista wakhtiga",
+        "Bilowga, nasashada iyo dhammaadka hal taabasho. Duubista socota way sii jirtaa xitaa haddii aad appka xirto."
+      ],
+      [
+        "plan",
+        "Jadwalka shiftiyada",
+        "Shiftiyo kuu gaar ah oo leh midab iyo gaabin. Maalmo iyo toddobaadyo dhan waxaad ku koobiyeysaa horudhac, jadwalkuna warqadaha cusub horay ayuu u buuxiyaa. Toddobaad caadi ah u kaydi tusaale ahaan oo mar dambe dib u isticmaal."
+      ],
+      [
+        "urlaub",
+        "Fasaxa iyo nasashada",
+        "Xaqa fasaxa, maalmaha la soo raray iyo kuwa haray oo meel wada jira. Waxaa dheer fasaxa beddelka saacadaha dheeraadka ah iyo noocyo maqnaansho oo kuu gaar ah."
+      ],
+      [
+        "kalender",
+        "Jadwalka taariikhda",
+        "Haddii aad rabto, shiftiyadu waxay sidoo kale ka muuqdaan jadwalka taariikhda ee taleefankaaga. Haddii aad shifti beddesho, dhacdaduna way isbeddelaysaa."
+      ],
+      [
+        "widget",
+        "Shaashadda hore",
+        "Widget-ku wuxuu muujiyaa shiftiga xiga, saacadaha toddobaadkan iyo inta ka dhiman saacadaha la rabo."
+      ],
+      [
+        "versand",
+        "Dhaqso loo diray",
+        "Qofka loo dirayo, mawduuca iyo qoraalku way kaydsan yihiin. PDF-ka iyo qofka loo dirayo mar kale ayaad arkaysaa, diris kastana adigaa xaqiijinaya."
+      ]
+    ],
+    "datenTitel": "Xogtaadu waxay ku jirtaa taleefankaaga",
+    "datenText": "Akoon ma jiro, server annagu leenahay ma jiro, xayaysiis ma jiro, dabagalna ma jiro. Xogtaada ma arki karno. Taleefanka waxaa ka baxa oo keliya waxa aad adigu wadaagto, daabacdo ama nuqul ka kaydiso.",
+    "datenLink": "Akhri siyaasadda asturnaanta",
+    "preisTitel": "9,99 € hal mar, rukun la’aan",
+    "frei": "Bilaash",
+    "freiPunkte": [
+      "Warqaddaada saacadaha ee ugu horreysa, oo leh saxiixyo iyo PDF",
+      "Hal warqad oo madhan oo la daabaco",
+      "Jadwalka shiftiyada, dulmarrada iyo nuqulka kaydka",
+      "Eeg, beddel, wadaag oo tirtir waxa aad gelisay"
+    ],
+    "voll": "Nooca buuxa",
+    "preis": "9,99 €",
+    "einmalig": "hal mar",
+    "vollPunkte": [
+      "Warqado saacadeed oo tiro kasta ah",
+      "Goobo shaqo oo tiro kasta ah toddobaadkii",
+      "Warqado madhan oo tiro kasta ah oo la daabaco",
+      "Hal lacag-bixin, rukun la’aan"
+    ],
+    "preisFuss": "Waa qiimaha Jarmalka. Waddamada kale wuu ka duwanaan karaa. Dukaanku wuxuu ku tusaa qiimaha saxda ah ka hor inta aadan iibsan.",
+    "mehr": "Su’aalaha badanaa la weydiiyo iyo xiriirka"
+  },
+  "support": {
+    "titel": "Caawimada HourNote",
+    "beschreibung": "Caawimada HourNote: su’aalaha badanaa la weydiiyo ee ku saabsan iibsiga, isticmaalka iyo nuqulka kaydka, iyo faahfaahinta xiriirka.",
+    "h1": "Caawimo",
+    "lead": "Halkan waxaa ku yaal jawaabaha su’aalaha badanaa la weydiiyo. Haddii taadu maqan tahay, noo soo qor.",
+    "rolle": "Aasaasaha · Sanus Consult",
+    "motivation": "Khibrad ayaan ku ogahay sida ay u dhib badan tahay in lagu xirnaado warqadaha waraaqda ah ee shirkaduhu bixiyaan. Mararka qaarkood warqado ma jirin, mararka qaarkoodna waxaan marka hore ku khasbanaa inaan raadiyo. Sidaas ayaan toos ugu aqaan meelaha liita. Sidaas darteed waxaan go’aansaday inaan sameeyo HourNote.",
+    "email": "Iimaylka",
+    "telefon": "Taleefanka",
+    "land": "Jarmalka",
+    "hinweis": "Haddii khalad jiro, waxaa na caawinaya nooca qalabka, nooca nidaamka iyo sharraxaad gaaban oo ah goorta uu dhaco. Fadlan ha noo soo dirin warqado saacadeed oo la buuxiyay.",
+    "faqTitel": "Su’aalaha badanaa la weydiiyo",
+    "faq": [
+      [
+        "Iibka iyo qiimaha",
+        [
+          [
+            "Immisa ayuu HourNote ku kacaa?",
+            "HourNote wuxuu ku kacaa 9,99 € hal mar. Hal mar ayaad bixinaysaa, kadibna nooca buuxa waxaad isticmaalaysaa kharash dambe la’aan. Rukun ma jiro. Ka hor, appka bilaash ayaad ku tijaabin kartaa. Qiimuhu waa kan Jarmalka. Waddamada kale wuu ka duwanaan karaa, dukaankuna wuxuu ku tusaa ka hor inta aadan iibsan."
+          ],
+          [
+            "Maxaa bilaash ah?",
+            "Soo dejinta, warqaddaada saacadaha ee ugu horreysa iyo hal warqad oo madhan oo la daabaco. Warqadda ugu horreysa waxay daboolaysaa hal toddobaad iyo hal goob shaqo, oo leh saxiixyo iyo PDF."
+          ],
+          [
+            "Maxaan weli isticmaali karaa iib la’aan?",
+            "Mar walba waad eegi kartaa, beddeli kartaa, wadaagi kartaa, nuqul ka kaydin kartaa oo tirtiri kartaa wax kasta oo aad gelisay. Jadwalka shiftiyada, fasaxa, tirakoobka, xusuusinnada, jadwalka taariikhda iyo widget-kuna bilaash ayay ahaanayaan. Nooca buuxa waxaad ugu baahan tahay warqad kasta oo saacadeed oo kale, xitaa goob shaqo oo labaad isla toddobaadka, iyo warqado madhan oo kale oo la daabaco."
+          ],
+          [
+            "Taleefan cusub ayaan haystaa. Ma inaan mar kale iibsadaa baa?",
+            "Maya, inta aad isticmaalayso isla akoonka iyo isla dukaanka. Fur “Dejinta” › “Nooca buuxa” oo taabo “Soo celi iibka”. Iibka lagama rari karo Apple iyo Google dhexdooda."
+          ],
+          [
+            "Sidee ayaan lacagtayda u soo celsadaa?",
+            "Dukaanka ayaa iibka maamula, sidaas darteed fadlan lacag-celinta ka codso Apple reportaproblem.apple.com ama akoonkaaga Google Play. Haddii taasi shaqayn weydo, noo soo qor."
+          ]
+        ]
+      ],
+      [
+        "Warqadaha saacadaha iyo saxiixyada",
+        [
+          [
+            "Sidee ayay goobta shaqadu u saxiixdaa?",
+            "Taleefankaaga wax yar dhiib. Qofku magaciisa ayuu gelinayaa, fartana wuu ku saxiixayaa. Haddii goobtaada shaqadu waraaq oo keliya ku saxiixdo, daabac warqadda, kadibna kaydka hore ku geli “Waraaq baa lagu saxiixay”."
+          ],
+          [
+            "Shirkaddaydu ma aqbali doontaa saxiix taleefan lagu sameeyay?",
+            "Taas shirkaddaada ayaa go’aaminaysa, sidaas darteed waxaa fiican inaad weydiiso shaqadaada ugu horreysa ka hor. Haddii ay u baahan tahay saxiix waraaq ah, warqad kasta waad daabacan kartaa."
+          ],
+          [
+            "Ma weli beddeli karaa warqad saacadeed oo la saxiixay?",
+            "Haa, adiga oo isticmaalaya “Wax ka beddel”. Nooca la saxiixay waa la hayaa. Mid cusub ayaad bilaabaysaa, labada dhinacna waa inay mar kale saxiixaan. Sidaas saxiixu mar walba wuxuu waafaqsan yahay saacadaha warqadda."
+          ],
+          [
+            "Sidee ayuu appku u maareeyaa shiftiyada habeenka iyo nasashooyinka?",
+            "Haddii dhammaadku ka horreeyo bilowga, shiftigu wuxuu dhaafaa saqda dhexe. Waxaa loo tiriyaa maalinta uu bilaabmay. Nasashooyinka waxaad u gelisaa muddo ahaan ama saacado leh, waana laga jaraa."
+          ],
+          [
+            "Appku ma xisaabiyaa saacadaha dheeraadka ah iyo mushaharka dheeraadka ah?",
+            "Haa, isaga oo isticmaalaya qiimayaasha aad adigu ka geliso qandaraaskaaga ama heshiiska wadajirka ah. Appku ma soo jeediyo, mana hubiyo qiimayaal. Wuxuu tiriyaa saacado, ee ma tiriyo lacag. Tani kama muuqato PDF-ka; dulmarka adiga oo keliya ayaa loogu talagalay."
+          ],
+          [
+            "Sawir ma ka qaadi karaa warqad saacadeed oo waraaq ah?",
+            "Haa. Sawirka waxaad ku kaydisaa toddobaadka iyo goobta shaqada ee saxda ah. Appku ma akhriyo. Saacadaha adigu geli si wadarta iyo dulmarka bishu ay sax u noqdaan."
+          ],
+          [
+            "Sidee ayaan warqadaha saacadaha iimayl ugu diraa?",
+            "“Toddobaad” › “Ku dir iimayl” hoosteeda. Dooro warqadaha saacadaha iyo qofka loo dirayo, ka hor dirista waxaad arkaysaa waxa qof kasta u tagaya. Kadib barnaamijkaaga iimaylka ayaa furma; iimaylka adigaa diraya. Dadka loo dirayo ku kaydi “Dejinta” › “Xiriirro”."
+          ],
+          [
+            "Toddobaad kasta wax walba ma inaan dib u geliyaa?",
+            "Maya. Appku wuxuu kuu soo jeediyaa goobaha, shiftiyada iyo nasashooyinka caadiga ah. Waxba lama geliyo ilaa aad soo-jeedinta taabato. Waxa aad badanaa isticmaasho “Xiriirro” xiddig ku calaamadee, doorasho kastana horta ayay ka muuqan doontaa."
+          ],
+          [
+            "Shaqooyinkee ayuu appku ku habboon yahay?",
+            "Qof kasta oo ay tahay in saacadihiisa lagu xaqiijiyo goobo kala duwan. Qaybtaada shaqada ka dooro “Dejinta”, meelaha ku habboonina way daarmaan. Meel kasta gooni ayaad u beddeli kartaa."
+          ],
+          [
+            "Ma kaydin karaa toddobaad caadi ah?",
+            "Haa. Fur warqad saacadeed oo taabo “U kaydi toddobaad tusaale ahaan”. Waxaa la koobiyeeyaa oo keliya saacadaha, nasashooyinka iyo goobaha shaqada, weligoodna ma aha saxiixyada ama rasiidhyada. “Jadwalka shiftiyada” › “Toddobaadyo tusaale ah” ayaad toddobaadka mar kale ka gelisaa. Saacadaha waxaa loo tiriyaa kuwo la shaqeeyay oo keliya marka aad hubiso."
+          ],
+          [
+            "Sidee ayaan ku ogaadaa haddii wax ka maqan yihiin warqadda saacadaha?",
+            "Taabo “Hubi toddobaadka” ee warqadda saacadaha. Waxay taxaysaa faahfaahinta maqan, saacadaha isku dhacaya iyo farqiga qorshaha. Waxa shirkaddaadu u baahan tahay waxaad ka gelisaa “Dejinta” › “Xiriirro”, gelinta loo-shaqeeyaha."
+          ]
+        ]
+      ],
+      [
+        "Jadwalka shiftiyada iyo duubista wakhtiga",
+        [
+          [
+            "Sidee ayuu jadwalka shiftiyadu u shaqeeyaa?",
+            "Fur “Jadwalka shiftiyada” ee bogga hore oo geli shiftiyadaada. “Koobiyee maalmo” waxaad ku wareejisaa maalmo, toddobaadyo ama hannaan dhan, dhowr jeer haddii aad rabto. Appku jadwalka ayuu u isticmaalaa inuu horay u buuxiyo warqadaha saacadaha ee cusub. Haddii maalin si kale noqotay, iska beddel."
+          ],
+          [
+            "Appku ma duubi karaa wakhtiga shaqadayda inta ay socoto?",
+            "Haa, adiga oo isticmaalaya “Duub wakhtiga” ee bogga hore. Taabo bilowga, nasashooyinka iyo dhammaadka. Wakhtigu wuu sii socdaa xitaa haddii aad appka xirto ama taleefanka dib u bilowdo. Dhammaadka wax walba ayaad hubinaysaa oo gelinaysaa warqadda saacadaha."
+          ],
+          [
+            "Sidee ayaan ula socdaa fasaxayga?",
+            "Ka fur “Fasaxa iyo nasashada” gudaha “Jadwalka shiftiyada” oo geli xaqaaga. Appka ayaa xisaabiya inta haray. Xaqa waxaad ka heli doontaa qandaraaskaaga; appku ma soo jeediyo."
+          ],
+          [
+            "Yaa arka haddii aan geliyo maalmo jirro?",
+            "Adiga oo keliya. Faahfaahintu waa ikhtiyaari, kamana muuqato PDF-ka, widget-ka ama jadwalka taariikhda."
+          ],
+          [
+            "Sidee ayay shiftiyadaydu u galaan jadwalka taariikhda ee taleefankayga?",
+            "Ka daar “Dejinta” › “Jadwalka taariikhda ee taleefankaaga” oo dooro jadwal. Haddii aad shifti ku beddesho appka, dhacduna way isbeddelaysaa. Isbeddellada jadwalka lagu sameeyo appka kuma soo noqdaan. Haddii jadwalkaaga taariikhdu la waafajiyo akoon, tusaale ahaan Apple ama Google, shiftiyadu halkaasna way ka muuqdaan."
+          ],
+          [
+            "Widget ma jiraa?",
+            "Haa, iPhone iyo Android labadaba. Shaashadda hore taabo oo hay, widget-yadana ka dooro HourNote. Wuxuu muujiyaa shiftigaaga xiga iyo saacadaha toddobaadka. Qof kasta oo eega shaashaddaada hore tan isna wuu arki karaa. Goobta shaqadu widget-ka waxay ka muuqataa oo keliya haddii aad daarto."
+          ],
+          [
+            "Saacadahayga jadwal ahaan ma u heli karaa?",
+            "Haa. Fur “Tirakoobka” oo taabo “U wadaag jadwal xisaabeed ahaan”. Jadwalku wuxuu ku furmaa barnaamijyo sida Excel iyo Numbers, wuxuuna ka kooban yahay shiftiyada oo dhan."
+          ]
+        ]
+      ],
+      [
+        "Xogta iyo nuqulka kaydka",
+        [
+          [
+            "Xogtaydu taleefankayga ma ku harayaa?",
+            "Haa. Waxa aad geliso waxay ku kaydsan yihiin taleefankaaga, nooma soo diraan. Akoon ma jiro, server annagu leenahayna ma jiro, sidaas darteed ma arki karno. Waxaa la gudbiyaa oo keliya waxa aad adigu wadaagto, daabacdo ama nuqul ka kaydiso. Haddii taleefankaagu isticmaalo kaydinta qalabka ee Apple ama Google, waxa aad gelisay way ku jiri karaan."
+          ],
+          [
+            "Appka ma quful kartaa?",
+            "Haa. “Dejinta” ka daar Face ID, Touch ID, faraha ama koodhka qalabkaaga. Markaas appku wuu ku weydiiyaa marka aad furto iyo nasasho kadib."
+          ],
+          [
+            "Sidee ayaan warqadahayga saacadaha nuqul uga kaydiyaa?",
+            "Taabo “Kaydi nuqul xogta ah” ee “Dejinta”, faylkana ku hay meel aad ku kalsoon tahay. Faylku ma sirna, waxaana ku jira saxiixyo iyo sawirro. Waa la ilaaliyaa oo keliya haddii aad dejiso fure sir ah marka aad kaydinayso."
+          ],
+          [
+            "Sidee ayaan ugu wareegaa taleefan cusub?",
+            "Xogtaada nuqul ka kaydi qalabkii hore, faylka u rar kan cusub, halkaasna taabo “Soo celi nuqul kayd ah” ee “Dejinta”. Haddii aad haysato nooca buuxa, marka hore iibkaaga halkaas ku soo celi. Haddii kale warqadda saacadaha ee bilaashka ah oo keliya ayaa soo noqonaysa."
+          ],
+          [
+            "Maxaa dhacaya haddii aan appka tirtiro?",
+            "Waxa aad gelisay qalabka way ka tirtirmayaan sidoo kale. Marka hore samee nuqul kayd ah."
+          ]
+        ]
+      ],
+      [
+        "Qalabka iyo luqadaha",
+        [
+          [
+            "Qalabkee ayuu HourNote ku shaqeeyaa?",
+            "iPhone iyo iPad leh nooca 16 ee nidaamka ama ka dambeeya, iyo qalabka Android ee leh Android 8 ama ka dambeeya."
+          ],
+          [
+            "Qoraalka ma weynayn karaa?",
+            "Haa, dejinta qalabkaaga ee shaashadda ama fududaynta. Appku cabbirkaas ayuu raacaa."
+          ],
+          [
+            "Xusuusinno ma helo. Sabab?",
+            "Ka daar “Dejinta” › “Xusuusinno”, appkana ogeysiisyada uga oggolow dejinta qalabkaaga. Badbaadiyaha baytarigu wuu dib dhigi karaa."
+          ],
+          [
+            "Luqadahee ayuu HourNote ku jiraa?",
+            "98 luqadood, isla kuwa boggan internetka. Luqadda PDF-ka waxaad u dooranaysaa si ka gooni ah appka."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Shaqooyinkee ayuu appku ku habboon yahay?",
+      "Qof kasta oo ay tahay in saacadihiisa lagu xaqiijiyo goobo kala duwan. Qaybtaada shaqada ka dooro “Dejinta”, meelaha ku habboonina way daarmaan. Meel kasta gooni ayaad u beddeli kartaa."
+    ],
+    "krank": [
+      "Yaa arka haddii aan geliyo maalmo jirro?",
+      "Adiga oo keliya. Faahfaahintu waa ikhtiyaari, kamana muuqato PDF-ka, widget-ka ama jadwalka taariikhda."
+    ],
+    "widgetOrt": "Goobta shaqadu widget-ka waxay ka muuqataa oo keliya haddii aad daarto."
+  },
+  "datenschutz": {
+    "titel": "Siyaasadda asturnaanta ee HourNote",
+    "beschreibung": "Siyaasadda asturnaanta ee appka HourNote iyo boggan internetka.",
+    "h1": "Siyaasadda asturnaanta",
+    "lead": "Waxay khusaysaa appka HourNote iyo boggan internetka."
+  },
+  "impressum": {
+    "titel": "Ogeysiiska sharciga ah ee HourNote",
+    "beschreibung": "Ogeysiiska sharciga ah ee appka HourNote iyo boggan internetka.",
+    "h1": "Ogeysiis sharciyeed",
+    "lead": "Wuxuu khuseeyaa appka HourNote iyo boggan internetka."
+  },
+  "agb": {
+    "titel": "HourNote: Shuruudaha iyo xaaladaha",
+    "beschreibung": "HourNote: Isticmaalka bilaashka ah iyo nooca buuxa, Iibka iyo lacag-bixinta, Tilmaamaha ka noqoshada, Foomka tusaalaha ah ee ka noqoshada.",
+    "h1": "Shuruudaha iyo xaaladaha"
+  },
+  "webDatenschutz": {
+    "titel": "Boggan internetka",
+    "absaetze": [
+      "Bogga internetka waxaa martigeliya GitHub Pages, oo ah adeeg ay leedahay GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Marka aad bog furto, GitHub waxay diiwaannadeeda ku habaysaa xogta farsamo ahaan lagama maarmaanka ah, oo ay ku jiraan cinwaankaaga IP, wakhtiga, bogga la furay, browser-ka iyo nidaamka.",
+      "Tani waa lagama maarmaan si bogga internetka loo heli karo oo uu ammaan u ahaado. Saldhigga sharcigu waa danta sharciga ah ee aan taas ka leenahay (Qod. 6 (1) (f) GDPR). Saamayn kuma lihin baaxadda iyo muddada diiwaannadan. Xogta waxaa loo wareejin karaa Maraykanka. Faahfaahin dheeraad ah waxay ku jirtaa siyaasadda asturnaanta ee GitHub (docs.github.com/site-policy).",
+      "Bogga internetku ma dhigo cookies, ma cabbiro booqashooyinka, kamana soo rogo xarfo, sawirro ama qoraallo barnaamij bixiyayaal kale. Marka aad taabato xiriiriye u socda bog dibadeed oo keliya ayaa xeerarka boggaas khuseeyaan."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Xiriiriyayaasha",
+    "absaetze": [
+      "Boggan internetku wuxuu ka kooban yahay xiriiriyayaal u socda bogag bixiyayaal kale. Bixiyayaashaas ayaa masuul ka ah nuxurkooda. Markii xiriiriyayaasha la dhigay, wax xadgudub ah lama arkin. Haddii aan mid ogaanno, xiriiriyaha waan ka saaraynaa."
+    ]
+  },
+  "fehlt": {
+    "titel": "Bogga lama helin",
+    "text": "Boggani ma jiro ama mar dambe ma jiro.",
+    "link": "Ku noqo bogga hore"
+  },
+  "storeApple": "Ka soo dejiso HourNote App Store",
+  "storeGoogle": "Ka soo dejiso HourNote Google Play"
+}

@@ -1,0 +1,366 @@
+{
+  "name": "isiZulu",
+  "ort": "zu_ZA",
+  "untertitel": "Amashidi amahora, asayinwe khona lapho",
+  "zumInhalt": "Yeqela kokuqukethwe",
+  "sprache": "Ulimi",
+  "menue": "Amakhasi",
+  "nav": {
+    "start": "Ekhaya",
+    "support": "Usizo",
+    "datenschutz": "Ubumfihlo",
+    "impressum": "Imininingwane yomshicileli",
+    "agb": "Imibandela nemigomo"
+  },
+  "start": {
+    "titel": "I-HourNote: gcwalisa, usayinise futhi uthumele ishidi lamahora njenge-PDF",
+    "beschreibung": "I-HourNote uhlelo lokusebenza lwamashidi amahora lwabantu abasebenza ezindaweni ezishintshashintshayo. Faka amahora, asayinwe khona lapho bese wabelana nge-PDF. 9,99 € kanye, akukho kubhalisa.",
+    "h1": "Ishidi lakho lamahora, lisayinwe khona lapho",
+    "lead": "Faka amahora, asayinwe efonini bese uthumela ishidi eliqediwe njenge-PDF. Kwabasebenza ezindaweni ezishintshashintshayo.",
+    "kurz": [
+      "9,99 € kanye, akukho kubhalisa",
+      "Ishidi lamahora lokuqala limahhala",
+      "Idatha isefonini yakho, ayikho i-akhawunti"
+    ],
+    "bilder": {
+      "start": "Ikhasi lokuqala namahora aleli viki",
+      "zettel": "Ishidi lamahora nezinsuku nesamba seviki",
+      "unterschrift": "Isiginesha ngomunwe",
+      "vorschau": "Ukubuka kuqala i-PDF eqediwe"
+    },
+    "bilderHinweis": "Izithombe ezivela ohlelweni lokusebenza. Wonke amagama namahora aqanjiwe.",
+    "wegTitel": "Kusebenza kanjani",
+    "weg": [
+      [
+        "Faka",
+        "Kwanele isiqalo, isiphetho nokuphumula. Gcwalisa izinsuku ezifanayo kanyekanye, uhlelo lokusebenza luhlanganisa amahora, nawamashifu obusuku. “Hlola iviki” kukubonisa okusashodayo ngaphambi kokusayina."
+      ],
+      [
+        "Thola isiginesha",
+        "Wena nendawo yakho yokusebenza nisayina ngomunwe efonini. Ngemva kwalokho ishidi liyakhiywa."
+      ],
+      [
+        "Thumela",
+        "Thumela i-PDF nge-imeyili noma nge-WhatsApp, noma uyiphrinte. Ikhophi yakho ihlala engobweni yomlando."
+      ]
+    ],
+    "kannTitel": "Okwaziwa yi-HourNote",
+    "kann": [
+      [
+        "orte",
+        "Izindawo zokusebenza eziningana",
+        "Faka ngayinye kanye, uyisebenzise ngokuphindaphindiwe. Iviki elisezindaweni eziningana lingena eshidini elilodwa noma emashidini ahlukene."
+      ],
+      [
+        "felder",
+        "Kwayo yonke imikhakha",
+        "Ukunakekela, ukwakha, ubuchwepheshe, ukuhlanza, ezokuphepha nokunye: vula kuphela izinkundla ozidingayo, isibonelo umsebenzi, izinto ezisetshenzisiwe noma isikhathi sohambo."
+      ],
+      [
+        "zwei",
+        "Amakhophi amabili",
+        "Inkampani ithola yonke imininingwane. Indawo yokusebenza ithola ishidi elingenalo uhambo, inombolo yesisebenzi, inombolo yokubhaliswa kwemoto, izindleko nezithombe."
+      ],
+      [
+        "belege",
+        "Izindleko nezithombe",
+        "Izindleko nesithombe serisidi nezithombe zomsebenzi oqediwe zengezwa ku-PDF yenkampani yakho."
+      ],
+      [
+        "team",
+        "Ishidi lethimba",
+        "Ishidi elilodwa labantu abaningana abasendaweni efanayo, isibonelo esizeni sokwakha."
+      ],
+      [
+        "ueber",
+        "I-ovathayimu nezinkokhelo ezengeziwe",
+        "Faka amahora okuvunyelwene ngawo nezinkokhelo ezengeziwe ezivela enkontilekeni yakho. Uhlelo lokusebenza bese lubala i-ovathayimu namahora anenkokhelo eyengeziwe."
+      ],
+      [
+        "monat",
+        "Inyanga nonyaka",
+        "Amahora okuvunyelwene ngawo, i-ovathayimu namahora asebusuku, angeSonto nawamaholidi omphakathi ngamashadi. Ngaleyo ndlela aqhathaniseka kalula nesiliphu seholo."
+      ],
+      [
+        "glocke",
+        "Izikhumbuzi",
+        "Uma uthanda, ifoni yakho ikukhumbuza ngeshifu elandelayo, ngamahora namasiginesha ashodayo nangeminqamulajuqu yokuhambisa."
+      ],
+      [
+        "papier",
+        "Nasephepheni",
+        "Phrinta ishidi elingenalutho bese uligcwalisa ngesandla. Ishidi lephepha eligcwalisiwe ungaligcina njengesithombe."
+      ]
+    ],
+    "planTitel": "Hlela, rekhoda, bheka futhi",
+    "plan": [
+      [
+        "zeit",
+        "Ukurekhoda isikhathi",
+        "Isiqalo, ukuphumula nesiphetho ngokuthepha kanye. Ukurekhoda okuqhubekayo kuyagcinwa ngisho noma uvala uhlelo lokusebenza."
+      ],
+      [
+        "plan",
+        "Uhlelo lwamashifu",
+        "Amashifu akho anombala nesifinyezo. Ukopisha izinsuku namaviki aphelele ngokubuka kuqala, futhi uhlelo lugcwalisa amashidi amasha kusengaphambili. Gcina iviki elivamile njengesifanekiso bese uyalisebenzisa futhi kamuva."
+      ],
+      [
+        "urlaub",
+        "Ikhefu nokuphumula",
+        "Ikhefu olitholayo, izinsuku ezisele zonyaka odlule nezinsuku ezisalayo endaweni eyodwa. Kanye nesikhathi sokuphumula esikhundleni se-ovathayimu nezinhlobo zakho zokungabi khona."
+      ],
+      [
+        "kalender",
+        "Kukhalenda",
+        "Uma uthanda, amashifu akho avela nakukhalenda lefoni yakho. Uma ushintsha ishifu, umcimbi nawo uyashintsha."
+      ],
+      [
+        "widget",
+        "Esikrinini sasekhaya",
+        "Iwijethi ibonisa ishifu yakho elandelayo, amahora aleli viki nokuthi kusele kangakanani ukufika emahoreni okuvunyelwene ngawo."
+      ],
+      [
+        "versand",
+        "Kuthunyelwa ngokushesha",
+        "Umamukeli, isihloko nombhalo kulondoloziwe. Uphinda ubone i-PDF nomamukeli bese uqinisekisa wena konke ukuthumela."
+      ]
+    ],
+    "datenTitel": "Idatha yakho isefonini yakho",
+    "datenText": "Ayikho i-akhawunti, ayikho iseva yethu, azikho izikhangiso nokulandelelwa. Asikwazi ukubona okufakile. Kuphuma efonini kuphela lokho owabelana ngakho, okuphrintayo noma owenza isipele sakho wena.",
+    "datenLink": "Funda inqubomgomo yobumfihlo",
+    "preisTitel": "9,99 € kanye, akukho kubhalisa",
+    "frei": "Mahhala",
+    "freiPunkte": [
+      "Ishidi lakho lokuqala lamahora, linamasiginesha ne-PDF",
+      "Ishidi elilodwa elingenalutho lokuphrinta",
+      "Uhlelo lwamashifu, izibalo nesipele",
+      "Ukubuka, ukushintsha, ukwabelana nokususa okufakile"
+    ],
+    "voll": "Inguqulo egcwele",
+    "preis": "9,99 €",
+    "einmalig": "kanye",
+    "vollPunkte": [
+      "Noma yimaphi amashidi amahora",
+      "Noma yiziphi izindawo zokusebenza ngeviki",
+      "Noma yimaphi amashidi angenalutho okuphrinta",
+      "Inkokhelo eyodwa, akukho kubhalisa"
+    ],
+    "preisFuss": "Intengo yaseJalimane. Kwamanye amazwe ingahluka. Isitolo sikubonisa intengo eqondile ngaphambi kokuthenga.",
+    "mehr": "Imibuzo evame ukubuzwa nokuxhumana"
+  },
+  "support": {
+    "titel": "Usizo lwe-HourNote",
+    "beschreibung": "Usizo lwe-HourNote: imibuzo evame ukubuzwa ngokuthenga, ukusebenzisa nesipele, nemininingwane yokuxhumana.",
+    "h1": "Usizo",
+    "lead": "Lapha uthola izimpendulo zemibuzo evame ukubuzwa. Uma owakho ushoda, sibhalele.",
+    "rolle": "Umsunguli · Sanus Consult",
+    "motivation": "Ngazi ngokwami ukuthi kucasula kangakanani ukuthembela emaphepheni ahlinzekwa yizinkampani. Kwesinye isikhathi ayengekho amashidi, kwesinye isikhathi kwakufanele ngiqale ngiwafune. Ngakho ngiwazi mathupha amaphuzu abuthakathaka. Yingakho nganquma ukudala i-HourNote.",
+    "email": "I-imeyili",
+    "telefon": "Ucingo",
+    "land": "IJalimane",
+    "hinweis": "Uma kunephutha, kuyasisiza ukwazi imodeli yedivayisi, inguqulo yesistimu yokusebenza nencazelo emfushane yokuthi livela nini. Sicela ungasithumeleli amashidi amahora agcwalisiwe.",
+    "faqTitel": "Imibuzo evame ukubuzwa",
+    "faq": [
+      [
+        "Ukuthenga nentengo",
+        [
+          [
+            "Ibiza malini i-HourNote?",
+            "I-HourNote ibiza 9,99 € kanye. Ukhokha kanye bese usebenzisa inguqulo egcwele ngaphandle kwezinye izindleko. Akukho kubhalisa. Ngaphambi kwalokho ungazama uhlelo lokusebenza mahhala. Intengo ngeyaseJalimane. Kwamanye amazwe ingahluka, futhi isitolo sikubonisa yona ngaphambi kokuthenga."
+          ],
+          [
+            "Yini emahhala?",
+            "Ukulanda, ishidi lakho lokuqala lamahora neshidi elilodwa elingenalutho lokuphrinta. Ishidi lokuqala limboza iviki elilodwa endaweni yokusebenza eyodwa, linamasiginesha ne-PDF."
+          ],
+          [
+            "Yini engisengayisebenzisa ngaphandle kokuthenga?",
+            "Ungabuka, ushintshe, wabelane, wenze isipele futhi ususe konke okufakile noma nini. Uhlelo lwamashifu, ikhefu, izibalo, izikhumbuzi, ikhalenda newijethi kuhlala kumahhala futhi. Udinga inguqulo egcwele kulo lonke elinye ishidi lamahora, kuhlanganise nendawo yokusebenza yesibili evikini elifanayo, nakwamanye amashidi angenalutho okuphrinta."
+          ],
+          [
+            "Nginefoni entsha. Ingabe kufanele ngithenge futhi?",
+            "Cha, uma nje usebenzisa i-akhawunti efanayo esitolo esifanayo. Vula “Izilungiselelo” › “Inguqulo egcwele” bese uthepha “Buyisela okuthengiwe”. Okuthengiwe akukwazi ukudluliselwa phakathi kwe-Apple ne-Google."
+          ],
+          [
+            "Ngibuyiselwa kanjani imali?",
+            "Isitolo siphatha ukuthenga, ngakho sicela ucele ukubuyiselwa kwemali ku-Apple ku-reportaproblem.apple.com noma ku-akhawunti yakho ye-Google Play. Uma lokho kungasebenzi, sibhalele."
+          ]
+        ]
+      ],
+      [
+        "Amashidi amahora namasiginesha",
+        [
+          [
+            "Isayina kanjani indawo yokusebenza?",
+            "Nikeza ifoni yakho isikhashana. Umuntu ufaka igama lakhe bese esayina ngomunwe. Uma indawo yakho yokusebenza isayina ephepheni kuphela, phrinta ishidi lamahora bese ulifaka engobweni yomlando nge-“Kusayinwe ephepheni”."
+          ],
+          [
+            "Ingabe inkampani yami izosamukela isiginesha yasefonini?",
+            "Lokho kunqunywa inkampani yakho, ngakho kungcono ukubuza ngaphambi komsebenzi wakho wokuqala. Uma idinga isiginesha ephepheni, ungaphrinta wonke amashidi amahora."
+          ],
+          [
+            "Ingabe ngisengalishintsha ishidi lamahora elisayiniwe?",
+            "Yebo, nge-“Yenza izinguquko”. Inguqulo esayiniwe iyagcinwa. Uqala entsha, okufanele isayinwe futhi yizinhlangothi zombili. Ngaleyo ndlela isiginesha ihlala ihambisana namahora aseshidini."
+          ],
+          [
+            "Uhlelo lokusebenza luwaphatha kanjani amashifu obusuku nokuphumula?",
+            "Uma isiphetho singaphambi kwesiqalo, ishifu idlula phakathi kwamabili. Ibalwa osukwini eqale ngalo. Ufaka ukuphumula njengobude besikhathi noma ngezikhathi, futhi kuyasuswa."
+          ],
+          [
+            "Ingabe uhlelo lokusebenza lubala i-ovathayimu nezinkokhelo ezengeziwe?",
+            "Yebo, ngamanani owafaka wena avela enkontilekeni yakho noma esivumelwaneni sabasebenzi. Uhlelo lokusebenza aluphakamisi futhi aluhloli mazinga. Lubala amahora, hhayi imali. Akukho kulokhu okuvela ku-PDF; uhlolojikelele lungolwakho kuphela."
+          ],
+          [
+            "Ingabe ngingathatha isithombe seshidi lamahora eliyiphepha?",
+            "Yebo. Ufaka isithombe ngaphansi kweviki nendawo yokusebenza efanele. Uhlelo lokusebenza alusifundi. Faka amahora wena ukuze isamba nohlolojikelele lwenyanga kulunge."
+          ],
+          [
+            "Ngiwathumela kanjani amashidi amahora nge-imeyili?",
+            "Ngaphansi kokuthi “Iviki” › “Thumela nge-imeyili”. Khetha amashidi amahora nomamukeli, futhi ngaphambi kokuthumela ubona ukuthi yini eya kubani. Bese kuvuleka uhlelo lwakho lwe-imeyili; uyithumela wena i-imeyili. Londoloza abamukeli ngaphansi kokuthi “Izilungiselelo” › “Abantu”."
+          ],
+          [
+            "Ingabe kufanele ngifake konke kabusha iviki ngalinye?",
+            "Cha. Uhlelo lokusebenza lukuphakamisela izindawo zokusebenza, amashifu nokuphumula okujwayelekile. Akukho okufakwayo uze uthephe isiphakamiso. Phawula okusebenzisa kaningi ngenkanyezi ngaphansi kokuthi “Abantu”, khona-ke kuvela kuqala kukho konke ukukhetha."
+          ],
+          [
+            "Uhlelo lokusebenza lwenzelwe miphi imisebenzi?",
+            "Lwenzelwe noma ubani odinga ukuqinisekiswa kwamahora akhe ezindaweni ezishintshashintshayo. Khetha umkhakha wakho ngaphansi kokuthi “Izilungiselelo”, khona-ke kuvuleka izinkundla ezifanele. Ungashintsha inkundla ngayinye."
+          ],
+          [
+            "Ingabe ngingalondoloza iviki elivamile?",
+            "Yebo. Vula ishidi lamahora bese uthepha “Londoloza njengesifanekiso seviki”. Kukopishwa kuphela izikhathi, ukuphumula nezindawo zokusebenza, hhayi amasiginesha noma amarisidi. Ngaphansi kokuthi “Uhlelo lwamashifu” › “Izifanekiso zeviki” ufaka iviki futhi. Izikhathi zibalwa njengezisetshenziwe kuphela uma usuzihlolile."
+          ],
+          [
+            "Ngibona kanjani uma kukhona okushodayo eshidini lamahora?",
+            "Thepha “Hlola iviki” eshidini lamahora. Kubala imininingwane eshodayo, izikhathi ezigxuphukelanayo nokuhlukile ohlelweni. Ufaka okudingwa inkampani yakho ngaphansi kokuthi “Izilungiselelo” › “Abantu” kulokho okufakelwe umqashi."
+          ]
+        ]
+      ],
+      [
+        "Uhlelo lwamashifu nokurekhoda isikhathi",
+        [
+          [
+            "Lusebenza kanjani uhlelo lwamashifu?",
+            "Vula “Uhlelo lwamashifu” ekhasini lokuqala bese ufaka amashifu akho. Nge-“Kopisha izinsuku” udlulisa izinsuku, amaviki noma iphethini yonke, izikhathi eziningana uma uthanda. Uhlelo lokusebenza lusebenzisa lolu hlelo ukugcwalisa kusengaphambili amashidi amasha amahora. Uma usuku luhambe ngokuhlukile, lushintshe nje."
+          ],
+          [
+            "Ingabe uhlelo lokusebenza lungabala isikhathi sami ngenkathi ngisebenza?",
+            "Yebo, nge-“Qopha isikhathi” ekhasini lokuqala. Thepha ekuqaleni, lapho uphumula nasekugcineni. Isikhathi siyaqhubeka ngisho noma uvala uhlelo lokusebenza noma uqala kabusha ifoni yakho. Ekugcineni uhlola konke bese ukufaka eshidini lamahora."
+          ],
+          [
+            "Ngililandelela kanjani ikhefu lami?",
+            "Vula “Ikhefu nokuphumula” ku-“Uhlelo lwamashifu” bese ufaka ikhefu olitholayo. Uhlelo lokusebenza lubala okusele. Ukuthola enkontilekeni yakho; uhlelo lokusebenza aluphakamisi lutho."
+          ],
+          [
+            "Ubani obonayo uma ngifaka izinsuku zokugula?",
+            "Nguwe kuphela. Lo mniningwane ungowokuzithandela futhi awuveli ku-PDF, kuwijethi noma kukhalenda."
+          ],
+          [
+            "Amashifu ami angena kanjani kukhalenda lefoni yami?",
+            "Kuvule ngaphansi kokuthi “Izilungiselelo” › “Ikhalenda yefoni yakho” bese ukhetha ikhalenda. Uma ushintsha ishifu ohlelweni lokusebenza, umcimbi nawo uyashintsha. Izinguquko ezenziwe kukhalenda azibuyeli ohlelweni lokusebenza. Uma ikhalenda lakho livumelaniswa ne-akhawunti, isibonelo ye-Apple noma ye-Google, amashifu avela nalapho."
+          ],
+          [
+            "Ingabe ikhona iwijethi?",
+            "Yebo, ye-iPhone neye-Android. Thepha ubambe isikrini sasekhaya bese ukhetha u-HourNote phakathi kwamawijethi. Ibonisa ishifu yakho elandelayo namahora eviki. Noma ubani obheka isikrini sakho sasekhaya angakubona nalokhu. Indawo yokusebenza ibonakala kuwijethi kuphela uma ukuvula."
+          ],
+          [
+            "Ingabe ngingawathola amahora ami njengethebula?",
+            "Yebo. Vula “Izibalo” bese uthepha “Yabelana njengespredishithi”. Ithebula livuleka ezinhlelweni ezifana ne-Excel ne-Numbers futhi linawo wonke amashifu."
+          ]
+        ]
+      ],
+      [
+        "Idatha nesipele",
+        [
+          [
+            "Ingabe idatha yami ihlala efonini yami?",
+            "Yebo. Okufakile kugcinwa efonini yakho futhi akuthunyelwa kithi. Ayikho i-akhawunti neseva yethu, ngakho asikwazi ukukubona. Kudluliswa kuphela lokho owabelana ngakho, okuphrintayo noma owenza isipele sakho wena. Uma ifoni yakho isebenzisa isipele sedivayisi se-Apple noma se-Google, okufakile kungase kufakwe kuso."
+          ],
+          [
+            "Ingabe ngingalukhiya uhlelo lokusebenza?",
+            "Yebo. Ku-“Izilungiselelo”, vula i-Face ID, i-Touch ID, izigxivizo zeminwe noma ikhodi yedivayisi yakho. Uhlelo lokusebenza bese lukucela lapho uluvula nangemva kwesikhashana."
+          ],
+          [
+            "Ngisenza kanjani isipele samashidi ami amahora?",
+            "Thepha “Yenza isipele sedatha” ku-“Izilungiselelo” bese ugcina ifayela endaweni oyethembayo. Ifayela alibethelwe futhi liqukethe namasiginesha nezithombe. Livikeleka kuphela uma usetha iphasiwedi lapho wenza isipele."
+          ],
+          [
+            "Ngithuthela kanjani efonini entsha?",
+            "Yenza isipele sedatha yakho kudivayisi endala, dlulisela ifayela kwentsha bese uthepha “Buyisela isipele” ku-“Izilungiselelo” lapho. Uma unenguqulo egcwele, qala ubuyisele okuthengile lapho. Uma kungenjalo kubuya kuphela ishidi lamahora lamahhala."
+          ],
+          [
+            "Kwenzekani uma ngisusa uhlelo lokusebenza?",
+            "Okufakile nakho kuyasuswa kudivayisi. Qala wenze isipele."
+          ]
+        ]
+      ],
+      [
+        "Amadivayisi nezilimi",
+        [
+          [
+            "I-HourNote isebenza kumaphi amadivayisi?",
+            "Kuma-iPhone nama-iPad anenguqulo 16 noma ngaphezulu yesistimu yokusebenza, nakumadivayisi e-Android ane-Android 8 noma ngaphezulu."
+          ],
+          [
+            "Ingabe ngingawenza mkhulu umbhalo?",
+            "Yebo, kuzilungiselelo zedivayisi yakho ngaphansi kwesibonisi noma ukufinyeleleka. Uhlelo lokusebenza lulandela lowo sayizi."
+          ],
+          [
+            "Angitholi zikhumbuzi. Kungani?",
+            "Zivule ngaphansi kokuthi “Izilungiselelo” › “Izikhumbuzi” bese uvumela izaziso zohlelo lokusebenza kuzilungiselelo zedivayisi yakho. Ukonga ibhethri kungazibambezela."
+          ],
+          [
+            "I-HourNote itholakala ngaziphi izilimi?",
+            "Ngezilimi ezingu-98, zona lezo ezikule webhusayithi. Ulimi lwe-PDF ulukhetha ngokuhlukile kolimi lohlelo lokusebenza."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Uhlelo lokusebenza lwenzelwe miphi imisebenzi?",
+      "Lwenzelwe noma ubani odinga ukuqinisekiswa kwamahora akhe ezindaweni ezishintshashintshayo. Khetha umkhakha wakho ngaphansi kokuthi “Izilungiselelo”, khona-ke kuvuleka izinkundla ezifanele. Ungashintsha inkundla ngayinye."
+    ],
+    "krank": [
+      "Ubani obonayo uma ngifaka izinsuku zokugula?",
+      "Nguwe kuphela. Lo mniningwane ungowokuzithandela futhi awuveli ku-PDF, kuwijethi noma kukhalenda."
+    ],
+    "widgetOrt": "Indawo yokusebenza ibonakala kuwijethi kuphela uma ukuvula."
+  },
+  "datenschutz": {
+    "titel": "Inqubomgomo yobumfihlo ye-HourNote",
+    "beschreibung": "Inqubomgomo yobumfihlo yohlelo lokusebenza i-HourNote nale webhusayithi.",
+    "h1": "Inqubomgomo yobumfihlo",
+    "lead": "Isebenza ohlelweni lokusebenza i-HourNote nakule webhusayithi."
+  },
+  "impressum": {
+    "titel": "Ulwazi olusemthethweni lwe-HourNote",
+    "beschreibung": "Ulwazi olusemthethweni lohlelo lokusebenza i-HourNote nale webhusayithi.",
+    "h1": "Imininingwane yomshicileli",
+    "lead": "Lusebenza ohlelweni lokusebenza i-HourNote nakule webhusayithi."
+  },
+  "agb": {
+    "titel": "HourNote: Imibandela nemigomo",
+    "beschreibung": "HourNote: Ukusebenzisa mahhala nenguqulo egcwele, Ukuthenga nokukhokha, Imiyalelo yokuhoxa, Ifomu eliyisibonelo lokuhoxa.",
+    "h1": "Imibandela nemigomo"
+  },
+  "webDatenschutz": {
+    "titel": "Le webhusayithi",
+    "absaetze": [
+      "Le webhusayithi isingathwa ku-GitHub Pages, isevisi ye-GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Uma uvula ikhasi, i-GitHub icubungula emalogini ayo idatha edingekayo ngokobuchwepheshe, kuhlanganise nekheli lakho le-IP, isikhathi, ikhasi elivuliwe, isiphequluli nesistimu yokusebenza.",
+      "Lokhu kuyadingeka ukuze iwebhusayithi itholakale futhi iphephe. Isisekelo somthetho yintshisekelo yethu esemthethweni kulokho (Art. 6 (1) (f) GDPR). Asinawo umthelela ebubanzini noma esikhathini salawa malogi. Idatha ingase idluliselwe e-USA. Olunye ulwazi lusenqubomgomweni yobumfihlo ye-GitHub (docs.github.com/site-policy).",
+      "Le webhusayithi ayifaki ma-cookie, ayikali kuvakasha futhi ayilayishi mafonti, zithombe noma zikripthi zabanye abahlinzeki. Imithetho yelinye ikhasi isebenza kuphela uma uthepha isixhumanisi esiya ekhasini langaphandle."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Izixhumanisi",
+    "absaetze": [
+      "Le webhusayithi iqukethe izixhumanisi eziya emakhasini abanye abahlinzeki. Labo bahlinzeki banomthwalo wemfanelo ngokuqukethwe yiwo. Ngesikhathi kufakwa izixhumanisi, kwakungabonakali ukwephulwa komthetho. Uma sizwa ngakho, siyasisusa isixhumanisi."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ikhasi alitholakalanga",
+    "text": "Leli khasi alikho noma alisekho.",
+    "link": "Iya ekhasini lokuqala"
+  },
+  "storeApple": "Landa i-HourNote ku-App Store",
+  "storeGoogle": "Landa i-HourNote ku-Google Play"
+}

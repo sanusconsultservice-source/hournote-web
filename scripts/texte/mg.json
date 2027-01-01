@@ -1,0 +1,366 @@
+{
+  "name": "Malagasy",
+  "ort": "mg_MG",
+  "untertitel": "Taratasy ora niasana, vita sonia eo an-toerana",
+  "zumInhalt": "Mankany amin’ny votoaty",
+  "sprache": "Fiteny",
+  "menue": "Pejy",
+  "nav": {
+    "start": "Fandraisana",
+    "support": "Fanampiana",
+    "datenschutz": "Tsiambaratelo",
+    "impressum": "Filazana ara-dalàna",
+    "agb": "Fepetra ankapobeny"
+  },
+  "start": {
+    "titel": "HourNote: fenoy, asio sonia ary alefaso amin’ny PDF ny taratasy ora niasana",
+    "beschreibung": "Ny HourNote dia app taratasy ora niasana ho an’ny olona miasa amin’ny toeram-piasana miovaova. Ampidiro ny ora, ampanaovy sonia eo an-toerana ary zarao ny PDF. 9,99 € indray mandeha, tsy misy famandrihana.",
+    "h1": "Ny taratasy ora niasanao, vita sonia eo an-toerana",
+    "lead": "Ampidiro ny ora, ampanaovy sonia eo amin’ny finday ary alefaso amin’ny PDF ny taratasy vita. Ho an’ny olona miasa amin’ny toeram-piasana miovaova.",
+    "kurz": [
+      "9,99 € indray mandeha, tsy misy famandrihana",
+      "Maimaim-poana ny taratasy voalohany",
+      "Eo amin’ny findainao ny angona, tsy misy kaonty"
+    ],
+    "bilder": {
+      "start": "Pejy fandraisana misy ny ora amin’ity herinandro ity",
+      "zettel": "Taratasy ora niasana misy ny andro sy ny fitambaran’ny herinandro",
+      "unterschrift": "Sonia amin’ny rantsantanana",
+      "vorschau": "Topi-mason’ny PDF vita"
+    },
+    "bilderHinweis": "Sary avy amin’ny app. Noforonina ny anarana sy ora rehetra.",
+    "wegTitel": "Ny fandehany",
+    "weg": [
+      [
+        "Ampidiro",
+        "Ampy ny fanombohana, fiafarana ary fiatoana. Fenoy indray mandeha ny andro mitovy, ary atambatry ny app ny ora, na amin’ny asa alina aza. Asehon’ny “Hamarino ny herinandro” izay mbola tsy ampy alohan’ny sonia."
+      ],
+      [
+        "Ampanaovy sonia",
+        "Ianao sy ny toeram-piasana dia manao sonia amin’ny rantsantanana eo amin’ny finday. Aorian’izay dia mihidy ny taratasy."
+      ],
+      [
+        "Alefaso",
+        "Alefaso amin’ny mailaka na WhatsApp ny PDF, na ataovy pirinty. Mijanona ao amin’ny tahiry ny kopianao."
+      ]
+    ],
+    "kannTitel": "Izay vitan’ny HourNote",
+    "kann": [
+      [
+        "orte",
+        "Toeram-piasana maro",
+        "Ampidiro indray mandeha ny tsirairay ary ampiasao foana. Ny herinandro misy toeram-piasana maro dia mety ho taratasy iray iombonana na taratasy misaraka."
+      ],
+      [
+        "felder",
+        "Ho an’ny sehatr’asa rehetra",
+        "Fikarakarana, fanorenana, asa tanana, fanadiovana, fiarovana sy ny hafa: izay saha ilainao ihany no alefaso, ohatra kaomandy, fitaovana na fotoana andehanana."
+      ],
+      [
+        "zwei",
+        "Kopia roa",
+        "Mahazo ny antsipiriany rehetra ny orinasa. Ny toeram-piasana dia mahazo taratasy tsy misy lalana, laharan’ny mpiasa, takelaka fiara, fandaniana ary sary."
+      ],
+      [
+        "belege",
+        "Fandaniana sy sary",
+        "Tafiditra ao amin’ny PDF ho an’ny orinasanao ny fandaniana miaraka amin’ny sarin’ny rosia sy ny sarin’ny asa vita."
+      ],
+      [
+        "team",
+        "Taratasin’ny ekipa",
+        "Taratasy iray ho an’ny olona maro eo amin’ny toerana iray, ohatra amin’ny toeram-panorenana."
+      ],
+      [
+        "ueber",
+        "Ora fanampiny sy tombony",
+        "Ampidiro ny ora tokony hatao sy ny tombony avy amin’ny fifanekenao. Dia kajin’ny app ny ora fanampiny sy ny ora misy tombony."
+      ],
+      [
+        "monat",
+        "Volana sy taona",
+        "Ora tokony hatao, ora fanampiny ary ora alina, alahady ary andro fetim-pirenena miaraka amin’ny sary kisary. Mora ampitahaina amin’ny taratasin-karama izany."
+      ],
+      [
+        "glocke",
+        "Fampahatsiahivana",
+        "Raha tianao dia ampahatsiahivin’ny findainao ny fotoam-piasana manaraka, ny ora sy sonia tsy ampy ary ny fetr’andro fanomezana."
+      ],
+      [
+        "papier",
+        "Amin’ny taratasy koa",
+        "Ataovy pirinty ny taratasy banga ary fenoy amin’ny tanana. Azonao tehirizina amin’ny sary ny taratasy efa voafeno."
+      ]
+    ],
+    "planTitel": "Mandahatra, mandray, mijery",
+    "plan": [
+      [
+        "zeit",
+        "Fandraisana ora",
+        "Fanombohana, fiatoana ary fiafarana amin’ny tsindry iray. Mijanona ny fandraisana mandeha na dia akatonao aza ny app."
+      ],
+      [
+        "plan",
+        "Lahatra",
+        "Ny fotoam-piasanao manokana miaraka amin’ny loko sy fanafohezana. Adikao miaraka amin’ny topi-maso ny andro sy herinandro manontolo, ary hamenoan’ny lahatra mialoha ny taratasy vaovao. Tehirizo ho modely ny herinandro mahazatra ary ampiasao indray aty aoriana."
+      ],
+      [
+        "urlaub",
+        "Andro tsy iasana",
+        "Zo amin’ny fialan-tsasatra, ambiny tamin’ny taona teo aloha ary andro sisa eo amin’ny toerana iray. Miampy fitsaharana solon’ny ora fanampiny sy karazana tsy fahatongavana manokana."
+      ],
+      [
+        "kalender",
+        "Ao amin’ny kalandrie",
+        "Raha tianao dia miseho ao amin’ny kalandrien’ny findainao koa ny fotoam-piasanao. Raha manova fotoam-piasana ianao dia miova koa ny hetsika."
+      ],
+      [
+        "widget",
+        "Eo amin’ny efijery fandraisana",
+        "Asehon’ny widget ny fotoam-piasanao manaraka, ny ora amin’ity herinandro ity ary izay mbola tsy ampy amin’ny ora tokony hatao."
+      ],
+      [
+        "versand",
+        "Lasa haingana",
+        "Efa voatahiry ny mpandray, lohateny ary lahatsoratra. Hitanao indray ny PDF sy ny mpandray ary hamafisinao ny fandefasana tsirairay."
+      ]
+    ],
+    "datenTitel": "Eo amin’ny findainao ny angonao",
+    "datenText": "Tsy misy kaonty, tsy misy serveranay, tsy misy dokam-barotra na fanaraha-dia. Tsy hitanay ny nampidirinao. Izay zarainao, ataonao pirinty na ataonao kopia fiarovana ihany no miala amin’ny finday.",
+    "datenLink": "Vakio ny politikan’ny tsiambaratelo",
+    "preisTitel": "9,99 € indray mandeha, tsy misy famandrihana",
+    "frei": "Maimaim-poana",
+    "freiPunkte": [
+      "Ny taratasy voalohany, miaraka amin’ny sonia sy PDF",
+      "Taratasy banga iray hatao pirinty",
+      "Fandaharam-piasana, antontan’isa ary kopia fiarovana",
+      "Mijery, manova, mizara ary mamafa izay efa nampidirina"
+    ],
+    "voll": "Kinova feno",
+    "preis": "9,99 €",
+    "einmalig": "indray mandeha",
+    "vollPunkte": [
+      "Taratasy araka izay tianao",
+      "Toeram-piasana araka izay tianao isan-kerinandro",
+      "Taratasy banga araka izay tianao hatao pirinty",
+      "Fandoavana iray, tsy misy famandrihana"
+    ],
+    "preisFuss": "Vidiny any Alemaina. Mety ho hafa izany any amin’ny firenena hafa. Asehon’ny fivarotana anao ny vidiny marina alohan’ny hividiananao.",
+    "mehr": "Fanontaniana matetika sy fifandraisana"
+  },
+  "support": {
+    "titel": "Fanampiana momba ny HourNote",
+    "beschreibung": "Fanampiana momba ny HourNote: fanontaniana matetika momba ny fividianana, fampiasana ary kopia fiarovana, ary fifandraisana.",
+    "h1": "Fanampiana",
+    "lead": "Eto no ahitanao valiny amin’ny fanontaniana matetika. Raha tsy eo ny anao dia manorata aminay.",
+    "rolle": "Mpanorina · Sanus Consult",
+    "motivation": "Fantatro tamin’ny zavatra niainako fa mahasosotra ny miankina amin’ny taratasy ora niasana avy amin’ny orinasa. Indraindray tsy nisy, indraindray tsy maintsy naka aho aloha. Koa fantatro avy amin’ny fiainako manokana ireo olana ireo. Izany no nanapahako hevitra hamorona ny HourNote.",
+    "email": "Mailaka",
+    "telefon": "Telefaonina",
+    "land": "Alemaina",
+    "hinweis": "Raha misy fahadisoana dia manampy anay ny modelin’ny fitaovana, ny kinovan’ny rafitra ary famaritana fohy ny fotoana isehoany. Aza mandefa taratasy ora niasana voafeno aminay azafady.",
+    "faqTitel": "Fanontaniana matetika",
+    "faq": [
+      [
+        "Fividianana sy vidiny",
+        [
+          [
+            "Ohatrinona ny HourNote?",
+            "9,99 € indray mandeha ny HourNote. Mandoa indray mandeha ianao ary avy eo mampiasa ny kinova feno tsy misy sarany hafa. Tsy misy famandrihana. Alohan’izay dia azonao andramana maimaim-poana ny app. Ho an’i Alemaina ny vidiny. Mety ho hafa izany any amin’ny firenena hafa, ary asehon’ny fivarotana anao izany alohan’ny hividiananao."
+          ],
+          [
+            "Inona no maimaim-poana?",
+            "Ny fampidinana, ny taratasy voalohany ary taratasy banga iray hatao pirinty. Mandrakotra herinandro iray amin’ny toeram-piasana iray ny taratasy voalohany, miaraka amin’ny sonia sy PDF."
+          ],
+          [
+            "Inona no mbola azoko ampiasaina raha tsy mividy aho?",
+            "Azonao jerena, ovaina, zaraina, atao kopia fiarovana ary fafana foana izay rehetra nampidirinao. Mijanona maimaim-poana koa ny fandaharam-piasana, fialan-tsasatra, antontan’isa, fampahatsiahivana, kalandrie ary widget. Mila ny kinova feno ianao isaky ny taratasy manaraka, anisan’izany ny toeram-piasana faharoa amin’io herinandro io ihany, sy ho an’ny taratasy banga manaraka hatao pirinty."
+          ],
+          [
+            "Manana finday vaovao aho. Tsy maintsy mividy indray ve?",
+            "Tsia, raha mbola mampiasa kaonty mitovy ao amin’ny fivarotana mitovy ianao. Sokafy ny “Fikirana” › “Kinova feno” ary tsindrio ny “Avereno ny zavatra novidina”. Tsy azo afindra eo anelanelan’ny Apple sy Google ny zavatra novidina."
+          ],
+          [
+            "Ahoana no famerenana ny volako?",
+            "Ny fivarotana no mikarakara ny fividianana, ka mangataha famerenam-bola amin’ny Apple ao amin’ny reportaproblem.apple.com na ao amin’ny kaonty Google Play anao azafady. Raha tsy mety izany dia manorata aminay."
+          ]
+        ]
+      ],
+      [
+        "Taratasy ora niasana sy sonia",
+        [
+          [
+            "Ahoana no anaovan’ny toeram-piasana sonia?",
+            "Atolory vetivety ny findainao. Mampiditra ny anarany ilay olona ary manao sonia amin’ny rantsantanany. Raha amin’ny taratasy ihany no anaovan’ny toeram-piasanao sonia dia ataovy pirinty ny taratasy ary apetraho ao amin’ny tahiry amin’ny “Vita sonia tamin’ny taratasy”."
+          ],
+          [
+            "Ekeren’ny orinasako ve ny sonia amin’ny finday?",
+            "Miankina amin’ny orinasanao izany, ka tsara raha manontany ianao alohan’ny fanendrena voalohany. Raha mitaky sonia amin’ny taratasy izy dia azonao atao pirinty ny taratasy tsirairay."
+          ],
+          [
+            "Mbola azoko ovaina ve ny taratasy vita sonia?",
+            "Eny, amin’ny “Hanova”. Tehirizina ny kinova vita sonia. Manomboka kinova vaovao ianao, izay tsy maintsy asian’ny andaniny roa sonia indray. Amin’izay dia mifanaraka foana amin’ny ora ao amin’ny taratasy ny sonia."
+          ],
+          [
+            "Ahoana no fikajian’ny app ny asa alina sy ny fiatoana?",
+            "Raha aloha noho ny fanombohana ny fiafarana dia mihoatra ny misasakalina ny fotoam-piasana. Isaina amin’ny andro nanombohany izy. Ampidirinao ho faharetana na amin’ny ora ny fiatoana, ary esorina izany."
+          ],
+          [
+            "Mikajy ora fanampiny sy tombony ve ny app?",
+            "Eny, amin’ny sanda ampidirinao avy amin’ny fifanekenao na ny fifanarahana iombonana. Tsy manolotra na manamarina tahany ny app. Ora no isainy fa tsy vola. Tsy hita ao amin’ny PDF izany rehetra izany; ho anao ihany ny topi-maso."
+          ],
+          [
+            "Azoko alaina sary ve ny taratasy ora niasana vita taratasy?",
+            "Eny. Apetrakao amin’ny herinandro sy toeram-piasana marina ny sary. Tsy mamaky ny ao anatiny ny app. Ampidiro ho anao ny ora mba ho marina ny fitambarany sy ny topi-maso isam-bolana."
+          ],
+          [
+            "Ahoana no andefasako taratasy amin’ny mailaka?",
+            "Ao amin’ny “Herinandro” › “Alefa amin’ny mailaka”. Mifidiana taratasy sy mpandray, ary alohan’ny handefasana dia ho hitanao izay alefa sy ny mpandray azy. Dia misokatra ny programa mailakao; ianao no mandefa ny mailaka. Tehirizo ao amin’ny “Fikirana” › “Fifandraisana” ny mpandray."
+          ],
+          [
+            "Tsy maintsy mampiditra ny zava-drehetra indray isan-kerinandro ve aho?",
+            "Tsia. Manolotra ny toeram-piasana, fotoam-piasana ary fiatoana mahazatra ny app. Tsy misy ampidirina raha tsy tsindrianao ny soso-kevitra. Asio kintana ao amin’ny “Fifandraisana” izay ampiasainao matetika, dia ho eo ambony izy isaky ny misafidy."
+          ],
+          [
+            "Ho an’ny asa inona ny app?",
+            "Ho an’izay rehetra tsy maintsy mampanamafy ny orany amin’ny toeram-piasana miovaova. Safidio ao amin’ny “Fikirana” ny sehatr’asanao, dia halefa ny saha mifanaraka. Azonao ovaina tsirairay ny saha."
+          ],
+          [
+            "Azoko tehirizina ve ny herinandro mahazatra?",
+            "Eny. Sokafy ny taratasy iray ary tsindrio ny “Tahirizo ho modely herinandro”. Ny ora, fiatoana ary toeram-piasana ihany no adika, tsy ny sonia na rosia mihitsy. Ao amin’ny “Lahatra” › “Modely herinandro” no ampidiranao indray ny herinandro. Tsy isaina ho niasana ny ora raha tsy efa nohamarininao."
+          ],
+          [
+            "Ahoana no ahafantarako raha misy tsy ampy ao amin’ny taratasy?",
+            "Tsindrio ny “Hamarino ny herinandro” ao amin’ny taratasy. Tanisainy ny antsipiriany tsy ampy, ny ora mifanindry ary ny tsy fitoviana amin’ny fandaharana. Ampidiro ao amin’ny “Fikirana” › “Fifandraisana”, ao amin’ny mpampiasa, izay takin’ny orinasanao."
+          ]
+        ]
+      ],
+      [
+        "Fandaharam-piasana sy fandraisana ora",
+        [
+          [
+            "Ahoana no fandehan’ny fandaharam-piasana?",
+            "Sokafy ny “Lahatra” ao amin’ny pejy fandraisana ary ampidiro ny fotoam-piasanao. Amin’ny “Hadika andro” no andikanao andro, herinandro na lamina manontolo, imbetsaka raha ilaina. Ampiasain’ny app hamenoana mialoha ny taratasy vaovao ny fandaharana. Raha nisy andro hafa dia ovay fotsiny."
+          ],
+          [
+            "Afaka mandray ny ora ve ny app eo am-piasako?",
+            "Eny, amin’ny “Handray ora” ao amin’ny pejy fandraisana. Tsindrio rehefa manomboka, miato ary mifarana. Mitohy ny ora na dia akatonao aza ny app na averinao alefa ny finday. Amin’ny farany dia hamarininao daholo ary ampidirinao ao amin’ny taratasy."
+          ],
+          [
+            "Ahoana no anaraha-masoko ny fialan-tsasatro?",
+            "Sokafy ny “Andro tsy iasana” ao amin’ny “Lahatra” ary ampidiro ny zonao. Ny app no mikajy izay sisa. Ao amin’ny fifanekenao ny zonao; tsy manolotra azy ny app."
+          ],
+          [
+            "Iza no mahita raha mampiditra andro narariana aho?",
+            "Ianao irery. An-tsitrapo io antsipiriany io ary tsy hita ao amin’ny PDF, widget na kalandrie."
+          ],
+          [
+            "Ahoana no hidiran’ny fotoam-piasako ao amin’ny kalandrien’ny findaiko?",
+            "Alefaso ao amin’ny “Fikirana” › “Kalandrien’ny findainao” izany ary mifidiana kalandrie. Raha manova fotoam-piasana ao amin’ny app ianao dia miova koa ny hetsika. Tsy miverina ao amin’ny app ny fanovana atao ao amin’ny kalandrie. Raha ampifanarahina amin’ny kaonty ny kalandrienao, ohatra ao amin’ny Apple na Google, dia miseho any koa ny fotoam-piasana."
+          ],
+          [
+            "Misy widget ve?",
+            "Eny, ho an’ny iPhone sy Android. Tsindrio ela ny efijery fandraisana ary safidio ny HourNote ao amin’ny widget. Mampiseho ny fotoam-piasanao manaraka sy ny oran’ny herinandro izy. Ho hitan’izay rehetra mijery ny efijery fandraisanao koa izany. Tsy miseho ao amin’ny widget ny toeram-piasana raha tsy alefanao izany."
+          ],
+          [
+            "Azoko amin’ny tabilao ve ny orako?",
+            "Eny. Sokafy ny “Antontan’isa” ary tsindrio ny “Hizara ho tabilao”. Misokatra amin’ny programa toy ny Excel sy Numbers ny tabilao ary ahitana ny fotoam-piasana rehetra."
+          ]
+        ]
+      ],
+      [
+        "Angona sy kopia fiarovana",
+        [
+          [
+            "Mijanona ao amin’ny findaiko ve ny angonako?",
+            "Eny. Voatahiry ao amin’ny findainao ny nampidirinao ary tsy alefa aminay. Tsy misy kaonty ary tsy misy serveranay, ka tsy hitanay izany. Izay zarainao, ataonao pirinty na ataonao kopia fiarovana ihany no mivoaka. Raha mampiasa ny kopian’ny fitaovana avy amin’ny Apple na Google ny findainao dia mety ho tafiditra ao ny nampidirinao."
+          ],
+          [
+            "Azoko hidiana ve ny app?",
+            "Eny. Ao amin’ny “Fikirana”, alefaso ny Face ID, Touch ID, dian-tanana na kaodin’ny fitaovanao. Dia mangataka azy ny app rehefa sokafanao sy rehefa avy niato."
+          ],
+          [
+            "Ahoana no anaovako kopia fiarovana ny taratasiko?",
+            "Tsindrio ny “Hanao kopia fiarovana ny angona” ao amin’ny “Fikirana” ary tehirizo amin’ny toerana itokianao ny rakitra. Tsy voaaron’ny teny miafina ny rakitra ary ahitana sonia sy sary koa. Tsy voaaro izy raha tsy mametraka teny miafina ianao rehefa manao kopia."
+          ],
+          [
+            "Ahoana no ifindrako amin’ny finday vaovao?",
+            "Ataovy kopia fiarovana ny angonao amin’ny fitaovana taloha, afindrao amin’ny vaovao ny rakitra ary tsindrio ny “Hamerina ny kopia fiarovana” ao amin’ny “Fikirana” any. Raha manana ny kinova feno ianao dia avereno aloha any ny zavatra novidinao. Raha tsy izany dia ny taratasy maimaim-poana ihany no miverina."
+          ],
+          [
+            "Inona no mitranga raha fafako ny app?",
+            "Hofafana amin’ny fitaovana koa ny nampidirinao. Manaova kopia fiarovana aloha."
+          ]
+        ]
+      ],
+      [
+        "Fitaovana sy fiteny",
+        [
+          [
+            "Amin’ny fitaovana iza no andehanan’ny HourNote?",
+            "iPhone sy iPad manana rafitra kinova 16 na vaovao kokoa, ary fitaovana Android manana Android 8 na vaovao kokoa."
+          ],
+          [
+            "Azoko hangezaina ve ny soratra?",
+            "Eny, ao amin’ny fikiran’ny fitaovanao, ao amin’ny efijery na fahazoana miditra. Manaraka io habe io ny app."
+          ],
+          [
+            "Tsy mahazo fampahatsiahivana aho. Nahoana?",
+            "Alefaso ao amin’ny “Fikirana” › “Fampahatsiahivana” izy ireo ary avelao ao amin’ny fikiran’ny fitaovanao ny fampandrenesan’ny app. Mety hahatara azy ny fitsitsiana bateria."
+          ],
+          [
+            "Amin’ny fiteny inona no misy ny HourNote?",
+            "Amin’ny fiteny 98, toy ity tranonkala ity. Misaraka amin’ny fitenin’ny app no isafidiananao ny fitenin’ny PDF."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Ho an’ny asa inona ny app?",
+      "Ho an’izay rehetra tsy maintsy mampanamafy ny orany amin’ny toeram-piasana miovaova. Safidio ao amin’ny “Fikirana” ny sehatr’asanao, dia halefa ny saha mifanaraka. Azonao ovaina tsirairay ny saha."
+    ],
+    "krank": [
+      "Iza no mahita raha mampiditra andro narariana aho?",
+      "Ianao irery. An-tsitrapo io antsipiriany io ary tsy hita ao amin’ny PDF, widget na kalandrie."
+    ],
+    "widgetOrt": "Tsy miseho ao amin’ny widget ny toeram-piasana raha tsy alefanao izany."
+  },
+  "datenschutz": {
+    "titel": "Politikan’ny tsiambaratelon’ny HourNote",
+    "beschreibung": "Politikan’ny tsiambaratelo ho an’ny app HourNote sy ity tranonkala ity.",
+    "h1": "Politikan’ny tsiambaratelo",
+    "lead": "Manan-kery amin’ny app HourNote sy amin’ity tranonkala ity."
+  },
+  "impressum": {
+    "titel": "Filazana ara-dalàna momba ny HourNote",
+    "beschreibung": "Filazana ara-dalàna momba ny app HourNote sy ity tranonkala ity.",
+    "h1": "Filazana ara-dalàna",
+    "lead": "Manan-kery amin’ny app HourNote sy amin’ity tranonkala ity."
+  },
+  "agb": {
+    "titel": "HourNote: Fepetra ankapobeny",
+    "beschreibung": "HourNote: Maimaim-poana sy kinova feno, Fividianana sy fandoavana, Fampahafantarana momba ny fanafoanana, Modely fampahafantarana fanafoanana.",
+    "h1": "Fepetra ankapobeny"
+  },
+  "webDatenschutz": {
+    "titel": "Ity tranonkala ity",
+    "absaetze": [
+      "Ao amin’ny GitHub Pages ity tranonkala ity, tolotry ny GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Rehefa manokatra pejy ianao dia manodina ao amin’ny firaketan’ny serverany ny angona ilaina ara-teknika ny GitHub, toy ny adiresy IP-nao, ny fotoana, ny pejy nosokafana, ny navigatera ary ny rafitra.",
+      "Ilaina izany mba hahafahana manokatra ny tranonkala sy hahatonga azy ho azo antoka. Ny fototra ara-dalàna dia ny tombontsoanay ara-dalàna amin’izany (andininy faha-6 andalana 1 litera f GDPR). Tsy anjaranay ny habetsaky ny firaketana sy ny faharetan’ny fitahirizana azy. Mety halefa any Etazonia ny angona. Ao amin’ny politikan’ny tsiambaratelon’ny GitHub ny fanazavana fanampiny (docs.github.com/site-policy).",
+      "Tsy mametraka cookie ny tranonkala, tsy mandrefy fitsidihana ary tsy maka endri-tsoratra, sary na script avy amin’ny mpamatsy hafa. Rehefa tsindrianao ny rohy mivoaka vao manan-kery ny fitsipiky ny pejy any."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Rohy",
+    "absaetze": [
+      "Ahitana rohy mankany amin’ny pejin’ny mpamatsy hafa ity tranonkala ity. Izy ireo no tompon’andraikitra amin’ny votoatiny. Tsy nisy fandikan-dalàna hita tamin’ny fametrahana ny rohy. Raha mahafantatra misy izahay dia esorinay ny rohy."
+    ]
+  },
+  "fehlt": {
+    "titel": "Tsy hita ny pejy",
+    "text": "Tsy misy na tsy misy intsony io pejy io.",
+    "link": "Mankany amin’ny pejy fandraisana"
+  },
+  "storeApple": "Hisintona ny HourNote ao amin’ny App Store",
+  "storeGoogle": "Hisintona ny HourNote ao amin’ny Google Play"
+}

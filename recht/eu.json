@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Informazioa, Alemaniako zerbitzu digitalen legearen (DDG) 5. artikuluaren arabera",
+      "absaetze": [
+        "{firma}\nJabea: {inhaber}\n{strasse}\n{ort}\nAlemania"
+      ]
+    },
+    {
+      "titel": "Harremanetarako",
+      "absaetze": [
+        "Telefonoa: {telefon}\nPosta elektronikoa: {email}"
+      ]
+    },
+    {
+      "titel": "BEZa",
+      "absaetze": [
+        "BEZaren identifikazio-zenbakia, Alemaniako BEZari buruzko legearen (UStG) 27 a artikuluaren arabera: {ustId}"
+      ]
+    },
+    {
+      "titel": "Edukiaren arduraduna, Alemaniako MStV hitzarmenaren 18. artikuluko 2. paragrafoaren arabera",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Kontsumo-gatazken ebazpena",
+      "absaetze": [
+        "Ez gaude kontsumo-arbitrajeko erakunde baten aurreko gatazkak ebazteko prozeduretan parte hartzera behartuta, ezta prest ere."
+      ]
+    },
+    {
+      "titel": "Edukiaren gaineko erantzukizuna",
+      "absaetze": [
+        "Aplikazio honen edukia arretaz landu da. Hala ere, ezin dugu bermatu zuzena, osoa edo eguneratua denik.",
+        "{app} aplikazioak lan-orduak jasotzen eta batzen laguntzen dizu. Aplikazioak ez du aholkularitza juridikorik edo fiskalik ordezten. Egiaztatu zure datuak ordu-orri bat sinatu edo eman aurretik."
+      ]
+    },
+    {
+      "titel": "Egile-eskubideak",
+      "absaetze": [
+        "Aplikazio honetako testuak, irudiak eta programa-kodea Alemaniako egile-eskubideen legeak babesten ditu. Egile-eskubideen mugetatik kanpo kopiatzeko, lantzeko eta banatzeko hornitzailearen idatzizko baimena behar da. Zure ordu-orriak zureak dira, eta nahi duzun bezala erabil ditzakezu."
+      ]
+    },
+    {
+      "titel": "Azken eguneratzea",
+      "absaetze": [
+        "2026ko abendua. Hizkuntza-bertsioak desberdinak badira, alemanezko bertsioak balio du, nahitaezko legeak besterik esaten ez badu."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Laburbilduz",
+      "absaetze": [
+        "{app} aplikazioak zure ordu-orriak zure gailuan gordetzen ditu. Ez dago konturik, eta ez dugu aplikaziorako zerbitzaririk. Ezin dugu zure daturik ikusi.",
+        "Zuk zeuk partekatzen, inprimatzen edo segurtasun-kopian gordetzen duzuna bakarrik ateratzen da. Aplikazioak ez du iragarkirik ezta analisi-tresnarik ere."
+      ]
+    },
+    {
+      "titel": "Tratamenduaren arduraduna",
+      "absaetze": [
+        "{firma}\nJabea: {inhaber}\n{strasse}\n{ort}\nAlemania\nTelefonoa: {telefon}\nPosta elektronikoa: {email}",
+        "Guk geuk egiten dugun tratamenduaren arduradunak gara, adibidez mezu elektroniko bat idazten diguzunean. Aplikazioko datuak zure esku bakarrik daude."
+      ]
+    },
+    {
+      "titel": "Zein datu dauden aplikazioan",
+      "absaetze": [
+        "Aplikazioak zuk sartzen duzuna bakarrik gordetzen du. Datu guztiak borondatezkoak dira. Ordu-orri baterako, gutxienez izen bat, lantoki bat eta lan-orduak behar dira.",
+        "Profila: izena, lanpostua, enpresa, telefono-zenbakia, langile-zenbakia eta ibilgailuaren matrikula.",
+        "Lantokiak: izena, helbidea, telefono-zenbakia, saila edo kostu-zentroa, harremanetarako pertsona eta haren kargua, ordu-eremua eta distantzia.",
+        "Ordu-orriak: data, hasiera, amaiera eta atsedenak, txandaren izena, oharrak eta aktibatzen dituzun eremuak, adibidez bidaia-distantzia, bidaia-denbora, guardia-denbora, lana, egindako lanak eta materiala.",
+        "Txanda-plana eta oporrak: aurreikusitako txandak orduekin eta lantokiarekin, egun libreak, jaiegunak, orduen konpentsazioa, zure absentzia mota propioak, zure opor-eskubidea eta haiei buruzko zure oharrak. Gordetako aste-ereduak ere bai.",
+        "Gaixotasun-egunak, zuk sartzen badituzu bakarrik. Zure osasunari buruzko datuak dira. Zure laburpenerako bakarrik balio dute, eta ez dira agertzen ez PDFan, ez widgetean, ez jakinarazpenetan, ez telefonoko egutegian.",
+        "Kontaktuak: enpresen, harremanetarako pertsonen eta hartzaileen izena, eginkizuna, telefono-zenbakia eta helbide elektronikoa, baita sailak eta entrega-epeak ere. Enpresetan, zure langile-zenbakia, saila, lana eta ordu-orrian zein datu eskatzen dituzten ere bai.",
+        "Denbora-erregistroa eta bidalketa: martxan dagoen erregistro baten hasiera eta atsedenak, eta zein ordu-orri noiz eta zein helbidetara bidali duzun.",
+        "Gastuak eta argazkiak: gastu baten data, helburua, zenbatekoa eta moneta; ordainagirien, zure lanaren eta paperezko ordu-orrien argazkiak; eta zure irudi-oinak.",
+        "Taldea: ordu-orri partekatu batean sartzen dituzun pertsonen izenak eta lan-orduak.",
+        "Kontratuko datuak: kontratuko orduak, plusak eta jaiegunak, sartzen badituzu. Aplikazioak zure laburpena kalkulatzeko bakarrik erabiltzen ditu. Ez dira PDFan agertzen.",
+        "Sinadurak, izenarekin, eginkizunarekin eta datarekin.",
+        "Hileko laburpena: zure nominatik sartzen dituzun orduak.",
+        "Ezarpenak: adibidez hizkuntza, itxura, sektorea, txandak eta gogorarazpenen ordua."
+      ]
+    },
+    {
+      "titel": "Gordetzea zure gailuan",
+      "absaetze": [
+        "Datu guztiak aplikazioaren biltegiratze babestuan daude, zure gailuan. Aplikazioak ez dizkigu bidaltzen, ezta hirugarrenei ere. Internetik gabe funtzionatzen du; erosteak bakarrik behar du konexioa.",
+        "Biltegiratze horretara sartzea beharrezkoa da aplikazioak eskatzen diozuna egiteko (Alemaniako TDDDG legearen 25. artikuluko 2. paragrafoaren 2. zenbakia).",
+        "Zure sistema eragilearen gailu-kopia erabiltzen baduzu, adibidez Appleren iCloud segurtasun-kopia edo Google kontuko segurtasun-kopia, aplikazioaren datuak ere sartuta egon daitezke, beste aplikazioenak bezala. Gailuaren ezarpenetan erabakitzen duzu kopia hori egiten den. Appleren edo Googleren baldintzak aplikatzen dira. Guk ez dugu sarbiderik.",
+        "Aplikazioak ez du pasahitz propiorik. Babestu gailua pantaila-blokeoarekin."
+      ]
+    },
+    {
+      "titel": "Sinadurak",
+      "absaetze": [
+        "Sinadurak marraztutako lerro gisa gordetzen dira, ordu-orrian ager daitezen. Aplikazioak ez du presiorik edo abiadurarik jasotzen. Ez ditu sinadurak alderatzen, eta ez du inor haien bidez identifikatzen.",
+        "Sinadura bakoitza ordu-orri bakar bati dagokio. Aplikazioak ez du beste baterako eskaintzen."
+      ]
+    },
+    {
+      "titel": "Kamera eta argazkiak",
+      "absaetze": [
+        "Argazki bat aplikaziora iristen da zuk zeuk ateratzen edo aukeratzen baduzu bakarrik. Horretarako, aplikazioak gailuaren kamera edo irudi-hautatzailea irekitzen du. Ez ditu zure argazkiak arakatzen, eta aukeratzen duzun irudia bakarrik ikusten du.",
+        "Gorde aurretik, aplikazioak irudia txikitu eta berriro sortzen du. Kamerak gehitutako kokalekua eta beste datu gehigarriak galdu egiten dira. Aplikazioak ez du iruditik ezer irakurtzen, ezta ordurik edo zenbatekorik ere, eta ez du pertsonarik identifikatzen.",
+        "Argazkiak aplikazioaren biltegiratzean daude. Argazki bat, gastu bat edo ordu-orria ezabatzen baduzu, aplikazioak dagokion irudia ere ezabatzen du. Zure argazki-liburutegiko jatorrizkoari ez dio eragiten."
+      ]
+    },
+    {
+      "titel": "Beste pertsonei buruzko datuak",
+      "absaetze": [
+        "Ordu-orri batek beste batzuei buruzko datuak izan ditzake, adibidez zure orduak berresten dituen pertsonaren izena, eginkizuna eta sinadura. Sartu ordu-orriak behar duena bakarrik. Zu zara datu horien arduraduna; lanerako erabilieran, agian zure enpresa ere bai.",
+        "Gorde ordu-orrietarako behar dituzun kontaktuak bakarrik, ahal dela enpresa-helbideak.",
+        "Talde baten ordu-orria egiten baduzu, zure lankideen izenak eta lan-orduak agertzen dira bertan. Argitu aurretik zure enpresarekin hori egin dezakezun, eta eman ordu-orria dagokienei bakarrik.",
+        "Ez atera inoren argazkirik haren baimenik gabe, ezta ezer konfidentzialik ere, adibidez bezeroen dokumentuak edo argazkiak debekatuta dauden guneak.",
+        "Ez sartu pazienteei, egoiliarrei edo bezeroei buruzko daturik, ordu-orri batean egon behar ez badute."
+      ]
+    },
+    {
+      "titel": "Partekatzean, inprimatzean edo kopia egitean",
+      "absaetze": [
+        "Partekatzean, aplikazioak amaitutako PDFa zuk aukeratutako aplikazioari ematen dio, adibidez posta-aplikazio bati edo WhatsApp-i. Inprimatzean, gailuaren inprimatze-zerbitzura doa. Hortik aurrera, hornitzaile horren eta hartzailearen baldintzak aplikatzen dira.",
+        "Posta elektronikoz bidaltzean, aplikazioak zure posta-programa irekitzen du hartzailearekin, gaiarekin, testuarekin eta PDFarekin. Zuk zeuk bidali behar duzu. Aplikazioak ez du zure postontzirako sarbiderik, eta ez du mezurik irakurtzen.",
+        "Lantokirako kopiak ez du bidaia-distantziarik, kanpoko denborarik, langile-zenbakirik, ibilgailuaren matrikularik, gasturik edo argazkirik. Zure enpresarako kopiak baditu. Ordu-orrian talde bat badago, bi kopiek dituzte haren izenak eta lan-orduak.",
+        "«Egin datuen segurtasun-kopia» aukerak fitxategi bat sortzen du datu, sinadura eta argazki guztiekin. Ez dago zifratuta. Gorde fidagarria zaizun leku batean. Kopia egitean pasahitz bat jartzen baduzu bakarrik dago babestuta.",
+        "«Esportatu orduak honetarako: {lohnApp}» aukerak fitxategi bat sortzen du nominak egiaztatzeko gure aplikaziorako. Txanda bakoitzeko data, orduak, atsedenak, txandaren izena, lantokia, ordu-eremua eta enpresa ditu, eta esanahirik gabeko karaktere-kode bat, beste aplikazioak txanda ezagutzeko. Zure izena, sinadurak, argazkiak, oharrak eta taldearen datuak ez daude barne. Fitxategi hau ere ez dago zifratuta. Zuk erabakitzen duzu nora doan."
+      ]
+    },
+    {
+      "titel": "Baimenak eta jakinarazpenak",
+      "absaetze": [
+        "Aplikazioak jakinarazpenak bidaltzeko baimena eskatzen du gogorarazpen bat aktibatzen duzunean bakarrik. Gailuak berak programatzen ditu gogorarazpenak, zerbitzaririk gabe. Jakinarazpenak txanda, ordua, lantokia eta enpresa erakuts ditzake. Gailuaren ezarpenen arabera, hori blokeo-pantailan ikus daiteke.",
+        "Aplikazioak kamera eta argazkiak erabiltzen ditu argazki bat gehitzen duzunean bakarrik. Gailuaren arabera, kamera erabiltzeko baimena eskatuko zaizu. Aplikazioak ez du sarbiderik zure kokalekura, mikrofonora edo gailuko kontaktuetara.",
+        "Hau aktibatzen baduzu, aplikazioa Face ID, Touch ID, hatz-marka edo gailuaren kodearekin bakarrik irekitzen da. Sistema eragileak egiten du egiaztapena. Aplikazioak emaitza bakarrik jakiten du, eta ez du aurpegi- edo hatz-marka-daturik jasotzen.",
+        "Egutegia: aplikazioak zure egutegirako sarbidea eskatzen du hau aktibatzen baduzu bakarrik. Zure txandak bertan sartzen ditu, eta berak sortutako hitzorduak bakarrik aldatzen edo ezabatzen ditu. Lantokia eta oporrak zuk aukeratzen baduzu bakarrik gehitzen dira. Ez ditu beste hitzorduak aztertzen edo inora bidaltzen. Egutegia kontu batena bada, adibidez Applerena, Googlerena edo zure enpresarena, gailuak txandak hara ere eramaten ditu. Egutegi hori ikus dezakeen edonork ikusiko ditu orduan.",
+        "Widgeta: hasierako pantailan jartzen baduzu, hurrengo txanda, asteko orduak eta martxan dagoen denbora-erregistroa agerian daude han, aplikazioa blokeatuta egonda ere. Lantokia zuk aktibatzen baduzu bakarrik erakusten du."
+      ]
+    },
+    {
+      "titel": "Iragarkirik gabe, jarraipenik gabe",
+      "absaetze": [
+        "Aplikazioak ez du iragarkirik, analisi-tresnarik edo zu berriro ezagutzeko balio duen identifikatzailerik. Ez dugu profilik sortzen, eta ez dugu erabaki automatizaturik hartzen."
+      ]
+    },
+    {
+      "titel": "App Store eta Google Play",
+      "absaetze": [
+        "Aplikazioa Appleren App Storetik edo Google Playtik jasotzen duzu. Deskargatzean, ordaintzean eta eguneratzean, dendaren kudeatzaileak datuak tratatzen ditu, adibidez zure bezero-kontua, ordainketa-datuak eta ordua. Kudeatzailea da horren arduraduna. Appleren (apple.com/legal/privacy) eta Googleren (policies.google.com/privacy) pribatutasun-politikak aplikatzen dira.",
+        "Kudeatzaileek salmenta-txostenak ematen dizkigute, eta eskaera bakoitzaren xehetasunak ikus ditzakegu, adibidez eskaera-zenbakia, ordua, zenbatekoa eta herrialdea, esate baterako itzulketa bat kudeatzeko. Ez dugu ordainketa-daturik jasotzen, hala nola kontu- edo txartel-zenbakiak. Oinarri juridikoak DBEOren 6. artikuluko 1. paragrafoaren b) letra (kontratua) eta c) letra (zerga-betebeharrak) dira.",
+        "Gailuari diagnostiko-datuak aplikazioen garatzaileekin partekatzeko baimena eman badiozu, Applek eta Googlek hutsegite-txostenak ematen dizkigute. Datu teknikoak dituzte, adibidez gailuaren modeloa eta sistema eragilearen bertsioa, baina ez ordu-orririk. Oinarri juridikoa behar bezala dabilen aplikazio bat izateko dugun interes legitimoa da (DBEOren 6. artikuluko 1. paragrafoaren f) letra). Hori edozein unetan desaktiba dezakezu gailuaren ezarpenetan.",
+        "Aplikazioa baloratzen baduzu, Appleri edo Googleri bidaltzen diozu balorazioa. Horretarako leihoa behin bere kabuz ager daiteke, geroago artxiboa irekitzen duzunean. Ezarpenetan desaktiba dezakezu. Aplikazioak ez du jakiten balorazioa bidali duzun. Argitaratutako balorazioak beste edonork bezala irakur eta erantzun ditzakegu."
+      ]
+    },
+    {
+      "titel": "Erosketa aplikazioan",
+      "absaetze": [
+        "Aplikazioko lehen ordu-orria eta inprimatzeko ordu-orri huts bat doakoak dira. Bertsio osoa App Storetik edo Google Playtik erosten duzu. Aplikazioak han galdetzen du prezioa eta bertsio osoa erosi duzun. Kontsulta hori zure gailuaren eta Appleren edo Googleren artean egiten da, ez gure zerbitzari baten bidez. Zure ordu-orriak ez dira transmititzen.",
+        "Aplikazioak zure gailuan gogoratzen du bertsio osoa erosi den eta doako ordu-orria eta doako ordu-orri hutsa erabili diren. Hori geratu egiten da datu guztiak ezabatu arren, zure erosketa gal ez dadin. Erosketari buruzko oharra desagertu egiten da aplikazioa kentzen duzunean. Doako ordu-orriak erabili direla dioen oharra gailuan geratzen da aplikazioa kendu arren: iPhonean sistemaren giltzatakoan, eta Androiden Google Playren zerbitzuetan. Bestela, berriro doakoak lirateke instalatzen den bakoitzean. Ohar horrek ez du zuri buruzko informaziorik, eta guk ez dugu jasotzen. Sarbide hori beharrezkoa da aplikazioak eskatzen diozuna egiteko (Alemaniako TDDDG legearen 25. artikuluko 2. paragrafoaren 2. zenbakia)."
+      ]
+    },
+    {
+      "titel": "Guri idazten diguzunean",
+      "absaetze": [
+        "Mezu elektroniko bat bidaltzen badiguzu, zure helbidea eta edukia tratatzen ditugu erantzuteko. Oinarri juridikoa DBEOren 6. artikuluko 1. paragrafoaren b) letra da zure erosketari buruzkoa bada; bestela, DBEOren 6. artikuluko 1. paragrafoaren f) letra. Gure interes legitimoa kontsultei erantzutea eta aplikazioa hobetzea da.",
+        "Mezua aplikaziotik irekitzen baduzu, aplikazioaren bertsioa, gailuaren modeloa, sistema eragilea eta hizkuntza beteta daude jada. Erosketa batean atzera egiten baduzu, horren ordez zure izena du, eta eskaera-zenbakia ere bai, ematen baduzu. Dena aldez aurretik ikusten duzu, eta mezua zuk zeuk bidaltzen duzu.",
+        "Gure postontzia Googlek (Gmail) ostatatzen du. Datuak AEBetara transferitu daitezke. Xehetasunak Googleren pribatutasun-politikan daude (policies.google.com/privacy).",
+        "Mezuak ezabatzen ditugu behar ez ditugunean eta legezko gordetze-eperik aplikatzen ez denean. Ez bidali guri betetako ordu-orririk, mesedez."
+      ]
+    },
+    {
+      "titel": "Zenbat denbora gordetzen diren datuak",
+      "absaetze": [
+        "Zure datuak gailuan geratzen dira zuk ezabatu arte. Ordu-orri, lantoki eta txanda solteak ezaba ditzakezu, edo datu guztiak batera «Ezarpenak» atalean. Aplikazioa kentzen baduzu, haren datuak ere gailutik ezabatzen dira. Doako ordu-orriei buruzko oharra bakarrik geratzen da; ikusi «Erosketa aplikazioan».",
+        "Lehenago egindako kopiei ez die eragiten: partekatutako PDFak, bidalitako mezuak, segurtasun-kopiako fitxategiak eta gailuaren kopiak. Aplikazioak telefonoko egutegitik txandak ezabatzen ditu aplikazioan egutegia desaktibatzen duzunean edo datu guztiak ezabatzen dituzunean. Aplikazioa kendu besterik ez baduzu egiten, egutegian geratzen dira."
+      ]
+    },
+    {
+      "titel": "Zure eskubideak",
+      "absaetze": [
+        "Eskubide hauek dituzu: datuetan sartzea (DBEOren 15. artikulua), zuzentzea (16. artikulua), ezabatzea (17. artikulua), tratamendua mugatzea (18. artikulua) eta datuen eramangarritasuna (20. artikulua).",
+        "Aplikazioko datuei dagokienez, eskubide horiek zuk zeuk erabiltzen dituzu zuzenean: zure gailuan ikusi, aldatu, kopiatu eta ezabatzen dituzu. Guk ezin dizugu horretan lagundu, ez baititugu datuak. Gainerako guztirako, nahikoa da mezu soil bat helbide honetara: {email}."
+      ]
+    },
+    {
+      "titel": "Aurka egiteko eskubidea",
+      "absaetze": [
+        "Datuak interes legitimo batean oinarrituta tratatzen baditugu (DBEOren 6. artikuluko 1. paragrafoaren f) letra), edozein unetan egin dezakezu aurka, zure egoera bereziarekin lotutako arrazoiengatik (DBEOren 21. artikulua). Nahikoa da mezu soil bat helbide honetara: {email}."
+      ]
+    },
+    {
+      "titel": "Erreklamazioa jartzeko eskubidea",
+      "absaetze": [
+        "Datuen babeserako agintaritza batean jar dezakezu erreklamazioa, adibidez bizi edo lan egiten duzun lekuan. Guri dagokigun agintaritza Renania-Palatinatuko (Alemania) Datuen Babeserako eta Informazio Askatasunerako Estatu Komisarioa da."
+      ]
+    },
+    {
+      "titel": "Aldaketak",
+      "absaetze": [
+        "Politika hau eguneratzen dugu aplikazioa edo legea aldatzen denean. Oraingo bertsioa beti hemen aurkituko duzu, aplikazioan.",
+        "Azken eguneratzea: 2026ko abendua. Hizkuntza-bertsioak desberdinak badira, alemanezko bertsioak balio du, nahitaezko legeak besterik esaten ez badu."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Aplikazio-eremua eta hornitzailea",
+      "absaetze": [
+        "Baldintza hauek {app} aplikaziorako eta bertsio osoaren erosketarako balio dute. Hornitzailea hau da:",
+        "{firma}\nJabea: {inhaber}\n{strasse}\n{ort}\nAlemania\nTelefonoa: {telefon}\nPosta elektronikoa: {email}",
+        "Aplikazioa Appleren App Storetik edo Google Playtik deskargatzen duzu. Dendaren baldintzak ere aplikatzen dira, eta App Storen Appleren aplikazioetarako lizentzia-kontratu estandarra. Kontsumitzaile gisa legez dituzun eskubideak bere horretan geratzen dira beti."
+      ]
+    },
+    {
+      "titel": "Aplikazioak zer egiten duen",
+      "absaetze": [
+        "{app} aplikazioarekin lan-orduak jasotzen dituzu, berresteko ematen dituzu eta PDF gisa pasatzen dituzu. Aplikazioak zuk sartutakoarekin kalkulatzen du. Egiaztatu zure datuak ordu-orri bat sinatu edo eman aurretik.",
+        "Zure enpresak eta lantokiak beren kabuz erabakitzen dute telefonoko sinadura bat onartzen duten. Aplikazioak ez du aholkularitza juridikorik edo fiskalik ordezten."
+      ]
+    },
+    {
+      "titel": "Doako erabilera eta bertsio osoa",
+      "absaetze": [
+        "Ordu-orri bat, hau da, aste bat lantoki batean, eta inprimatzeko orri huts bat doakoak dira. Sartu duzuna beti ikusi, aldatu, partekatu, kopiatu eta ezaba dezakezu.",
+        "Bertsio osoa behin bakarreko erosketa bat da, ez harpidetza bat. Horrekin nahi adina ordu-orri sor ditzakezu eta nahi adina orri huts inprima ditzakezu. Erosteko erabili zenuen dendako konturako balio du. Ezin da Appleren eta Googleren artean eraman."
+      ]
+    },
+    {
+      "titel": "Erosketa eta ordainketa",
+      "absaetze": [
+        "Dendak prezioa erakusten dizu, zergak barne, erosi aurretik. Kontratua egina geratzen da erosketa dendan berresten duzunean eta dendak onartzen duenean. Zure dendako kontuaren bidez ordaintzen duzu, eta handik jasotzen duzu ordainagiria ere.",
+        "App Storen, Applek bitartekari gisa jarduten du salmentan. Europako Esparru Ekonomikoan Google Playn erosten baduzu, Googleren baldintzek diote salerosketa-kontratua Google Commerce Limited enpresarekin egiten duzula.",
+        "Bertsio osoa berehala desblokeatzen da erosi ondoren."
+      ]
+    },
+    {
+      "titel": "Atzera egiteari buruzko argibideak",
+      "absaetze": [
+        "Atzera egiteko eskubidea",
+        "Kontratu honetan atzera egiteko eskubidea duzu, 14 eguneko epean, arrazoirik eman gabe. Atzera egiteko epea kontratua egin den egunetik 14 egunera amaitzen da.",
+        "Atzera egiteko eskubidea erabiltzeko, kontratu honetan atzera egiteko erabakia jakinarazi behar diguzu ({firma}, {inhaber}, {strasse}, {ort}, Alemania, telefonoa: {telefon}, posta elektronikoa: {email}), zalantzarik gabeko adierazpen baten bidez (adibidez, postaz bidalitako gutun bat edo mezu elektroniko bat). Erantsitako atzera egiteko formularioaren eredua erabil dezakezu, baina ez da nahitaezkoa.",
+        "Atzera egiteko eskubidea Internet bidez ere erabil dezakezu, aplikazioan, «{einstellungen}» › «{widerruf}» atalean. Funtzio hori erabiltzen baduzu, berehala bidaliko dizugu, euskarri iraunkor batean (adibidez, posta elektronikoz), hartu izanaren agiria, atzera egiteko adierazpenaren edukiarekin eta jaso den data eta orduarekin.",
+        "Atzera egiteko epea betetzeko, nahikoa da eskubide hori erabiltzen duzula dioen jakinarazpena epea amaitu baino lehen bidaltzea.",
+        "Atzera egitearen ondorioak",
+        "Kontratu honetan atzera egiten baduzu, zuregandik jasotako ordainketa guztiak itzuliko dizkizugu, bidegabeko atzerapenik gabe eta, edonola ere, kontratuan atzera egiteko erabakiaren berri ematen diguzun egunetik gehienez 14 egunera. Itzulketa hori hasierako eragiketan erabili zenuen ordainbide berarekin egingo dugu, espresuki besterik adostu ez badugu; edonola ere, itzulketak ez dizu inolako gasturik ekarriko."
+      ]
+    },
+    {
+      "titel": "Atzera egitea Applerekin eta Googlerekin",
+      "absaetze": [
+        "Dendaren bidez ordaindu duzu; beraz, itzulketa ere haren bidez egiten da. Azkarrena da itzulketa han ere eskatzea: Applen, reportaproblem.apple.com helbidean; Googlen, zure Google Play kontuan. Horrek funtzionatzen ez badu, idatzi guri, eta guk konponduko dugu."
+      ]
+    },
+    {
+      "titel": "Atzera egiteko formularioaren eredua",
+      "absaetze": [
+        "Bete eta itzuli formulario hau kontratuan atzera egin nahi baduzu bakarrik.",
+        "Hartzailea: {firma}, {inhaber}, {strasse}, {ort}, Alemania, posta elektronikoa: {email}\nHonen bidez jakinarazten dizuet atzera egiten dudala/dugula (*) ondasun hauen salmenta-kontratuan (*)/zerbitzu hau emateko kontratuan (*)\nEskaera-data (*)/jasotze-data (*)\nKontsumitzailearen edo kontsumitzaileen izena\nKontsumitzailearen edo kontsumitzaileen helbidea\nKontsumitzailearen edo kontsumitzaileen sinadura (formularioa paperean aurkezten bada bakarrik)\nData",
+        "(*) Ezabatu ez dagokiona."
+      ]
+    },
+    {
+      "titel": "Erabiltzeko eskubidea",
+      "absaetze": [
+        "Aplikazioa zure gailuetan erabil dezakezu, modu pribatuan eta lanerako. Legeak baimentzen duenean bakarrik kopiatu, aldatu edo birsal dezakezu. Zure ordu-orriak zureak dira."
+      ]
+    },
+    {
+      "titel": "Eguneratzeak eta akatsak",
+      "absaetze": [
+        "Aplikazioak adostu bezala funtziona dezan eta segurua izaten jarrai dezan behar diren eguneratzeak ematen ditugu. Instalatu dendan agertu bezain laster. Aplikazioak akatsen bat badu, legezko eskubideak dituzu. Kasu horretan, idatzi guri helbide honetara: {email}."
+      ]
+    },
+    {
+      "titel": "Zure datuak",
+      "absaetze": [
+        "Zure datuak zure gailuan daude, ez gurean. Horregatik, ezin ditugu berreskuratu. Egin aldizka segurtasun-kopia «{sichern}» aukerarekin, eta gorde ordu-orriak behar dituzun bitartean."
+      ]
+    },
+    {
+      "titel": "Erantzukizuna",
+      "absaetze": [
+        "Mugarik gabeko erantzukizuna dugu doloagatik eta zabarkeria larriagatik, bizitzari, gorputzari edo osasunari eragindako kalteengatik, Alemaniako produktuekiko erantzukizunari buruzko legearen arabera, eta berme bat eman dugun neurrian.",
+        "Zabarkeria arinaren kasuan, erantzukizuna dugu betebehar bat urratzen badugu bakarrik, baldin eta betebehar hori gabe kontratua ezin bada bete eta hartaz fida bazaitezke. Orduan, erantzukizuna mota honetako kontratuetan ohikoa eta aurreikusteko modukoa den kaltera mugatzen da. Bestela, ez dugu erantzukizunik zabarkeria arinagatik."
+      ]
+    },
+    {
+      "titel": "Aldaketak",
+      "absaetze": [
+        "Baldintza hauek aldatzen baditugu, bertsio berriak ondorengo erosketetarako balio du. Lehendik egindako erosketa baterako, orduan indarrean zeuden baldintzek jarraitzen dute balioa izaten."
+      ]
+    },
+    {
+      "titel": "Legea eta gatazkak",
+      "absaetze": [
+        "Alemaniako zuzenbidea aplikatzen da, Nazio Batuen nazioarteko salerosketa-hitzarmena kanpoan utzita. Beste herrialde batean bizi bazara, herrialde horretako nahitaezko arauek ematen dizuten babesa gordetzen duzu.",
+        "Ez gaude behartuta kontsumo-arbitrajeko erakunde baten aurreko gatazkak ebazteko prozeduretan parte hartzera, eta ez dugu horietan parte hartzen."
+      ]
+    },
+    {
+      "titel": "Azken eguneratzea",
+      "absaetze": [
+        "2026ko abendua. Hizkuntza-bertsioak desberdinak badira, alemanezko bertsioak balio du, nahitaezko legeak besterik esaten ez badu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "name": "Kreyòl ayisyen",
+  "ort": "ht_HT",
+  "untertitel": "Fèy èdtan, siyen sou plas",
+  "zumInhalt": "Ale nan kontni an",
+  "sprache": "Lang",
+  "menue": "Paj yo",
+  "nav": {
+    "start": "Akèy",
+    "support": "Èd",
+    "datenschutz": "Konfidansyalite",
+    "impressum": "Mansyon legal",
+    "agb": "Kondisyon itilizasyon"
+  },
+  "start": {
+    "titel": "HourNote: ranpli, siyen epi voye fèy èdtan kòm PDF",
+    "beschreibung": "HourNote se aplikasyon fèy èdtan pou moun ki travay nan lye travay ki chanje. Antre èdtan yo, fè yo siyen sou plas epi pataje PDF la. 9,99 € yon sèl fwa, san abònman.",
+    "h1": "Fèy èdtan ou, siyen sou plas",
+    "lead": "Antre èdtan yo, fè yo siyen sou telefòn nan epi voye fèy ki fini an kòm PDF. Pou moun ki travay nan lye travay ki chanje.",
+    "kurz": [
+      "9,99 € yon sèl fwa, san abònman",
+      "Premye fèy èdtan an gratis",
+      "Done sou telefòn ou, san kont"
+    ],
+    "bilder": {
+      "start": "Paj akèy la ak èdtan semèn sa a",
+      "zettel": "Fèy èdtan ak jou yo ak total semèn nan",
+      "unterschrift": "Siyati ak dwèt",
+      "vorschau": "Apèsi PDF ki fini an"
+    },
+    "bilderHinweis": "Imaj ki soti nan aplikasyon an. Tout non ak èdtan envante.",
+    "wegTitel": "Kijan li mache",
+    "weg": [
+      [
+        "Antre",
+        "Kòmansman, fen ak poz ase. Ranpli jou ki menm yo alafwa, epi aplikasyon an adisyone èdtan yo, menm pou sèvis lannwit. “Verifye semèn nan” montre ou sa ki manke anvan ou siyen."
+      ],
+      [
+        "Fè siyen",
+        "Ou menm ak lye travay ou siyen ak dwèt sou telefòn nan. Apre sa, fèy la bloke."
+      ],
+      [
+        "Voye",
+        "Voye PDF la pa imèl oswa WhatsApp, oswa enprime li. Kopi pa ou a rete nan achiv la."
+      ]
+    ],
+    "kannTitel": "Sa HourNote ka fè",
+    "kann": [
+      [
+        "orte",
+        "Plizyè lye travay",
+        "Antre chak youn yon sèl fwa epi sèvi avè l tout tan. Yon semèn ak plizyè lye travay antre sou yon sèl fèy komen oswa sou fèy separe."
+      ],
+      [
+        "felder",
+        "Pou tout sektè",
+        "Swen, konstriksyon, metye, netwayaj, sekirite ak lòt: aktive sèlman chan ou bezwen yo, pa egzanp misyon, materyèl oswa tan trajè."
+      ],
+      [
+        "zwei",
+        "De kopi",
+        "Konpayi a resevwa tout detay yo. Lye travay la resevwa yon fèy san trajè, nimewo anplwaye, plak machin, depans ak foto."
+      ],
+      [
+        "belege",
+        "Depans ak foto",
+        "Depans ak foto resi a ak imaj travay ki fini an antre nan PDF pou konpayi ou."
+      ],
+      [
+        "team",
+        "Fèy ekip",
+        "Yon sèl fèy pou plizyè moun nan menm kote a, pa egzanp sou yon chantye."
+      ],
+      [
+        "ueber",
+        "Lè siplemantè ak sipleman",
+        "Antre èdtan ki fikse ak sipleman ki nan kontra ou. Apre sa, aplikasyon an konte lè siplemantè ak èdtan ki gen sipleman."
+      ],
+      [
+        "monat",
+        "Mwa ak ane",
+        "Èdtan ki fikse, lè siplemantè ak èdtan lannwit, dimanch ak jou ferye ak dyagram. Konsa, li fasil pou konpare yo ak fich pewòl la."
+      ],
+      [
+        "glocke",
+        "Rapèl",
+        "Si ou vle, telefòn ou fè ou sonje pwochen sèvis la, èdtan ak siyati ki manke ak dat limit pou remèt yo."
+      ],
+      [
+        "papier",
+        "Sou papye tou",
+        "Enprime yon fèy vid epi ranpli li alamen. Ou ka konsève yon fèy papye ki ranpli kòm foto."
+      ]
+    ],
+    "planTitel": "Planifye, anrejistre, gade",
+    "plan": [
+      [
+        "zeit",
+        "Anrejistreman tan",
+        "Kòmansman, poz ak fen ak yon sèl peze. Yon anrejistreman k ap mache rete menm si ou fèmen aplikasyon an."
+      ],
+      [
+        "plan",
+        "Orè",
+        "Pwòp sèvis ou yo ak koulè ak abrevyasyon. Ou kopye jou ak semèn antye ak yon apèsi, epi orè a ranpli nouvo fèy yo davans. Anrejistre yon semèn nòmal kòm modèl epi sèvi avè l ankò pita."
+      ],
+      [
+        "urlaub",
+        "Konje ak repo",
+        "Dwa konje, jou ki rete nan ane anvan an ak jou ki rete yo nan yon sèl kote. Plis repo konpansasyon ak pwòp tip absans ou yo."
+      ],
+      [
+        "kalender",
+        "Nan kalandriye a",
+        "Si ou vle, sèvis ou yo parèt tou nan kalandriye telefòn ou. Si ou chanje yon sèvis, evènman an chanje tou."
+      ],
+      [
+        "widget",
+        "Sou ekran akèy la",
+        "Widget la montre pwochen sèvis ou, èdtan semèn sa a ak konbyen ki manke pou rive nan èdtan ki fikse yo."
+      ],
+      [
+        "versand",
+        "Voye byen vit",
+        "Moun k ap resevwa a, sijè a ak tèks la anrejistre. Ou wè PDF la ak moun k ap resevwa a ankò epi ou konfime chak voye ou menm."
+      ]
+    ],
+    "datenTitel": "Done ou yo sou telefòn ou",
+    "datenText": "Pa gen kont, pa gen sèvè pa nou, pa gen piblisite ni swivi. Nou pa ka wè sa ou antre. Se sèlman sa ou pataje, enprime oswa sovgade ou menm ki soti nan telefòn nan.",
+    "datenLink": "Li règleman konfidansyalite a",
+    "preisTitel": "9,99 € yon sèl fwa, san abònman",
+    "frei": "Gratis",
+    "freiPunkte": [
+      "Premye fèy èdtan ou, ak siyati ak PDF",
+      "Yon fèy vid pou enprime",
+      "Orè sèvis, estatistik ak kopi sekirite",
+      "Gade, chanje, pataje ak efase sa ou te antre"
+    ],
+    "voll": "Vèsyon konplè",
+    "preis": "9,99 €",
+    "einmalig": "yon sèl fwa",
+    "vollPunkte": [
+      "Kantite fèy èdtan ou vle",
+      "Kantite lye travay ou vle pa semèn",
+      "Kantite fèy vid ou vle pou enprime",
+      "Yon sèl peman, san abònman"
+    ],
+    "preisFuss": "Pri an Almay. Nan lòt peyi li ka diferan. Magazen an montre ou pri egzak la anvan ou achte.",
+    "mehr": "Kesyon moun poze souvan ak kontak"
+  },
+  "support": {
+    "titel": "Èd pou HourNote",
+    "beschreibung": "Èd pou HourNote: kesyon moun poze souvan sou acha, itilizasyon ak kopi sekirite, ak kontak.",
+    "h1": "Èd",
+    "lead": "Isit la ou jwenn repons pou kesyon moun poze souvan. Si pa ou a manke, ekri nou.",
+    "rolle": "Fondatè · Sanus Consult",
+    "motivation": "Mwen konnen pa eksperyans kouman li dezagreyab lè ou depann de fèy papye konpayi yo bay. Pafwa pa t gen fèy, pafwa mwen te oblije chèche yo dabò. Se poutèt sa mwen konnen pwoblèm sa yo nan pwòp lavi mwen. Se pou sa mwen te deside kreye HourNote.",
+    "email": "Imèl",
+    "telefon": "Telefòn",
+    "land": "Almay",
+    "hinweis": "Si gen yon erè, modèl aparèy la, vèsyon sistèm nan ak yon ti deskripsyon sou kilè li parèt ap ede nou. Tanpri pa voye fèy èdtan ki ranpli ba nou.",
+    "faqTitel": "Kesyon moun poze souvan",
+    "faq": [
+      [
+        "Acha ak pri",
+        [
+          [
+            "Konbyen HourNote koute?",
+            "HourNote koute 9,99 € yon sèl fwa. Ou peye yon fwa epi apre sa ou sèvi ak vèsyon konplè a san lòt frè. Pa gen abònman. Anvan sa, ou ka eseye aplikasyon an gratis. Pri a valab pou Almay. Nan lòt peyi li ka diferan, epi magazen an montre ou li anvan ou achte."
+          ],
+          [
+            "Ki sa ki gratis?",
+            "Telechajman an, premye fèy èdtan ou ak yon fèy vid pou enprime. Premye fèy la kouvri yon semèn nan yon sèl lye travay, ak siyati ak PDF."
+          ],
+          [
+            "Ki sa mwen ka sèvi toujou san achte?",
+            "Ou ka toujou gade, chanje, pataje, sovgade ak efase tout sa ou te antre. Orè sèvis, konje, estatistik, rapèl, kalandriye ak widget la rete gratis tou. Ou bezwen vèsyon konplè a pou chak lòt fèy èdtan, menm pou yon dezyèm lye travay nan menm semèn nan, ak pou lòt fèy vid pou enprime."
+          ],
+          [
+            "Mwen gen yon nouvo telefòn. Èske mwen dwe achte ankò?",
+            "Non, toutotan ou sèvi ak menm kont lan nan menm magazen an. Louvri “Paramèt” › “Vèsyon konplè” epi peze “Retabli acha a”. Acha pa ka transfere ant Apple ak Google."
+          ],
+          [
+            "Kijan mwen jwenn lajan mwen tounen?",
+            "Se magazen an ki okipe acha a, kidonk tanpri mande ranbousman an bay Apple sou reportaproblem.apple.com oswa nan kont Google Play ou. Si sa pa mache, ekri nou."
+          ]
+        ]
+      ],
+      [
+        "Fèy èdtan ak siyati",
+        [
+          [
+            "Kijan lye travay la siyen?",
+            "Bay telefòn ou yon ti moman. Moun nan antre non li epi li siyen ak dwèt li. Si lye travay ou siyen sou papye sèlman, enprime fèy la epi klase li nan achiv la ak “Siyen sou papye”."
+          ],
+          [
+            "Èske konpayi mwen ap aksepte yon siyati sou telefòn?",
+            "Sa depann de konpayi ou, kidonk pi bon se mande anvan premye misyon ou. Si li egzije yon siyati sou papye, ou ka enprime chak fèy èdtan."
+          ],
+          [
+            "Èske mwen ka chanje yon fèy ki siyen deja?",
+            "Wi, ak “Fè chanjman”. Vèsyon ki siyen an rete konsève. Ou kòmanse yon nouvo vèsyon, epi toude pati yo dwe siyen li ankò. Konsa, siyati a toujou koresponn ak èdtan ki sou fèy la."
+          ],
+          [
+            "Kijan aplikasyon an trete sèvis lannwit ak poz?",
+            "Si fen an pi bonè pase kòmansman an, sèvis la depase minwi. Li konte pou jou li te kòmanse a. Ou antre poz yo kòm yon dire oswa ak lè, epi yo dedwi."
+          ],
+          [
+            "Èske aplikasyon an kalkile lè siplemantè ak sipleman?",
+            "Wi, ak valè ou antre ou menm ki soti nan kontra ou oswa konvansyon kolektif ou. Aplikasyon an pa pwopoze ni verifye okenn to. Li konte èdtan, pa lajan. Anyen nan sa pa parèt nan PDF la; apèsi a se pou ou sèlman."
+          ],
+          [
+            "Èske mwen ka pran foto yon fèy èdtan sou papye?",
+            "Wi. Ou klase foto a anba bon semèn nan ak bon lye travay la. Aplikasyon an pa li li. Antre èdtan yo ou menm pou total la ak apèsi mwa a kòrèk."
+          ],
+          [
+            "Kijan mwen voye fèy èdtan pa imèl?",
+            "Anba “Semèn” › “Voye pa imèl”. Chwazi fèy yo ak yon moun k ap resevwa, epi anvan ou voye ou wè ki sa ki ale bay ki moun. Apre sa, pwogram imèl ou louvri; se ou menm ki voye imèl la. Anrejistre moun k ap resevwa yo anba “Paramèt” › “Kontak”."
+          ],
+          [
+            "Èske mwen dwe antre tout bagay ankò chak semèn?",
+            "Non. Aplikasyon an pwopoze lye travay, sèvis ak poz abityèl yo. Anyen pa antre anvan ou peze pwopozisyon an. Make sa ou sèvi souvan ak yon zetwal anba “Kontak”, epi li ap parèt an premye nan chak seleksyon."
+          ],
+          [
+            "Pou ki metye aplikasyon an fèt?",
+            "Pou tout moun ki dwe fè konfime èdtan yo nan lye travay ki chanje. Chwazi sektè ou anba “Paramèt”, epi chan ki koresponn yo aktive. Ou ka chanje chak chan apa."
+          ],
+          [
+            "Èske mwen ka anrejistre yon semèn nòmal?",
+            "Wi. Louvri yon fèy epi peze “Anrejistre kòm modèl semèn”. Se sèlman lè, poz ak lye travay ki kopye, pa janm siyati oswa resi. Anba “Orè” › “Modèl semèn” ou antre semèn nan ankò. Lè yo konte kòm travay sèlman lè ou verifye yo."
+          ],
+          [
+            "Kijan mwen wè si yon bagay manke sou fèy la?",
+            "Peze “Verifye semèn nan” nan fèy la. Li bay lis detay ki manke, lè ki kwaze ak diferans ak orè a. Ou antre sa konpayi ou egzije anba “Paramèt” › “Kontak” nan antre patwon an."
+          ]
+        ]
+      ],
+      [
+        "Orè sèvis ak anrejistreman tan",
+        [
+          [
+            "Kijan orè sèvis la mache?",
+            "Louvri “Orè” sou paj akèy la epi antre sèvis ou yo. Ak “Kopye jou” ou kopye jou, semèn oswa tout yon modèl, plizyè fwa si ou vle. Aplikasyon an sèvi ak orè a pou ranpli nouvo fèy yo davans. Si yon jou te pase yon lòt jan, jis chanje li."
+          ],
+          [
+            "Èske aplikasyon an ka konte tan travay mwen pandan m ap travay?",
+            "Wi, ak “Anrejistre tan” sou paj akèy la. Peze lè w ap kòmanse, pou poz yo ak nan fen an. Tan an kontinye konte menm si ou fèmen aplikasyon an oswa ou rekòmanse telefòn ou. Nan fen an, ou verifye tout bagay epi ou mete li nan fèy èdtan an."
+          ],
+          [
+            "Kijan mwen swiv konje mwen?",
+            "Louvri “Konje ak repo” nan “Orè” epi antre dwa konje ou. Aplikasyon an kalkile sa ki rete. W ap jwenn kantite a nan kontra ou; aplikasyon an pa pwopoze youn."
+          ],
+          [
+            "Ki moun ki wè si mwen antre jou maladi?",
+            "Sèlman ou menm. Detay sa a volontè epi li pa parèt ni nan PDF la, ni nan widget la, ni nan kalandriye a."
+          ],
+          [
+            "Kijan sèvis mwen yo antre nan kalandriye telefòn mwen?",
+            "Aktive li anba “Paramèt” › “Kalandriye telefòn ou” epi chwazi yon kalandriye. Si ou chanje yon sèvis nan aplikasyon an, evènman an chanje tou. Chanjman ou fè nan kalandriye a pa tounen nan aplikasyon an. Si kalandriye ou senkronize ak yon kont, pa egzanp kay Apple oswa Google, sèvis yo parèt la tou."
+          ],
+          [
+            "Èske gen yon widget?",
+            "Wi, pou iPhone ak Android. Kenbe dwèt ou sou ekran akèy la epi chwazi HourNote nan widget yo. Li montre pwochen sèvis ou ak èdtan semèn nan. Nenpòt moun ki gade ekran akèy ou ka wè sa tou. Lye travay la parèt nan widget la sèlman si ou aktive sa."
+          ],
+          [
+            "Èske mwen ka jwenn èdtan mwen kòm tablo?",
+            "Wi. Louvri “Estatistik” epi peze “Pataje kòm tablo”. Tablo a louvri nan pwogram tankou Excel ak Numbers epi li gen tout sèvis yo."
+          ]
+        ]
+      ],
+      [
+        "Done ak kopi sekirite",
+        [
+          [
+            "Èske done mwen rete sou telefòn mwen?",
+            "Wi. Antre ou yo anrejistre sou telefòn ou epi yo pa voye ba nou. Pa gen kont ni sèvè pa nou, kidonk nou pa ka wè yo. Se sèlman sa ou pataje, enprime oswa sovgade ou menm ki soti. Si telefòn ou sèvi ak kopi sekirite aparèy Apple oswa Google la, antre ou yo ka ladan l."
+          ],
+          [
+            "Èske mwen ka bloke aplikasyon an?",
+            "Wi. Nan “Paramèt”, aktive Face ID, Touch ID, anprent dwèt oswa kòd aparèy ou. Apre sa, aplikasyon an mande li lè ou louvri li ak apre yon poz."
+          ],
+          [
+            "Kijan mwen fè yon kopi sekirite fèy èdtan mwen yo?",
+            "Peze “Fè kopi sekirite done yo” nan “Paramèt” epi kenbe fichye a yon kote ou fè konfyans. Fichye a pa chifre epi li gen siyati ak foto ladan l tou. Li pwoteje sèlman si ou mete yon modpas lè w ap fè kopi a."
+          ],
+          [
+            "Kijan mwen pase sou yon nouvo telefòn?",
+            "Fè yon kopi sekirite sou ansyen aparèy la, transfere fichye a sou nouvo a epi peze “Retabli kopi sekirite” nan “Paramèt” la. Si ou gen vèsyon konplè a, retabli acha ou a la dabò. Sinon, se sèlman fèy gratis la ki tounen."
+          ],
+          [
+            "Ki sa ki rive si mwen efase aplikasyon an?",
+            "Antre ou yo efase sou aparèy la tou. Fè yon kopi sekirite dabò."
+          ]
+        ]
+      ],
+      [
+        "Aparèy ak lang",
+        [
+          [
+            "Sou ki aparèy HourNote mache?",
+            "iPhone ak iPad ki gen vèsyon 16 sistèm nan oswa pi wo, ak aparèy Android ki gen Android 8 oswa pi wo."
+          ],
+          [
+            "Èske mwen ka fè tèks la pi gwo?",
+            "Wi, nan paramèt aparèy ou anba ekran oswa aksesibilite. Aplikasyon an swiv gwosè sa a."
+          ],
+          [
+            "Mwen pa resevwa okenn rapèl. Poukisa?",
+            "Aktive yo anba “Paramèt” › “Rapèl” epi pèmèt notifikasyon pou aplikasyon an nan paramèt aparèy ou. Yon fonksyon ki ekonomize batri ka fè yo an reta."
+          ],
+          [
+            "Nan ki lang HourNote disponib?",
+            "Nan 98 lang, menm ak sou sit wèb sa a. Ou chwazi lang PDF la apa de lang aplikasyon an."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Pou ki metye aplikasyon an fèt?",
+      "Pou tout moun ki dwe fè konfime èdtan yo nan lye travay ki chanje. Chwazi sektè ou anba “Paramèt”, epi chan ki koresponn yo aktive. Ou ka chanje chak chan apa."
+    ],
+    "krank": [
+      "Ki moun ki wè si mwen antre jou maladi?",
+      "Sèlman ou menm. Detay sa a volontè epi li pa parèt ni nan PDF la, ni nan widget la, ni nan kalandriye a."
+    ],
+    "widgetOrt": "Lye travay la parèt nan widget la sèlman si ou aktive sa."
+  },
+  "datenschutz": {
+    "titel": "Règleman konfidansyalite HourNote",
+    "beschreibung": "Règleman konfidansyalite pou aplikasyon HourNote ak sit wèb sa a.",
+    "h1": "Règleman konfidansyalite",
+    "lead": "Valab pou aplikasyon HourNote ak pou sit wèb sa a."
+  },
+  "impressum": {
+    "titel": "Mansyon legal HourNote",
+    "beschreibung": "Mansyon legal aplikasyon HourNote ak sit wèb sa a.",
+    "h1": "Mansyon legal",
+    "lead": "Valab pou aplikasyon HourNote ak pou sit wèb sa a."
+  },
+  "agb": {
+    "titel": "HourNote: Kondisyon itilizasyon",
+    "beschreibung": "HourNote: Itilizasyon gratis ak vèsyon konplè, Acha ak peman, Enfòmasyon sou dwa anilasyon, Modèl fòmilè anilasyon.",
+    "h1": "Kondisyon itilizasyon"
+  },
+  "webDatenschutz": {
+    "titel": "Sit wèb sa a",
+    "absaetze": [
+      "Sit wèb la sou GitHub Pages, yon sèvis GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Lè ou louvri yon paj, GitHub trete nan jounal li yo done ki teknikman nesesè, tankou adrès IP ou, lè a, paj ou louvri a, navigatè a ak sistèm nan.",
+      "Sa nesesè pou sit wèb la ka disponib epi an sekirite. Baz legal la se enterè lejitim nou nan sa (atik 6 (1) (f) RGPD). Nou pa gen enfliyans sou kantite done ki nan jounal sa yo ni sou konbyen tan yo rete. Done yo ka transfere Ozetazini. Plis enfòmasyon nan règleman konfidansyalite GitHub la (docs.github.com/site-policy).",
+      "Sit wèb la pa mete cookies, li pa mezire vizit epi li pa chaje polis, imaj ni script lòt founisè. Se sèlman lè ou peze yon lyen ki ale sou yon paj deyò règ paj sa a valab."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Lyen",
+    "absaetze": [
+      "Sit wèb sa a gen lyen ki ale sou paj lòt founisè. Se founisè sa yo ki responsab kontni yo. Lè lyen yo te mete, pa t gen okenn vyolasyon ki te ka wè. Si nou aprann gen youn, n ap retire lyen an."
+    ]
+  },
+  "fehlt": {
+    "titel": "Paj la pa jwenn",
+    "text": "Paj sa a pa egziste oswa li pa egziste ankò.",
+    "link": "Ale nan paj akèy la"
+  },
+  "storeApple": "Telechaje HourNote nan App Store la",
+  "storeGoogle": "Telechaje HourNote sou Google Play"
+}

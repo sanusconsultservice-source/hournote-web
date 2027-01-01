@@ -1,0 +1,366 @@
+{
+  "name": "Ikinyarwanda",
+  "ort": "rw_RW",
+  "untertitel": "Impapuro z’amasaha, zisinywa aho nyine",
+  "zumInhalt": "Jya ku birimo",
+  "sprache": "Ururimi",
+  "menue": "Amapaji",
+  "nav": {
+    "start": "Ahabanza",
+    "support": "Ubufasha",
+    "datenschutz": "Ibanga",
+    "impressum": "Itangazo ry’amategeko",
+    "agb": "Amategeko n’amabwiriza"
+  },
+  "start": {
+    "titel": "HourNote: uzuza, usinyishe kandi wohereze urupapuro rw’amasaha nka PDF",
+    "beschreibung": "HourNote ni porogaramu y’impapuro z’amasaha y’abakorera ahantu hahindagurika. Andika amasaha, uyasinyishe aho nyine maze usangize PDF. 9,99 € rimwe gusa, nta fatabuguzi.",
+    "h1": "Urupapuro rwawe rw’amasaha, rusinyiwe aho nyine",
+    "lead": "Andika amasaha, uyasinyishe kuri telefoni wohereze urupapuro rwarangiye nka PDF. Ni iy’abakorera ahantu hahindagurika.",
+    "kurz": [
+      "9,99 € rimwe gusa, nta fatabuguzi",
+      "Urupapuro rwa mbere rw’amasaha ni ubuntu",
+      "Amakuru ari kuri telefoni yawe, nta konti"
+    ],
+    "bilder": {
+      "start": "Ipaji y’itangiriro ifite amasaha y’iki cyumweru",
+      "zettel": "Urupapuro rw’amasaha rufite iminsi n’igiteranyo cy’icyumweru",
+      "unterschrift": "Umukono ushyirwaho n’urutoki",
+      "vorschau": "Irebambere rya PDF yarangiye"
+    },
+    "bilderHinweis": "Amashusho ava muri porogaramu. Amazina yose n’amasaha yose ni ibihimbano.",
+    "wegTitel": "Uko bikora",
+    "weg": [
+      [
+        "Andika",
+        "Itangira, irangira n’akaruhuko birahagije. Uzuza iminsi isa icyarimwe, porogaramu iteranya amasaha, n’aya shifuti za nijoro. “Genzura icyumweru” ikwereka ibibura mbere yo gusinya."
+      ],
+      [
+        "Sinyisha",
+        "Wowe n’aho ukorera musinyisha urutoki kuri telefoni. Nyuma yaho urupapuro rurafungwa."
+      ],
+      [
+        "Ohereza",
+        "Ohereza PDF kuri imeyili cyangwa WhatsApp, cyangwa uyicape. Kopi yawe iguma mu bubiko."
+      ]
+    ],
+    "kannTitel": "Ibyo HourNote ishobora",
+    "kann": [
+      [
+        "orte",
+        "Ahantu henshi h’akazi",
+        "Andika buri hamwe rimwe gusa, ukahakoresha kenshi. Icyumweru wakoreyemo ahantu henshi kijya ku rupapuro rumwe cyangwa ku mpapuro zitandukanye."
+      ],
+      [
+        "felder",
+        "Ni iy’imirimo yose",
+        "Kwita ku barwayi, ubwubatsi, ubukorikori, isuku, umutekano n’ibindi: fungura gusa imyanya ukeneye, urugero umurimo wahawe, ibikoresho byakoreshejwe cyangwa igihe cy’urugendo."
+      ],
+      [
+        "zwei",
+        "Kopi ebyiri",
+        "Ikigo kibona ibisobanuro byose. Aho ukorera habona urupapuro rutariho urugendo, nimero y’umukozi, puraki y’imodoka, ayakoreshejwe n’amafoto."
+      ],
+      [
+        "belege",
+        "Ayakoreshejwe n’amafoto",
+        "Ayakoreshejwe n’ifoto y’inyemezabuguzi n’amafoto y’akazi karangiye bijya muri PDF y’ikigo cyawe."
+      ],
+      [
+        "team",
+        "Urupapuro rw’itsinda",
+        "Urupapuro rumwe rw’abantu benshi bakorera hamwe, urugero ahubakwa."
+      ],
+      [
+        "ueber",
+        "Amasaha y’ikirenga n’inyongera",
+        "Andika amasaha ateganyijwe n’inyongera biri mu masezerano yawe. Porogaramu ibara amasaha y’ikirenga n’amasaha y’inyongera."
+      ],
+      [
+        "monat",
+        "Ukwezi n’umwaka",
+        "Amasaha ateganyijwe, amasaha y’ikirenga n’aya nijoro, ayo ku cyumweru n’ayo mu minsi y’ikiruhuko rusange mu bishushanyo. Bityo kuyagereranya n’urupapuro rw’umushahara biroroha."
+      ],
+      [
+        "glocke",
+        "Inzibutso",
+        "Niba ubishaka, telefoni yawe ikwibutsa shifuti ikurikira, amasaha n’imikono bibura n’itariki ntarengwa yo kohereza."
+      ],
+      [
+        "papier",
+        "No ku rupapuro",
+        "Capa urupapuro rw’ubusa urwuzuze intoki. Urupapuro rwujujwe ushobora kurubika nk’ifoto."
+      ]
+    ],
+    "planTitel": "Gutegura, kubara, kureba byose",
+    "plan": [
+      [
+        "zeit",
+        "Kubara igihe",
+        "Itangira, uturuhuko n’irangira ukanze rimwe gusa. Ibara ririmo gukora rikomeza nubwo wafunga porogaramu."
+      ],
+      [
+        "plan",
+        "Gahunda",
+        "Shifuti zawe n’amabara n’incamake. Ukopora iminsi n’ibyumweru byose ubanje kureba, kandi gahunda yuzuza impapuro nshya. Bika icyumweru gisanzwe nk’inyandikorugero uzongere ugikoreshe nyuma."
+      ],
+      [
+        "urlaub",
+        "Konji",
+        "Ikiruhuko ufitiye uburenganzira, iminsi yasigaye mu mwaka ushize n’iminsi isigaye ahantu hamwe. Hakiyongeraho ikiruhuko gisimbura amasaha n’ubwoko bwawe bwite bw’ukutaboneka."
+      ],
+      [
+        "kalender",
+        "Muri kalindari",
+        "Niba ubishaka, shifuti zawe zigaragara no muri kalindari ya telefoni yawe. Iyo uhinduye shifuti, icyanditswe muri kalindari na cyo kirahinduka."
+      ],
+      [
+        "widget",
+        "Ahabanza kuri telefoni",
+        "Wijeti yerekana shifuti yawe ikurikira, amasaha y’iki cyumweru n’asigaye ngo ugere ku masaha ateganyijwe."
+      ],
+      [
+        "versand",
+        "Kohereza vuba",
+        "Uwohererezwa, umutwe n’amagambo birabitswe. Wongera kureba PDF n’uwohererezwa ukemeza buri kohereza ubwawe."
+      ]
+    ],
+    "datenTitel": "Amakuru yawe ari kuri telefoni yawe",
+    "datenText": "Nta konti, nta seriveri dufite, nta matangazo yamamaza cyangwa gukurikiranwa. Ntidushobora kubona ibyo wandika. Ibiva kuri telefoni ni ibyo wowe ubwawe usangije, ucapye cyangwa ubitse gusa.",
+    "datenLink": "Soma politiki y’ibanga",
+    "preisTitel": "9,99 € rimwe gusa, nta fatabuguzi",
+    "frei": "Ubuntu",
+    "freiPunkte": [
+      "Urupapuro rwawe rwa mbere rw’amasaha, rufite imikono na PDF",
+      "Urupapuro rumwe rw’ubusa rwo gucapa",
+      "Gahunda ya shifuti, imibare na kopi yo kubika",
+      "Kureba, guhindura, gusangiza no gusiba ibyo wanditse"
+    ],
+    "voll": "Verisiyo yuzuye",
+    "preis": "9,99 €",
+    "einmalig": "rimwe gusa",
+    "vollPunkte": [
+      "Impapuro z’amasaha uko ushaka kose",
+      "Ahantu h’akazi uko ushaka kose ku cyumweru",
+      "Impapuro z’ubusa zo gucapa uko ushaka kose",
+      "Kwishyura rimwe gusa, nta fatabuguzi"
+    ],
+    "preisFuss": "Igiciro cyo mu Budage. Mu bindi bihugu gishobora kuba ikindi. Iduka rikwereka igiciro nyacyo mbere y’uko ugura.",
+    "mehr": "Ibibazo bikunze kubazwa no kutwandikira"
+  },
+  "support": {
+    "titel": "Ubufasha bwa HourNote",
+    "beschreibung": "Ubufasha bwa HourNote: ibibazo bikunze kubazwa ku kugura, imikoreshereze no kubika, n’aho wadusanga.",
+    "h1": "Ubufasha",
+    "lead": "Hano urahasanga ibisubizo by’ibibazo bikunze kubazwa. Niba icyawe kibura, twandikire.",
+    "rolle": "Uwashinze · Sanus Consult",
+    "motivation": "Nanjye ubwanjye nzi ukuntu birakaza gushingira ku mpapuro zitangwa n’ibigo. Rimwe na rimwe impapuro zabaga zidahari, rimwe na rimwe nkabanza kujya kuzizana. Izo ntege nke nzizi ku giti cyanjye. Ni yo mpamvu nahisemo gukora HourNote.",
+    "email": "Imeyili",
+    "telefon": "Telefoni",
+    "land": "Ubudage",
+    "hinweis": "Niba hari ikosa, bidufasha kumenya ubwoko bw’igikoresho, verisiyo ya sisitemu n’ibisobanuro bigufi by’igihe ribonekera. Ntutwoherereze impapuro z’amasaha zujujwe.",
+    "faqTitel": "Ibibazo bikunze kubazwa",
+    "faq": [
+      [
+        "Kugura n’igiciro",
+        [
+          [
+            "HourNote igura angahe?",
+            "HourNote igura 9,99 € rimwe gusa. Wishyura rimwe ugakoresha verisiyo yuzuye nta kindi kiguzi. Nta fatabuguzi rihari. Mbere yaho ushobora kugerageza porogaramu ku buntu. Iki giciro ni icyo mu Budage. Mu bindi bihugu gishobora kuba ikindi, kandi iduka rikikwereka mbere y’uko ugura."
+          ],
+          [
+            "Ni iki cy’ubuntu?",
+            "Kuvana porogaramu, urupapuro rwawe rwa mbere rw’amasaha n’urupapuro rumwe rw’ubusa rwo gucapa. Urupapuro rwa mbere rw’amasaha rureba icyumweru kimwe ahantu h’akazi hamwe, rufite imikono na PDF."
+          ],
+          [
+            "Ni iki nshobora gukomeza gukoresha ntaguze?",
+            "Ushobora igihe cyose kureba, guhindura, gusangiza, kubika no gusiba ibyo wanditse byose. Gahunda ya shifuti, ikiruhuko, imibare, inzibutso, kalindari na wijeti na byo bikomeza kuba ubuntu. Ukeneye verisiyo yuzuye kuri buri rupapuro rw’amasaha rukurikira, harimo ahantu ha kabiri h’akazi mu cyumweru kimwe, no ku zindi mpapuro z’amasaha z’ubusa zo gucapa."
+          ],
+          [
+            "Mfite telefoni nshya. Ngomba kongera kugura?",
+            "Oya, igihe cyose ukoresha konti imwe mu iduka rimwe. Fungura “Igenamiterere” › “Verisiyo yuzuye” ukande “Garura ibyaguzwe”. Ibyaguzwe ntibishobora kwimurwa hagati ya Apple na Google."
+          ],
+          [
+            "Nsubizwa nte amafaranga yanjye?",
+            "Iduka ni ryo rishinzwe ubuguzi, saba rero gusubizwa amafaranga kuri Apple kuri reportaproblem.apple.com cyangwa muri konti yawe ya Google Play. Niba bidakunze, twandikire."
+          ]
+        ]
+      ],
+      [
+        "Impapuro z’amasaha n’umukono",
+        [
+          [
+            "Aho nkorera hashyiraho umukono hate?",
+            "Ha umuntu telefoni yawe akanya gato. Yandika izina rye agashyiraho umukono n’urutoki. Niba aho ukorera basinya ku rupapuro gusa, capa urupapuro rw’amasaha hanyuma urushyire mu bubiko ukoresheje “Byashyizweho umukono ku rupapuro”."
+          ],
+          [
+            "Ikigo cyanjye kizemera umukono wo kuri telefoni?",
+            "Ni ikigo cyawe kibigena, ibyiza rero ni ukubaza mbere y’akazi kawe ka mbere. Niba gisaba umukono ku rupapuro, ushobora gucapa impapuro zose z’amasaha."
+          ],
+          [
+            "Ndacyashobora guhindura urupapuro rw’amasaha rwashyizweho umukono?",
+            "Yego, ukoresheje “Hindura”. Verisiyo yashyizweho umukono irabikwa. Utangira inshya, impande zombi zigomba kongera gushyiraho umukono. Bityo umukono uhora uhuye n’amasaha ari ku rupapuro."
+          ],
+          [
+            "Porogaramu ifata ite shifuti za nijoro n’uturuhuko?",
+            "Niba irangira riri mbere y’itangira, shifuti irenga saa sita z’ijoro. Ibarwa ku munsi yatangiriyeho. Uturuhuko utwandika nk’igihe tumara cyangwa n’amasaha yatwo, kandi turakurwaho."
+          ],
+          [
+            "Porogaramu ibara amasaha y’ikirenga n’inyongera?",
+            "Yego, ikoresheje imibare wandika ubwawe ivuye mu masezerano yawe cyangwa mu masezerano rusange. Porogaramu nta mibare itanga kandi nta yo igenzura. Ibara amasaha, si amafaranga. Nta na kimwe muri ibi kigaragara muri PDF; incamake ni iyawe gusa."
+          ],
+          [
+            "Nshobora gufotora urupapuro rw’amasaha rwanditseho intoki?",
+            "Yego. Ushyira ifoto ku cyumweru n’ahantu h’akazi bikwiye. Porogaramu ntiyisoma. Andika amasaha ubwawe kugira ngo igiteranyo n’incamake y’ukwezi bibe ukuri."
+          ],
+          [
+            "Nohereza nte impapuro z’amasaha kuri imeyili?",
+            "Muri “Icyumweru” › “Ohereza kuri imeyili”. Hitamo impapuro z’amasaha n’uwohererezwa, kandi mbere yo kohereza ubona ikijya kuri nde. Porogaramu yawe ya imeyili irafunguka; imeyili uyohereza ubwawe. Bika abohererezwa muri “Igenamiterere” › “Abantu”."
+          ],
+          [
+            "Ngomba kongera kwandika byose buri cyumweru?",
+            "Oya. Porogaramu iguha ibitekerezo by’ahantu h’akazi, shifuti n’uturuhuko bisanzwe. Nta cyandikwa utarakanda ku gitekerezo. Shyira akanyenyeri ku byo ukoresha kenshi muri “Abantu”, bizajya bibanza kugaragara ahantu hose uhitamo."
+          ],
+          [
+            "Porogaramu igenewe iyihe mirimo?",
+            "Igenewe umuntu wese ukeneye ko amasaha ye yemezwa ahantu hahindagurika. Hitamo ubwoko bw’akazi kawe muri “Igenamiterere”, imyanya ibikwiriye irafunguka. Ushobora guhindura buri mwanya."
+          ],
+          [
+            "Nshobora kubika icyumweru gisanzwe?",
+            "Yego. Fungura urupapuro rw’amasaha ukande “Bika nk’icyumweru ntangarugero”. Hakopororwa gusa amasaha, uturuhuko n’ahantu h’akazi, nta na rimwe imikono cyangwa inyemezabuguzi. Muri “Gahunda” › “Ibyumweru ntangarugero” wongera kwandika icyumweru. Amasaha abarwa nk’ayakozwe gusa iyo umaze kuyagenzura."
+          ],
+          [
+            "Mbwirwa n’iki ko hari ikibura ku rupapuro rw’amasaha?",
+            "Kanda “Genzura icyumweru” ku rupapuro rw’amasaha. Hagaragaza ibisobanuro bibura, amasaha agongana n’ibitandukanye na gahunda. Ibyo ikigo cyawe gisaba ubyandika muri “Igenamiterere” › “Abantu” ku mukoresha."
+          ]
+        ]
+      ],
+      [
+        "Gahunda ya shifuti no kubara igihe",
+        [
+          [
+            "Gahunda ya shifuti ikora ite?",
+            "Fungura “Gahunda” ku ipaji y’itangiriro wandike shifuti zawe. Ukoresheje “Andukura iminsi” wimura iminsi, ibyumweru cyangwa gahunda yose, inshuro nyinshi niba ubishaka. Porogaramu ikoresha gahunda mu kuzuza impapuro nshya z’amasaha. Niba hari umunsi wagenze ukundi, wuhindure gusa."
+          ],
+          [
+            "Porogaramu ishobora kubara igihe cyanjye cy’akazi ndimo gukora?",
+            "Yego, ukoresheje “Andika igihe” ku ipaji y’itangiriro. Kanda utangiye, ku turuhuko n’urangije. Igihe gikomeza kubarwa nubwo wafunga porogaramu cyangwa ukongera gucana telefoni. Ku musozo ugenzura byose ukabyandika ku rupapuro rw’amasaha."
+          ],
+          [
+            "Nkurikirana nte ikiruhuko cyanjye?",
+            "Fungura “Konji” muri “Gahunda” wandike ikiruhuko ufitiye uburenganzira. Porogaramu ibara igisigaye. Umubare uwusanga mu masezerano yawe; porogaramu nta wo itanga."
+          ],
+          [
+            "Ni nde ubibona iyo nanditse iminsi y’uburwayi?",
+            "Ni wowe wenyine. Iki gisobanuro gitangwa ku bushake kandi ntikigaragara muri PDF, muri wijeti cyangwa muri kalindari."
+          ],
+          [
+            "Shifuti zanjye zijya zite muri kalindari ya telefoni yanjye?",
+            "Bifungure muri “Igenamiterere” › “Kalindari ya telefoni yawe” uhitemo kalindari. Iyo uhinduye shifuti muri porogaramu, icyanditswe muri kalindari na cyo kirahinduka. Ibihinduwe muri kalindari ntibigaruka muri porogaramu. Niba kalindari yawe ihuzwa na konti, urugero ya Apple cyangwa Google, shifuti zigaragara no kuri yo."
+          ],
+          [
+            "Hari wijeti ihari?",
+            "Yego, ya iPhone na Android. Kanda ugumishe ahabanza kuri telefoni uhitemo HourNote mu mawijeti. Yerekana shifuti yawe ikurikira n’amasaha y’icyumweru. Umuntu wese ureba ahabanza kuri telefoni yawe na we ashobora kubibona. Ahantu h’akazi hagaragara muri wijeti gusa iyo ubifunguye."
+          ],
+          [
+            "Nshobora kubona amasaha yanjye nk’imbonerahamwe?",
+            "Yego. Fungura “Imibare” ukande “Sangiza nk’imbonerahamwe”. Imbonerahamwe ifunguka muri porogaramu nka Excel na Numbers kandi irimo shifuti zose."
+          ]
+        ]
+      ],
+      [
+        "Amakuru no kubika",
+        [
+          [
+            "Amakuru yanjye aguma kuri telefoni yanjye?",
+            "Yego. Ibyo wandika bibikwa kuri telefoni yawe kandi ntibitwoherezwa. Nta konti ihari kandi nta seriveri dufite, bityo ntidushobora kubibona. Hasohoka gusa ibyo wowe ubwawe usangije, ucapye cyangwa ubitse. Niba telefoni yawe ikoresha kopi y’igikoresho ya Apple cyangwa Google, ibyo wandika bishobora kuba biyirimo."
+          ],
+          [
+            "Nshobora gufunga porogaramu?",
+            "Yego. Muri “Igenamiterere”, fungura Face ID, Touch ID, igikumwe cyangwa kode y’igikoresho cyawe. Porogaramu irabisaba iyo uyifunguye na nyuma y’akanya."
+          ],
+          [
+            "Mbika nte impapuro zanjye z’amasaha?",
+            "Kanda “Bika kopi y’amakuru” muri “Igenamiterere” ubike fayili ahantu wizeye. Fayili ntirinzwe kandi irimo n’imikono n’amafoto. Irindwa gusa iyo ushyizeho ijambo ry’ibanga mu gihe cyo kuyibika."
+          ],
+          [
+            "Nimukira nte kuri telefoni nshya?",
+            "Bika amakuru yawe ku gikoresho cya kera, wimurire fayili ku gishya ukande “Garura kopi yo kubika” muri “Igenamiterere” aho. Niba ufite verisiyo yuzuye, banza ugarurireyo ibyo waguze. Bitabaye ibyo hagaruka gusa urupapuro rw’amasaha rw’ubuntu."
+          ],
+          [
+            "Bigenda bite iyo nsibye porogaramu?",
+            "Ibyo wanditse na byo bisibwa ku gikoresho. Banza ukore kopi yo kubika."
+          ]
+        ]
+      ],
+      [
+        "Ibikoresho n’indimi",
+        [
+          [
+            "HourNote ikora ku bihe bikoresho?",
+            "Kuri iPhone na iPad bifite verisiyo ya 16 ya sisitemu cyangwa iyisumbuye, no ku bikoresho bya Android bifite Android 8 cyangwa iyisumbuye."
+          ],
+          [
+            "Nshobora kongera ingano y’inyuguti?",
+            "Yego, mu igenamiterere ry’igikoresho cyawe, ahajyanye n’ekara cyangwa koroshya imikoreshereze. Porogaramu ikurikiza iyo ngano."
+          ],
+          [
+            "Nta nzibutso mbona. Kubera iki?",
+            "Zifungure muri “Igenamiterere” › “Inzibutso” kandi wemere imenyesha rya porogaramu mu igenamiterere ry’igikoresho cyawe. Uburyo bwo kuzigama bateri bushobora kuzitinza."
+          ],
+          [
+            "HourNote iboneka mu zihe ndimi?",
+            "Mu ndimi 98, ari na zo ziri kuri uru rubuga. Ururimi rwa PDF uruhitamo utitaye ku rurimi rwa porogaramu."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Porogaramu igenewe iyihe mirimo?",
+      "Igenewe umuntu wese ukeneye ko amasaha ye yemezwa ahantu hahindagurika. Hitamo ubwoko bw’akazi kawe muri “Igenamiterere”, imyanya ibikwiriye irafunguka. Ushobora guhindura buri mwanya."
+    ],
+    "krank": [
+      "Ni nde ubibona iyo nanditse iminsi y’uburwayi?",
+      "Ni wowe wenyine. Iki gisobanuro gitangwa ku bushake kandi ntikigaragara muri PDF, muri wijeti cyangwa muri kalindari."
+    ],
+    "widgetOrt": "Ahantu h’akazi hagaragara muri wijeti gusa iyo ubifunguye."
+  },
+  "datenschutz": {
+    "titel": "Politiki y’ibanga ya HourNote",
+    "beschreibung": "Politiki y’ibanga ya porogaramu ya HourNote n’iy’uru rubuga.",
+    "h1": "Politiki y’ibanga",
+    "lead": "Ikurikizwa kuri porogaramu ya HourNote no kuri uru rubuga."
+  },
+  "impressum": {
+    "titel": "Itangazo ry’amategeko rya HourNote",
+    "beschreibung": "Itangazo ry’amategeko rya porogaramu ya HourNote n’iry’uru rubuga.",
+    "h1": "Itangazo ry’amategeko",
+    "lead": "Rikurikizwa kuri porogaramu ya HourNote no kuri uru rubuga."
+  },
+  "agb": {
+    "titel": "HourNote: Amategeko n’amabwiriza",
+    "beschreibung": "HourNote: Gukoresha ku buntu na verisiyo yuzuye, Kugura no kwishyura, Amabwiriza yo kwisubiraho ku masezerano, Urugero rw’ifishi yo kwisubiraho.",
+    "h1": "Amategeko n’amabwiriza"
+  },
+  "webDatenschutz": {
+    "titel": "Uru rubuga",
+    "absaetze": [
+      "Uru rubuga ruri kuri GitHub Pages, serivisi ya GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Iyo ufunguye ipaji, GitHub itunganya mu byanditswe bya seriveri amakuru akenewe mu buryo bwa tekiniki, harimo aderesi yawe ya IP, igihe, ipaji yafunguwe, mucukumbuzi na sisitemu.",
+      "Ibi birakenewe kugira ngo urubuga ruboneke kandi rube rwizewe. Ishingiro mu mategeko ni inyungu zacu zemewe kuri ibyo (Art. 6 (1) (f) GDPR). Nta bubasha dufite ku ngano cyangwa igihe by’ibyo byanditswe. Amakuru ashobora koherezwa muri USA. Ibindi biri muri politiki y’ibanga ya GitHub (docs.github.com/site-policy).",
+      "Uru rubuga nta cookie rushyiraho, ntirubara abarusura kandi nta nyuguti, amashusho cyangwa kode by’abandi batanga serivisi rukurura. Amabwiriza y’urundi rubuga akurikizwa gusa iyo ukanze ihuza rijya ku ipaji yo hanze."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Amahuza",
+    "absaetze": [
+      "Uru rubuga rurimo amahuza ajya ku mapaji y’abandi batanga serivisi. Ni bo bashinzwe ibiri kuri ayo mapaji. Ubwo amahuza yashyirwagaho, nta guhonyora amategeko kwagaragaraga. Nitubimenya, tuzakuraho iryo huza."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ipaji ntiyabonetse",
+    "text": "Iyi paji ntiriho cyangwa ntikiriho.",
+    "link": "Jya ku ipaji y’itangiriro"
+  },
+  "storeApple": "Vana HourNote kuri App Store",
+  "storeGoogle": "Vana HourNote kuri Google Play"
+}

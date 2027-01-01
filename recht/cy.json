@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Gwybodaeth yn unol â § 5 DDG (Deddf Gwasanaethau Digidol yr Almaen)",
+      "absaetze": [
+        "{firma}\nPerchennog: {inhaber}\n{strasse}\n{ort}\nYr Almaen"
+      ]
+    },
+    {
+      "titel": "Cyswllt",
+      "absaetze": [
+        "Ffôn: {telefon}\nE-bost: {email}"
+      ]
+    },
+    {
+      "titel": "TAW",
+      "absaetze": [
+        "Rhif adnabod TAW yn unol â § 27 a o Ddeddf TAW yr Almaen: {ustId}"
+      ]
+    },
+    {
+      "titel": "Yn gyfrifol am y cynnwys yn unol â § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Datrys anghydfodau defnyddwyr",
+      "absaetze": [
+        "Nid oes rhaid i ni gymryd rhan mewn gweithdrefnau datrys anghydfodau gerbron bwrdd cymrodeddu defnyddwyr ac nid ydym yn barod i wneud hynny."
+      ]
+    },
+    {
+      "titel": "Atebolrwydd am gynnwys",
+      "absaetze": [
+        "Crëwyd cynnwys yr ap hwn yn ofalus. Fodd bynnag, ni allwn warantu ei fod yn gywir, yn gyflawn nac yn gyfredol.",
+        "Mae {app} yn eich helpu i gofnodi ac adio oriau gwaith. Nid yw’r ap yn disodli cyngor cyfreithiol na threth. Gwiriwch eich cofnodion cyn i chi lofnodi taflen amser neu ei throsglwyddo."
+      ]
+    },
+    {
+      "titel": "Hawlfraint",
+      "absaetze": [
+        "Mae testunau, delweddau a chod rhaglen yr ap hwn wedi’u diogelu gan gyfraith hawlfraint yr Almaen. Mae eu copïo, eu golygu a’u dosbarthu y tu hwnt i derfynau cyfraith hawlfraint yn gofyn am gydsyniad ysgrifenedig y darparwr. Chi sydd biau eich taflenni amser eich hun a chewch eu defnyddio fel y mynnwch."
+      ]
+    },
+    {
+      "titel": "Diweddarwyd ddiwethaf",
+      "absaetze": [
+        "Rhagfyr 2026. Os yw’r fersiynau iaith yn wahanol, y fersiwn Almaeneg sy’n berthnasol oni bai bod cyfraith orfodol yn dweud fel arall."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Yn gryno",
+      "absaetze": [
+        "Mae {app} yn storio eich taflenni amser ar eich dyfais. Nid oes cyfrif ac nid ydym yn rhedeg gweinydd ar gyfer yr ap. Ni allwn weld eich cofnodion.",
+        "Dim ond yr hyn rydych yn ei rannu, ei argraffu neu’n gwneud copi wrth gefn ohono eich hun a drosglwyddir. Nid yw’r ap yn cynnwys hysbysebion na dadansoddeg."
+      ]
+    },
+    {
+      "titel": "Rheolydd",
+      "absaetze": [
+        "{firma}\nPerchennog: {inhaber}\n{strasse}\n{ort}\nYr Almaen\nFfôn: {telefon}\nE-bost: {email}",
+        "Ni sy’n gyfrifol am y prosesu rydym yn ei wneud ein hunain, er enghraifft pan fyddwch yn anfon e-bost atom. Yn eich dwylo chi’n unig y mae’r cofnodion yn yr ap."
+      ]
+    },
+    {
+      "titel": "Pa ddata sydd yn yr ap",
+      "absaetze": [
+        "Dim ond yr hyn rydych yn ei roi y mae’r ap yn ei storio. Mae pob manylyn yn wirfoddol. Ar gyfer taflen amser mae angen o leiaf enw, gweithle ac oriau gwaith arnoch.",
+        "Proffil: enw, teitl swydd, cwmni, rhif ffôn, rhif staff a phlât rhif y cerbyd.",
+        "Gweithleoedd: enw, cyfeiriad, rhif ffôn, adran neu ganolfan gost, cyswllt a swydd y cyswllt, cylchfa amser a phellter.",
+        "Taflenni amser: dyddiad, dechrau, diwedd ac egwyliau, enw’r shifft, nodiadau a’r meysydd rydych yn eu troi ymlaen, megis pellter teithio, amser teithio, amser ar alwad, tasg, gwaith a wnaed a deunyddiau.",
+        "Rota shifftiau a gwyliau: shifftiau wedi’u cynllunio gydag amseroedd a gweithle, diwrnodau i ffwrdd, gwyliau, amser i ffwrdd yn lle goramser, eich mathau eich hun o absenoldeb, eich hawl gwyliau a’ch nodiadau arnynt. Mae hyn hefyd yn cynnwys templedi wythnos a gadwyd.",
+        "Diwrnodau salwch dim ond os ydych yn eu rhoi. Manylion am eich iechyd yw’r rhain. Dim ond ar gyfer eich trosolwg eich hun y maent ac nid ydynt yn ymddangos yn y PDF, yn y teclyn, mewn hysbysiadau nac yng nghalendr eich ffôn.",
+        "Cysylltiadau: enw, rôl, rhif ffôn a chyfeiriad e-bost cyflogwyr, cysylltiadau a derbynwyr, ynghyd ag adrannau a dyddiadau cau cyflwyno. Ar gyfer cyflogwyr, hefyd eich rhif personél, adran, swydd a pha fanylion y maent yn eu mynnu ar y daflen amser.",
+        "Cofnodi amser ac anfon: dechrau ac egwyliau recordiad sy’n rhedeg, a phryd yr anfonoch ba daflen amser i ba gyfeiriad.",
+        "Treuliau a lluniau: dyddiad, diben, swm ac arian cyfred traul, lluniau o dderbynebau, o’ch gwaith ac o daflenni amser papur, a’ch capsiynau.",
+        "Tîm: enwau ac oriau gwaith y bobl rydych yn eu rhoi ar daflen amser a rennir.",
+        "Manylion contract: oriau contract, tâl ychwanegol a gwyliau cyhoeddus, os ydych yn eu rhoi. Dim ond i gyfrifo eich trosolwg eich hun y mae’r ap yn eu defnyddio. Nid ydynt yn ymddangos yn y PDF.",
+        "Llofnodion gydag enw, rôl a dyddiad.",
+        "Trosolwg misol: yr oriau rydych yn eu rhoi o’ch slip cyflog.",
+        "Gosodiadau: er enghraifft iaith, golwg, diwydiant, shifftiau ac amser y nodiadau atgoffa."
+      ]
+    },
+    {
+      "titel": "Storio ar eich dyfais",
+      "absaetze": [
+        "Cedwir pob cofnod yn storfa warchodedig yr ap ar eich dyfais. Nid yw’r ap yn eu hanfon atom ni nac at drydydd partïon. Mae’n gweithio heb y rhyngrwyd; dim ond prynu sydd angen cysylltiad.",
+        "Mae mynediad i’r storfa hon yn angenrheidiol er mwyn i’r ap wneud yr hyn rydych yn ei ofyn ganddo (§ 25 (2) rhif 2 TDDDG).",
+        "Os ydych yn defnyddio copi wrth gefn dyfais eich system weithredu, megis copi wrth gefn iCloud Apple neu’r copi wrth gefn yn eich cyfrif Google, gall data’r ap fod wedi’i gynnwys fel data apiau eraill. Rydych yn penderfynu yng ngosodiadau eich dyfais a yw’r copi wrth gefn hwn yn rhedeg. Telerau Apple neu Google sy’n berthnasol. Nid oes gennym fynediad iddo.",
+        "Nid oes gan yr ap ei gyfrinair ei hun. Diogelwch eich dyfais â chlo sgrin."
+      ]
+    },
+    {
+      "titel": "Llofnodion",
+      "absaetze": [
+        "Caiff llofnodion eu storio fel llinellau wedi’u lluniadu er mwyn iddynt ymddangos ar y daflen amser. Nid yw’r ap yn cofnodi pwysau na chyflymder. Nid yw’n cymharu llofnodion nac yn adnabod neb drwyddynt.",
+        "Mae pob llofnod yn perthyn i un daflen amser yn unig. Nid yw’r ap yn ei gynnig ar gyfer unrhyw un arall."
+      ]
+    },
+    {
+      "titel": "Camera a lluniau",
+      "absaetze": [
+        "Dim ond os tynnwch neu os dewiswch lun eich hun y mae’n dod i mewn i’r ap. Ar gyfer hyn mae’r ap yn agor camera neu ddewisydd lluniau eich dyfais. Nid yw’n chwilio drwy eich lluniau a dim ond y llun a ddewiswch y mae’n ei weld.",
+        "Cyn cadw, mae’r ap yn lleihau maint y llun ac yn ei greu o’r newydd. Caiff y lleoliad a manylion ychwanegol eraill a ychwanegwyd gan y camera eu gollwng. Nid yw’r ap yn darllen dim o’r llun, gan gynnwys amseroedd na symiau, ac nid yw’n adnabod pobl.",
+        "Cedwir y lluniau yn storfa’r ap. Os dilëwch lun, traul neu’r daflen amser, mae’r ap hefyd yn dileu’r llun sy’n perthyn iddo. Nid yw’n effeithio ar y gwreiddiol yn eich llyfrgell luniau."
+      ]
+    },
+    {
+      "titel": "Manylion am bobl eraill",
+      "absaetze": [
+        "Gall taflen amser gynnwys manylion am eraill, megis enw, rôl a llofnod y person sy’n cadarnhau eich oriau. Rhowch yr hyn sydd ei angen ar y daflen amser yn unig. Chi sy’n gyfrifol am y manylion hyn, ac ar gyfer defnydd proffesiynol o bosibl eich cwmni hefyd.",
+        "Cadwch y cysylltiadau sydd eu hangen arnoch ar gyfer eich taflenni amser yn unig, cyfeiriadau busnes yn ddelfrydol.",
+        "Os ydych yn cadw taflen amser ar gyfer tîm, mae’n cynnwys enwau ac oriau gwaith eich cydweithwyr. Gwiriwch gyda’ch cwmni ymlaen llaw y cewch wneud hyn, a throsglwyddwch y daflen amser i’r rhai y mae wedi’i bwriadu ar eu cyfer yn unig.",
+        "Peidiwch â thynnu lluniau o neb heb eu cydsyniad nac o unrhyw beth cyfrinachol, megis dogfennau cwsmeriaid neu ardaloedd lle gwaherddir tynnu lluniau.",
+        "Peidiwch â rhoi manylion am gleifion, preswylwyr neu gwsmeriaid nad ydynt yn perthyn ar daflen amser."
+      ]
+    },
+    {
+      "titel": "Pan fyddwch yn rhannu, argraffu neu wneud copi wrth gefn",
+      "absaetze": [
+        "Pan fyddwch yn rhannu, mae’r ap yn trosglwyddo’r PDF gorffenedig i’r ap a ddewiswch, er enghraifft ap e-bost neu WhatsApp. Pan fyddwch yn argraffu, mae’n mynd i wasanaeth argraffu eich dyfais. O hynny ymlaen, telerau’r darparwr hwnnw a’r derbynnydd sy’n berthnasol.",
+        "Pan fyddwch yn anfon drwy e-bost, mae’r ap yn agor eich rhaglen e-bost gyda derbynnydd, pwnc, testun a PDF. Rhaid i chi ei anfon eich hun. Nid oes gan yr ap fynediad i’ch blwch post ac nid yw’n darllen unrhyw e-byst.",
+        "Nid yw’r copi ar gyfer y gweithle yn cynnwys pellter teithio, amser i ffwrdd o gartref, rhif staff, plât rhif, treuliau na lluniau. Mae’r copi ar gyfer eich cwmni yn eu cynnwys. Os oes tîm ar y daflen amser, mae’r ddau gopi’n cynnwys enwau ac oriau gwaith y tîm.",
+        "Mae “Gwneud copi wrth gefn” yn creu ffeil gyda phob cofnod, llofnod a llun. Nid yw wedi’i hamgryptio. Cadwch hi mewn lle rydych yn ymddiried ynddo. Dim ond os gosodwch gyfrinair wrth wneud y copi wrth gefn y mae wedi’i diogelu.",
+        "Mae “Allforio oriau i {lohnApp}” yn creu ffeil ar gyfer ein ap i wirio cyflog. Ar gyfer pob shifft mae’n cynnwys y dyddiad, amseroedd, egwyliau, enw’r shifft, gweithle, cylchfa amser a chwmni, ynghyd â dynodydd o nodau diystyr y mae’r ap arall yn adnabod y shifft drwyddo. Nid yw eich enw, llofnodion, lluniau, nodiadau na manylion tîm wedi’u cynnwys. Nid yw’r ffeil hon wedi’i hamgryptio chwaith. Chi sy’n penderfynu i ble mae’n mynd."
+      ]
+    },
+    {
+      "titel": "Caniatadau a hysbysiadau",
+      "absaetze": [
+        "Dim ond pan fyddwch yn troi nodyn atgoffa ymlaen y mae’r ap yn gofyn am ganiatâd i anfon hysbysiadau. Mae eich dyfais yn amserlennu’r nodiadau atgoffa ei hun, heb weinydd. Gall yr hysbysiad ddangos y shifft, yr amser, y gweithle a’r cyflogwr. Yn dibynnu ar osodiadau eich dyfais mae hyn i’w weld ar y sgrin glo.",
+        "Dim ond pan fyddwch yn ychwanegu llun y mae’r ap yn defnyddio’r camera a’r lluniau. Yn dibynnu ar eich dyfais, gofynnir i chi am ganiatâd i ddefnyddio’r camera. Nid yw’r ap yn cyrchu eich lleoliad, eich meicroffon na llyfr cyfeiriadau eich dyfais.",
+        "Os trowch hyn ymlaen, dim ond gyda Face ID, Touch ID, ôl bys neu god pas eich dyfais y mae’r ap yn agor. Y system weithredu sy’n cyflawni’r gwiriad. Dim ond a lwyddodd y gwiriad y mae’r ap yn ei ddysgu ac nid yw’n derbyn unrhyw ddata wyneb nac ôl bys.",
+        "Calendr: dim ond os trowch hyn ymlaen y mae’r ap yn gofyn am fynediad i’ch calendr. Mae’n rhoi eich shifftiau yno ac yn newid neu’n dileu dim ond digwyddiadau a greodd ei hun. Dim ond os dewiswch hynny yr ychwanegir gweithle a gwyliau. Nid yw’n gwerthuso digwyddiadau eraill nac yn eu hanfon i unman. Os yw’r calendr yn perthyn i gyfrif, er enghraifft gydag Apple, Google neu eich cwmni, mae eich dyfais yn trosglwyddo’r shifftiau yno hefyd. Yna gall unrhyw un sy’n gallu gweld y calendr hwnnw eu gweld hefyd.",
+        "Teclyn: os rhowch ef ar eich sgrin gartref, mae eich shifft nesaf, oriau’r wythnos a recordiad amser sy’n rhedeg i’w gweld yn agored yno, hyd yn oed pan fydd yr ap wedi’i gloi. Dim ond os trowch hyn ymlaen y mae’n dangos y gweithle."
+      ]
+    },
+    {
+      "titel": "Dim hysbysebion, dim olrhain",
+      "absaetze": [
+        "Nid yw’r ap yn cynnwys hysbysebion, dadansoddeg na dynodwyr y gellid eu defnyddio i’ch adnabod. Nid ydym yn creu proffiliau nac yn gwneud penderfyniadau awtomataidd."
+      ]
+    },
+    {
+      "titel": "App Store a Google Play",
+      "absaetze": [
+        "Rydych yn cael yr ap o App Store Apple neu o Google Play. Pan fyddwch yn lawrlwytho, yn talu ac yn diweddaru, mae gweithredwr y siop yn prosesu data megis eich cyfrif cwsmer, manylion talu ac amser. Y gweithredwr sy’n gyfrifol am hyn. Polisïau preifatrwydd Apple (apple.com/legal/privacy) a Google (policies.google.com/privacy) sy’n berthnasol.",
+        "Mae’r gweithredwyr yn rhoi adroddiadau gwerthu i ni, a gallwn weld manylion archebion unigol megis rhif archeb, amser, swm a gwlad, er enghraifft i ymdrin ag ad-daliad. Nid ydym yn derbyn manylion talu megis rhifau cyfrif neu gerdyn. Y seiliau cyfreithiol yw Erthygl 6(1)(b) GDPR (contract) ac (c) GDPR (rhwymedigaethau treth).",
+        "Os ydych wedi caniatáu i’ch dyfais rannu data diagnostig gyda datblygwyr apiau, mae Apple a Google yn rhoi adroddiadau am chwalfeydd i ni. Maent yn cynnwys manylion technegol megis model y ddyfais a fersiwn y system weithredu, ond dim taflenni amser. Y sail gyfreithiol yw ein buddiant dilys mewn ap sy’n gweithio’n iawn (Erthygl 6(1)(f) GDPR). Gallwch ddiffodd hyn yng ngosodiadau eich dyfais unrhyw bryd.",
+        "Os ydych yn rhoi sgôr i’r ap, rydych yn cyflwyno eich adolygiad i Apple neu Google. Gall y ffenestr ar gyfer hyn ymddangos ohoni ei hun unwaith, pan fyddwch yn agor yr archif yn ddiweddarach. Gallwch ddiffodd hyn yn y gosodiadau. Nid yw’r ap yn cael gwybod a wnaethoch ei gwblhau. Gallwn ddarllen ac ateb adolygiadau cyhoeddedig fel pawb arall."
+      ]
+    },
+    {
+      "titel": "Prynu yn yr ap",
+      "absaetze": [
+        "Mae’r daflen amser gyntaf yn yr ap ac un daflen amser wag i’w hargraffu am ddim. Rydych yn prynu’r fersiwn llawn drwy’r App Store neu Google Play. Mae’r ap yn gofyn yno am y pris ac a ydych wedi prynu’r fersiwn llawn. Mae’r cais hwn yn rhedeg rhwng eich dyfais ac Apple neu Google, nid drwy weinydd i ni. Ni throsglwyddir eich taflenni amser.",
+        "Ar eich dyfais, mae’r ap yn cofio a yw’r fersiwn llawn wedi’i phrynu ac a yw’r daflen amser am ddim a’r daflen amser wag am ddim wedi’u defnyddio. Cedwir hyn hyd yn oed os ydych yn dileu’r holl ddata, rhag i’ch pryniant gael ei golli. Mae’r nodyn am y pryniant yn diflannu pan fyddwch yn tynnu’r ap. Mae’r nodyn bod y taflenni amser am ddim wedi’u defnyddio yn aros ar y ddyfais hyd yn oed os ydych yn tynnu’r ap: yn y Keychain ar iPhone, gyda gwasanaethau Google Play ar Android. Fel arall byddent am ddim eto ar ôl pob ailosodiad. Nid yw’r nodyn hwn yn cynnwys unrhyw wybodaeth amdanoch chi, ac nid ydym yn ei dderbyn. Mae’r mynediad hwn yn angenrheidiol er mwyn i’r ap wneud yr hyn rydych am iddo ei wneud (§ 25 (2) rhif 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Pan fyddwch yn ysgrifennu atom",
+      "absaetze": [
+        "Os ydych yn anfon e-bost atom, rydym yn prosesu eich cyfeiriad a’r cynnwys er mwyn ateb. Y sail gyfreithiol yw Erthygl 6(1)(b) GDPR os yw’n ymwneud â’ch pryniant, fel arall Erthygl 6(1)(f) GDPR. Ein buddiant dilys yw ateb ymholiadau a gwella’r ap.",
+        "Os ydych yn agor yr e-bost o’r ap, mae fersiwn yr ap, model y ddyfais, y system weithredu a’r iaith eisoes wedi’u llenwi. Os ydych yn canslo pryniant, mae’n cynnwys eich enw yn lle hynny ac, os rhowch ef, rhif yr archeb. Rydych yn gweld popeth ymlaen llaw ac yn anfon yr e-bost eich hun.",
+        "Google (Gmail) sy’n lletya ein blwch post. Gall data gael ei drosglwyddo i UDA. Mae’r manylion ym mholisi preifatrwydd Google (policies.google.com/privacy).",
+        "Rydym yn dileu negeseuon cyn gynted ag nad oes eu hangen arnom mwyach ac nad oes cyfnod cadw statudol yn berthnasol. Peidiwch ag anfon taflenni amser wedi’u llenwi atom."
+      ]
+    },
+    {
+      "titel": "Pa mor hir y cedwir y data",
+      "absaetze": [
+        "Mae eich cofnodion yn aros ar y ddyfais nes i chi eu dileu. Gallwch ddileu taflenni amser, gweithleoedd a shifftiau unigol, neu’r holl ddata ar unwaith o dan “Gosodiadau”. Os ydych yn tynnu’r ap, dilëir ei ddata o’r ddyfais hefyd. Dim ond y nodyn am y taflenni amser am ddim sy’n aros, gweler “Prynu yn yr ap”.",
+        "Nid yw hyn yn effeithio ar gopïau a wnaethoch yn gynharach: PDFs a rannwyd, e-byst a anfonwyd, ffeiliau wrth gefn a chopïau wrth gefn dyfais. Mae’r ap yn dileu shifftiau o galendr eich ffôn pan fyddwch yn diffodd y calendr yn yr ap neu’n dileu’r holl ddata. Os ydych yn tynnu’r ap yn unig, maent yn aros yn y calendr."
+      ]
+    },
+    {
+      "titel": "Eich hawliau",
+      "absaetze": [
+        "Mae gennych hawl i gael mynediad (Erthygl 15 GDPR), cywiro (Erthygl 16), dileu (Erthygl 17), cyfyngu ar brosesu (Erthygl 18) a chludadwyedd data (Erthygl 20).",
+        "Rydych yn arfer yr hawliau hyn ar gyfer y cofnodion yn yr ap yn uniongyrchol eich hun: rydych yn eu gweld, yn eu newid, yn gwneud copi wrth gefn ohonynt ac yn eu dileu ar eich dyfais. Ni allwn helpu gyda hyn oherwydd nad ydynt gennym. Ar gyfer popeth arall, mae neges anffurfiol at {email} yn ddigon."
+      ]
+    },
+    {
+      "titel": "Hawl i wrthwynebu",
+      "absaetze": [
+        "Os ydym yn prosesu data ar sail buddiant dilys (Erthygl 6(1)(f) GDPR), gallwch wrthwynebu unrhyw bryd ar sail eich sefyllfa benodol (Erthygl 21 GDPR). Mae neges anffurfiol at {email} yn ddigon."
+      ]
+    },
+    {
+      "titel": "Hawl i gwyno",
+      "absaetze": [
+        "Gallwch gwyno i awdurdod diogelu data, er enghraifft lle rydych yn byw neu’n gweithio. Yr awdurdod sy’n gyfrifol amdanom ni yw Comisiynydd Gwladol Diogelu Data a Rhyddid Gwybodaeth Rheinland-Pfalz, yr Almaen."
+      ]
+    },
+    {
+      "titel": "Newidiadau",
+      "absaetze": [
+        "Rydym yn diweddaru’r polisi hwn pan fydd yr ap neu’r gyfraith yn newid. Byddwch bob amser yn dod o hyd i’r fersiwn gyfredol yma yn yr ap.",
+        "Diweddarwyd ddiwethaf: Rhagfyr 2026. Os yw’r fersiynau iaith yn wahanol, y fersiwn Almaeneg sy’n berthnasol oni bai bod cyfraith orfodol yn dweud fel arall."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Cwmpas a darparwr",
+      "absaetze": [
+        "Mae’r telerau hyn yn berthnasol i’r ap {app} ac i brynu’r fersiwn llawn. Y darparwr yw:",
+        "{firma}\nPerchennog: {inhaber}\n{strasse}\n{ort}\nYr Almaen\nFfôn: {telefon}\nE-bost: {email}",
+        "Rydych yn lawrlwytho’r ap o App Store Apple neu o Google Play. Mae telerau’r siop ei hun hefyd yn berthnasol, ac ar gyfer yr App Store gytundeb trwydded safonol Apple ar gyfer apiau. Nid effeithir ar eich hawliau statudol fel defnyddiwr mewn unrhyw achos."
+      ]
+    },
+    {
+      "titel": "Beth mae’r ap yn ei wneud",
+      "absaetze": [
+        "Gyda {app} rydych yn cofnodi oriau gwaith, yn cael cadarnhad ohonynt ac yn eu trosglwyddo fel PDF. Mae’r ap yn cyfrifo gyda’r hyn rydych yn ei roi. Gwiriwch eich manylion cyn i chi lofnodi neu drosglwyddo taflen amser.",
+        "Mae eich cwmni a’ch gweithle yn penderfynu drostynt eu hunain a ydynt yn derbyn llofnod ar ffôn. Nid yw’r ap yn disodli cyngor cyfreithiol na threth."
+      ]
+    },
+    {
+      "titel": "Defnydd am ddim a’r fersiwn llawn",
+      "absaetze": [
+        "Mae un daflen amser, sef un wythnos mewn un gweithle, ac un ddalen wag i’w hargraffu am ddim. Gallwch bob amser weld, newid, rhannu, gwneud copi wrth gefn a dileu’r hyn rydych wedi’i gofnodi.",
+        "Pryniant untro yw’r fersiwn llawn, nid tanysgrifiad. Mae’n eich galluogi i greu unrhyw nifer o daflenni amser ac argraffu unrhyw nifer o ddalennau gwag. Mae’n berthnasol i’r cyfrif siop y prynoch hi ag ef. Ni ellir ei throsglwyddo rhwng Apple a Google."
+      ]
+    },
+    {
+      "titel": "Prynu a thalu",
+      "absaetze": [
+        "Mae’r siop yn dangos y pris i chi gan gynnwys trethi cyn i chi brynu. Daw’r contract i fod pan fyddwch yn cadarnhau’r pryniant yn y siop a’r siop yn ei dderbyn. Rydych yn talu drwy eich cyfrif siop ac yn derbyn y dderbynneb oddi yno hefyd.",
+        "Yn yr App Store, mae Apple yn gweithredu fel asiant ar gyfer y gwerthiant. Os ydych yn prynu ar Google Play yn yr Ardal Economaidd Ewropeaidd, mae telerau Google yn nodi eich bod yn ymrwymo i’r contract prynu gyda Google Commerce Limited.",
+        "Caiff y fersiwn llawn ei datgloi yn syth ar ôl prynu."
+      ]
+    },
+    {
+      "titel": "Cyfarwyddiadau ar ganslo’r contract",
+      "absaetze": [
+        "Hawl i ganslo",
+        "Mae gennych hawl i ganslo’r contract hwn o fewn 14 diwrnod heb roi unrhyw reswm. Daw’r cyfnod canslo i ben 14 diwrnod ar ôl y diwrnod y daeth y contract i fod.",
+        "I arfer yr hawl i ganslo, rhaid i chi roi gwybod i ni ({firma}, {inhaber}, {strasse}, {ort}, yr Almaen, ffôn: {telefon}, e-bost: {email}) am eich penderfyniad i ganslo’r contract hwn drwy ddatganiad clir (e.e. llythyr a anfonir drwy’r post neu e-bost). Cewch ddefnyddio’r ffurflen ganslo enghreifftiol sydd ynghlwm, ond nid yw’n orfodol.",
+        "Gallwch hefyd arfer eich hawl i ganslo ar-lein yn yr ap o dan “{einstellungen}” › “{widerruf}”. Os ydych yn defnyddio’r swyddogaeth ar-lein hon, byddwn yn anfon atoch yn ddi-oed, ar gyfrwng parhaol (e.e. drwy e-bost), gydnabyddiaeth o’i dderbyn gan gynnwys cynnwys y datganiad canslo a dyddiad ac amser ei dderbyn.",
+        "I gwrdd â’r dyddiad cau ar gyfer canslo, mae’n ddigon i chi anfon eich neges am arfer yr hawl i ganslo cyn i’r cyfnod canslo ddod i ben.",
+        "Effeithiau canslo",
+        "Os ydych yn canslo’r contract hwn, byddwn yn ad-dalu i chi’r holl daliadau a dderbyniwyd gennych, heb oedi gormodol a beth bynnag ddim hwyrach na 14 diwrnod o’r diwrnod y cawn wybod am eich penderfyniad i ganslo’r contract hwn. Byddwn yn gwneud yr ad-daliad gan ddefnyddio’r un dull talu ag a ddefnyddiwyd gennych ar gyfer y trafodyn gwreiddiol, oni bai eich bod wedi cytuno’n benodol fel arall; beth bynnag, ni chodir unrhyw ffioedd arnoch o ganlyniad i’r ad-daliad."
+      ]
+    },
+    {
+      "titel": "Canslo gydag Apple a Google",
+      "absaetze": [
+        "Talwyd drwy’r siop, felly drwyddi hi y mae’r ad-daliad yn rhedeg hefyd. Mae’n gyflymaf os ydych hefyd yn gofyn am yr ad-daliad yno: gydag Apple yn reportaproblem.apple.com, gyda Google yn eich cyfrif Google Play. Os nad yw hynny’n gweithio, ysgrifennwch atom a byddwn yn gofalu amdano."
+      ]
+    },
+    {
+      "titel": "Ffurflen ganslo enghreifftiol",
+      "absaetze": [
+        "Llenwch a dychwelwch y ffurflen hon dim ond os ydych am ganslo’r contract.",
+        "At {firma}, {inhaber}, {strasse}, {ort}, yr Almaen, e-bost: {email}\nRwyf i/Rydym ni (*) drwy hyn yn rhoi rhybudd fy mod/ein bod (*) yn canslo fy/ein (*) contract ar gyfer gwerthu’r nwyddau canlynol (*)/ar gyfer darparu’r gwasanaeth canlynol (*)\nArchebwyd ar (*)/derbyniwyd ar (*)\nEnw’r defnyddiwr/defnyddwyr\nCyfeiriad y defnyddiwr/defnyddwyr\nLlofnod y defnyddiwr/defnyddwyr (dim ond os anfonir y ffurflen hon ar bapur)\nDyddiad",
+        "(*) Dilëwch fel y bo’n briodol."
+      ]
+    },
+    {
+      "titel": "Hawl i ddefnyddio",
+      "absaetze": [
+        "Cewch ddefnyddio’r ap ar eich dyfeisiau yn breifat ac ar gyfer gwaith. Cewch ei gopïo, ei addasu neu ei ailwerthu dim ond lle mae’r gyfraith yn caniatáu hynny. Chi sydd biau eich taflenni amser."
+      ]
+    },
+    {
+      "titel": "Diweddariadau a diffygion",
+      "absaetze": [
+        "Rydym yn darparu’r diweddariadau sydd eu hangen er mwyn i’r ap weithio fel y cytunwyd ac aros yn ddiogel. Gosodwch nhw cyn gynted ag y byddant yn y siop. Os oes diffyg ar yr ap, mae eich hawliau statudol yn berthnasol. Ysgrifennwch atom yn {email} yn yr achos hwnnw."
+      ]
+    },
+    {
+      "titel": "Eich data",
+      "absaetze": [
+        "Mae eich cofnodion ar eich dyfais, nid gyda ni. Felly ni allwn eu hadfer. Gwnewch gopi wrth gefn ohonynt yn rheolaidd gyda “{sichern}” a chadwch eich taflenni amser cyhyd ag y mae eu hangen arnoch."
+      ]
+    },
+    {
+      "titel": "Atebolrwydd",
+      "absaetze": [
+        "Rydym yn atebol heb gyfyngiad am fwriad ac esgeulustod difrifol, am anaf i fywyd, corff neu iechyd, o dan Ddeddf Atebolrwydd Cynnyrch yr Almaen ac i’r graddau ein bod wedi rhoi gwarant.",
+        "Mewn achosion o esgeulustod syml rydym yn atebol dim ond os torrwn ddyletswydd na ellir cyflawni’r contract hebddi ac y cewch ddibynnu arni. Yna cyfyngir atebolrwydd i’r difrod sy’n nodweddiadol ac yn rhagweladwy ar gyfer y math hwn o gontract. Fel arall nid ydym yn atebol am esgeulustod syml."
+      ]
+    },
+    {
+      "titel": "Newidiadau",
+      "absaetze": [
+        "Os newidiwn y telerau hyn, mae’r fersiwn newydd yn berthnasol i bryniannau diweddarach. Ar gyfer pryniant rydych eisoes wedi’i wneud, mae’r telerau a oedd mewn grym bryd hynny yn parhau’n berthnasol."
+      ]
+    },
+    {
+      "titel": "Y gyfraith ac anghydfodau",
+      "absaetze": [
+        "Cyfraith yr Almaen sy’n berthnasol, ac eithrio Confensiwn y Cenhedloedd Unedig ar Gontractau ar gyfer Gwerthu Nwyddau’n Rhyngwladol. Os ydych yn byw mewn gwlad arall, rydych yn cadw’r amddiffyniad a roddir i chi gan reolau gorfodol y wlad honno.",
+        "Nid oes rhaid i ni gymryd rhan mewn gweithdrefnau datrys anghydfodau gerbron bwrdd cymrodeddu defnyddwyr ac nid ydym yn cymryd rhan ynddynt."
+      ]
+    },
+    {
+      "titel": "Diweddarwyd ddiwethaf",
+      "absaetze": [
+        "Rhagfyr 2026. Os yw’r fersiynau iaith yn wahanol, y fersiwn Almaeneg sy’n berthnasol oni bai bod cyfraith orfodol yn dweud fel arall."
+      ]
+    }
+  ]
+}

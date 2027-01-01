@@ -1,0 +1,366 @@
+{
+  "name": "Filipino",
+  "ort": "fil_PH",
+  "untertitel": "Mga timesheet, pinirmahan sa mismong lugar",
+  "zumInhalt": "Pumunta sa nilalaman",
+  "sprache": "Wika",
+  "menue": "Mga pahina",
+  "nav": {
+    "start": "Simula",
+    "support": "Tulong",
+    "datenschutz": "Privacy",
+    "impressum": "Legal na abiso",
+    "agb": "Mga tuntunin at kondisyon"
+  },
+  "start": {
+    "titel": "HourNote: punan ang timesheet, papirmahan at ipadala bilang PDF",
+    "beschreibung": "Ang HourNote ay app ng timesheet para sa mga nagtatrabaho sa iba’t ibang lugar. Ilagay ang oras, papirmahan sa lugar at ibahagi ang PDF. 9,99 € nang isang beses, walang subscription.",
+    "h1": "Ang timesheet mo, napipirmahan agad sa lugar",
+    "lead": "Ilagay ang oras, papirmahan sa telepono at ipadala ang tapos na timesheet bilang PDF. Para sa mga nagtatrabaho sa iba’t ibang lugar.",
+    "kurz": [
+      "9,99 € nang isang beses, walang subscription",
+      "Libre ang unang timesheet",
+      "Data sa telepono mo, walang account"
+    ],
+    "bilder": {
+      "start": "Panimulang pahina na may oras ng linggong ito",
+      "zettel": "Timesheet na may mga araw at kabuuan ng linggo",
+      "unterschrift": "Pirma gamit ang daliri",
+      "vorschau": "Preview ng tapos na PDF"
+    },
+    "bilderHinweis": "Mga larawan mula sa app. Gawa-gawa lang ang lahat ng pangalan at oras.",
+    "wegTitel": "Paano ito gumagana",
+    "weg": [
+      [
+        "Ilagay",
+        "Sapat na ang simula, tapos at pahinga. Punan nang sabay ang magkakaparehong araw, at ang app ang magsusuma ng oras, pati sa mga night shift. Ipinapakita ng “Suriin ang linggo” kung ano pa ang kulang bago pumirma."
+      ],
+      [
+        "Papirmahan",
+        "Ikaw at ang lugar ng trabaho mo ay pipirma gamit ang daliri sa telepono. Pagkatapos, naka-lock na ang timesheet."
+      ],
+      [
+        "Ipadala",
+        "Ipadala ang PDF sa email o WhatsApp, o i-print ito. Mananatili sa archive ang kopya mo."
+      ]
+    ],
+    "kannTitel": "Ano ang kaya ng HourNote",
+    "kann": [
+      [
+        "orte",
+        "Ilang lugar ng trabaho",
+        "Ilagay ang bawat isa nang isang beses at gamitin palagi. Kasya ang isang linggo sa ilang lugar sa iisang timesheet o sa magkakahiwalay na timesheet."
+      ],
+      [
+        "felder",
+        "Para sa lahat ng industriya",
+        "Pangangalaga, konstruksyon, teknikal, paglilinis, seguridad at iba pa: i-on lang ang mga field na kailangan mo, halimbawa order, materyales o oras ng biyahe."
+      ],
+      [
+        "zwei",
+        "Dalawang kopya",
+        "Nakukuha ng kompanya ang lahat ng detalye. Ang lugar ng trabaho ay makakakuha ng timesheet na walang biyahe, numero ng empleyado, plaka, gastos o litrato."
+      ],
+      [
+        "belege",
+        "Mga gastos at litrato",
+        "Idinaragdag sa PDF para sa kompanya mo ang mga gastos na may litrato ng resibo at ang mga larawan ng tapos na trabaho."
+      ],
+      [
+        "team",
+        "Timesheet ng team",
+        "Isang timesheet para sa ilang tao sa parehong lugar, halimbawa sa construction site."
+      ],
+      [
+        "ueber",
+        "Overtime at dagdag-bayad",
+        "Ilagay ang mga oras at dagdag-bayad mula sa kontrata mo. Bibilangin noon ng app ang overtime at ang mga oras na may dagdag-bayad."
+      ],
+      [
+        "monat",
+        "Buwan at taon",
+        "Oras sa kontrata, overtime at mga oras sa gabi, Linggo at holiday, may mga chart. Madali itong ihambing sa payslip."
+      ],
+      [
+        "glocke",
+        "Mga paalala",
+        "Kung gusto mo, pinapaalalahanan ka ng telepono sa susunod na shift, sa mga kulang na oras at pirma, at sa mga deadline ng pagpasa."
+      ],
+      [
+        "papier",
+        "Sa papel din",
+        "Mag-print ng blangkong sheet at punan ito sa kamay. Mase-save mo bilang litrato ang napunan nang papel na timesheet."
+      ]
+    ],
+    "planTitel": "Magplano, magtala, tumingin",
+    "plan": [
+      [
+        "zeit",
+        "Pagtatala ng oras",
+        "Simula, pahinga at tapos sa isang pindot. Hindi nawawala ang tumatakbong pagtatala kahit isara mo ang app."
+      ],
+      [
+        "plan",
+        "Iskedyul ng shift",
+        "Sarili mong mga shift na may kulay at code. Kopyahin ang mga araw at buong linggo nang may preview, at pinupunan na ng plano ang mga bagong timesheet. I-save ang karaniwang linggo bilang template at gamitin ulit kalaunan."
+      ],
+      [
+        "urlaub",
+        "Bakasyon at pahinga",
+        "Karapatan sa bakasyon, natira mula sa nakaraang taon at mga natitirang araw sa iisang lugar. May pahinga rin kapalit ng overtime at sarili mong mga uri ng pagliban."
+      ],
+      [
+        "kalender",
+        "Sa kalendaryo",
+        "Kung gusto mo, lalabas din ang mga shift mo sa kalendaryo ng telepono. Kapag binago mo ang isang shift, magbabago rin ang event."
+      ],
+      [
+        "widget",
+        "Sa home screen",
+        "Ipinapakita ng widget ang susunod na shift, ang oras ng linggong ito at kung ilang oras pa ang kulang sa kontrata."
+      ],
+      [
+        "versand",
+        "Mabilis na naipapadala",
+        "Naka-save na ang tatanggap, paksa at teksto. Makikita mo ulit ang PDF at tatanggap, at ikaw mismo ang magkukumpirma ng bawat pagpapadala."
+      ]
+    ],
+    "datenTitel": "Nasa telepono mo ang data mo",
+    "datenText": "Walang account, wala kaming server, walang ad at walang tracking. Hindi namin makikita ang mga inilagay mo. Ang ikaw mismo ang nagbahagi, nag-print o nag-backup lang ang lumalabas sa telepono.",
+    "datenLink": "Basahin ang patakaran sa privacy",
+    "preisTitel": "9,99 € nang isang beses, walang subscription",
+    "frei": "Libre",
+    "freiPunkte": [
+      "Ang una mong timesheet, kasama ang mga pirma at PDF",
+      "Isang blangkong sheet na ipi-print",
+      "Plano ng shift, mga buod at backup",
+      "Pagtingin, pagbago, pagbahagi at pagbura ng mga inilagay"
+    ],
+    "voll": "Buong bersyon",
+    "preis": "9,99 €",
+    "einmalig": "isang beses lang",
+    "vollPunkte": [
+      "Kahit ilang timesheet",
+      "Kahit ilang lugar ng trabaho kada linggo",
+      "Kahit ilang blangkong sheet na ipi-print",
+      "Isang bayad, walang subscription"
+    ],
+    "preisFuss": "Presyo sa Germany. Maaaring iba ito sa ibang bansa. Ipinapakita ng store ang eksaktong presyo bago ka bumili.",
+    "mehr": "Mga madalas itanong at contact"
+  },
+  "support": {
+    "titel": "Tulong para sa HourNote",
+    "beschreibung": "Tulong para sa HourNote: mga madalas itanong tungkol sa pagbili, paggamit at backup, at mga detalye ng contact.",
+    "h1": "Tulong",
+    "lead": "Narito ang mga sagot sa mga madalas itanong. Kung wala ang sa iyo, sumulat sa amin.",
+    "rolle": "Tagapagtatag · Sanus Consult",
+    "motivation": "Alam ko mula sa karanasan kung gaano kahirap umasa sa mga papel na timesheet na ibinibigay ng mga kompanya. Minsan walang mga sheet, minsan kailangan ko pang hanapin muna. Kaya direkta kong alam ang mga kahinaan. Kaya nagpasya akong gawin ang HourNote.",
+    "email": "Email",
+    "telefon": "Telepono",
+    "land": "Germany",
+    "hinweis": "Kung may mali, makakatulong sa amin ang modelo ng device, ang bersyon ng operating system at maikling paglalarawan kung kailan ito nangyayari. Huwag magpadala sa amin ng mga napunan nang timesheet.",
+    "faqTitel": "Mga madalas itanong",
+    "faq": [
+      [
+        "Pagbili at presyo",
+        [
+          [
+            "Magkano ang HourNote?",
+            "9,99 € ang HourNote nang isang beses. Isang beses kang magbabayad at magagamit mo na ang buong bersyon nang walang dagdag na gastos. Walang subscription. Masusubukan mo muna nang libre ang app. Para sa Germany ang presyo. Maaaring iba ito sa ibang bansa, at ipinapakita ito ng store bago ka bumili."
+          ],
+          [
+            "Ano ang libre?",
+            "Ang pag-download, ang unang timesheet mo at isang blangkong timesheet na mapi-print. Isang linggo sa isang lugar ng trabaho ang sakop ng unang timesheet, may mga pirma at PDF."
+          ],
+          [
+            "Ano pa ang magagamit ko nang hindi bumibili?",
+            "Palagi mong matitingnan, mababago, maibabahagi, maba-backup at mabubura ang lahat ng inilagay mo. Libre rin ang plano ng shift, bakasyon, estadistika, mga paalala, kalendaryo at widget. Kailangan mo ang buong bersyon para sa bawat kasunod na timesheet, kasama ang pangalawang lugar ng trabaho sa parehong linggo, at para sa iba pang blangkong timesheet na ipi-print."
+          ],
+          [
+            "Bago ang telepono ko. Kailangan ko bang bumili ulit?",
+            "Hindi, basta parehong account sa parehong store ang gamit mo. Buksan ang “Mga Setting” › “Buong bersyon” at i-tap ang “I-restore ang binili”. Hindi maililipat ang mga pagbili sa pagitan ng Apple at Google."
+          ],
+          [
+            "Paano ko mababawi ang pera ko?",
+            "Ang store ang humahawak sa pagbili, kaya humiling ng refund sa Apple sa reportaproblem.apple.com o sa Google Play account mo. Kung hindi iyon gumana, sumulat sa amin."
+          ]
+        ]
+      ],
+      [
+        "Mga timesheet at pirma",
+        [
+          [
+            "Paano pumipirma ang lugar ng trabaho?",
+            "Iabot sandali ang telepono mo. Ilalagay ng tao ang pangalan niya at pipirma gamit ang daliri. Kung sa papel lang pumipirma ang lugar ng trabaho mo, i-print ang timesheet at saka ilagay sa archive gamit ang “Napirmahan sa papel”."
+          ],
+          [
+            "Tatanggapin ba ng kompanya ko ang pirma sa telepono?",
+            "Kompanya mo ang magpapasya, kaya mas mabuting magtanong bago ang unang assignment mo. Kung pirma sa papel ang kailangan, mapi-print mo ang bawat timesheet."
+          ],
+          [
+            "Mababago ko pa ba ang napirmahang timesheet?",
+            "Oo, gamit ang “Baguhin”. Mananatili ang napirmahang bersyon. Magsisimula ka ng bago, na kailangang pirmahang muli ng dalawang panig. Kaya laging tugma ang pirma sa oras na nasa timesheet."
+          ],
+          [
+            "Paano kinukuwenta ng app ang mga shift sa gabi at pahinga?",
+            "Kung mas maaga ang tapos kaysa simula, lampas sa hatinggabi ang shift. Ibinibilang ito sa araw na nagsimula. Inilalagay mo ang mga pahinga bilang tagal o may oras, at ibinabawas ang mga ito."
+          ],
+          [
+            "Kinukuwenta ba ng app ang overtime at mga dagdag-bayad?",
+            "Oo, gamit ang mga halagang ikaw mismo ang naglagay mula sa kontrata o collective agreement mo. Walang iminumungkahi o sinusuring halaga ang app. Oras ang binibilang nito, hindi pera. Wala itong lumalabas sa PDF; para sa iyo lang ang buod."
+          ],
+          [
+            "Puwede ko bang kunan ng litrato ang papel na timesheet?",
+            "Oo. Inilalagay mo ang litrato sa tamang linggo at lugar ng trabaho. Hindi ito binabasa ng app. Ikaw ang maglagay ng oras para tama ang kabuuan at ang buwanang buod."
+          ],
+          [
+            "Paano ko ipapadala ang mga timesheet sa email?",
+            "Sa “Linggo” › “Ipadala sa email”. Pumili ng mga timesheet at tatanggap, at bago ipadala makikita mo kung ano ang mapupunta kanino. Magbubukas pagkatapos ang email program mo; ikaw mismo ang magpapadala ng email. I-save ang mga tatanggap sa “Mga Setting” › “Mga contact at paborito”."
+          ],
+          [
+            "Kailangan ko bang ilagay ulit ang lahat kada linggo?",
+            "Hindi. Iminumungkahi ng app ang mga karaniwang lugar, shift at pahinga. Walang itinatala hangga’t hindi mo pinipindot ang mungkahi. Lagyan ng bituin sa “Mga contact at paborito” ang madalas mong ginagamit, at mauuna ito sa bawat pagpipilian."
+          ],
+          [
+            "Para sa anong mga trabaho ang app?",
+            "Para sa lahat ng kailangang magpakumpirma ng oras sa iba’t ibang lugar. Piliin ang industriya mo sa “Mga Setting” at mao-on ang mga angkop na field. Mababago mo ang bawat field nang hiwalay."
+          ],
+          [
+            "Puwede ba akong mag-save ng karaniwang linggo?",
+            "Oo. Buksan ang isang timesheet at i-tap ang “I-save bilang template ng linggo”. Oras, pahinga at lugar ng trabaho lang ang kinokopya, hindi kailanman ang mga pirma o resibo. Sa “Iskedyul ng shift” › “Mga template ng linggo”, mailalagay mo ulit ang linggo. Ibibilang lang na pinagtrabahuhan ang oras kapag nasuri mo na."
+          ],
+          [
+            "Paano ko malalaman kung may kulang sa timesheet?",
+            "I-tap ang “Suriin ang linggo” sa timesheet. Inililista nito ang mga kulang na detalye, sumasapaw na oras at pagkakaiba sa plano. Ang hinihingi ng kompanya mo ay ilagay sa “Mga Setting” › “Mga contact at paborito” sa entry ng employer."
+          ]
+        ]
+      ],
+      [
+        "Plano ng shift at pagtatala ng oras",
+        [
+          [
+            "Paano gumagana ang plano ng shift?",
+            "Buksan ang “Iskedyul ng shift” sa home page at ilagay ang mga shift mo. Gamit ang “Kopyahin ang mga araw”, makokopya mo ang mga araw, linggo o buong pattern, kahit ilang beses. Ginagamit ng app ang plano para paunang punan ang mga bagong timesheet. Kung iba ang nangyari sa isang araw, baguhin lang ito."
+          ],
+          [
+            "Maoorasan ba ng app ang trabaho ko habang nangyayari?",
+            "Oo, gamit ang “Magtala ng oras” sa home page. I-tap sa simula, sa mga pahinga at sa dulo. Tuloy ang oras kahit isara mo ang app o i-restart ang telepono. Sa dulo, susuriin mo ang lahat at ilalagay sa timesheet."
+          ],
+          [
+            "Paano ko susubaybayan ang bakasyon ko?",
+            "Buksan ang “Bakasyon at pahinga” sa “Iskedyul ng shift” at ilagay kung ilan ang karapatan mo. Ang app ang magkukuwenta ng natitira. Makikita mo sa kontrata ang bilang; walang iminumungkahi ang app."
+          ],
+          [
+            "Sino ang nakakakita kung maglalagay ako ng mga araw ng pagkakasakit?",
+            "Ikaw lang. Boluntaryo ang detalye at hindi ito lumalabas sa PDF, sa widget o sa kalendaryo."
+          ],
+          [
+            "Paano mapupunta sa kalendaryo ng telepono ko ang mga shift ko?",
+            "I-on ito sa “Mga Setting” › “Kalendaryo ng telepono mo” at pumili ng kalendaryo. Kapag binago mo ang shift sa app, magbabago rin ang event. Hindi bumabalik sa app ang mga pagbabagong ginawa sa kalendaryo. Kung naka-sync ang kalendaryo mo sa isang account, halimbawa ng Apple o Google, lalabas din doon ang mga shift."
+          ],
+          [
+            "May widget ba?",
+            "Oo, para sa iPhone at Android. Pindutin nang matagal ang home screen at piliin ang HourNote sa mga widget. Ipinapakita nito ang susunod mong shift at ang oras ng linggo. Makikita rin ito ng sinumang tumitingin sa home screen mo. Makikita lang sa widget ang lugar ng trabaho kung io-on mo ito."
+          ],
+          [
+            "Makukuha ko ba ang mga oras ko bilang talahanayan?",
+            "Oo. Buksan ang “Estadistika” at pindutin ang “Ibahagi bilang spreadsheet”. Mabubuksan ang talahanayan sa mga program gaya ng Excel at Numbers, at naroon ang lahat ng shift."
+          ]
+        ]
+      ],
+      [
+        "Data at backup",
+        [
+          [
+            "Nananatili ba sa telepono ko ang data ko?",
+            "Oo. Nasa telepono mo naka-store ang mga inilagay mo at hindi ipinapadala sa amin. Walang account at wala kaming server, kaya hindi namin makikita ang mga ito. Ang ikaw mismo ang nagbahagi, nag-print o nag-backup lang ang naipapasa. Kung gumagamit ang telepono mo ng device backup ng Apple o Google, maaaring kasama roon ang mga inilagay mo."
+          ],
+          [
+            "Mala-lock ko ba ang app?",
+            "Oo. Sa “Mga Setting”, i-on ang Face ID, Touch ID, fingerprint o passcode ng device. Hihingin iyon ng app kapag binuksan mo ito at pagkatapos ng pahinga."
+          ],
+          [
+            "Paano ko iba-backup ang mga timesheet ko?",
+            "I-tap ang “Mag-backup ng data” sa “Mga Setting” at itago ang file sa lugar na pinagkakatiwalaan mo. Hindi naka-encrypt ang file at may laman din itong mga pirma at litrato. Protektado lang ito kung magtatakda ka ng password sa pag-backup."
+          ],
+          [
+            "Paano ako lilipat sa bagong telepono?",
+            "I-backup ang data mo sa lumang device, ilipat ang file sa bago at doon i-tap ang “I-restore ang backup” sa “Mga Setting”. Kung may buong bersyon ka, i-restore muna roon ang binili mo. Kung hindi, ang libreng timesheet lang ang babalik."
+          ],
+          [
+            "Ano ang mangyayari kung buburahin ko ang app?",
+            "Mabubura rin sa device ang mga inilagay mo. Gumawa muna ng backup."
+          ]
+        ]
+      ],
+      [
+        "Mga device at wika",
+        [
+          [
+            "Saang mga device gumagana ang HourNote?",
+            "Sa iPhone at iPad na may bersyon 16 ng operating system o mas bago, at sa mga Android device na may Android 8 o mas bago."
+          ],
+          [
+            "Mapapalaki ko ba ang teksto?",
+            "Oo, sa mga setting ng device mo sa ilalim ng display o accessibility. Sinusunod ng app ang laking iyon."
+          ],
+          [
+            "Wala akong natatanggap na paalala. Bakit?",
+            "I-on ang mga ito sa “Mga Setting” › “Mga paalala” at payagan ang mga notification ng app sa mga setting ng device. Maaaring maantala ang mga ito ng battery saver."
+          ],
+          [
+            "Sa aling mga wika available ang HourNote?",
+            "Sa 98 wika, ang parehong mga wika ng website na ito. Hiwalay mong pinipili ang wika ng PDF sa wika ng app."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Para sa anong mga trabaho ang app?",
+      "Para sa lahat ng kailangang magpakumpirma ng oras sa iba’t ibang lugar. Piliin ang industriya mo sa “Mga Setting” at mao-on ang mga angkop na field. Mababago mo ang bawat field nang hiwalay."
+    ],
+    "krank": [
+      "Sino ang nakakakita kung maglalagay ako ng mga araw ng pagkakasakit?",
+      "Ikaw lang. Boluntaryo ang detalye at hindi ito lumalabas sa PDF, sa widget o sa kalendaryo."
+    ],
+    "widgetOrt": "Makikita lang sa widget ang lugar ng trabaho kung io-on mo ito."
+  },
+  "datenschutz": {
+    "titel": "Patakaran sa privacy ng HourNote",
+    "beschreibung": "Patakaran sa privacy para sa app na HourNote at sa website na ito.",
+    "h1": "Patakaran sa Privacy",
+    "lead": "Para sa app na HourNote at sa website na ito."
+  },
+  "impressum": {
+    "titel": "Legal na impormasyon ng HourNote",
+    "beschreibung": "Legal na impormasyon ng app na HourNote at ng website na ito.",
+    "h1": "Legal na abiso",
+    "lead": "Para sa app na HourNote at sa website na ito."
+  },
+  "agb": {
+    "titel": "HourNote: Mga tuntunin at kondisyon",
+    "beschreibung": "HourNote: Libreng paggamit at buong bersyon, Pagbili at pagbabayad, Mga tagubilin sa pag-atras, Modelong form ng pag-atras.",
+    "h1": "Mga tuntunin at kondisyon"
+  },
+  "webDatenschutz": {
+    "titel": "Ang website na ito",
+    "absaetze": [
+      "Naka-host ang website sa GitHub Pages, isang serbisyo ng GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Kapag nagbukas ka ng pahina, pinoproseso ng GitHub sa mga log nito ang data na teknikal na kailangan, kasama ang IP address mo, ang oras, ang binuksang pahina, ang browser at ang operating system.",
+      "Kailangan ito para maging available at ligtas ang website. Ang legal na batayan ay ang lehitimong interes namin dito (Art. 6 (1) (f) GDPR). Wala kaming impluwensya sa saklaw at tagal ng mga log na ito. Maaaring mailipat ang data sa USA. Higit pa sa patakaran sa privacy ng GitHub (docs.github.com/site-policy).",
+      "Hindi naglalagay ng cookies ang website, hindi nagbibilang ng mga bisita at hindi naglo-load ng mga font, larawan o script mula sa ibang provider. Saka lang malalapat ang mga panuntunan ng panlabas na pahina kapag pinindot mo ang link papunta roon."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Mga link",
+    "absaetze": [
+      "May mga link papunta sa mga pahina ng ibang provider ang website na ito. Ang mga provider na iyon ang responsable sa nilalaman ng mga ito. Walang nakitang paglabag sa batas noong inilagay ang mga link. Kung may malaman kami, aalisin namin ang link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Hindi nahanap ang pahina",
+    "text": "Wala o wala na ang pahinang ito.",
+    "link": "Sa panimulang pahina"
+  },
+  "storeApple": "I-download ang HourNote sa App Store",
+  "storeGoogle": "I-download ang HourNote sa Google Play"
+}

@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Inligting ingevolge § 5 DDG (Duitse wet op digitale dienste)",
+      "absaetze": [
+        "{firma}\nEienaar: {inhaber}\n{strasse}\n{ort}\nDuitsland"
+      ]
+    },
+    {
+      "titel": "Kontak",
+      "absaetze": [
+        "Telefoon: {telefon}\nE-pos: {email}"
+      ]
+    },
+    {
+      "titel": "Belasting op toegevoegde waarde",
+      "absaetze": [
+        "BTW-identifikasienommer ingevolge § 27 a van die Duitse BTW-wet (UStG): {ustId}"
+      ]
+    },
+    {
+      "titel": "Verantwoordelik vir die inhoud ingevolge § 18 (2) MStV (Duitse staatsverdrag oor media)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Beslegting van verbruikersgeskille",
+      "absaetze": [
+        "Ons is nie verplig of bereid om aan geskilbeslegting voor ’n verbruikersarbitrasieraad deel te neem nie."
+      ]
+    },
+    {
+      "titel": "Aanspreeklikheid vir inhoud",
+      "absaetze": [
+        "Die inhoud van hierdie app is met sorg geskep. Ons kan egter nie waarborg dat dit korrek, volledig en op datum is nie.",
+        "{app} help jou om werktye aan te teken en op te tel. Die app vervang nie regs- of belastingadvies nie. Gaan jou inskrywings na voordat jy ’n urestaat teken of aangee."
+      ]
+    },
+    {
+      "titel": "Kopiereg",
+      "absaetze": [
+        "Die tekste, beelde en programkode van hierdie app word deur Duitse kopiereg beskerm. Reproduksie, verwerking en verspreiding buite die perke van kopiereg vereis die skriftelike toestemming van die aanbieder. Jou eie urestate behoort aan jou en jy mag hulle vrylik gebruik."
+      ]
+    },
+    {
+      "titel": "Laas bygewerk",
+      "absaetze": [
+        "Desember 2026. As die taalweergawes verskil, geld die Duitse weergawe, tensy dwingende reg iets anders bepaal."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "In kort",
+      "absaetze": [
+        "{app} stoor jou urestate op jou toestel. Daar is geen rekening nie en ons bedryf geen bediener vir die app nie. Ons kan nie jou inskrywings sien nie.",
+        "Net wat jy self deel, druk of rugsteun, word aangegee. Die app bevat geen advertensies en geen ontledingsagteware nie."
+      ]
+    },
+    {
+      "titel": "Verantwoordelike party",
+      "absaetze": [
+        "{firma}\nEienaar: {inhaber}\n{strasse}\n{ort}\nDuitsland\nTelefoon: {telefon}\nE-pos: {email}",
+        "Ons is verantwoordelik vir die verwerking wat ons self doen, byvoorbeeld wanneer jy vir ons ’n e-pos stuur. Die inskrywings in die app is net in jou hande."
+      ]
+    },
+    {
+      "titel": "Watter data in die app is",
+      "absaetze": [
+        "Die app stoor net wat jy invoer. Alle besonderhede is vrywillig. Vir ’n urestaat is ten minste ’n naam, ’n werkplek en werktye nodig.",
+        "Profiel: naam, beroep, maatskappy, telefoonnommer, personeelnommer en voertuigregistrasie.",
+        "Werkplekke: naam, adres, telefoonnommer, afdeling of kostesentrum, kontakpersoon en posisie, tydsone en afstand.",
+        "Urestate: datum, begin, einde en pouses, naam van die skof, opmerkings en die velde wat jy aanskakel, byvoorbeeld reisafstand, reistyd, bystand, opdrag, werk gedoen en materiaal.",
+        "Skofrooster en verlof: beplande skofte met tye en werkplek, vry dae, verlof, vergoedende tyd af, eie soorte afwesigheid, jou verlofaanspraak en jou notas daaroor. Dit sluit ook gestoorde modelweke in.",
+        "Siekdae net as jy hulle invoer. Dit is inligting oor jou gesondheid. Dit dien net jou eie oorsig en staan nie in die PDF, die widget, kennisgewings of jou foon se kalender nie.",
+        "Kontakte: naam, funksie, telefoonnommer en e-posadres van werkgewers, kontakpersone en ontvangers, asook afdelings en sperdatums vir inhandiging. By werkgewers ook jou personeelnommer, afdeling, werk en watter besonderhede hulle op die urestaat vereis.",
+        "Tydopname en stuur: begin en pouses van ’n lopende opname, en wanneer jy watter urestaat na watter adres gestuur het.",
+        "Onkoste en foto’s: datum, doel, bedrag en geldeenheid van ’n uitgawe, foto’s van kwitansies, van jou werk en van papierstate, en jou byskrifte.",
+        "Span: name en werktye van die mense wat jy op ’n gesamentlike urestaat invoer.",
+        "Kontrakbesonderhede: kontrakure, toeslae en openbare vakansiedae, as jy hulle invoer. Die app gebruik hulle net om jou eie oorsig te bereken. Hulle staan nie in die PDF nie.",
+        "Handtekeninge met naam, funksie en datum.",
+        "Maandoorsig: die ure wat jy van jou betaalstrokie invoer.",
+        "Instellings: byvoorbeeld taal, voorkoms, bedryf, skofte en die tyd vir herinneringe."
+      ]
+    },
+    {
+      "titel": "Berging op jou toestel",
+      "absaetze": [
+        "Alle inskrywings is in die app se beskermde berging op jou toestel. Die app stuur hulle nie na ons of na derdes nie. Dit werk sonder internet; net die aankoop het ’n verbinding nodig.",
+        "Toegang tot hierdie berging is nodig sodat die app kan doen wat jy daarvan vra (§ 25 (2) no. 2 TDDDG, Duitse wet op databeskerming by digitale dienste).",
+        "As jy jou bedryfstelsel se toestelrugsteun gebruik, soos Apple se iCloud-rugsteun of die rugsteun in jou Google-rekening, kan die app se data daarby ingesluit wees, soos dié van ander apps. Jy besluit in jou toestel se instellings of hierdie rugsteun loop. Die bepalings van Apple of Google geld. Ons het geen toegang daartoe nie.",
+        "Die app het nie sy eie wagwoord nie. Beskerm asseblief jou toestel met ’n skermslot."
+      ]
+    },
+    {
+      "titel": "Handtekeninge",
+      "absaetze": [
+        "Handtekeninge word as getekende lyne gestoor sodat hulle op die urestaat verskyn. Die app teken nie druk of spoed aan nie. Dit vergelyk nie handtekeninge nie en identifiseer niemand daaraan nie.",
+        "Elke handtekening hoort by presies een urestaat. Die app bied dit vir geen ander aan nie."
+      ]
+    },
+    {
+      "titel": "Kamera en foto’s",
+      "absaetze": [
+        "’n Foto kom net in die app as jy dit self neem of kies. Die app maak daarvoor jou toestel se kamera of beeldkieser oop. Dit deursoek nie jou foto’s nie en sien net die beeld wat jy kies.",
+        "Voor die stoor verklein die app die beeld en skep dit van nuuts af. Die plek en ander bykomende inligting van die kamera val weg. Die app lees niks uit die beeld nie, ook nie tye of bedrae nie, en identifiseer geen mense nie.",
+        "Die foto’s is in die app se berging. As jy ’n foto, ’n uitgawe of die urestaat skrap, skrap die app ook die beeld wat daarby hoort. Die oorspronklike in jou fotobiblioteek bly onaangeraak."
+      ]
+    },
+    {
+      "titel": "Besonderhede oor ander mense",
+      "absaetze": [
+        "Op ’n urestaat kan besonderhede oor ander staan, byvoorbeeld die naam, funksie en handtekening van die persoon wat jou ure bevestig. Voer net in wat die urestaat nodig het. Jy is verantwoordelik vir hierdie besonderhede, en by professionele gebruik moontlik ook jou maatskappy.",
+        "Stoor net kontakte wat jy vir jou urestate nodig het, verkieslik besigheidsadresse.",
+        "As jy ’n urestaat vir ’n span hou, staan jou kollegas se name en werktye daarin. Klaar vooraf met jou maatskappy op dat jy dit mag doen, en gee die urestaat net aan dié vir wie dit bedoel is.",
+        "Moet niemand sonder hul toestemming of enigiets vertrouliks fotografeer nie, soos kliëntedokumente of areas waar fotografie verbode is.",
+        "Moenie besonderhede oor pasiënte, inwoners of kliënte invoer wat nie op ’n urestaat hoort nie."
+      ]
+    },
+    {
+      "titel": "Wanneer jy deel, druk of rugsteun",
+      "absaetze": [
+        "Wanneer jy deel, gee die app die klaar PDF aan die app wat jy kies, byvoorbeeld ’n e-posapp of WhatsApp. Wanneer jy druk, gaan dit na jou toestel se drukdiens. Van dan af geld die reëls van daardie aanbieder en van die ontvanger.",
+        "Wanneer jy per e-pos stuur, maak die app jou e-posprogram oop met ontvanger, onderwerp, teks en PDF. Jy moet dit self stuur. Die app het geen toegang tot jou posbus nie en lees geen e-posse nie.",
+        "Die eksemplaar vir die werkplek bevat geen reisafstand, afwesigheid, personeelnommer, voertuigregistrasie, onkoste of foto’s nie. In die eksemplaar vir jou maatskappy is hulle ingesluit. As daar ’n span op die urestaat is, bevat albei eksemplare hul name en werktye.",
+        "“Rugsteun data” skep ’n lêer met alle inskrywings, handtekeninge en foto’s. Dit is nie geënkripteer nie. Bewaar dit op ’n plek wat jy vertrou. Dit is net beskerm as jy by die rugsteun ’n wagwoord stel.",
+        "“Voer ure uit vir {lohnApp}” skep ’n lêer vir ons app waarmee jy jou betaling nagaan. Vir elke skof bevat dit die datum, tye, pouses, naam van die skof, werkplek, tydsone en maatskappy, asook ’n kenmerk van betekenislose karakters waaraan die ander app die skof herken. Jou naam, handtekeninge, foto’s, opmerkings en besonderhede van die span is nie ingesluit nie. Hierdie lêer is ook nie geënkripteer nie. Jy besluit waarheen dit gaan."
+      ]
+    },
+    {
+      "titel": "Toestemmings en kennisgewings",
+      "absaetze": [
+        "Die app vra eers toestemming vir kennisgewings wanneer jy ’n herinnering aanskakel. Jou toestel skeduleer die herinneringe self, sonder ’n bediener. In die kennisgewing kan die skof, die tyd, die werkplek en die werkgewer staan. Na gelang van jou toestel se instellings is dit op die sluitskerm sigbaar.",
+        "Die app gebruik die kamera en foto’s net wanneer jy ’n foto byvoeg. Na gelang van die toestel word jy vir toestemming vir die kamera gevra. Die app het nie toegang tot jou ligging, jou mikrofoon of jou toestel se adresboek nie.",
+        "As jy dit aanskakel, maak die app net oop met Face ID, Touch ID, vingerafdruk of jou toestelkode. Die bedryfstelsel doen die kontrole. Die app hoor net of dit geslaag het en kry geen gesig- of vingerafdrukdata nie.",
+        "Kalender: die app vra net toegang tot jou kalender as jy dit aanskakel. Dit voer jou skofte daar in en verander of skrap net inskrywings wat dit self geskep het. Werkplek en verlof staan net daarby as jy dit wil hê. Dit ontleed nie ander inskrywings nie en stuur hulle nêrens heen nie. As die kalender by ’n rekening hoort, byvoorbeeld by Apple, Google of jou maatskappy, stuur jou toestel die skofte ook daarheen. Wie daardie kalender kan sien, sien hulle dan ook.",
+        "Widget: as jy dit op jou tuisskerm sit, is jou volgende skof, die ure van die week en ’n lopende tydopname daar openlik sigbaar, ook wanneer die app gesluit is. Dit wys die werkplek net as jy dit aanskakel."
+      ]
+    },
+    {
+      "titel": "Geen advertensies, geen nasporing nie",
+      "absaetze": [
+        "Die app bevat geen advertensies, geen ontledingsagteware en geen kenmerke waaraan jy herken kan word nie. Ons skep geen profiele nie en neem geen outomatiese besluite nie."
+      ]
+    },
+    {
+      "titel": "App Store en Google Play",
+      "absaetze": [
+        "Jy kry die app uit Apple se App Store of uit Google Play. By die aflaai, betaling en bywerking verwerk die winkel se operateur data soos jou kliënterekening, betaalbesonderhede en tyd. Die operateur is daarvoor verantwoordelik. Die privaatheidsverklarings van Apple (apple.com/legal/privacy) en Google (policies.google.com/privacy) geld.",
+        "Die operateurs gee ons verkoopsverslae, en ons kan besonderhede van afsonderlike bestellings sien, soos bestelnommer, tyd, bedrag en land, byvoorbeeld om ’n terugbetaling te hanteer. Ons kry geen betaalbesonderhede soos rekening- of kaartnommers nie. Die regsgrondslae is art. 6 (1) (b) GDPR (kontrak) en (c) GDPR (belastingverpligtinge).",
+        "As jy op jou toestel toegelaat het dat diagnostiese data met ontwikkelaars gedeel word, gee Apple en Google ons foutverslae. Dit bevat tegniese besonderhede soos die toestelmodel en weergawe van die bedryfstelsel, maar geen urestate nie. Die regsgrondslag is ons regmatige belang by ’n app wat goed werk (art. 6 (1) (f) GDPR). Jy kan dit enige tyd in jou toestel se instellings afskakel.",
+        "As jy die app gradeer, stuur jy jou gradering aan Apple of Google. Die venster daarvoor kan een keer vanself verskyn wanneer jy die argief later oopmaak. Jy kan dit in die instellings afskakel. Die app weet nie of jy dit ingevul het nie. Gepubliseerde graderings kan ons lees en beantwoord soos enigiemand anders."
+      ]
+    },
+    {
+      "titel": "Koop in die app",
+      "absaetze": [
+        "Die eerste urestaat in die app en een leë urestaat om te druk is gratis. Jy koop die volledige weergawe deur die App Store of Google Play. Die app vra daar na die prys en of jy die volledige weergawe gekoop het. Hierdie navraag loop tussen jou toestel en Apple of Google, nie deur ’n bediener van ons nie. Jou urestate word nie oorgedra nie.",
+        "Op jou toestel onthou die app of die volledige weergawe gekoop is en of die gratis urestaat en die gratis leë urestaat gebruik is. Dit bly behoue selfs al skrap jy alle data, sodat jou aankoop nie verlore gaan nie. Die aantekening oor die aankoop verdwyn wanneer jy die app verwyder. Die aantekening dat die gratis urestate gebruik is, bly op die toestel selfs al verwyder jy die app: op iPhone in die Sleutelhanger, op Android by Google Play-dienste. Anders sou hulle na elke herinstallering weer gratis wees. Hierdie aantekening bevat niks oor jou nie, en ons kry dit nie. Die toegang is nodig sodat die app kan doen wat jy daarvan wil hê (§ 25 (2) no. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Wanneer jy vir ons skryf",
+      "absaetze": [
+        "As jy vir ons ’n e-pos stuur, verwerk ons jou adres en die inhoud om jou te antwoord. Die regsgrondslag is art. 6 (1) (b) GDPR as dit oor jou aankoop gaan, anders art. 6 (1) (f) GDPR. Ons regmatige belang is om navrae te beantwoord en die app te verbeter.",
+        "As jy die e-pos uit die app oopmaak, staan die app-weergawe, toestelmodel, bedryfstelsel en taal reeds daarin. By ’n herroeping staan eerder jou naam daarin en, as jy dit opgee, die bestelnommer. Jy sien alles vooraf en stuur self die e-pos.",
+        "Ons posbus is by Google (Gmail). Data kan daarby na die VSA oorgedra word. Besonderhede staan in Google se privaatheidsverklaring (policies.google.com/privacy).",
+        "Ons skrap boodskappe sodra ons hulle nie meer nodig het nie en geen wetlike bewaarplig geld nie. Moet asseblief nie ingevulde urestate vir ons stuur nie."
+      ]
+    },
+    {
+      "titel": "Hoe lank die data bly",
+      "absaetze": [
+        "Jou inskrywings bly op die toestel totdat jy hulle skrap. Jy kan afsonderlike urestate, werkplekke en skofte skrap, of alle data op een slag onder “Instellings”. As jy die app verwyder, word die data daarvan ook van die toestel geskrap. Net die aantekening oor die gratis urestate bly, sien “Koop in die app”.",
+        "Dit raak nie kopieë wat jy vroeër gemaak het nie: gedeelde PDF’s, gestuurde e-posse, rugsteunlêers en toestelrugsteune. Die app skrap skofte uit jou foon se kalender wanneer jy die kalender in die app afskakel of alle data skrap. As jy net die app verwyder, bly hulle in die kalender."
+      ]
+    },
+    {
+      "titel": "Jou regte",
+      "absaetze": [
+        "Jy het die reg op toegang (art. 15 GDPR), regstelling (art. 16), uitwissing (art. 17), beperking van verwerking (art. 18) en dataportabiliteit (art. 20).",
+        "Vir die inskrywings in die app oefen jy hierdie regte direk self uit: jy bekyk, verander, rugsteun en skrap hulle op jou toestel. Ons kan nie daarmee help nie omdat ons hulle nie het nie. Vir alles anders is ’n informele boodskap aan {email} genoeg."
+      ]
+    },
+    {
+      "titel": "Reg om beswaar te maak",
+      "absaetze": [
+        "As ons data op grond van ’n regmatige belang verwerk (art. 6 (1) (f) GDPR), kan jy enige tyd beswaar maak om redes wat met jou besondere situasie verband hou (art. 21 GDPR). ’n Informele boodskap aan {email} is genoeg."
+      ]
+    },
+    {
+      "titel": "Reg om te kla",
+      "absaetze": [
+        "Jy kan by ’n databeskermingsowerheid kla, byvoorbeeld waar jy woon of werk. Die owerheid wat vir ons bevoeg is, is die Staatskommissaris vir Databeskerming en Vryheid van Inligting van Rynland-Palts, Duitsland."
+      ]
+    },
+    {
+      "titel": "Veranderinge",
+      "absaetze": [
+        "Ons pas hierdie verklaring aan wanneer die app of die reg verander. Jy vind altyd die geldende weergawe hier in die app.",
+        "Laas bygewerk: Desember 2026. As die taalweergawes verskil, geld die Duitse weergawe, tensy dwingende reg iets anders bepaal."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Toepassing en aanbieder",
+      "absaetze": [
+        "Hierdie bepalings geld vir die app {app} en vir die aankoop van die volledige weergawe. Die aanbieder is:",
+        "{firma}\nEienaar: {inhaber}\n{strasse}\n{ort}\nDuitsland\nTelefoon: {telefon}\nE-pos: {email}",
+        "Jy laai die app uit Apple se App Store of uit Google Play af. Die winkel se eie bepalings geld ook, en by die App Store Apple se standaardlisensieooreenkoms vir apps. Jou wetlike regte as verbruiker bly in elke geval onaangeraak."
+      ]
+    },
+    {
+      "titel": "Wat die app doen",
+      "absaetze": [
+        "Met {app} teken jy werktye aan, laat hulle bevestig en gee hulle as PDF aan. Die app reken met wat jy invoer. Gaan jou besonderhede na voordat jy ’n urestaat teken of aangee.",
+        "Jou maatskappy en jou werkplek besluit self of hulle ’n handtekening op die foon aanvaar. Die app vervang nie regs- of belastingadvies nie."
+      ]
+    },
+    {
+      "titel": "Gratis en volledige weergawe",
+      "absaetze": [
+        "Een urestaat, dus een week by een werkplek, en een leë urestaat om te druk is gratis. Wat jy ingevoer het, kan jy altyd bekyk, verander, deel, rugsteun en skrap.",
+        "Die volledige weergawe is ’n eenmalige aankoop, nie ’n intekening nie. Daarmee skep jy soveel urestate en druk jy soveel leë urestate as wat jy wil. Dit geld vir die winkelrekening waarmee jy dit gekoop het. Dit kan nie tussen Apple en Google oorgedra word nie."
+      ]
+    },
+    {
+      "titel": "Aankoop en betaling",
+      "absaetze": [
+        "Die winkel wys jou die prys met belasting voordat jy koop. Die kontrak kom tot stand wanneer jy die aankoop in die winkel bevestig en die winkel dit aanvaar. Jy betaal met jou winkelrekening en kry ook die kwitansie daarvandaan.",
+        "In die App Store tree Apple as agent vir die verkoop op. As jy in die Europese Ekonomiese Ruimte op Google Play koop, sluit jy volgens Google se bepalings die koopkontrak met Google Commerce Limited.",
+        "Die volledige weergawe word onmiddellik na die aankoop ontsluit."
+      ]
+    },
+    {
+      "titel": "Inligting oor herroeping",
+      "absaetze": [
+        "Reg op herroeping",
+        "Jy het die reg om hierdie kontrak binne 14 dae sonder opgaaf van redes te herroep. Die herroepingstydperk verstryk 14 dae na die dag waarop die kontrak gesluit is.",
+        "Om jou reg op herroeping uit te oefen, moet jy ons ({firma}, {inhaber}, {strasse}, {ort}, Duitsland, telefoon: {telefon}, e-pos: {email}) met ’n ondubbelsinnige verklaring (byvoorbeeld ’n brief per pos of ’n e-pos) van jou besluit in kennis stel om hierdie kontrak te herroep. Jy kan die aangehegte modelvorm vir herroeping gebruik, maar dit is nie verpligtend nie.",
+        "Jy kan jou reg op herroeping ook aanlyn in die app onder “{einstellungen}” › “{widerruf}” uitoefen. As jy hierdie aanlyn funksie gebruik, stuur ons onverwyld op ’n duursame draer (byvoorbeeld per e-pos) vir jou ’n ontvangsbewys met die inhoud van die herroeping en die datum en tyd waarop dit ontvang is.",
+        "Om die herroepingstydperk na te kom, is dit genoeg dat jy jou kennisgewing oor die uitoefening van die reg op herroeping stuur voordat die tydperk verstryk het.",
+        "Gevolge van herroeping",
+        "As jy hierdie kontrak herroep, betaal ons alle betalings wat ons van jou ontvang het, sonder onnodige vertraging en uiterlik binne 14 dae aan jou terug vanaf die dag waarop ons van jou besluit om hierdie kontrak te herroep, in kennis gestel is. Ons gebruik vir hierdie terugbetaling dieselfde betaalmiddel as wat jy by die oorspronklike transaksie gebruik het, tensy uitdruklik anders met jou ooreengekom is; in geen geval word enige koste vir hierdie terugbetaling van jou gehef nie."
+      ]
+    },
+    {
+      "titel": "Herroeping by Apple en Google",
+      "absaetze": [
+        "Jy het deur die winkel betaal, daarom loop die terugbetaling ook daardeur. Dit is die vinnigste as jy die terugbetaling ook daar aanvra: by Apple op reportaproblem.apple.com, by Google in jou Google Play-rekening. As dit nie werk nie, skryf vir ons en ons sal daarvoor sorg."
+      ]
+    },
+    {
+      "titel": "Modelvorm vir herroeping",
+      "absaetze": [
+        "Vul hierdie vorm net in en stuur dit terug as jy die kontrak wil herroep.",
+        "Aan {firma}, {inhaber}, {strasse}, {ort}, Duitsland, e-pos: {email}\nHiermee herroep ek/ons (*) die kontrak wat deur my/ons (*) gesluit is vir die koop van die volgende goedere (*)/die lewering van die volgende diens (*)\nBestel op (*)/ontvang op (*)\nNaam van die verbruiker(s)\nAdres van die verbruiker(s)\nHandtekening van die verbruiker(s) (net by kennisgewing op papier)\nDatum",
+        "(*) Skrap wat nie van toepassing is nie."
+      ]
+    },
+    {
+      "titel": "Reg van gebruik",
+      "absaetze": [
+        "Jy mag die app op jou toestelle privaat en vir jou werk gebruik. Jy mag dit net kopieer, verander of herverkoop waar die wet dit toelaat. Jou urestate behoort aan jou."
+      ]
+    },
+    {
+      "titel": "Bywerkings en gebreke",
+      "absaetze": [
+        "Ons stel die bywerkings beskikbaar wat nodig is sodat die app soos ooreengekom werk en veilig bly. Installeer hulle sodra hulle in die winkel is. As die app ’n gebrek het, het jy jou wetlike regte. Skryf in daardie geval asseblief na {email}."
+      ]
+    },
+    {
+      "titel": "Jou data",
+      "absaetze": [
+        "Jou inskrywings is op jou toestel, nie by ons nie. Daarom kan ons hulle nie herstel nie. Rugsteun hulle gereeld met “{sichern}” en bewaar jou urestate so lank as wat jy hulle nodig het."
+      ]
+    },
+    {
+      "titel": "Aanspreeklikheid",
+      "absaetze": [
+        "Ons is onbeperk aanspreeklik vir opset en growwe nalatigheid, vir skade aan lewe, liggaam of gesondheid, ingevolge die Duitse wet op produkaanspreeklikheid en in die mate waarin ons ’n waarborg gegee het.",
+        "By ligte nalatigheid is ons net aanspreeklik as ons ’n plig skend waarsonder die kontrak nie nagekom kan word nie en waarop jy mag vertrou. Die aanspreeklikheid is dan beperk tot die skade wat tipies en voorsienbaar vir hierdie soort kontrak is. Andersins is ons nie vir ligte nalatigheid aanspreeklik nie."
+      ]
+    },
+    {
+      "titel": "Veranderinge",
+      "absaetze": [
+        "As ons hierdie bepalings verander, geld die nuwe weergawe vir latere aankope. Vir ’n aankoop wat jy reeds gedoen het, bly die bepalings van daardie tyd geld."
+      ]
+    },
+    {
+      "titel": "Toepaslike reg en geskille",
+      "absaetze": [
+        "Duitse reg geld, met uitsluiting van die VN-konvensie oor kontrakte vir die internasionale koop van goedere. As jy in ’n ander land woon, behou jy die beskerming wat die dwingende bepalings van daardie land jou gee.",
+        "Ons is nie verplig om aan geskilbeslegting voor ’n verbruikersarbitrasieraad deel te neem nie en neem nie daaraan deel nie."
+      ]
+    },
+    {
+      "titel": "Laas bygewerk",
+      "absaetze": [
+        "Desember 2026. As die taalweergawes verskil, geld die Duitse weergawe, tensy dwingende reg iets anders bepaal."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Opplysningar etter § 5 DDG (den tyske lova om digitale tenester)",
+      "absaetze": [
+        "{firma}\nInnehavar: {inhaber}\n{strasse}\n{ort}\nTyskland"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-post: {email}"
+      ]
+    },
+    {
+      "titel": "Meirverdiavgift",
+      "absaetze": [
+        "Meirverdiavgiftsnummer etter § 27 a i den tyske meirverdiavgiftslova (Umsatzsteuergesetz): {ustId}"
+      ]
+    },
+    {
+      "titel": "Ansvarleg for innhaldet etter § 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Tvisteløysing for forbrukarar",
+      "absaetze": [
+        "Vi er verken plikta til eller villige til å delta i tvisteløysing ved eit klageorgan for forbrukarar."
+      ]
+    },
+    {
+      "titel": "Ansvar for innhaldet",
+      "absaetze": [
+        "Innhaldet i denne appen er laga med omhug. Vi kan likevel ikkje garantere at det er rett, fullstendig og oppdatert.",
+        "{app} hjelper deg å føre arbeidstimar og summere dei. Appen erstattar ikkje juridisk rådgiving eller skatterådgiving. Kontroller oppføringane dine før du skriv under ei timeliste eller gir henne vidare."
+      ]
+    },
+    {
+      "titel": "Opphavsrett",
+      "absaetze": [
+        "Tekstane, bileta og programkoden i denne appen er verna av tysk opphavsrett. Kopiering, endring og spreiing utover grensene i opphavsretten krev skriftleg samtykke frå leverandøren. Dine eigne timelister høyrer deg til, og du kan bruke dei fritt."
+      ]
+    },
+    {
+      "titel": "Sist oppdatert",
+      "absaetze": [
+        "Desember 2026. Om språkversjonane er ulike, gjeld den tyske versjonen, med mindre ufråvikeleg lov seier noko anna."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Kort fortalt",
+      "absaetze": [
+        "{app} lagrar timelistene dine på eininga di. Det finst ingen konto, og vi driv ingen server for appen. Vi kan ikkje sjå oppføringane dine.",
+        "Berre det du sjølv deler, skriv ut eller sikrar, blir gitt vidare. Appen inneheld inga reklame og ingen bruksanalyse."
+      ]
+    },
+    {
+      "titel": "Behandlingsansvarleg",
+      "absaetze": [
+        "{firma}\nInnehavar: {inhaber}\n{strasse}\n{ort}\nTyskland\nTelefon: {telefon}\nE-post: {email}",
+        "Vi er ansvarlege for den behandlinga vi sjølve gjer, til dømes når du sender oss ein e-post. Oppføringane i appen er det berre du som har hand om."
+      ]
+    },
+    {
+      "titel": "Kva data som finst i appen",
+      "absaetze": [
+        "Appen lagrar berre det du fører inn. Alle opplysningar er frivillige. Til ei timeliste treng du minst eit namn, ein arbeidsstad og arbeidstider.",
+        "Profil: namn, yrke, firma, telefonnummer, tilsettnummer og registreringsnummer på bil.",
+        "Arbeidsstader: namn, adresse, telefonnummer, avdeling eller kostnadsstad, kontaktperson og stilling, tidssone og avstand.",
+        "Timelister: dato, start, slutt og pausar, namn på vakta, notat og felta du slår på, til dømes reiselengd, reisetid, beredskap, oppdrag, utført arbeid og materiale.",
+        "Vaktplan og ferie: planlagde vakter med tider og arbeidsstad, fridagar, ferie, avspasering, eigne typar fråvær, kor mykje ferie du har krav på, og notata dine til dette. Det omfattar òg lagra vekemalar.",
+        "Sjukedagar berre om du fører dei inn. Det er opplysningar om helsa di. Dei er berre til di eiga oversikt og står verken i PDF-en, i widgeten, i varsel eller i kalenderen på telefonen.",
+        "Kontaktar: namn, rolle, telefonnummer og e-postadresse til arbeidsgivarar, kontaktpersonar og mottakarar, og dessutan avdelingar og leveringsfristar. Hos arbeidsgivarar òg tilsettnummeret ditt, avdeling, oppdrag og kva opplysningar dei krev på timelista.",
+        "Tidsregistrering og sending: start og pausar i ei registrering som går, og når du sende kva timeliste til kva adresse.",
+        "Utlegg og bilete: dato, føremål, beløp og valuta for eit utlegg, bilete av kvitteringar, av arbeidet ditt og av timelister på papir, og bilettekstane dine.",
+        "Team: namn og arbeidstider for dei du fører på ei felles timeliste.",
+        "Opplysningar om avtalen: avtalte timar, tillegg og heilagdagar, om du fører dei inn. Appen bruker dei berre til å rekne ut di eiga oversikt. Dei står ikkje i PDF-en.",
+        "Underskrifter med namn, rolle og dato.",
+        "Månadsoversikt: timane du fører inn frå lønsslippen din.",
+        "Innstillingar: til dømes språk, utsjånad, bransje, vakter og tidspunkt for påminningar."
+      ]
+    },
+    {
+      "titel": "Lagring på eininga",
+      "absaetze": [
+        "Alle oppføringar ligg i det verna lagringsområdet til appen på eininga di. Appen sender dei verken til oss eller til tredjepartar. Han fungerer utan internett, berre kjøp krev tilkopling.",
+        "Tilgang til dette lagringsområdet er nødvendig for at appen skal kunne gjere det du ber han om (§ 25 (2) nr. 2 TDDDG).",
+        "Bruker du tryggingskopien i operativsystemet, til dømes iCloud-kopien hos Apple eller kopien i Google-kontoen din, kan dataa i appen vere med der som hos andre appar. Du avgjer i innstillingane på eininga om denne kopien blir laga. Vilkåra til Apple eller Google gjeld. Vi har ikkje tilgang til han.",
+        "Appen har ikkje noko eige passord. Vern eininga di med ein skjermlås."
+      ]
+    },
+    {
+      "titel": "Underskrifter",
+      "absaetze": [
+        "Underskrifter blir lagra som teikna linjer, så dei kan visast på timelista. Appen registrerer ikkje trykk eller fart. Han samanliknar ikkje underskrifter og identifiserer ingen ut frå dei.",
+        "Kvar underskrift høyrer til nøyaktig éi timeliste. Appen tilbyr henne ikkje til nokon annan."
+      ]
+    },
+    {
+      "titel": "Kamera og bilete",
+      "absaetze": [
+        "Eit bilete kjem berre inn i appen om du sjølv tek det eller vel det. Til dette opnar appen kameraet eller biletveljaren på eininga di. Han søkjer ikkje gjennom bileta dine og ser berre det biletet du vel.",
+        "Før lagring gjer appen biletet mindre og lagar det på nytt. Staden og andre tilleggsopplysningar frå kameraet fell bort. Appen les ingenting ut av biletet, heller ikkje tider eller beløp, og kjenner ikkje att personar.",
+        "Bileta ligg i lagringsområdet til appen. Slettar du eit bilete, eit utlegg eller timelista, slettar appen òg biletet som høyrer til. Originalen i fotobiblioteket ditt blir ikkje rørt."
+      ]
+    },
+    {
+      "titel": "Opplysningar om andre personar",
+      "absaetze": [
+        "Ei timeliste kan innehalde opplysningar om andre, til dømes namn, rolle og underskrift frå den som stadfestar timane dine. Før berre inn det timelista treng. Du er ansvarleg for desse opplysningane, og ved bruk i jobben eventuelt òg firmaet ditt.",
+        "Lagre berre kontaktar du treng til timelistene dine, helst jobbadresser.",
+        "Fører du ei timeliste for eit team, står namna og arbeidstidene til kollegaene dine der. Avklar med firmaet ditt på førehand at du har lov til det, og gi lista berre til dei ho er meint for.",
+        "Ikkje ta bilete av nokon utan samtykke, og heller ikkje av noko konfidensielt, til dømes kundedokument eller område der det er forbode å ta bilete.",
+        "Ikkje før inn opplysningar om pasientar, bebuarar eller kundar som ikkje høyrer heime på ei timeliste."
+      ]
+    },
+    {
+      "titel": "Når du deler, skriv ut eller sikrar",
+      "absaetze": [
+        "Når du deler, gir appen den ferdige PDF-en til appen du vel, til dømes ein e-postapp eller WhatsApp. Når du skriv ut, går han til utskriftstenesta på eininga. Frå då av gjeld vilkåra til den leverandøren og til mottakaren.",
+        "Når du sender på e-post, opnar appen e-postprogrammet ditt med mottakar, emne, tekst og PDF. Du må sende han sjølv. Appen har ikkje tilgang til postkassa di og les ingen e-postar.",
+        "Eksemplaret til arbeidsstaden inneheld ikkje reiselengd, bortetid, tilsettnummer, registreringsnummer, utlegg eller bilete. Eksemplaret til firmaet ditt inneheld dei. Står det eit team på timelista, er namna og arbeidstidene deira med i begge eksemplara.",
+        "«Tryggingskopier data» lagar ei fil med alle oppføringar, underskrifter og bilete. Ho er ikkje kryptert. Ta vare på henne ein stad du stolar på. Ho er berre verna om du vel eit passord når du lagar kopien.",
+        "«Eksporter timar til {lohnApp}» lagar ei fil til appen vår for lønskontroll. For kvar vakt inneheld ho dato, tider, pausar, namn på vakta, arbeidsstad, tidssone og firma, og dessutan ei kjenning av meiningslause teikn som den andre appen kjenner att vakta på. Namnet ditt, underskrifter, bilete, notat og opplysningar om teamet er ikkje med. Denne fila er heller ikkje kryptert. Du avgjer kvar ho går."
+      ]
+    },
+    {
+      "titel": "Løyve og varsel",
+      "absaetze": [
+        "Appen spør først om løyve til å sende varsel når du slår på ei påminning. Eininga di planlegg påminningane sjølv, utan server. Varselet kan vise vakta, klokkeslettet, arbeidsstaden og arbeidsgivaren. Alt etter innstillingane på eininga er dette synleg på låseskjermen.",
+        "Appen bruker kamera og bilete berre når du legg til eit bilete. Alt etter eining blir du spurd om løyve til å bruke kameraet. Appen har ikkje tilgang til staden du er, mikrofonen eller adresseboka på eininga.",
+        "Slår du dette på, opnar appen seg berre med Face ID, Touch ID, fingeravtrykk eller einingskoden din. Det er operativsystemet som gjer kontrollen. Appen får berre vite om han gjekk bra, og får ingen data om ansikt eller fingeravtrykk.",
+        "Kalender: Appen ber berre om tilgang til kalenderen din om du slår dette på. Han fører vaktene dine inn der og endrar eller slettar berre hendingar han sjølv har laga. Arbeidsstad og ferie kjem berre med om du vel det. Andre hendingar blir ikkje vurderte og ikkje sende nokon stad. Høyrer kalenderen til ein konto, til dømes hos Apple, Google eller firmaet ditt, overfører eininga di vaktene dit òg. Alle som kan sjå den kalenderen, kan då sjå dei.",
+        "Widget: Legg du han på heimskjermen, er den neste vakta di, timane i veka og ei tidsregistrering som går, ope synlege der, sjølv når appen er låst. Arbeidsstaden viser han berre om du slår det på."
+      ]
+    },
+    {
+      "titel": "Inga reklame, inga sporing",
+      "absaetze": [
+        "Appen inneheld inga reklame, ingen bruksanalyse og ingen kjenneteikn du kan kjennast att på. Vi lagar ingen profilar og tek ingen automatiserte avgjerder."
+      ]
+    },
+    {
+      "titel": "App Store og Google Play",
+      "absaetze": [
+        "Du får appen frå App Store hos Apple eller frå Google Play. Når du lastar ned, betaler og oppdaterer, behandlar butikkoperatøren data som kundekontoen din, betalingsopplysningar og tidspunkt. Operatøren er ansvarleg for dette. Personvernerklæringane til Apple (apple.com/legal/privacy) og Google (policies.google.com/privacy) gjeld.",
+        "Operatørane gir oss salsrapportar, og vi kan sjå opplysningar om enkelte bestillingar, til dømes ordrenummer, tidspunkt, beløp og land, mellom anna for å behandle ein refusjon. Vi får ikkje betalingsopplysningar som konto- eller kortnummer. Det rettslege grunnlaget er personvernforordninga (GDPR) artikkel 6 nr. 1 bokstav b (avtale) og bokstav c (skatteplikter).",
+        "Har du tillate at eininga di deler diagnosedata med apputviklarar, gir Apple og Google oss krasjrapportar. Dei inneheld tekniske opplysningar som einingsmodell og versjon av operativsystemet, men ingen timelister. Det rettslege grunnlaget er den rettkomne interessa vår i ein app som fungerer (GDPR artikkel 6 nr. 1 bokstav f). Du kan når som helst slå dette av i innstillingane på eininga.",
+        "Vurderer du appen, gir du vurderinga di til Apple eller Google. Vindauget for dette kan opne seg av seg sjølv éin gong når du seinare opnar arkivet. Du kan slå det av i innstillingane. Appen får ikkje vite om du har sendt ei vurdering. Publiserte vurderingar kan vi lese og svare på som alle andre."
+      ]
+    },
+    {
+      "titel": "Kjøp i appen",
+      "absaetze": [
+        "Den første timelista i appen og éi tom timeliste til å skrive ut er gratis. Fullversjonen kjøper du gjennom App Store eller Google Play. Appen spør der om prisen og om du har kjøpt fullversjonen. Denne førespurnaden går mellom eininga di og Apple eller Google, ikkje gjennom nokon server hos oss. Timelistene dine blir ikkje overførte.",
+        "På eininga di hugsar appen om fullversjonen er kjøpt, og om den gratis timelista og den gratis tomme timelista er brukte. Det blir verande òg når du slettar alle data, så kjøpet ditt ikkje går tapt. Merknaden om kjøpet forsvinn når du fjernar appen. Merknaden om at dei gratis timelistene er brukte, blir verande på eininga òg når du fjernar appen: på iPhone i nøkkelringen, på Android hos Google Play-tenestene. Elles ville dei ha vore gratis på nytt etter kvar ny installasjon. Merknaden inneheld ingen opplysningar om deg, og vi får han ikkje. Denne tilgangen er nødvendig for at appen skal kunne gjere det du vil at han skal gjere (§ 25 (2) nr. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Når du skriv til oss",
+      "absaetze": [
+        "Sender du oss ein e-post, behandlar vi adressa di og innhaldet for å kunne svare. Det rettslege grunnlaget er GDPR artikkel 6 nr. 1 bokstav b når det gjeld kjøpet ditt, elles GDPR artikkel 6 nr. 1 bokstav f. Den rettkomne interessa vår er å svare på førespurnader og gjere appen betre.",
+        "Opnar du e-posten frå appen, er appversjon, einingsmodell, operativsystem og språk alt fylte inn. Går du frå eit kjøp, inneheld e-posten i staden namnet ditt og, om du oppgir det, ordrenummeret. Du ser alt på førehand og sender e-posten sjølv.",
+        "Postkassa vår ligg hos Google (Gmail). Data kan då bli overførte til USA. Meir om dette står i personvernerklæringa til Google (policies.google.com/privacy).",
+        "Vi slettar meldingar så snart vi ikkje treng dei lenger og ingen lovfesta oppbevaringsfrist gjeld. Ikkje send oss utfylte timelister."
+      ]
+    },
+    {
+      "titel": "Kor lenge dataa blir verande",
+      "absaetze": [
+        "Oppføringane dine blir verande på eininga til du slettar dei. Du kan slette enkelte timelister, arbeidsstader og vakter, eller alle data på ein gong under «Innstillingar». Fjernar du appen, blir dataa hans òg sletta frå eininga. Berre merknaden om dei gratis timelistene blir verande, sjå «Kjøp i appen».",
+        "Dette gjeld ikkje kopiar du har laga tidlegare: delte PDF-ar, sende e-postar, filer med tryggingskopi og tryggingskopiar av eininga. Vakter i kalenderen på telefonen slettar appen når du slår av kalenderen i appen eller slettar alle data. Fjernar du berre appen, blir dei verande i kalenderen."
+      ]
+    },
+    {
+      "titel": "Rettane dine",
+      "absaetze": [
+        "Du har rett til innsyn (GDPR artikkel 15), retting (artikkel 16), sletting (artikkel 17), avgrensing av behandlinga (artikkel 18) og dataportabilitet (artikkel 20).",
+        "Desse rettane bruker du sjølv direkte for oppføringane i appen: Du ser på, endrar, sikrar og slettar dei på eininga di. Vi kan ikkje hjelpe med det, fordi vi ikkje har dei. Til alt anna er det nok med ei uformell melding til {email}."
+      ]
+    },
+    {
+      "titel": "Rett til å protestere",
+      "absaetze": [
+        "Når vi behandlar data på grunnlag av ei rettkomen interesse (GDPR artikkel 6 nr. 1 bokstav f), kan du når som helst protestere av grunnar som har med den særlege situasjonen din å gjere (GDPR artikkel 21). Det er nok med ei uformell melding til {email}."
+      ]
+    },
+    {
+      "titel": "Rett til å klage",
+      "absaetze": [
+        "Du kan klage til ei personvernstyresmakt, til dømes der du bur eller arbeider. For oss er det Delstatsombodet for personvern og informasjonsfridom i Rheinland-Pfalz, Tyskland, som har ansvaret."
+      ]
+    },
+    {
+      "titel": "Endringar",
+      "absaetze": [
+        "Vi oppdaterer denne erklæringa når appen eller lova endrar seg. Den gjeldande versjonen finn du alltid her i appen.",
+        "Sist oppdatert: desember 2026. Om språkversjonane er ulike, gjeld den tyske versjonen, med mindre ufråvikeleg lov seier noko anna."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Verkeområde og leverandør",
+      "absaetze": [
+        "Desse vilkåra gjeld for appen {app} og for kjøp av fullversjonen. Leverandøren er:",
+        "{firma}\nInnehavar: {inhaber}\n{strasse}\n{ort}\nTyskland\nTelefon: {telefon}\nE-post: {email}",
+        "Du lastar ned appen frå App Store hos Apple eller frå Google Play. I tillegg gjeld vilkåra til butikken, og i App Store standard lisensavtale for appar frå Apple. Dei lovfesta rettane dine som forbrukar blir i alle høve ikkje rørte."
+      ]
+    },
+    {
+      "titel": "Kva appen gjer",
+      "absaetze": [
+        "Med {app} fører du arbeidstid, får henne stadfesta og gir henne vidare som PDF. Appen reknar med det du fører inn. Kontroller opplysningane dine før du skriv under ei timeliste eller gir henne vidare.",
+        "Firmaet ditt og arbeidsstaden din avgjer sjølve om dei godtek ei underskrift på telefonen. Appen erstattar ikkje juridisk rådgiving eller skatterådgiving."
+      ]
+    },
+    {
+      "titel": "Gratis bruk og fullversjon",
+      "absaetze": [
+        "Éi timeliste, altså éi veke på éin arbeidsstad, og éi tom timeliste til å skrive ut er gratis. Det du har ført inn, kan du alltid sjå på, endre, dele, sikre og slette.",
+        "Fullversjonen er eit eingongskjøp, ikkje noko abonnement. Med han kan du lage så mange timelister du vil og skrive ut så mange tomme timelister du vil. Han gjeld for den butikkontoen du kjøpte han med. Han kan ikkje overførast mellom Apple og Google."
+      ]
+    },
+    {
+      "titel": "Kjøp og betaling",
+      "absaetze": [
+        "Butikken viser deg prisen med avgifter før du kjøper. Avtalen blir inngått når du stadfestar kjøpet i butikken og butikken godtek det. Du betaler gjennom butikkontoen din og får òg kvitteringa derifrå.",
+        "I App Store står Apple for salet som mellommann. Kjøper du i Google Play i Det europeiske økonomiske samarbeidsområdet, inngår du ifølgje vilkåra til Google kjøpsavtalen med Google Commerce Limited.",
+        "Fullversjonen blir opna med ein gong etter kjøpet."
+      ]
+    },
+    {
+      "titel": "Opplysningar om angrerett",
+      "absaetze": [
+        "Angrerett",
+        "Du har rett til å gå frå denne avtalen innan 14 dagar utan å gi nokon grunn. Angrefristen er 14 dagar frå den dagen avtalen blei inngått.",
+        "For å bruke angreretten må du gi oss ({firma}, {inhaber}, {strasse}, {ort}, Tyskland, telefon: {telefon}, e-post: {email}) beskjed om avgjerda di om å gå frå denne avtalen i ei utvitydig erklæring (til dømes eit brev i posten eller ein e-post). Du kan bruke det vedlagde angreskjemaet, men det er ikkje obligatorisk.",
+        "Du kan òg bruke angreretten på nettet i appen under «{einstellungen}» › «{widerruf}». Bruker du denne nettfunksjonen, sender vi deg utan opphald, på eit varig medium (til dømes på e-post), ei stadfesting på at vi har motteke erklæringa, med innhaldet i erklæringa og dato og klokkeslett for mottaket.",
+        "For å halde angrefristen er det nok at du sender meldinga om at du bruker angreretten, før angrefristen har gått ut.",
+        "Verknader av at du går frå avtalen",
+        "Går du frå denne avtalen, skal vi betale tilbake alle betalingar vi har fått frå deg, utan unødig opphald og i alle høve seinast 14 dagar etter den dagen vi fekk melding om at du har bestemt deg for å gå frå avtalen. Vi bruker same betalingsmiddel til tilbakebetalinga som du brukte ved den opphavlege transaksjonen, med mindre noko anna er uttrykkeleg avtalt med deg. Du skal ikkje i noko høve betale gebyr for denne tilbakebetalinga."
+      ]
+    },
+    {
+      "titel": "Gå frå avtalen hos Apple og Google",
+      "absaetze": [
+        "Du har betalt gjennom butikken, så refusjonen går òg gjennom han. Det går raskast om du i tillegg ber om refusjonen der: hos Apple på reportaproblem.apple.com, hos Google i Google Play-kontoen din. Går det ikkje, skriv du til oss, så tek vi oss av det."
+      ]
+    },
+    {
+      "titel": "Mønster for angreskjema",
+      "absaetze": [
+        "Fyll ut og send inn dette skjemaet berre om du vil gå frå avtalen.",
+        "Til {firma}, {inhaber}, {strasse}, {ort}, Tyskland, e-post: {email}\nEg/vi (*) gir med dette melding om at eg/vi (*) går frå avtalen min/vår (*) om kjøp av desse varene (*)/levering av denne tenesta (*)\nTinga den (*)/motteken den (*)\nNamn på forbrukaren/forbrukarane\nAdressa til forbrukaren/forbrukarane\nUnderskrift frå forbrukaren/forbrukarane (berre om skjemaet blir sendt på papir)\nDato",
+        "(*) Stryk det som ikkje passar."
+      ]
+    },
+    {
+      "titel": "Bruksrett",
+      "absaetze": [
+        "Du kan bruke appen på einingane dine privat og i jobben. Du kan berre kopiere, endre eller selje han vidare der lova tillèt det. Timelistene dine høyrer deg til."
+      ]
+    },
+    {
+      "titel": "Oppdateringar og manglar",
+      "absaetze": [
+        "Vi leverer oppdateringane som trengst for at appen skal fungere som avtalt og vere trygg. Installer dei så snart dei er i butikken. Har appen ein mangel, gjeld dei lovfesta rettane dine. Skriv i så fall til oss på {email}."
+      ]
+    },
+    {
+      "titel": "Dataa dine",
+      "absaetze": [
+        "Oppføringane dine ligg på eininga di, ikkje hos oss. Difor kan vi ikkje gjenopprette dei. Sikre dei jamleg med «{sichern}» og ta vare på timelistene dine så lenge du treng dei."
+      ]
+    },
+    {
+      "titel": "Ansvar",
+      "absaetze": [
+        "Vi er ansvarlege utan avgrensing ved forsett og grov aktløyse, ved skade på liv, kropp eller helse, etter den tyske produktansvarslova (Produkthaftungsgesetz) og så langt vi har gitt ein garanti.",
+        "Ved simpel aktløyse er vi berre ansvarlege når vi bryt ei plikt som må oppfyllast for at avtalen skal kunne gjennomførast, og som du kan lite på. Ansvaret er då avgrensa til skade som er typisk og pårekneleg for denne typen avtale. Elles er vi ikkje ansvarlege ved simpel aktløyse."
+      ]
+    },
+    {
+      "titel": "Endringar",
+      "absaetze": [
+        "Endrar vi desse vilkåra, gjeld den nye versjonen for seinare kjøp. For eit kjøp du alt har gjort, gjeld framleis vilkåra frå då."
+      ]
+    },
+    {
+      "titel": "Lovval og tvistar",
+      "absaetze": [
+        "Tysk rett gjeld, men ikkje FN-konvensjonen om internasjonale kjøp av varer. Bur du i eit anna land, beheld du vernet dei ufråvikelege reglane i det landet gir deg.",
+        "Vi er ikkje plikta til å delta i tvisteløysing ved eit klageorgan for forbrukarar, og vi deltek ikkje i slikt."
+      ]
+    },
+    {
+      "titel": "Sist oppdatert",
+      "absaetze": [
+        "Desember 2026. Om språkversjonane er ulike, gjeld den tyske versjonen, med mindre ufråvikeleg lov seier noko anna."
+      ]
+    }
+  ]
+}

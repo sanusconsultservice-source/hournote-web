@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Andmed vastavalt § 5 DDG (Saksamaa digiteenuste seadus)",
+      "absaetze": [
+        "{firma}\nOmanik: {inhaber}\n{strasse}\n{ort}\nSaksamaa"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-post: {email}"
+      ]
+    },
+    {
+      "titel": "Käibemaks",
+      "absaetze": [
+        "Käibemaksukohustuslase number vastavalt Saksamaa käibemaksuseaduse § 27 a: {ustId}"
+      ]
+    },
+    {
+      "titel": "Sisu eest vastutaja vastavalt § 18 lg 2 MStV (Saksamaa liidumaade meedialeping)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Tarbijavaidluste lahendamine",
+      "absaetze": [
+        "Me ei ole kohustatud ega valmis osalema vaidluste lahendamise menetluses tarbijavaidluste lepitusorgani juures."
+      ]
+    },
+    {
+      "titel": "Vastutus sisu eest",
+      "absaetze": [
+        "Selle rakenduse sisu on koostatud hoolikalt. Siiski ei saa me tagada, et see on õige, täielik ja ajakohane.",
+        "{app} aitab tööaega jäädvustada ja kokku liita. Rakendus ei asenda õigus- ega maksunõu. Kontrolli oma andmeid, enne kui tööajalehele alla kirjutad või selle edasi annad."
+      ]
+    },
+    {
+      "titel": "Autoriõigus",
+      "absaetze": [
+        "Selle rakenduse tekstid, pildid ja programmikood on kaitstud Saksamaa autoriõigusega. Nende paljundamiseks, töötlemiseks ja levitamiseks väljaspool autoriõiguse piire on vaja pakkuja kirjalikku nõusolekut. Sinu enda tööajalehed kuuluvad sulle ja võid neid kasutada, nagu soovid."
+      ]
+    },
+    {
+      "titel": "Seis",
+      "absaetze": [
+        "Detsember 2026. Kui keeleversioonid erinevad, kehtib saksakeelne versioon, välja arvatud juhul, kui kohustuslikud õigusnormid näevad ette teisiti."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Lühidalt",
+      "absaetze": [
+        "{app} salvestab sinu tööajalehed sinu seadmes. Kontot pole ja rakenduse jaoks meil serverit ei ole. Me ei saa sinu kirjeid näha.",
+        "Edasi läheb ainult see, mida ise jagad, prindid või varundad. Rakenduses pole reklaami ega analüütikat."
+      ]
+    },
+    {
+      "titel": "Vastutav töötleja",
+      "absaetze": [
+        "{firma}\nOmanik: {inhaber}\n{strasse}\n{ort}\nSaksamaa\nTelefon: {telefon}\nE-post: {email}",
+        "Vastutame töötlemise eest, mida teeme ise, näiteks kui saadad meile meili. Kirjed rakenduses on ainult sinu käes."
+      ]
+    },
+    {
+      "titel": "Millised andmed rakenduses on",
+      "absaetze": [
+        "Rakendus salvestab ainult selle, mille sisestad. Kõik andmed on vabatahtlikud. Tööajalehe jaoks on vaja vähemalt nime, töökohta ja tööaega.",
+        "Profiil: nimi, ametinimetus, ettevõte, telefoninumber, töötajanumber ja sõiduki registreerimisnumber.",
+        "Töökohad: nimi, aadress, telefoninumber, osakond või kulukoht, kontaktisik ja amet, ajavöönd ja vahemaa.",
+        "Tööajalehed: kuupäev, algus, lõpp ja pausid, vahetuse nimi, märkused ja väljad, mille sisse lülitad, näiteks sõidetud vahemaa, sõiduaeg, valveaeg, tellimus, tehtud töö ja materjal.",
+        "Vahetuste graafik ja puhkus: kavandatud vahetused kellaaegade ja töökohaga, vabad päevad, puhkus, ületundide eest saadud vaba aeg, sinu enda puudumise liigid, sinu puhkuseõigus ja sinu märkused nende kohta. Siia kuuluvad ka salvestatud nädalamallid.",
+        "Haiguspäevad ainult siis, kui need sisestad. Need on andmed sinu tervise kohta. Need on ainult sinu ülevaate jaoks ega ilmu PDF-is, vidinas, teavitustes ega telefoni kalendris.",
+        "Kontaktid: tööandjate, kontaktisikute ja saajate nimi, roll, telefoninumber ja e-posti aadress ning osakonnad ja esitamistähtajad. Tööandjate puhul ka sinu töötajanumber, osakond, tellimus ja andmed, mida nad tööajalehel nõuavad.",
+        "Ajaarvestus ja saatmine: käimasoleva mõõtmise algus ja pausid ning see, millal millise tööajalehe millisele aadressile saatsid.",
+        "Kulud ja fotod: kulu kuupäev, otstarve, summa ja valuuta, fotod tšekkidest, sinu tööst ja paberil tööajalehtedest ning sinu pildiallkirjad.",
+        "Meeskond: nende inimeste nimed ja tööaeg, kelle ühisele tööajalehele kirja paned.",
+        "Lepingu andmed: lepingutunnid, lisatasud ja riigipühad, kui need sisestad. Rakendus arvutab nende põhjal ainult sinu ülevaate. PDF-is neid pole.",
+        "Allkirjad koos nime, ameti ja kuupäevaga.",
+        "Kuuülevaade: tunnid, mille sisestad oma palgalehelt.",
+        "Seaded: näiteks keel, välimus, tegevusala, vahetused ja meeldetuletuste aeg."
+      ]
+    },
+    {
+      "titel": "Salvestamine seadmes",
+      "absaetze": [
+        "Kõik kirjed asuvad rakenduse kaitstud salvestusruumis sinu seadmes. Rakendus ei saada neid ei meile ega kolmandatele isikutele. See töötab ilma internetita, ühendust on vaja ainult ostmiseks.",
+        "Juurdepääs sellele salvestusruumile on vajalik, et rakendus teeks seda, mida sa temalt palud (§ 25 lg 2 p 2 TDDDG, Saksamaa seadus).",
+        "Kui kasutad oma operatsioonisüsteemi seadmevarundust, näiteks Apple’i iCloudi või varukoopiat oma Google’i kontol, võivad rakenduse andmed selles sisalduda nagu teistegi rakenduste omad. Kas see varundus on sees, määrad seadme seadetes. Kehtivad Apple’i või Google’i tingimused. Meil sellele juurdepääsu pole.",
+        "Rakendusel pole oma parooli. Palun kaitse oma seadet ekraanilukuga."
+      ]
+    },
+    {
+      "titel": "Allkirjad",
+      "absaetze": [
+        "Allkirjad salvestatakse joonistatud joontena, et need tööajalehel ilmuksid. Rakendus survet ega kiirust ei salvesta. See ei võrdle allkirju ega tuvasta nende järgi kedagi.",
+        "Iga allkiri kuulub täpselt ühe tööajalehe juurde. Ühegi teise jaoks rakendus seda ei paku."
+      ]
+    },
+    {
+      "titel": "Kaamera ja fotod",
+      "absaetze": [
+        "Foto jõuab rakendusse ainult siis, kui selle ise teed või valid. Selleks avab rakendus sinu seadme kaamera või pildivaliku. See ei otsi sinu fotodes ja näeb ainult valitud pilti.",
+        "Enne salvestamist vähendab rakendus pilti ja loob selle uuesti. Asukoht ja muud kaamera lisaandmed kaovad. Rakendus ei loe pildilt midagi, ka mitte kellaaegu ega summasid, ega tuvasta inimesi.",
+        "Fotod asuvad rakenduse salvestusruumis. Kui kustutad foto, kulu või tööajalehe, kustutab rakendus ka selle juurde kuuluva pildi. Originaal sinu fotokogus jääb puutumata."
+      ]
+    },
+    {
+      "titel": "Andmed teiste inimeste kohta",
+      "absaetze": [
+        "Tööajalehel võivad olla andmed teiste kohta, näiteks sinu tunde kinnitava inimese nimi, amet ja allkiri. Sisesta ainult see, mida leht vajab. Nende andmete eest vastutad sina, tööalasel kasutamisel võib-olla ka sinu ettevõte.",
+        "Salvesta ainult kontaktid, mida vajad tööajalehtede jaoks, eelistatavalt tööaadressid.",
+        "Kui pead tööajalehte meeskonna kohta, on sellel sinu kolleegide nimed ja tööaeg. Selgita ettevõttega enne välja, kas see on lubatud, ja anna leht edasi ainult neile, kellele see on mõeldud.",
+        "Ära pildista inimesi ilma nende nõusolekuta ega midagi konfidentsiaalset, näiteks klientide dokumente või kohti, kus pildistamine on keelatud.",
+        "Ära sisesta patsientide, elanike või klientide kohta andmeid, mis tööajalehele ei kuulu."
+      ]
+    },
+    {
+      "titel": "Kui jagad, prindid või varundad",
+      "absaetze": [
+        "Jagamisel annab rakendus valmis PDF-i sinu valitud rakendusele, näiteks meilirakendusele või WhatsAppile. Printimisel läheb see sinu seadme prinditeenusele. Sellest hetkest kehtivad selle pakkuja ja saaja tingimused.",
+        "Meiliga saatmisel avab rakendus sinu meiliprogrammi koos saaja, teema, teksti ja PDF-iga. Saatma pead ise. Rakendusel pole juurdepääsu sinu postkastile ja see meile ei loe.",
+        "Töökoha eksemplaris pole sõidetud vahemaad, äraoleku aega, töötajanumbrit, registreerimisnumbrit, kulusid ega fotosid. Sinu ettevõtte eksemplaris on need olemas. Kui lehel on meeskond, on mõlemas eksemplaris selle nimed ja tööaeg.",
+        "„Varunda andmed“ loob faili kõigi kirjete, allkirjade ja fotodega. See pole krüpteeritud. Hoia seda kohas, mida usaldad. See on kaitstud ainult siis, kui määrad varundamisel parooli.",
+        "„Ekspordi tunnid rakendusse {lohnApp}“ loob faili meie palgakontrolli rakenduse jaoks. Iga vahetuse kohta on selles kuupäev, kellaajad, pausid, vahetuse nimi, töökoht, ajavöönd ja ettevõte ning tähenduseta märkidest tunnus, mille järgi teine rakendus vahetuse ära tunneb. Sinu nime, allkirju, fotosid, märkusi ja meeskonna andmeid selles pole. Ka see fail pole krüpteeritud. Kuhu see läheb, otsustad sina."
+      ]
+    },
+    {
+      "titel": "Load ja teavitused",
+      "absaetze": [
+        "Teavituste luba küsib rakendus alles siis, kui lülitad sisse meeldetuletuse. Meeldetuletused ajastab seade ise, ilma serverita. Teavituses võivad olla vahetus, kellaaeg, töökoht ja tööandja. Olenevalt seadme seadetest on see lukustuskuval näha.",
+        "Rakendus kasutab kaamerat ja fotosid ainult siis, kui lisad foto. Olenevalt seadmest küsitakse sinult kaamera luba. Rakendus ei kasuta sinu asukohta, mikrofoni ega seadme aadressiraamatut.",
+        "Kui selle sisse lülitad, avaneb rakendus ainult Face ID, Touch ID, sõrmejälje või seadme pääsukoodiga. Kontrolli teeb operatsioonisüsteem. Rakendus saab teada ainult selle, kas see õnnestus, ega saa näo või sõrmejälje andmeid.",
+        "Kalender: juurdepääsu kalendrile küsib rakendus ainult siis, kui selle sisse lülitad. See kirjutab sinna sinu vahetused ning muudab või kustutab ainult enda loodud sündmusi. Töökoht ja puhkus lisatakse ainult siis, kui nii valid. Muid sündmusi see ei analüüsi ega saada kuhugi. Kui kalender kuulub konto juurde, näiteks Apple’i, Google’i või sinu ettevõtte omale, kannab seade vahetused ka sinna. Siis näeb neid igaüks, kes seda kalendrit näeb.",
+        "Vidin: kui paned selle avakuvale, on seal avalikult näha sinu järgmine vahetus, nädala tunnid ja käimasolev ajaarvestus, ka siis, kui rakendus on lukus. Töökohta näitab see ainult siis, kui selle sisse lülitad."
+      ]
+    },
+    {
+      "titel": "Reklaami ega jälgimist pole",
+      "absaetze": [
+        "Rakenduses pole reklaami, analüütikat ega tunnuseid, mille järgi sind saaks ära tunda. Me ei koosta profiile ega tee automatiseeritud otsuseid."
+      ]
+    },
+    {
+      "titel": "App Store ja Google Play",
+      "absaetze": [
+        "Rakenduse saad Apple’i App Store’ist või Google Playst. Allalaadimisel, maksmisel ja värskendamisel töötleb poe pidaja selliseid andmeid nagu sinu kliendikonto, makseandmed ja aeg. Selle eest vastutab tema. Kehtivad Apple’i (apple.com/legal/privacy) ja Google’i (policies.google.com/privacy) privaatsuspoliitikad.",
+        "Poe pidajad annavad meile müügiaruandeid ja üksikute tellimuste kohta saame näha andmeid nagu tellimuse number, aeg, summa ja riik, näiteks tagasimakse käsitlemiseks. Makseandmeid, näiteks konto- või kaardinumbreid, me ei saa. Õiguslikud alused on isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt b (leping) ja punkt c (maksukohustused).",
+        "Kui oled lubanud seadmel jagada diagnostikaandmeid rakenduste arendajatega, annavad Apple ja Google meile krahhiaruandeid. Need sisaldavad tehnilisi andmeid, näiteks seadme mudel ja operatsioonisüsteemi versioon, kuid mitte tööajalehti. Õiguslik alus on meie õigustatud huvi, et rakendus töötaks korralikult (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f). Saad selle seadme seadetes igal ajal välja lülitada.",
+        "Kui hindad rakendust, annad arvustuse Apple’ile või Google’ile. Aken selleks võib korra ise ilmuda, kui hiljem arhiivi avad. Selle saad seadetes välja lülitada. Rakendus ei saa teada, kas täitsid selle. Avaldatud arvustusi saame lugeda ja neile vastata nagu kõik teisedki."
+      ]
+    },
+    {
+      "titel": "Ost rakenduses",
+      "absaetze": [
+        "Esimene tööajaleht rakenduses ja üks tühi tööajaleht printimiseks on tasuta. Täisversiooni ostad App Store’i või Google Play kaudu. Rakendus küsib seal hinda ja seda, kas täisversioon on ostetud. See päring toimub sinu seadme ning Apple’i või Google’i vahel, mitte meie serveri kaudu. Sinu tööajalehti seejuures ei edastata.",
+        "Seadmes jätab rakendus meelde, kas täisversioon on ostetud ning kas tasuta tööajaleht ja tasuta tühi leht on kasutatud. See säilib ka siis, kui kustutad kõik andmed, et sinu ost ei läheks kaduma. Märge ostu kohta kaob, kui eemaldad rakenduse. Märge, et tasuta lehed on kasutatud, jääb seadmesse ka pärast rakenduse eemaldamist: iPhone’is Keychaini, Androidis Google Play teenustesse. Muidu oleksid need pärast iga uuesti installimist jälle tasuta. See märge ei sisalda andmeid sinu kohta ja meie seda ei saa. See juurdepääs on vajalik, et rakendus teeks seda, mida sellelt palud (TDDDG § 25 lg 2 p 2, Saksamaa seadus)."
+      ]
+    },
+    {
+      "titel": "Kui meile kirjutad",
+      "absaetze": [
+        "Kui saadad meile e-kirja, töötleme vastamiseks sinu aadressi ja sisu. Õiguslik alus on isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt b, kui asi puudutab sinu ostu, muul juhul artikli 6 lõike 1 punkt f. Meie õigustatud huvi on vastata päringutele ja rakendust paremaks teha.",
+        "Kui avad kirja rakendusest, on rakenduse versioon, seadme mudel, operatsioonisüsteem ja keel juba sisestatud. Kui taganed ostust, on selle asemel sinu nimi ja, kui selle märgid, tellimuse number. Näed kõike enne ja saadad kirja ise.",
+        "Meie postkast on Google’is (Gmail). Andmed võivad seejuures jõuda USA-sse. Rohkem selle kohta leiad Google’i privaatsuseeskirjadest (policies.google.com/privacy).",
+        "Kustutame sõnumid kohe, kui neid enam vaja pole ja seaduslikku säilitustähtaega ei ole. Palun ära saada meile täidetud tööajalehti."
+      ]
+    },
+    {
+      "titel": "Kui kaua andmed säilivad",
+      "absaetze": [
+        "Sinu kirjed jäävad seadmesse, kuni need kustutad. Üksikuid tööajalehti, töökohti ja vahetusi saad kustutada eraldi, jaotises „Seaded“ ka kõik andmed korraga. Kui eemaldad rakenduse, kustutatakse seadmest ka selle andmed. Alles jääb ainult märge tasuta tööajalehtede kohta, vt „Ost rakenduses“.",
+        "See ei puuduta koopiaid, mille tegid varem: jagatud PDF-id, saadetud e-kirjad, varukoopiafailid ja seadme varukoopiad. Vahetused telefoni kalendrist kustutab rakendus siis, kui lülitad kalendri rakenduses välja või kustutad kõik andmed. Kui eemaldad ainult rakenduse, jäävad need kalendrisse."
+      ]
+    },
+    {
+      "titel": "Sinu õigused",
+      "absaetze": [
+        "Sul on õigus andmetega tutvuda (isikuandmete kaitse üldmääruse artikkel 15), neid parandada (artikkel 16), kustutada (artikkel 17), nende töötlemist piirata (artikkel 18) ja andmeid üle kanda (artikkel 20).",
+        "Neid õigusi kasutad rakenduse kirjete puhul otse ise: oma seadmes vaatad, muudad, varundad ja kustutad neid. Meie aidata ei saa, sest meil neid ei ole. Kõige muu jaoks piisab vabas vormis sõnumist aadressil {email}."
+      ]
+    },
+    {
+      "titel": "Õigus esitada vastuväiteid",
+      "absaetze": [
+        "Kui töötleme andmeid õigustatud huvi alusel (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f), võid igal ajal esitada vastuväiteid oma konkreetsest olukorrast lähtudes (artikkel 21). Piisab vabas vormis sõnumist aadressil {email}."
+      ]
+    },
+    {
+      "titel": "Õigus esitada kaebus",
+      "absaetze": [
+        "Võid esitada kaebuse andmekaitseasutusele, näiteks seal, kus elad või töötad. Meie puhul on pädev Rheinland-Pfalzi liidumaa andmekaitse ja teabevabaduse volinik Saksamaal."
+      ]
+    },
+    {
+      "titel": "Muudatused",
+      "absaetze": [
+        "Kohandame neid andmekaitsetingimusi, kui rakendus või õigus muutub. Kehtiva versiooni leiad alati siit rakendusest.",
+        "Seisuga detsember 2026. Kui keeleversioonid erinevad, kehtib saksakeelne versioon, välja arvatud juhul, kui kohustuslikud õigusnormid näevad ette teisiti."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Kehtivus ja pakkuja",
+      "absaetze": [
+        "Need tingimused kehtivad rakendusele {app} ja täisversiooni ostule. Pakkuja on:",
+        "{firma}\nOmanik: {inhaber}\n{strasse}\n{ort}\nSaksamaa\nTelefon: {telefon}\nE-post: {email}",
+        "Rakenduse laadid alla Apple’i App Store’ist või Google Playst. Lisaks kehtivad sealse poe tingimused, App Store’i puhul Apple’i tüüplitsentsileping rakendustele. Sinu seadusest tulenevad tarbijaõigused jäävad igal juhul puutumata."
+      ]
+    },
+    {
+      "titel": "Mida rakendus teeb",
+      "absaetze": [
+        "Rakendusega {app} paned kirja tööaja, lased selle kinnitada ja saadad edasi PDF-ina. Rakendus arvutab sellega, mida sisestad. Kontrolli andmeid, enne kui tööajalehe allkirjastad või edasi saadad.",
+        "Sinu firma ja töökoht otsustavad ise, kas nad tunnustavad allkirja telefonis. Rakendus ei asenda õigus- ega maksunõu."
+      ]
+    },
+    {
+      "titel": "Tasuta kasutamine ja täisversioon",
+      "absaetze": [
+        "Üks tööajaleht, see tähendab üks nädal ühes töökohas, ja üks tühi leht printimiseks on tasuta. Sisestatut saad alati vaadata, muuta, jagada, varundada ja kustutada.",
+        "Täisversioon on ühekordne ost, mitte tellimus. Sellega lood piiramatult tööajalehti ja prindid piiramatult tühje lehti. See kehtib poekontole, millega ostsid. Apple’i ja Google’i vahel seda üle kanda ei saa."
+      ]
+    },
+    {
+      "titel": "Ost ja maksmine",
+      "absaetze": [
+        "Pood näitab hinda koos maksudega enne ostu. Leping sõlmitakse, kui kinnitad ostu poes ja pood võtab selle vastu. Maksad oma poekonto kaudu ja saad sealt ka kviitungi.",
+        "App Store’is vahendab müüki Apple. Kui ostad Euroopa Majanduspiirkonnas Google Play kaudu, sõlmid Google’i tingimuste järgi ostulepingu ettevõttega Google Commerce Limited.",
+        "Täisversioon avatakse kohe pärast ostu."
+      ]
+    },
+    {
+      "titel": "Teave taganemisõiguse kohta",
+      "absaetze": [
+        "Taganemisõigus",
+        "Sul on õigus lepingust 14 päeva jooksul põhjust avaldamata taganeda. Taganemistähtaeg möödub 14 päeva pärast lepingu sõlmimise päevast arvates.",
+        "Taganemisõiguse kasutamiseks pead meid ({firma}, {inhaber}, {strasse}, {ort}, Saksamaa, telefon: {telefon}, e-post: {email}) teavitama oma otsusest lepingust taganeda ühemõttelise avaldusega (nt posti teel saadetud kirjaga või e-kirjaga). Võid kasutada lisatud taganemisavalduse näidisvormi, kuid see ei ole kohustuslik.",
+        "Taganemisõigust saad kasutada ka veebi kaudu rakenduses jaotises „{einstellungen}“ › „{widerruf}“. Kui kasutad seda veebifunktsiooni, saadame sulle viivitamata püsival andmekandjal (nt e-postiga) kättesaamise kinnituse, mis sisaldab taganemisavalduse sisu ning selle saabumise kuupäeva ja kellaaega.",
+        "Taganemistähtajast kinnipidamiseks piisab sellest, kui saadad teate taganemisõiguse kasutamise kohta enne taganemistähtaja lõppu.",
+        "Taganemise tagajärjed",
+        "Kui taganed sellest lepingust, tagastame sulle kõik sinult saadud maksed viivitamata, kuid hiljemalt 14 päeva jooksul alates päevast, mil saime teada sinu otsusest lepingust taganeda. Teeme tagasimaksed, kasutades sama makseviisi, mida sina kasutasid makse tegemiseks, välja arvatud juhul, kui oled sõnaselgelt nõustunud teistsuguse makseviisiga; igal juhul ei kaasne sulle sellise tagasimaksega teenustasu ega muud kulu."
+      ]
+    },
+    {
+      "titel": "Taganemine Apple’i ja Google’i puhul",
+      "absaetze": [
+        "Maksid poe kaudu, seetõttu käib ka tagasimakse selle kaudu. Kõige kiiremini läheb siis, kui palud seda ka seal: Apple’i puhul aadressil reportaproblem.apple.com, Google’i puhul oma Google Play kontol. Kui see ei õnnestu, kirjuta meile ja me tegeleme sellega."
+      ]
+    },
+    {
+      "titel": "Taganemisavalduse näidisvorm",
+      "absaetze": [
+        "Täida ja tagasta see vorm ainult juhul, kui soovid lepingust taganeda.",
+        "Kellele: {firma}, {inhaber}, {strasse}, {ort}, Saksamaa, e-post: {email}\nKäesolevaga taganen/taganeme (*) lepingust, mille esemeks on järgmine asi/järgmised asjad (*)/järgmise teenuse osutamine (*)\nTellitud (*)/kätte saadud (*)\nTarbija(te) nimi\nTarbija(te) aadress\nTarbija(te) allkiri (ainult juhul, kui vorm esitatakse paberil)\nKuupäev",
+        "(*) Mittevajalik maha tõmmata."
+      ]
+    },
+    {
+      "titel": "Kasutusõigus",
+      "absaetze": [
+        "Võid rakendust oma seadmetes kasutada isiklikult ja tööks. Kopeerida, muuta või edasi müüa tohid seda ainult nii palju, kui seadus lubab. Sinu tööajalehed kuuluvad sulle."
+      ]
+    },
+    {
+      "titel": "Uuendused ja puudused",
+      "absaetze": [
+        "Pakume uuendusi, mida on vaja, et rakendus töötaks kokkulepitud viisil ja püsiks turvaline. Installi need kohe, kui need poes saadaval on. Kui rakendusel on puudus, kehtivad sinu seadusest tulenevad õigused. Sel juhul kirjuta meile aadressil {email}."
+      ]
+    },
+    {
+      "titel": "Sinu andmed",
+      "absaetze": [
+        "Sinu kirjed on sinu seadmes, mitte meie juures. Seetõttu me neid taastada ei saa. Varunda need regulaarselt valikuga „{sichern}“ ja hoia tööajalehti alles nii kaua, kui neid vajad."
+      ]
+    },
+    {
+      "titel": "Vastutus",
+      "absaetze": [
+        "Vastutame piiramatult tahtluse ja raske hooletuse eest, elu, keha või tervise kahjustamise eest, Saksamaa tootevastutuse seaduse järgi ja niivõrd, kuivõrd oleme andnud garantii.",
+        "Tavalise hooletuse korral vastutame ainult siis, kui rikume kohustust, milleta lepingut täita ei saa ja millele tohid loota. Siis piirdub vastutus kahjuga, mis on sellise lepingu puhul tüüpiline ja ettenähtav. Muul juhul tavalise hooletuse eest ei vastuta."
+      ]
+    },
+    {
+      "titel": "Muudatused",
+      "absaetze": [
+        "Kui muudame neid tingimusi, kehtib uus versioon hilisematele ostudele. Juba tehtud ostule kehtivad edasi tingimused, mis tol ajal jõus olid."
+      ]
+    },
+    {
+      "titel": "Õigus ja vaidlused",
+      "absaetze": [
+        "Kehtib Saksamaa õigus, välja arvatud ÜRO konventsioon kaupade rahvusvahelise ostu-müügi lepingute kohta. Kui elad teises riigis, säilib sulle sealsete kohustuslike õigusnormide kaitse.",
+        "Me ei ole kohustatud osalema vaidluste lahendamise menetlustes tarbijavaidluste lepitusorganis ega osale neis."
+      ]
+    },
+    {
+      "titel": "Seis",
+      "absaetze": [
+        "Detsember 2026. Kui keeleversioonid erinevad, kehtib saksakeelne versioon, välja arvatud juhul, kui kohustuslikud õigusnormid näevad ette teisiti."
+      ]
+    }
+  ]
+}

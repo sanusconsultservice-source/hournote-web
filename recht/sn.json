@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Ruzivo maererano ne§ 5 DDG (mutemo weGermany wemabasa edhijitari)",
+      "absaetze": [
+        "{firma}\nMuridzi: {inhaber}\n{strasse}\n{ort}\nGermany"
+      ]
+    },
+    {
+      "titel": "Kubata",
+      "absaetze": [
+        "Foni: {telefon}\nImeiri: {email}"
+      ]
+    },
+    {
+      "titel": "Mutero weVAT",
+      "absaetze": [
+        "Nhamba yeVAT maererano ne§ 27 a yemutemo weGermany weVAT: {ustId}"
+      ]
+    },
+    {
+      "titel": "Ane mutoro wezviri mukati maererano ne§ 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Kugadziriswa kwemakakatanwa evatengi",
+      "absaetze": [
+        "Hatisungirwi uye hatidi kupinda mukugadziriswa kwemakakatanwa pamberi pesangano rinoyananisa vatengi."
+      ]
+    },
+    {
+      "titel": "Mutoro wezviri mukati",
+      "absaetze": [
+        "Zviri muapp ino zvakagadzirwa nekuchenjerera. Zvisinei, hatigoni kuvimbisa kuti zvakarurama, zvakakwana kana kuti ndezvazvino.",
+        "{app} inokubatsirai kunyora nekubatanidza maawa ebasa. App haitsivi zano remutemo kana remutero. Tarisai zvamakanyora musati masaina pepa remaawa kana kuripa vamwe."
+      ]
+    },
+    {
+      "titel": "Kodzero dzemunyori",
+      "absaetze": [
+        "Mashoko, mifananidzo nekodhi yeapp ino zvakachengetedzwa nemutemo weGermany wekodzero dzemunyori. Kukopa, kuchinja nekuparadzira zvinopfuura zvinobvumidzwa nemutemo uyu zvinoda mvumo yakanyorwa yemupi weapp. Mapepa enyu emaawa ndeenyu uye munogona kuashandisa sezvamunoda."
+      ]
+    },
+    {
+      "titel": "Zvamira pa",
+      "absaetze": [
+        "Zvita 2026. Kana vhezheni dzemitauro dzakasiyana, panoshanda yechiGerman, kunze kwekunge mutemo unosungira uchitaura zvimwe."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Muchidimbu",
+      "absaetze": [
+        "{app} inochengeta mapepa enyu emaawa pamudziyo wenyu. Hapana akaunti uye hatina sevha yeapp. Hatigoni kuona zvamunonyora.",
+        "Zvamunogovera, zvamunodhinda kana zvamunochengetedza mega chete ndizvo zvinobuda. App haina zvishambadziro uye haiongorori mashandisirwo ayo."
+      ]
+    },
+    {
+      "titel": "Ane mutoro wedata",
+      "absaetze": [
+        "{firma}\nMuridzi: {inhaber}\n{strasse}\n{ort}\nGermany\nFoni: {telefon}\nImeiri: {email}",
+        "Tine mutoro wekushandiswa kwedata kwatinoita isu pachedu, semuenzaniso pamunotitumira imeiri. Zvamakanyora muapp zviri mumaoko enyu chete."
+      ]
+    },
+    {
+      "titel": "Data riri muapp",
+      "absaetze": [
+        "App inochengeta zvamunonyora chete. Zvizere zvose zvinopiwa nekuda kwenyu. Papepa remaawa munoda zita, nzvimbo yebasa nemaawa ebasa.",
+        "Nezvenyu: zita, basa, kambani, nhamba yefoni, nhamba yemushandi nenhamba yemotokari.",
+        "Nzvimbo dzebasa: zita, kero, nhamba yefoni, dhipatimendi kana nzvimbo yemari, wekutaura naye nechigaro chake, nharaunda yenguva nechinhambwe.",
+        "Mapepa emaawa: zuva, kutanga, kupera nemazororo, zita reshifiti, manotsi nenzvimbo dzamunobatidza, dzakadai sechinhambwe cherwendo, nguva yerwendo, nguva yekumirira kudaidzwa, basa rakapihwa, basa rakaitwa nezvinhu zvakashandiswa.",
+        "Hurongwa hwemashifiti nezororo: mashifiti akarongwa nenguva nenzvimbo yebasa, mazuva ekusashanda, zororo, zororo panzvimbo yemaawa, marudzi enyu mega ekusavapo, zororo ramunofanira kupiwa nemanotsi enyu pamusoro pazvo. Izvi zvinosanganisirawo matembureti evhiki akachengetwa.",
+        "Mazuva ekurwara chete kana mukaanyora. Izvi zvizere pamusoro peutano hwenyu. Zvinoshanda papfupiso yenyu chete uye hazvibudi muPDF, muwijeti, muzviziviso kana mukarenda yefoni yenyu.",
+        "Vekutaura navo: zita, chigaro, nhamba yefoni nekero yeimeiri zvevashandirwi, vekutaura navo nevekutumira, pamwe nemadhipatimendi nemazuva ekupedzisira ekutumira. Pavashandirwi panewo nhamba yenyu yemushandi, dhipatimendi, basa uye kuti ndezvipi zvizere zvavanoda papepa remaawa.",
+        "Kuverenga nguva nekutumira: kutanga nemazororo zvekuverenga kuri kufamba, uye kuti makatumira pepa remaawa ripi riini kukero ipi.",
+        "Mari yakashandiswa nemifananidzo: zuva, chikonzero, mari nerudzi rwemari, mifananidzo yemarisiti, yebasa renyu neyemapepa emaawa ebepa, uye zvamunonyora pasi payo.",
+        "Chikwata: mazita nemaawa ebasa evanhu vamunoisa papepa remaawa rakabatana.",
+        "Zvizere zvekondirakiti: maawa anotarisirwa, mari dzekuwedzera nemazororo eruzhinji, kana mukazvinyora. App inozvishandisa chete kuverenga pfupiso yenyu. Hazvibudi muPDF.",
+        "Masiginecha ane zita, chigaro nezuva.",
+        "Pfupiso yemwedzi: maawa amunonyora kubva papepa renyu remuhoro.",
+        "Marongero: semuenzaniso mutauro, chitarisiko, rudzi rwebasa, mashifiti nenguva yezviyeuchidzo."
+      ]
+    },
+    {
+      "titel": "Kuchengetwa pamudziyo",
+      "absaetze": [
+        "Zvose zvamunonyora zviri munzvimbo yakachengetedzwa yeapp pamudziyo wenyu. App haizvitumiri kwatiri kana kune vamwe. Inoshanda pasina indaneti; kutenga chete ndiko kunoida.",
+        "Kushandisa nzvimbo iyi kunodiwa kuti app iite zvamunoikumbira (§ 25 (2) nhamba 2 TDDDG).",
+        "Kana muchishandisa kopi yemudziyo yesisitimu yenyu, yakadai sekopi yeiCloud yeApple kana kopi iri muakaunti yenyu yeGoogle, data reapp rinogona kunge ririmo sereamwe maapp. Munosarudza mumarongero emudziyo wenyu kana kopi iyi ichigadzirwa. Panoshanda mitemo yeApple kana yeGoogle. Isu hatikwanisi kuisvika.",
+        "App haina pasiwedhi yayo pachayo. Ndapota dzivirirai mudziyo wenyu nekiyi yechiso chemudziyo."
+      ]
+    },
+    {
+      "titel": "Masiginecha",
+      "absaetze": [
+        "Masiginecha anochengetwa semitsetse yakadhirowewa kuti abude papepa remaawa. App hainyori simba rekudzvanya kana kumhanya. Haienzanisi masiginecha uye haizivi munhu nawo.",
+        "Siginecha imwe neimwe ndeyepepa remaawa rimwe chete. App haiiisi pane rimwe."
+      ]
+    },
+    {
+      "titel": "Kamera nemifananidzo",
+      "absaetze": [
+        "Mufananidzo unopinda muapp chete kana mukautora kana kuusarudza mega. App inovhura kamera yemudziyo wenyu kana chisarudzo chemifananidzo. Haitsvagi mumifananidzo yenyu uye inoona chete mufananidzo wamunosarudza.",
+        "Isati yachengeta, app inoderedza mufananidzo youugadzira patsva. Nzvimbo nezvimwe zvizere zvinowedzerwa nekamera zvinobva zvabviswa. App haiverengi chinhu mumufananidzo, kunyange nguva kana mari, uye haizivi vanhu.",
+        "Mifananidzo iri munzvimbo yekuchengetera yeapp. Mukadzima mufananidzo, mari yakashandiswa kana pepa remaawa, app inodzimawo mufananidzo wakabatana nazvo. Wekutanga uri muraibhurari yenyu yemifananidzo haubatwi."
+      ]
+    },
+    {
+      "titel": "Zvizere pamusoro pevamwe vanhu",
+      "absaetze": [
+        "Pepa remaawa rinogona kunge riine zvizere zvevamwe, zvakadai sezita, chigaro nesiginecha yemunhu anosimbisa maawa enyu. Nyorai chete zvinodiwa nepepa remaawa. Imi ndimi mune mutoro wezvizere izvi, uye pabasa pamwe nekambani yenyuwo.",
+        "Chengetai chete vekutaura navo vamunoda pamapepa enyu emaawa, zviri nani kero dzebasa.",
+        "Kana muchinyora pepa remaawa rechikwata, rine mazita nemaawa ebasa evamunoshanda navo. Tangai mabvunza kambani yenyu kana muchibvumidzwa kuzviita, uye ipai pepa remaawa chete avo rarakagadzirirwa.",
+        "Musatora munhu mufananidzo asina kubvuma kana chero chakavanzika, chakadai semagwaro evatengi kana nzvimbo dzisingabvumidzwi kutorwa mifananidzo.",
+        "Musanyora zvizere zvevarwere, zvevagari kana zvevatengi zvisingafaniri kuva papepa remaawa."
+      ]
+    },
+    {
+      "titel": "Pamunogovera, pamunodhinda kana pamunochengetedza",
+      "absaetze": [
+        "Pamunogovera, app inopa PDF yapera kuapp yamunosarudza, semuenzaniso app yeimeiri kana WhatsApp. Pamunodhinda, inoenda kubasa rekudhinda remudziyo wenyu. Kubva ipapo panoshanda mitemo yemupi iyeye neyeanogamuchira.",
+        "Pamunotumira neimeiri, app inovhura app yenyu yeimeiri ine wekutumira, musoro, mashoko nePDF. Munofanira kuitumira mega. App haikwanisi kusvika kubhokisi renyu reimeiri uye haiverengi maimeiri.",
+        "Kopi yenzvimbo yebasa haina chinhambwe cherwendo, nguva yekusavapo pamba, nhamba yemushandi, nhamba yemotokari, mari yakashandiswa kana mifananidzo. Kopi yekambani yenyu inazvo. Kana papepa remaawa paine chikwata, makopi ose ari maviri ane mazita nemaawa ebasa acho.",
+        "“Chengetedza kopi yedata” inogadzira faira rine zvose zvamakanyora, masiginecha nemifananidzo. Harina kuvharwa nekodhi. Richengetei panzvimbo yamunovimba nayo. Rinodzivirirwa chete kana mukaisa pasiwedhi pakurichengeta.",
+        "“Budisa maawa e{lohnApp}” inogadzira faira reapp yedu yekutarisa muhoro. Pashifiti imwe neimwe rine zuva, nguva, mazororo, zita reshifiti, nzvimbo yebasa, nharaunda yenguva nekambani, pamwe nechiratidzo chemabhii asina zvaanoreva chinoita kuti imwe app izive shifiti. Zita renyu, masiginecha, mifananidzo, manotsi nezvizere zvechikwata hazvimo. Faira iriwo harina kuvharwa nekodhi. Munosarudza kwarinoenda."
+      ]
+    },
+    {
+      "titel": "Mvumo nezviziviso",
+      "absaetze": [
+        "App inokumbira mvumo yekutumira zviziviso chete kana muchibatidza chiyeuchidzo. Mudziyo wenyu unoronga zviyeuchidzo wega, pasina sevha. Chiziviso chinogona kuratidza shifiti, nguva, nzvimbo yebasa nemushandirwi. Zvichienderana nemarongero emudziyo wenyu, izvi zvinoonekwa pachiso chakakiyiwa.",
+        "App inoshandisa kamera nemifananidzo chete pamunowedzera mufananidzo. Zvichienderana nemudziyo wenyu, munobvunzwa mvumo yekushandisa kamera. App haisviki pane pamuri, pamaikorofoni yenyu kana mubhuku rekero remudziyo wenyu.",
+        "Kana mukabatidza izvi, app inovhurika chete neFace ID, Touch ID, chigunwe kana kodhi yemudziyo wenyu. Kutarisa kunoitwa nesisitimu yemudziyo. App inongoziva kana zvabudirira uye haigamuchiri data rechiso kana rechigunwe.",
+        "Karenda: app inokumbira kusvika pakarenda yenyu chete kana mukabatidza izvi. Inonyora mashifiti enyu imomo uye inochinja kana kudzima chete zvayakanyora pachayo. Nzvimbo yebasa nezororo zvinowedzerwa chete kana mukasarudza kudaro. Haiongorori zvimwe zvakanyorwa uye haizvitumiri kumwe. Kana karenda iri yeakaunti, semuenzaniso yeApple, yeGoogle kana yekambani yenyu, mudziyo wenyu unoendesawo mashifiti ikoko. Munhu wese anogona kuona karenda iyoyo anogonawo kuaona.",
+        "Wijeti: kana mukaiisa pachiso chenyu chekutanga, shifiti yenyu inotevera, maawa evhiki nekuverenga nguva kuri kufamba zvinoonekwa pachena ipapo, kunyange app yakakiyiwa. Inoratidza nzvimbo yebasa chete kana mukazvibatidza."
+      ]
+    },
+    {
+      "titel": "Hapana zvishambadziro, hapana kutevedzerwa",
+      "absaetze": [
+        "App haina zvishambadziro, haiongorori mashandisirwo uye haina zviratidzo zvinogona kukuzivisai. Hatigadziri mafairo nezvenyu uye hatiiti zvisarudzo zvinozviitira zvega."
+      ]
+    },
+    {
+      "titel": "App Store neGoogle Play",
+      "absaetze": [
+        "Munowana app kubva kuApp Store yeApple kana kuGoogle Play. Pamunodhawunirodha, pamunobhadhara nepamunogadzirisa, muridzi wechitoro anoshandisa data rakadai seakaunti yenyu yemutengi, zvizere zvekubhadhara nenguva. Muridzi wacho ndiye ane mutoro wazvo. Panoshanda mitemo yezvakavanzika yeApple (apple.com/legal/privacy) neyeGoogle (policies.google.com/privacy).",
+        "Varidzi ava vanotipa mishumo yezvakatengeswa, uye tinogona kuona zvizere zvekutenga kumwe nekumwe zvakadai senhamba yeodha, nguva, mari nenyika, semuenzaniso kuti tigadzirise kudzorerwa mari. Hatigamuchiri zvizere zvekubhadhara zvakadai senhamba dzeakaunti kana dzemakadhi. Hwaro hwemutemo ndiArt. 6 (1) (b) GDPR (kondirakiti) ne(c) GDPR (zvinosungirwa nemutero).",
+        "Kana makabvumira mudziyo wenyu kugovera data rekuongorora nevagadziri vemaapp, Apple neGoogle zvinotipa mishumo yekudonha kweapp. Ine zvizere zvehunyanzvi zvakadai semhando yemudziyo nevhezheni yesisitimu, asi haina mapepa emaawa. Hwaro hwemutemo chido chedu chiri pamutemo cheapp inoshanda zvakanaka (Art. 6 (1) (f) GDPR). Munogona kuzvidzima chero nguva mumarongero emudziyo wenyu.",
+        "Kana mukapa app zvibodzwa, munotumira maonero enyu kuApple kana kuGoogle. Hwindo rekuita izvi rinogona kubuda roga kamwe chete, pamunovhura zvakachengetwa gare gare. Munogona kuzvidzima mumarongero. App haizivi kana makazvipedzisa. Maonero akaburitswa tinogona kuaverenga nekuapindura semunhu wese."
+      ]
+    },
+    {
+      "titel": "Kutenga muapp",
+      "absaetze": [
+        "Pepa remaawa rekutanga muapp nepepa rimwe risina chinhu rekudhinda ndezvemahara. Vhezheni yakazara munoitenga kuApp Store kana kuGoogle Play. App inobvunza ikoko mutengo uye kana makatenga vhezheni yakazara. Mubvunzo uyu unofamba pakati pemudziyo wenyu neApple kana Google, kwete nemusevha yedu. Mapepa enyu emaawa haatumirwi.",
+        "Pamudziyo wenyu, app inorangarira kana vhezheni yakazara yakatengwa uye kana pepa remaawa remahara nepepa risina chinhu remahara zvashandiswa. Izvi zvinochengetwa kunyange mukadzima data rose, kuti zvamakatenga zvisarasika. Chinyorwa chekutenga chinonyangarika pamunobvisa app. Chinyorwa chekuti mapepa emahara ashandiswa chinosara pamudziyo kunyange mukabvisa app: paiPhone muKeychain, paAndroid kumabasa eGoogle Play. Kana zvisina kudaro aizova emahara zvakare pese pamunoisa app patsva. Chinyorwa ichi hachina ruzivo nezvenyu, uye isu hatichigamuchiri. Kusvika uku kunodiwa kuti app iite zvamunoda (§ 25 (2) nhamba 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Pamunotinyorera",
+      "absaetze": [
+        "Kana mukatitumira imeiri, tinoshandisa kero yenyu nezviri mairi kuti tipindure. Hwaro hwemutemo ndiArt. 6 (1) (b) GDPR kana iri nyaya yezvamakatenga, kana zvisina kudaro Art. 6 (1) (f) GDPR. Chido chedu chiri pamutemo ndechekupindura mibvunzo nekuvandudza app.",
+        "Kana mukavhura imeiri kubva muapp, vhezheni yeapp, mhando yemudziyo, sisitimu nemutauro zvinenge zvatozadzwa. Kana muchibuda pane zvamakatenga, panzvimbo paizvozvo inenge iine zita renyu uye, kana mukaipa, nhamba yeodha. Munoona zvose zvisati zvaenda motumira imeiri mega.",
+        "Bhokisi redu reimeiri riri kuGoogle (Gmail). Data rinogona kuendeswa kuUSA. Zvizere zviri mumutemo wezvakavanzika weGoogle (policies.google.com/privacy).",
+        "Tinodzima mameseji kana tisisaadi uye pasina nguva yekuchengeta inosungirwa nemutemo. Ndapota musatitumira mapepa emaawa akazadzwa."
+      ]
+    },
+    {
+      "titel": "Data rinochengetwa kwenguva yakareba sei",
+      "absaetze": [
+        "Zvamakanyora zvinosara pamudziyo kusvika mazvidzima. Munogona kudzima mapepa emaawa, nzvimbo dzebasa nemashifiti chimwe nechimwe, kana data rose kamwe chete pana “Marongero”. Mukabvisa app, data rayo rinodzimwawo pamudziyo. Panosara chete chinyorwa chemapepa emaawa emahara, onai “Kutenga muapp”.",
+        "Izvi hazvibati makopi amakagadzira kare: maPDF akagoverwa, maimeiri akatumirwa, mafaira ekuchengetedza nemakopi emudziyo. App inodzima mashifiti mukarenda yefoni yenyu pamunodzima karenda muapp kana pamunodzima data rose. Kana mukangobvisa app, anosara mukarenda."
+      ]
+    },
+    {
+      "titel": "Kodzero dzenyu",
+      "absaetze": [
+        "Mune kodzero yekuwana data renyu (Art. 15 GDPR), yekururamiswa (Art. 16), yekudzimwa (Art. 17), yekuderedzwa kwekushandiswa kwaro (Art. 18) neyekutakura data (Art. 20).",
+        "Pane zviri muapp munoshandisa kodzero idzi mega: munozviona, munozvichinja, munozvichengetedza nekuzvidzima pamudziyo wenyu. Hatigoni kubatsira pane izvi nekuti hatina data iroro. Pane zvimwe zvose, meseji isina chimiro chakatarwa ku{email} yakakwana."
+      ]
+    },
+    {
+      "titel": "Kodzero yekupikisa",
+      "absaetze": [
+        "Kana tichishandisa data tichivakira pachido chiri pamutemo (Art. 6 (1) (f) GDPR), munogona kupikisa chero nguva nezvikonzero zvinobva pamamiriro enyu chaiwo (Art. 21 GDPR). Meseji isina chimiro chakatarwa ku{email} yakakwana."
+      ]
+    },
+    {
+      "titel": "Kodzero yekunyunyuta",
+      "absaetze": [
+        "Munogona kunyunyuta kune bazi rinochengetedza data, semuenzaniso kwamunogara kana kwamunoshanda. Bazi rine mutoro nesu nderaCommissioner weRhineland-Palatinate wekuchengetedzwa kwedata nerusununguko rweruzivo, Germany."
+      ]
+    },
+    {
+      "titel": "Shanduko",
+      "absaetze": [
+        "Tinogadzirisa mutemo uyu kana app kana mutemo wenyika zvachinja. Munogara muchiwana vhezheni yazvino pano muapp.",
+        "Zvamira pa: Zvita 2026. Kana vhezheni dzemitauro dzakasiyana, panoshanda yechiGerman, kunze kwekunge mutemo unosungira uchitaura zvimwe."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Pazvinoshanda nemupi weapp",
+      "absaetze": [
+        "Mitemo iyi inoshanda paapp {app} nepakutenga vhezheni yakazara. Mupi weapp ndi:",
+        "{firma}\nMuridzi: {inhaber}\n{strasse}\n{ort}\nGermany\nFoni: {telefon}\nImeiri: {email}",
+        "Munodhawunirodha app kubva kuApp Store yeApple kana kuGoogle Play. Mitemo yechitoro chacho inoshandawo, uye paApp Store chibvumirano cherezinesi chenguva dzose cheApple chemaapp. Kodzero dzenyu dzepamutemo semutengi dzinoramba dziripo nguva dzose."
+      ]
+    },
+    {
+      "titel": "Zvinoitwa neapp",
+      "absaetze": [
+        "Ne{app} munonyora maawa ebasa, moaita kuti asimbiswe uye mozvipa vamwe sePDF. App inoverenga nezvamunonyora. Tarisai zvizere zvenyu musati masaina kana kupa vamwe pepa remaawa.",
+        "Kambani yenyu nenzvimbo yenyu yebasa ndivo vanosarudza kana vachibvuma siginecha yepafoni. App haitsivi zano remutemo kana remutero."
+      ]
+    },
+    {
+      "titel": "Kushandisa pemahara nevhezheni yakazara",
+      "absaetze": [
+        "Pepa remaawa rimwe, kureva vhiki rimwe panzvimbo yebasa imwe chete, nepepa rimwe risina chinhu rekudhinda ndezvemahara. Munogona nguva dzose kuona, kuchinja, kugovera, kuchengetedza nekudzima zvamakanyora.",
+        "Vhezheni yakazara inotengwa kamwe chete, hapana kubhadhara pamwedzi. Inoita kuti mugadzire mapepa emaawa chero akawanda sei uye mudhinde mapepa asina chinhu chero akawanda sei. Inoshanda paakaunti yechitoro yamakaitenga nayo. Hazvigoni kufambiswa pakati peApple neGoogle."
+      ]
+    },
+    {
+      "titel": "Kutenga nekubhadhara",
+      "absaetze": [
+        "Chitoro chinokuratidzai mutengo unosanganisira mutero musati matenga. Kondirakiti inogadzirwa pamunosimbisa kutenga muchitoro uye chitoro chozvigamuchira. Munobhadhara neakaunti yenyu yechitoro uye munowana risiti kubva ikoko.",
+        "MuApp Store, Apple inoshanda semumiririri wekutengesa. Kana mukatenga paGoogle Play muEuropean Economic Area, mitemo yeGoogle inoti munoita kondirakiti yekutenga neGoogle Commerce Limited.",
+        "Vhezheni yakazara inovhurwa pakarepo mushure mekutenga."
+      ]
+    },
+    {
+      "titel": "Mirayiridzo yekubuda mukondirakiti",
+      "absaetze": [
+        "Kodzero yekubuda mukondirakiti",
+        "Mune kodzero yekubuda mukondirakiti iyi mukati memazuva 14 musingapi chikonzero. Nguva yekubuda mukondirakiti inopera mushure memazuva 14 kubva pazuva rakaitwa kondirakiti.",
+        "Kuti mushandise kodzero yekubuda mukondirakiti, munofanira kutizivisa ({firma}, {inhaber}, {strasse}, {ort}, Germany, foni: {telefon}, imeiri: {email}) nezvesarudzo yenyu yekubuda mukondirakiti iyi nemashoko akajeka (semuenzaniso tsamba inotumirwa neposvo kana imeiri). Munogona kushandisa fomu remuenzaniso rekubuda mukondirakiti rakabatanidzwa, asi hazvimanikidzwi.",
+        "Munogonawo kushandisa kodzero yenyu yekubuda mukondirakiti paindaneti muapp pana “{einstellungen}” › “{widerruf}”. Kana mukashandisa nzira iyi yepaindaneti, tichakutumirai pasina kunonoka, pane chinochengeteka kwenguva refu (semuenzaniso neimeiri), humbowo hwekugamuchira hunosanganisira zviri muchiziviso chenyu chekubuda mukondirakiti uye zuva nenguva yachakagamuchirwa.",
+        "Kuti muzadzise nguva yekubuda mukondirakiti, zvakakwana kuti mutumire chiziviso chenyu chekushandisa kodzero yekubuda mukondirakiti nguva yacho isati yapera.",
+        "Zvinotevera kubuda mukondirakiti",
+        "Kana mukabuda mukondirakiti iyi, tichakudzorerai mari yose yatakagamuchira kubva kwamuri pasina kunonoka uye nguva dzose pasati papfuura mazuva 14 kubva pazuva ratakaziviswa nezvesarudzo yenyu yekubuda mukondirakiti iyi. Tichadzorera mari iyi nenzira imwe chete yekubhadhara yamakashandisa pakutenga kwekutanga, kunze kwekunge makabvumirana nesu zvakajeka pane imwe nzira; chero zvazvingava, hamuzobhadhariswi chinhu nekuda kwekudzorerwa uku."
+      ]
+    },
+    {
+      "titel": "Kubuda mukondirakiti paApple nepaGoogle",
+      "absaetze": [
+        "Makabhadhara kuchitoro, saka kudzorerwa kwemari kunofambawo nekuchitoro. Zvinokurumidza kana mukakumbirawo kudzorerwa mari ikoko: kuApple pareportaproblem.apple.com, kuGoogle muakaunti yenyu yeGoogle Play. Kana izvi zvikasashanda, tinyorerei tozvigadzirisa."
+      ]
+    },
+    {
+      "titel": "Fomu remuenzaniso rekubuda mukondirakiti",
+      "absaetze": [
+        "Zadzai fomu iri moritumira chete kana muchida kubuda mukondirakiti.",
+        "Kuna {firma}, {inhaber}, {strasse}, {ort}, Germany, imeiri: {email}\nIni/Isu (*) ndinozivisa/tinozivisa (*) kuti ndinobuda/tinobuda (*) mukondirakiti yangu/yedu (*) yekutenga zvinhu zvinotevera (*)/yekupiwa basa rinotevera (*)\nZvakaodhwa musi wa (*)/zvakagamuchirwa musi wa (*)\nZita remutengi/revatengi\nKero yemutengi/yevatengi\nSiginecha yemutengi/yevatengi (chete kana fomu iri richitumirwa pabepa)\nZuva",
+        "(*) Dzimai zvisina basa."
+      ]
+    },
+    {
+      "titel": "Kodzero yekushandisa",
+      "absaetze": [
+        "Munogona kushandisa app pamidziyo yenyu pachenyu nepabasa. Munogona kuikopa, kuichinja kana kuitengesa zvakare chete panobvumidzwa nemutemo. Mapepa enyu emaawa ndeenyu."
+      ]
+    },
+    {
+      "titel": "Zvigadziriso nezvakakanganisika",
+      "absaetze": [
+        "Tinopa zvigadziriso zvinodiwa kuti app ishande sezvakabvumiranwa uye irambe yakachengeteka. Zviisei pazvinongosvika muchitoro. Kana app iine chakakanganisika, panoshanda kodzero dzenyu dzepamutemo. Ndapota tinyorerei ku{email} kana zvakadaro."
+      ]
+    },
+    {
+      "titel": "Data renyu",
+      "absaetze": [
+        "Zvamakanyora zviri pamudziyo wenyu, kwete kwatiri. Saka hatigoni kuzvidzorera. Zvichengetedzei nguva nenguva ne“{sichern}” uye chengetai mapepa enyu emaawa kwenguva yose yamunoada."
+      ]
+    },
+    {
+      "titel": "Mutoro wedu pamutemo",
+      "absaetze": [
+        "Tine mutoro usina muganhu pane zvakaitwa nemaune nepakusarekera kwakakura, pakukuvadza hupenyu, muviri kana hutano, maererano nemutemo weGermany wemutoro wezvigadzirwa, uye pamwe patakapa vimbiso.",
+        "Pakusarekera kudiki tine mutoro chete kana tikatyora chatakasungirwa chinova pasina icho kondirakiti haigoni kuzadziswa uye chamungavimba nacho. Mutoro wedu unobva waganhurirwa pakukuvara kwakajairika uye kwaigona kufanoonekwa kurudzi urwu rwekondirakiti. Kunze kweizvozvo hatina mutoro wekusarekera kudiki."
+      ]
+    },
+    {
+      "titel": "Shanduko",
+      "absaetze": [
+        "Kana tikachinja mitemo iyi, vhezheni itsva inoshanda pane zvinotengwa mushure maro. Pane zvamakatotenga, panoramba pachishanda mitemo yaivapo panguva iyoyo."
+      ]
+    },
+    {
+      "titel": "Mutemo nemakakatanwa",
+      "absaetze": [
+        "Panoshanda mutemo weGermany, kunze kwechibvumirano cheUN chezvekutengeserana zvinhu pasi rose. Kana muchigara mune imwe nyika, munoramba mune dziviriro yamunopiwa nemitemo inosungira yenyika iyoyo.",
+        "Hatisungirwi kupinda mukugadziriswa kwemakakatanwa pamberi pesangano rinoyananisa vatengi uye hatipindi makuri."
+      ]
+    },
+    {
+      "titel": "Zvamira pa",
+      "absaetze": [
+        "Zvita 2026. Kana vhezheni dzemitauro dzakasiyana, panoshanda yechiGerman, kunze kwekunge mutemo unosungira uchitaura zvimwe."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "name": "Corsu",
+  "ort": "co_FR",
+  "untertitel": "Fogli d’ore, firmati in u locu",
+  "zumInhalt": "Andà à u cuntenutu",
+  "sprache": "Lingua",
+  "menue": "Pagine",
+  "nav": {
+    "start": "Iniziu",
+    "support": "Aiutu",
+    "datenschutz": "Cunfidenzialità",
+    "impressum": "Mintuvazioni legale",
+    "agb": "Cundizione generale"
+  },
+  "start": {
+    "titel": "HourNote: riempie, fà firmà è mandà cum’è PDF u fogliu d’ore",
+    "beschreibung": "HourNote hè l’appiecazione di i fogli d’ore per quelli chì travaglianu in lochi differenti. Inscrivi l’ore, falle firmà in u locu è sparti u PDF. 9,99 € una volta sola, senza abbunamentu.",
+    "h1": "U to fogliu d’ore, firmatu subitu",
+    "lead": "Inscrivi l’ore, falle firmà nant’à u telefonu è manda u fogliu prontu cum’è PDF. Per quelli chì travaglianu in lochi differenti.",
+    "kurz": [
+      "9,99 € una volta sola, senza abbunamentu",
+      "U primu fogliu d’ore hè gratisi",
+      "Dati nant’à u to telefonu, nisun contu"
+    ],
+    "bilder": {
+      "start": "Pagina d’iniziu cù l’ore di sta settimana",
+      "zettel": "Fogliu d’ore cù i ghjorni è u tutale di a settimana",
+      "unterschrift": "Firma cù u ditu",
+      "vorschau": "Anteprima di u PDF prontu"
+    },
+    "bilderHinweis": "Fiure da l’appiecazione. Tutti i nomi è l’ore sò inventati.",
+    "wegTitel": "Cumu funziona",
+    "weg": [
+      [
+        "Inscrive",
+        "Principiu, fine è pausa bastanu. I ghjorni listessi i riempi in una volta, è l’appiecazione addiziuneghja l’ore, ancu per i turni di notte. “Verificà a settimana” ti mostra ciò chì manca prima di a firma."
+      ],
+      [
+        "Fà firmà",
+        "Tù è u locu di travagliu firmate cù u ditu nant’à u telefonu. Dopu u fogliu d’ore hè chjosu."
+      ],
+      [
+        "Mandà",
+        "Manda u PDF per e-mail o WhatsApp, o stampalu. A to copia hè in l’archiviu."
+      ]
+    ],
+    "kannTitel": "Ciò chì HourNote sà fà",
+    "kann": [
+      [
+        "orte",
+        "Parechji lochi di travagliu",
+        "Inscrivi ogni locu una volta è adupralu sempre torna. Una settimana cù parechji lochi entre in un fogliu cumunu o in parechji."
+      ],
+      [
+        "felder",
+        "Per tutti i mistieri",
+        "Cure, custruzzione, tecnica, pulizia, guardianaghju è altri: attiva solu i campi chì ti servenu, per esempiu cummanda, materiale o tempu di viaghju."
+      ],
+      [
+        "zwei",
+        "Duie copie",
+        "L’impresa riceve tutti i dati. U locu di travagliu riceve un fogliu senza distanza, numeru persunale, targa, spese è ritratti."
+      ],
+      [
+        "belege",
+        "Spese è ritratti",
+        "E spese cù u ritrattu di a ricevuta è i ritratti di u travagliu fattu sò in u PDF per a to impresa."
+      ],
+      [
+        "team",
+        "Fogliu di squadra",
+        "Un fogliu solu per parechje persone in u listessu locu, per esempiu nant’à un cantiere."
+      ],
+      [
+        "ueber",
+        "Ore supplementarie è maiurazioni",
+        "Inscrivi l’ore previste è e maiurazioni da u to cuntrattu. L’appiecazione conta tandu l’ore supplementarie è l’ore cù maiurazione."
+      ],
+      [
+        "monat",
+        "Mese è annu",
+        "Ore previste, ore supplementarie, ore di notte, di dumenica è di ghjorni di festa cù graficu. Cusì hè faciule à paragunà cù u bullettinu di paga."
+      ],
+      [
+        "glocke",
+        "Ricordi",
+        "S’è tù voli, u telefonu ti ramenta u prossimu turnu, l’ore è e firme chì mancanu è e date limite di cunsegna."
+      ],
+      [
+        "papier",
+        "Ancu nant’à carta",
+        "Stampa un fogliu viotu è riempilu à manu. Un fogliu di carta riempiutu u poi cunservà cum’è ritrattu."
+      ]
+    ],
+    "planTitel": "Pianificà, nutà, tene contu",
+    "plan": [
+      [
+        "zeit",
+        "Arregistramentu di u tempu",
+        "Principiu, pausa è fine cù un toccu. Un arregistramentu in corsu cuntinueghja ancu quandu tù chjodi l’appiecazione."
+      ],
+      [
+        "plan",
+        "Turni",
+        "I to tipi di turnu cù culore è sigla. Ghjorni è settimane sane i copii cù anteprima, è u calendariu riempie in anticipu i novi fogli d’ore. Una settimana tipica a poi arregistrà cum’è mudellu è inscrivela torna più tardi."
+      ],
+      [
+        "urlaub",
+        "Cungedi",
+        "U to dirittu à u cungedu, i ghjorni ripurtati è quelli chì restanu in un locu solu. In più ricuperu d’ore è i to tipi d’assenza."
+      ],
+      [
+        "kalender",
+        "In u calendariu",
+        "S’è tù voli, i to turni sò ancu in u calendariu di u telefonu. S’è tù cambii un turnu, cambia ancu l’appuntamentu."
+      ],
+      [
+        "widget",
+        "Nant’à u screnu d’iniziu",
+        "U widget mostra u prossimu turnu, l’ore di sta settimana è quantu manca à l’ore previste."
+      ],
+      [
+        "versand",
+        "Mandatu in furia",
+        "Destinatariu, ughjettu è testu sò arregistrati. Vedi torna u PDF è u destinatariu è cunfermi tù stessu ogni spedizione."
+      ]
+    ],
+    "datenTitel": "I to dati sò nant’à u to telefonu",
+    "datenText": "Nisun contu, nisun servore nostru, nisuna publicità è nisun seguitu. Ùn pudemu micca vede i to dati. Esce da u telefonu solu ciò ch’è tù sparti, stampi o salvi tù stessu.",
+    "datenLink": "Leghje a pulitica di cunfidenzialità",
+    "preisTitel": "9,99 € una volta sola, senza abbunamentu",
+    "frei": "Gratuitu",
+    "freiPunkte": [
+      "U to primu fogliu d’ore, cù firme è PDF",
+      "Un fogliu d’ore viotu da stampà",
+      "Calendariu di i turni, riassunti è salvaguardia",
+      "Vede, cambià, sparte è squassà ciò ch’è tù hai inscrittu"
+    ],
+    "voll": "Versione cumpleta",
+    "preis": "9,99 €",
+    "einmalig": "una volta sola",
+    "vollPunkte": [
+      "Quanti fogli d’ore ch’è tù voli",
+      "Quanti lochi di travagliu à a settimana ch’è tù voli",
+      "Quanti fogli vioti da stampà ch’è tù voli",
+      "Un pagamentu solu, micca un abbunamentu"
+    ],
+    "preisFuss": "Prezzu in Germania. In altri paesi pò esse differente. U prezzu esattu t’u mostra a buttega prima di a compra.",
+    "mehr": "Dumande frequente è cuntattu"
+  },
+  "support": {
+    "titel": "Aiutu per HourNote",
+    "beschreibung": "Aiutu per HourNote: dumande frequente nant’à compra, usu è salvaguardia, è dati di cuntattu.",
+    "h1": "Aiutu",
+    "lead": "Quì trovi risposte à e dumande frequente. S’è a toia ùn ci hè micca, scrivici.",
+    "rolle": "Fundatore · Sanus Consult",
+    "motivation": "Sò per sperienza quant’ellu hè fastidiosu à dipende da i fogli di carta di l’impresa. Qualchì volta ùn ci n’era, qualchì volta mi tuccava prima à circalli. Per quessa cunnoscu i punti debuli di prima manu. Hè per quessa ch’e aghju fattu HourNote.",
+    "email": "E-mail",
+    "telefon": "Telefonu",
+    "land": "Germania",
+    "hinweis": "In casu di sbagliu, ci aiutanu u mudellu di l’apparechju, a versione di u sistema è una corta discrizzione di quandu u sbagliu accade. Per piacè ùn ci mandà micca fogli d’ore riempiuti.",
+    "faqTitel": "Dumande frequente",
+    "faq": [
+      [
+        "Compra è prezzu",
+        [
+          [
+            "Quantu costa HourNote?",
+            "HourNote costa 9,99 € una volta sola. Paghi una volta è adopri dopu a versione cumpleta senza altre spese. Ùn hè micca un abbunamentu. Prima poi pruvà l’appiecazione gratisi. U prezzu vale per a Germania. In altri paesi pò esse differente, è a buttega t’u mostra prima di a compra."
+          ],
+          [
+            "Chì hè gratisi?",
+            "U scaricamentu, u to primu fogliu d’ore è un fogliu viotu da stampà. U primu fogliu copre una settimana in un locu di travagliu, cù firme è PDF."
+          ],
+          [
+            "Chì possu aduprà ancu senza cumprà?",
+            "Poi sempre vede, cambià, sparte, salvà è squassà tuttu ciò ch’è tù hai inscrittu. U calendariu di i turni, u cungedu, e statistiche, i ricordi, u calendariu è u widget restanu gratisi. A versione cumpleta ci vole per ogni altru fogliu d’ore, ancu per un secondu locu di travagliu in a stessa settimana, è per altri fogli vioti da stampà."
+          ],
+          [
+            "Aghju un telefonu novu. Devu cumprà torna?",
+            "Innò, s’è tù adopri u listessu contu in a listessa buttega. Apre “Preferenze” › “Versione cumpleta” è tocca “Ristabilisce a compra”. E compre ùn si ponu micca passà trà Apple è Google."
+          ],
+          [
+            "Cumu possu avè i mo soldi in daretu?",
+            "A compra si face in a buttega, dunque dumanda per piacè u rimbursamentu à Apple nant’à reportaproblem.apple.com o in u to contu Google Play. S’ellu ùn funziona micca, scrivici."
+          ]
+        ]
+      ],
+      [
+        "Fogli d’ore è firma",
+        [
+          [
+            "Cumu firma u locu di travagliu?",
+            "Dà u to telefonu per un mumentu. A persona scrive u so nome è firma cù u ditu. S’è u to locu di travagliu firma solu nant’à carta, stampa u fogliu è dopu mettilu in l’archiviu cù “Firmatu nant’à carta”."
+          ],
+          [
+            "A mo impresa accetta una firma nant’à u telefonu?",
+            "A decide a to impresa, dunque dumanda prima di a prima missione. S’ella vole una firma nant’à carta, poi stampà ogni fogliu d’ore."
+          ],
+          [
+            "Possu ancu cambià un fogliu firmatu?",
+            "Iè, cù “Cambià”. A versione firmata hè cunservata. Principii una nova, ch’è e duie parte devenu firmà torna. Cusì a firma currisponde sempre à l’ore nant’à u fogliu."
+          ],
+          [
+            "Cumu tratta l’appiecazione i turni di notte è e pause?",
+            "S’è a fine hè prima di u principiu, u turnu passa mezanotte. Conta per u ghjornu quand’ellu hè principiatu. E pause l’inscrivi cum’è durata o cù l’ore, è sò cacciate."
+          ],
+          [
+            "L’appiecazione calculeghja ore supplementarie è maiurazioni?",
+            "Iè, cù i valori ch’è tù inscrivi tù stessu da u to cuntrattu o da a cunvenzione cullettiva. L’appiecazione ùn prupone nè verificheghja nisun tassu. Conta ore, micca soldi. Nunda di quessa cumparisce in u PDF; u riassuntu hè solu per tè."
+          ],
+          [
+            "Possu piglià in ritrattu un fogliu d’ore di carta?",
+            "Iè. Metti u ritrattu sottu à a settimana è u locu di travagliu ghjusti. L’appiecazione ùn u leghje micca. Inscrivi l’ore tù stessu, cusì u tutale è u riassuntu di u mese sò ghjusti."
+          ],
+          [
+            "Cumu mandu i fogli d’ore per e-mail?",
+            "Sottu à “Settimana” › “Mandà per currieru elettronicu”. Scegli i fogli è u destinatariu, è prima di a spedizione vedi ciò chì và à quale. Dopu s’apre u to prugramma di posta; l’e-mail u mandi tù stessu. I destinatarii l’arregistri sottu à “Preferenze” › “Cuntatti”."
+          ],
+          [
+            "Devu inscrive tuttu torna ogni settimana?",
+            "Innò. L’appiecazione prupone i to lochi, turni è pause abituali. Nunda hè inscrittu prima ch’è tù tocchi a pruposta. Marca cù una stella sottu à “Cuntatti” ciò ch’è tù adopri spessu, cusì ferma in cima à ogni scelta."
+          ],
+          [
+            "Per chì mistieri hè l’appiecazione?",
+            "Per tutti quelli chì devenu fà cunfermà e so ore in lochi differenti. Scegli u to settore in “Preferenze”, è i campi ghjusti sò attivati. Ogni campu u poi ancu cambià à parte."
+          ],
+          [
+            "Possu arregistrà una settimana tipica?",
+            "Iè. Apre un fogliu d’ore è tocca “Arregistrà cum’è mudellu di settimana”. Sò cupiati solu ore, pause è lochi di travagliu, mai firme o ricevute. Sottu à “Turni” › “Mudelli di settimana” inscrivi torna a settimana. L’ore contanu cum’è travagliate solu quandu tù l’hai verificate."
+          ],
+          [
+            "Cumu vecu s’è qualcosa manca nant’à u fogliu d’ore?",
+            "Tocca “Verificà a settimana” in u fogliu d’ore. Ti mostra dati chì mancanu, ore chì si sopraponenu è differenze cù u calendariu di i turni. Ciò chì a to impresa dumanda, u scrivi sottu à “Preferenze” › “Cuntatti” in a scheda di u datore di travagliu."
+          ]
+        ]
+      ],
+      [
+        "Calendariu di i turni è arregistramentu di u tempu",
+        [
+          [
+            "Cumu funziona u calendariu di i turni?",
+            "Apre “Turni” nant’à a pagina d’iniziu è inscrivi i to turni. Cù “Cupià ghjorni” ripigli ghjorni, settimane o un ritmu sanu, ancu parechje volte. L’appiecazione adopra u calendariu per riempie i novi fogli d’ore. S’è un ghjornu hè andatu altrimente, cambialu è basta."
+          ],
+          [
+            "L’appiecazione pò cuntà u mo tempu mentre ch’e travagliu?",
+            "Iè, cù “Misurà u tempu” nant’à a pagina d’iniziu. Tocca à u principiu, per e pause è à a fine. U tempu cuntinueghja ancu s’è tù chjodi l’appiecazione o rilanci u telefonu. À a fine verificheghji tuttu è l’inscrivi in u fogliu d’ore."
+          ],
+          [
+            "Cumu tengu contu di u mo cungedu?",
+            "Apre “Cungedi” in u “Turni” è scrivi u to dirittu. L’appiecazione calculeghja ciò chì ferma. U dirittu u trovi in u to cuntrattu; l’appiecazione ùn ne prupone nisunu."
+          ],
+          [
+            "Quale vede s’e inscrivu ghjorni di malatia?",
+            "Solu tù. L’infurmazione hè vulintaria è ùn cumparisce nè in u PDF, nè in u widget, nè in u calendariu."
+          ],
+          [
+            "Cumu vanu i mo turni in u calendariu di u telefonu?",
+            "Attivalu sottu à “Preferenze” › “Calendariu di u to telefonu” è scegli un calendariu. S’è tù cambii un turnu in l’appiecazione, cambia ancu l’appuntamentu. I cambiamenti fatti in u calendariu ùn voltanu micca in l’appiecazione. S’è u to calendariu hè sincrunizatu cù un contu, per esempiu d’Apple o di Google, i turni ci ghjunghjenu ancu quallà."
+          ],
+          [
+            "Ci hè un widget?",
+            "Iè, per iPhone è Android. Tene premutu u screnu d’iniziu è scegli HourNote trà i widget. Mostra u to prossimu turnu è l’ore di a settimana. Ancu quellu chì fighja u to screnu d’iniziu u pò vede. U locu di travagliu hè visibile in u widget solu s’è tù l’attivi."
+          ],
+          [
+            "Possu avè e mo ore cum’è tavula?",
+            "Iè. Apre “Statistiche” è tocca “Sparte in tavula”. A tavula s’apre in prugrammi cum’è Excel è Numbers è cuntene ogni turnu."
+          ]
+        ]
+      ],
+      [
+        "Dati è salvaguardia",
+        [
+          [
+            "I mo dati restanu nant’à u telefonu?",
+            "Iè. E to inscrizzioni sò nant’à u to telefonu è ùn ci sò micca mandate. Ùn ci hè nè contu nè servore nostru, dunque ùn e pudemu micca vede. Esce solu ciò ch’è tù sparti, stampi o salvi tù stessu. S’è u to telefonu adopra a salvaguardia d’Apple o di Google, e to inscrizzioni ci ponu esse cumprese."
+          ],
+          [
+            "Possu bluccà l’appiecazione?",
+            "Iè. In “Preferenze” attiva Face ID, Touch ID, l’impronta o u codice di u to apparechju. L’appiecazione u dumanda tandu quandu tù l’apri è dopu à una pausa."
+          ],
+          [
+            "Cumu salvu i mo fogli d’ore?",
+            "Tocca “Salvaguardà i dati” in “Preferenze” è teni u schedariu in un locu di fiducia. U schedariu ùn hè micca cifratu è cuntene ancu firme è ritratti. Hè prutettu solu s’è tù metti una parolla d’intesa quandu tù u salvi."
+          ],
+          [
+            "Cumu passu à un telefonu novu?",
+            "Salva i to dati nant’à u vechju apparechju, passa u schedariu nant’à u novu è tocca quallà “Ristabilisce una salvaguardia” in “Preferenze”. S’è tù hai a versione cumpleta, ristura prima a to compra. Osinnò volta solu u fogliu gratisi."
+          ],
+          [
+            "Chì accade s’è squassu l’appiecazione?",
+            "Ancu e to inscrizzioni sò tandu squassate da l’apparechju. Prima fà una salvaguardia."
+          ]
+        ]
+      ],
+      [
+        "Apparechji è lingue",
+        [
+          [
+            "Nant’à chì apparechji funziona HourNote?",
+            "Nant’à iPhone è iPad cù a versione 16 di u sistema o più nova, è nant’à apparechji Android cù Android 8 o più novu."
+          ],
+          [
+            "Possu ingrandà u testu?",
+            "Iè, in e preferenze di u to apparechju sottu à u screnu o à l’accessibilità. L’appiecazione piglia quella grandezza."
+          ],
+          [
+            "Ùn ricevu micca ricordi. Perchè?",
+            "Attivali sottu à “Preferenze” › “Ricordi” è permetti e nutificazioni di l’appiecazione in e preferenze di u to apparechju. U risparmiu di batteria i pò ritardà."
+          ],
+          [
+            "In chì lingue ci hè HourNote?",
+            "In 98 lingue, e stesse ch’è quelle di stu situ. A lingua di u PDF a scegli indipendentemente da quella di l’appiecazione."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Per chì mistieri hè l’appiecazione?",
+      "Per tutti quelli chì devenu fà cunfermà e so ore in lochi differenti. Scegli u to settore in “Preferenze”, è i campi ghjusti sò attivati. Ogni campu u poi ancu cambià à parte."
+    ],
+    "krank": [
+      "Quale vede s’e inscrivu ghjorni di malatia?",
+      "Solu tù. L’infurmazione hè vulintaria è ùn cumparisce nè in u PDF, nè in u widget, nè in u calendariu."
+    ],
+    "widgetOrt": "U locu di travagliu hè visibile in u widget solu s’è tù l’attivi."
+  },
+  "datenschutz": {
+    "titel": "Pulitica di cunfidenzialità di HourNote",
+    "beschreibung": "Pulitica di cunfidenzialità di l’appiecazione HourNote è di stu situ.",
+    "h1": "Pulitica di cunfidenzialità",
+    "lead": "Vale per l’appiecazione HourNote è per stu situ."
+  },
+  "impressum": {
+    "titel": "Infurmazioni legali di HourNote",
+    "beschreibung": "Infurmazioni legali di l’appiecazione HourNote è di stu situ.",
+    "h1": "Mintuvazioni legale",
+    "lead": "Vale per l’appiecazione HourNote è per stu situ."
+  },
+  "agb": {
+    "titel": "HourNote: Cundizione generale",
+    "beschreibung": "HourNote: Usu gratisi è versione cumpleta, Compra è pagamentu, Istruzzioni nant’à u dirittu di ritirata, Mudellu di formulariu di ritirata.",
+    "h1": "Cundizione generale"
+  },
+  "webDatenschutz": {
+    "titel": "Stu situ",
+    "absaetze": [
+      "U situ hè allughjatu ind’è GitHub Pages, un serviziu di GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Quandu tù apri una pagina, GitHub tratta in i so registri di servore dati tecnicamente necessarii, trà l’altri u to indirizzu IP, l’ora, a pagina aperta, u navigatore è u sistema.",
+      "Hè necessariu perchè u situ sia dispunibile è sicuru. A basa ghjuridica hè u nostru interessu legittimu à quessa (articulu 6, paragrafu 1, lettera f) di u RGPD). Ùn pudemu micca influenzà quantu larghi sò sti registri nè quantu tempu sò cunservati. I dati ponu esse trasferiti à i Stati Uniti. Di più in a dichjarazione di cunfidenzialità di GitHub (docs.github.com/site-policy).",
+      "U situ ùn mette nisun cookie, ùn misura micca e visite è ùn carica nisun caratteru, fiura o script d’altri fornitori. Solu quandu tù tocchi un ligame versu una pagina esterna, valenu e regule di quella pagina."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Ligami",
+    "absaetze": [
+      "Stu situ cuntene ligami versu pagine d’altri fornitori. Di u so cuntenutu sò rispunsevuli elli. Quandu i ligami sò stati messi, ùn ci era nisun segnu di viulazione di a lege. S’è no ne vinimu à sapè una, cacciemu u ligame."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pagina micca trova",
+    "text": "Sta pagina ùn esiste micca o ùn esiste più.",
+    "link": "À a pagina d’iniziu"
+  },
+  "storeApple": "Scaricà HourNote in l’App Store",
+  "storeGoogle": "Scaricà HourNote in Google Play"
+}

@@ -1,0 +1,366 @@
+{
+  "name": "Shqip",
+  "ort": "sq_AL",
+  "untertitel": "Fletë pune, të nënshkruara në vend",
+  "zumInhalt": "Kalo te përmbajtja",
+  "sprache": "Gjuha",
+  "menue": "Faqet",
+  "nav": {
+    "start": "Kreu",
+    "support": "Ndihmë",
+    "datenschutz": "Privatësia",
+    "impressum": "Të dhënat e botuesit",
+    "agb": "Kushtet"
+  },
+  "start": {
+    "titel": "HourNote: plotësoni, nënshkruani dhe dërgoni fletën e punës si PDF",
+    "beschreibung": "HourNote është aplikacioni i fletëve të punës për të gjithë ata që punojnë në vende të ndryshme. Shënoni orët, merrni nënshkrimin në vend dhe ndani PDF-në. 9,99 € një herë, pa abonim.",
+    "h1": "Fleta juaj e punës, e nënshkruar menjëherë në vend",
+    "lead": "Shënoni orët, merrni nënshkrimin në telefon dhe dërgoni fletën e gatshme si PDF. Për të gjithë ata që punojnë në vende të ndryshme.",
+    "kurz": [
+      "9,99 € një herë, pa abonim",
+      "Fleta e parë e punës është falas",
+      "Të dhënat në telefonin tuaj, pa llogari"
+    ],
+    "bilder": {
+      "start": "Faqja kryesore me orët e kësaj jave",
+      "zettel": "Fletë pune me ditët dhe totalin javor",
+      "unterschrift": "Nënshkrimi me gisht",
+      "vorschau": "Parapamje e PDF-së së gatshme"
+    },
+    "bilderHinweis": "Pamje nga aplikacioni. Të gjithë emrat dhe orët janë të trilluar.",
+    "wegTitel": "Si funksionon",
+    "weg": [
+      [
+        "Shënoni",
+        "Mjaftojnë fillimi, mbarimi dhe pushimi. Ditët e njëjta i plotësoni përnjëherë dhe aplikacioni i mbledh orët, edhe për turnet e natës. „Kontrollo javën“ ju tregon para nënshkrimit çfarë mungon ende."
+      ],
+      [
+        "Merrni nënshkrimin",
+        "Ju dhe vendi i punës nënshkruani me gisht në telefon. Pas kësaj fleta kyçet."
+      ],
+      [
+        "Dërgoni",
+        "Dërgojeni PDF-në me email ose WhatsApp, ose printojeni. Kopja juaj mbetet në arkiv."
+      ]
+    ],
+    "kannTitel": "Çfarë bën HourNote",
+    "kann": [
+      [
+        "orte",
+        "Disa vende pune",
+        "Secilin e krijoni një herë dhe e përdorni vazhdimisht. Një javë në disa vende hyn në një fletë të përbashkët ose në fletë të veçanta."
+      ],
+      [
+        "felder",
+        "Për të gjitha degët",
+        "Kujdes, ndërtim, teknikë, pastrim, siguri e të tjera: aktivizoni vetëm fushat që ju duhen, për shembull porosinë, materialin ose kohën e udhëtimit."
+      ],
+      [
+        "zwei",
+        "Dy kopje",
+        "Firma merr të gjitha të dhënat. Vendi i punës merr fletën pa udhëtimin, numrin e personelit, targën, shpenzimet dhe fotot."
+      ],
+      [
+        "belege",
+        "Shpenzime dhe foto",
+        "Shpenzimet me foton e faturës dhe pamjet e punës së kryer i bashkëngjiten PDF-së për firmën tuaj."
+      ],
+      [
+        "team",
+        "Fletë ekipi",
+        "Një fletë për disa persona në të njëjtin vend pune, për shembull në një kantier."
+      ],
+      [
+        "ueber",
+        "Orë jashtë orarit dhe shtesa",
+        "Shënoni orët e detyrueshme dhe shtesat nga kontrata juaj. Më pas aplikacioni numëron orët jashtë orarit dhe orët me shtesë."
+      ],
+      [
+        "monat",
+        "Muaji dhe viti",
+        "Orë të detyrueshme, jashtë orarit, nate, të dielave dhe festave me grafikë. Kështu krahasohen lehtë me fletëpagesën."
+      ],
+      [
+        "glocke",
+        "Kujtesa",
+        "Po të doni, telefoni ju kujton turnin e ardhshëm, orët dhe nënshkrimet që mungojnë dhe afatet e dorëzimit."
+      ],
+      [
+        "papier",
+        "Edhe në letër",
+        "Printoni një fletë bosh dhe plotësojeni me dorë. Një fletë letre të plotësuar mund ta ruani si foto."
+      ]
+    ],
+    "planTitel": "Planifikoni, regjistroni, shikoni",
+    "plan": [
+      [
+        "zeit",
+        "Regjistrimi i kohës",
+        "Fillimi, pushimi dhe mbarimi me një prekje. Regjistrimi në vazhdim ruhet edhe kur e mbyllni aplikacionin."
+      ],
+      [
+        "plan",
+        "Plani i turneve",
+        "Turne tuajat me ngjyrë dhe shkurtim. Ditët dhe javët e plota i kopjoni me parapamje, dhe plani i plotëson paraprakisht fletët e reja. Ruajeni një javë të zakonshme si model dhe futeni përsëri më vonë."
+      ],
+      [
+        "urlaub",
+        "Pushimet dhe koha e lirë",
+        "E drejta për pushime, ditët e bartura dhe ditët e mbetura me një vështrim. Edhe pushimi në vend të orëve shtesë dhe lloje tuajat të mungesës."
+      ],
+      [
+        "kalender",
+        "Në kalendar",
+        "Po të doni, turnet shfaqen edhe në kalendarin e telefonit. Kur ndryshoni një turn, ndryshon edhe shënimi."
+      ],
+      [
+        "widget",
+        "Në ekranin bazë",
+        "Miniaplikacioni tregon turnin e ardhshëm, orët e kësaj jave dhe sa mungon deri te orët e detyrueshme."
+      ],
+      [
+        "versand",
+        "Dërguar në çast",
+        "Marrësi, subjekti dhe teksti janë të ruajtur. PDF-në dhe marrësin i shihni edhe një herë dhe çdo dërgim e konfirmoni vetë."
+      ]
+    ],
+    "datenTitel": "Të dhënat tuaja janë në telefonin tuaj",
+    "datenText": "Pa llogari, pa server tonin, pa reklama dhe pa gjurmim. Ne nuk mund t’i shohim shënimet tuaja. Nga telefoni del vetëm ajo që ndani, printoni ose ruani vetë si kopje rezervë.",
+    "datenLink": "Lexoni deklaratën e privatësisë",
+    "preisTitel": "9,99 € një herë, pa abonim",
+    "frei": "Falas",
+    "freiPunkte": [
+      "Fleta juaj e parë e punës, me nënshkrime dhe PDF",
+      "Një fletë bosh për printim",
+      "Plani i turneve, përmbledhjet dhe kopja rezervë",
+      "Shikimi, ndryshimi, ndarja dhe fshirja e shënimeve tuaja"
+    ],
+    "voll": "Versioni i plotë",
+    "preis": "9,99 €",
+    "einmalig": "një herë",
+    "vollPunkte": [
+      "Sa fletë pune të doni",
+      "Sa vende pune në javë të doni",
+      "Sa fletë bosh për printim të doni",
+      "Paguani një herë, pa abonim"
+    ],
+    "preisFuss": "Çmimi në Gjermani. Në vende të tjera mund të jetë ndryshe. Dyqani ju tregon çmimin e saktë para blerjes.",
+    "mehr": "Pyetje të shpeshta dhe kontakti"
+  },
+  "support": {
+    "titel": "Ndihmë për HourNote",
+    "beschreibung": "Ndihmë për HourNote: pyetje të shpeshta për blerjen, përdorimin dhe kopjen rezervë, si dhe të dhënat e kontaktit.",
+    "h1": "Ndihmë",
+    "lead": "Këtu janë përgjigjet e pyetjeve të shpeshta. Nëse pyetja juaj mungon, na shkruani.",
+    "rolle": "Themelues · Sanus Consult",
+    "motivation": "E di nga përvoja ime sa e pakëndshme është të varesh nga fletët prej letre të firmave. Ndonjëherë fleta mungonte, ndonjëherë më duhej ta kërkoja më parë. Prandaj i njoh pikat e dobëta nga përvoja ime. Kjo më shtyu të krijoj HourNote.",
+    "email": "Email",
+    "telefon": "Telefoni",
+    "land": "Gjermani",
+    "hinweis": "Në rast gabimi na ndihmojnë modeli i pajisjes, versioni i sistemit operativ dhe një përshkrim i shkurtër se kur ndodh. Ju lutemi mos na dërgoni fletë pune të plotësuara.",
+    "faqTitel": "Pyetje të shpeshta",
+    "faq": [
+      [
+        "Blerja dhe çmimi",
+        [
+          [
+            "Sa kushton HourNote?",
+            "HourNote kushton 9,99 € një herë. Paguani një herë dhe më pas përdorni versionin e plotë pa kosto të tjera. Nuk ka abonim. Para kësaj mund ta provoni aplikacionin falas. Çmimi vlen për Gjermaninë. Në vende të tjera mund të jetë ndryshe, dhe dyqani jua tregon para blerjes."
+          ],
+          [
+            "Çfarë është falas?",
+            "Shkarkimi, fleta juaj e parë e punës dhe një fletë pune bosh për printim. Fleta e parë e punës mbulon një javë në një vend pune, me nënshkrime dhe PDF."
+          ],
+          [
+            "Çfarë mund të përdor ende pa blerë?",
+            "Gjithçka që keni shënuar mund ta shihni, ndryshoni, ndani, ruani si kopje dhe fshini gjithmonë. Edhe plani i turneve, pushimet, statistikat, kujtesat, kalendari dhe miniaplikacioni mbeten falas. Versionin e plotë e keni të nevojshëm për çdo fletë tjetër pune, përfshirë një vend të dytë pune në të njëjtën javë, dhe për fletë të tjera bosh për printim."
+          ],
+          [
+            "Kam telefon të ri. A duhet të blej përsëri?",
+            "Jo, për sa kohë përdorni të njëjtën llogari në të njëjtin dyqan. Hapni “Cilësimet” › “Versioni i plotë” dhe prekni “Rikthe blerjen”. Blerjet nuk mund të barten mes Apple dhe Google."
+          ],
+          [
+            "Si t’i marr paratë mbrapsht?",
+            "Blerjen e kryen dyqani, prandaj kërkoni rimbursim nga Apple te reportaproblem.apple.com ose në llogarinë tuaj të Google Play. Nëse kjo nuk funksionon, na shkruani."
+          ]
+        ]
+      ],
+      [
+        "Fletë pune dhe nënshkrime",
+        [
+          [
+            "Si nënshkruhet në vendin e punës?",
+            "Jepeni pak telefonin. Personi shënon emrin e vet dhe nënshkruan me gisht. Nëse vendi juaj i punës nënshkruan vetëm në letër, printojeni fletën e punës dhe pastaj vendoseni në arkiv me “E nënshkruar në letër”."
+          ],
+          [
+            "A e pranon firma ime një nënshkrim në telefon?",
+            "Këtë e vendos firma juaj, prandaj më mirë pyesni para angazhimit të parë. Nëse kërkon nënshkrim në letër, mund ta printoni çdo fletë pune."
+          ],
+          [
+            "A mund ta ndryshoj ende një fletë pune të nënshkruar?",
+            "Po, me “Ndrysho”. Versioni i nënshkruar ruhet. Ju filloni një të ri, që të dyja palët duhet ta nënshkruajnë përsëri. Kështu nënshkrimi përputhet gjithmonë me orët në fletën e punës."
+          ],
+          [
+            "Si i llogarit aplikacioni turnet e natës dhe pushimet?",
+            "Nëse fundi është më herët se fillimi, turni kalon mesnatën. Ai llogaritet te dita kur filloi. Pushimet i shënoni si kohëzgjatje ose me orare dhe ato zbriten."
+          ],
+          [
+            "A i llogarit aplikacioni orët jashtë orarit dhe shtesat?",
+            "Po, me vlerat që i shënoni vetë nga kontrata juaj ose kontrata kolektive. Aplikacioni nuk propozon dhe nuk kontrollon tarifa. Numëron orë, jo para. Asgjë nga këto nuk shfaqet në PDF; përmbledhja është vetëm për ju."
+          ],
+          [
+            "A mund të fotografoj një fletë pune në letër?",
+            "Po. Fotoja ruhet te java dhe vendi i duhur i punës. Aplikacioni nuk e lexon. Orët shënojini vetë që totali dhe përmbledhja mujore të jenë të sakta."
+          ],
+          [
+            "Si t’i dërgoj fletët e punës me email?",
+            "Te “Java” › “Dërgo me e-mail”. Zgjidhni fletët e punës dhe një marrës, dhe para dërgimit shihni çfarë i shkon kujt. Pastaj hapet programi juaj i emailit; emailin e dërgoni vetë. Marrësit i ruani te “Cilësimet” › “Kontaktet dhe të preferuarat”."
+          ],
+          [
+            "A duhet t’i shënoj të gjitha nga e para çdo javë?",
+            "Jo. Aplikacioni ju propozon vendet e punës, turnet dhe pushimet e zakonshme. Asgjë nuk shënohet derisa ta prekni. Atë që ju duhet shpesh shënojeni me yll te „Kontaktet dhe të preferuarat“ dhe do të dalë e para në çdo zgjedhje."
+          ],
+          [
+            "Për cilat profesione është aplikacioni?",
+            "Për të gjithë ata që i konfirmojnë orët në vende të ndryshme. Te „Cilësimet“ zgjidhni degën dhe aktivizohen fushat e duhura. Çdo fushë mund ta ndryshoni veçmas."
+          ],
+          [
+            "A mund të ruaj një javë tipike?",
+            "Po. Hapni një fletë pune dhe prekni “Ruaj si javë model”. Kopjohen vetëm oraret, pushimet dhe vendet e punës, kurrë nënshkrimet ose faturat. Te “Plani i turneve” › “Javët model” e shënoni javën përsëri. Oraret llogariten si të punuara vetëm pasi t’i kontrolloni."
+          ],
+          [
+            "Si ta vërej nëse mungon diçka në fletën e punës?",
+            "Prekni “Kontrollo javën” në fletën e punës. Rendit të dhënat që mungojnë, oraret që mbivendosen dhe ndryshimet nga plani. Çfarë kërkon firma juaj e shënoni te “Cilësimet” › “Kontaktet dhe të preferuarat” te punëdhënësi."
+          ]
+        ]
+      ],
+      [
+        "Plani i turneve dhe regjistrimi i kohës",
+        [
+          [
+            "Si funksionon plani i turneve?",
+            "Hapni “Plani i turneve” te faqja kryesore dhe shënoni turnet tuaja. Me “Kopjo ditë” bartni ditë, javë ose një model të tërë, edhe disa herë nëse doni. Aplikacioni e përdor planin për të paraplotësuar fletët e reja të punës. Nëse një ditë shkoi ndryshe, thjesht ndryshojeni."
+          ],
+          [
+            "A mund ta matë aplikacioni kohën ndërsa punoj?",
+            "Po, me “Mat kohën” te faqja kryesore. Prekni në fillim, për pushimet dhe në fund. Koha vazhdon edhe nëse e mbyllni aplikacionin ose e rindizni telefonin. Në fund kontrolloni gjithçka dhe e shënoni në fletën e punës."
+          ],
+          [
+            "Si t’i ndjek pushimet e mia?",
+            "Hapni “Pushimet dhe koha e lirë” te “Plani i turneve” dhe shënoni të drejtën tuaj. Aplikacioni llogarit sa ju ka mbetur. Sa ju takon shkruhet në kontratën tuaj; aplikacioni nuk propozon asgjë."
+          ],
+          [
+            "Kush e sheh nëse shënoj ditë sëmundjeje?",
+            "Vetëm ju. Ky shënim është vullnetar dhe nuk shfaqet as në PDF, as në miniaplikacion, as në kalendar."
+          ],
+          [
+            "Si kalojnë turnet e mia në kalendarin e telefonit?",
+            "Ndizeni te “Cilësimet” › “Kalendari i telefonit tuaj” dhe zgjidhni një kalendar. Nëse ndryshoni një turn në aplikacion, ndryshon edhe ngjarja. Ndryshimet në kalendar nuk kthehen në aplikacion. Nëse kalendari juaj sinkronizohet me një llogari, për shembull te Apple ose Google, turnet shfaqen edhe atje."
+          ],
+          [
+            "A ka miniaplikacion?",
+            "Po, për iPhone dhe Android. Prekni dhe mbani ekranin bazë dhe zgjidhni HourNote mes miniaplikacioneve. Tregon turnin tuaj të ardhshëm dhe orët e javës. Këtë mund ta shohë edhe kushdo që sheh ekranin tuaj bazë. Vendi i punës shfaqet në miniaplikacion vetëm nëse e aktivizoni."
+          ],
+          [
+            "A mund t’i marr orët e mia si tabelë?",
+            "Po. Hapni „Statistika“ dhe prekni „Ndaj si tabelë“. Tabela hapet me programe si Excel dhe Numbers dhe përmban të gjitha turnet."
+          ]
+        ]
+      ],
+      [
+        "Të dhënat dhe kopja rezervë",
+        [
+          [
+            "A mbeten të dhënat e mia në telefon?",
+            "Po. Shënimet tuaja ruhen në telefonin tuaj dhe nuk na dërgohen. Nuk ka llogari dhe as server tonin, prandaj nuk mund t’i shohim. Del jashtë vetëm ajo që e ndani, printoni ose ruani vetë si kopje. Nëse telefoni juaj përdor kopjen rezervë të pajisjes nga Apple ose Google, shënimet tuaja mund të përfshihen në të."
+          ],
+          [
+            "A mund ta kyç aplikacionin?",
+            "Po. Te “Cilësimet” ndizni Face ID, Touch ID, gjurmën e gishtit ose kodin e pajisjes. Aplikacioni pastaj e kërkon kur e hapni dhe pas një pauze."
+          ],
+          [
+            "Si të bëj kopje rezervë të fletëve të punës?",
+            "Prekni “Krijo kopje rezervë” te “Cilësimet” dhe ruajeni skedarin në një vend ku keni besim. Skedari nuk është i koduar dhe përmban edhe nënshkrime dhe foto. Mbrohet vetëm nëse caktoni një fjalëkalim kur bëni kopjen."
+          ],
+          [
+            "Si të kaloj në një telefon të ri?",
+            "Bëni kopje rezervë në pajisjen e vjetër, barteni skedarin te e reja dhe atje prekni “Rikthe kopjen rezervë” te “Cilësimet”. Nëse keni versionin e plotë, riktheni atje së pari blerjen. Përndryshe kthehet vetëm fleta falas e punës."
+          ],
+          [
+            "Çfarë ndodh nëse e fshij aplikacionin?",
+            "Atëherë shënimet tuaja fshihen edhe nga pajisja. Bëni më parë një kopje rezervë."
+          ]
+        ]
+      ],
+      [
+        "Pajisjet dhe gjuhët",
+        [
+          [
+            "Në cilat pajisje funksionon HourNote?",
+            "Në iPhone dhe iPad me versionin 16 të sistemit operativ ose më të ri, dhe në pajisje Android me Android 8 ose më të ri."
+          ],
+          [
+            "A mund ta zmadhoj tekstin?",
+            "Po, në cilësimet e pajisjes te ekrani ose qasshmëria. Aplikacioni e ndjek atë madhësi."
+          ],
+          [
+            "Nuk marr kujtesa. Pse?",
+            "Ndizini te “Cilësimet” › “Kujtuesit” dhe lejoni njoftimet për aplikacionin në cilësimet e pajisjes. Kursyesi i baterisë mund t’i vonojë."
+          ],
+          [
+            "Në cilat gjuhë ofrohet HourNote?",
+            "Në 98 gjuhë, të njëjtat si kjo faqe interneti. Gjuhën e PDF-së e zgjidhni veçmas nga gjuha e aplikacionit."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Për cilat profesione është aplikacioni?",
+      "Për të gjithë ata që i konfirmojnë orët në vende të ndryshme. Te „Cilësimet“ zgjidhni degën dhe aktivizohen fushat e duhura. Çdo fushë mund ta ndryshoni veçmas."
+    ],
+    "krank": [
+      "Kush e sheh nëse shënoj ditë sëmundjeje?",
+      "Vetëm ju. Ky shënim është vullnetar dhe nuk shfaqet as në PDF, as në miniaplikacion, as në kalendar."
+    ],
+    "widgetOrt": "Vendi i punës shfaqet në miniaplikacion vetëm nëse e aktivizoni."
+  },
+  "datenschutz": {
+    "titel": "Deklarata e privatësisë për HourNote",
+    "beschreibung": "Deklarata e privatësisë për aplikacionin HourNote dhe këtë faqe interneti.",
+    "h1": "Politika e privatësisë",
+    "lead": "Vlen për aplikacionin HourNote dhe për këtë faqe interneti."
+  },
+  "impressum": {
+    "titel": "Të dhënat ligjore për HourNote",
+    "beschreibung": "Të dhënat ligjore për aplikacionin HourNote dhe këtë faqe interneti.",
+    "h1": "Të dhënat e botuesit",
+    "lead": "Vlejnë për aplikacionin HourNote dhe për këtë faqe interneti."
+  },
+  "agb": {
+    "titel": "HourNote: Kushtet",
+    "beschreibung": "HourNote: Përdorimi falas dhe versioni i plotë, Blerja dhe pagesa, Udhëzim për të drejtën e tërheqjes, Formulari model i tërheqjes.",
+    "h1": "Kushtet"
+  },
+  "webDatenschutz": {
+    "titel": "Kjo faqe interneti",
+    "absaetze": [
+      "Faqja e internetit ndodhet në GitHub Pages, një shërbim i GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, SHBA. Kur hapni një faqe, GitHub përpunon në regjistra të dhënat teknikisht të nevojshme, ndër to adresën tuaj IP, kohën, faqen e hapur, shfletuesin dhe sistemin operativ.",
+      "Kjo është e nevojshme që faqja të jetë e arritshme dhe e sigurt. Baza ligjore është interesi ynë legjitim për këtë (neni 6 par. 1 shkronja f GDPR). Nuk kemi ndikim në shtrirjen dhe kohën e ruajtjes së regjistrave. Gjatë kësaj të dhënat mund të transferohen në SHBA. Më shumë shkruan në deklaratën e privatësisë së GitHub (docs.github.com/site-policy).",
+      "Faqja e internetit nuk vendos cookie, nuk i mat vizitat dhe nuk ngarkon shkronja, pamje ose skripte nga ofrues të tjerë. Vetëm kur prekni një lidhje drejt një faqeje të jashtme, vlejnë kushtet e asaj faqeje."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Lidhjet",
+    "absaetze": [
+      "Kjo faqe interneti përmban lidhje drejt faqeve të ofruesve të tjerë. Për përmbajtjen e tyre përgjigjen ata ofrues. Kur u vendosën lidhjet, nuk dukeshin shkelje të ligjit. Nëse marrim vesh për ndonjë, do ta heqim lidhjen."
+    ]
+  },
+  "fehlt": {
+    "titel": "Faqja nuk u gjet",
+    "text": "Kjo faqe nuk ekziston ose nuk ekziston më.",
+    "link": "Te faqja kryesore"
+  },
+  "storeApple": "Shkarkoni HourNote nga App Store",
+  "storeGoogle": "Shkarkoni HourNote nga Google Play"
+}

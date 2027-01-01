@@ -1,0 +1,366 @@
+{
+  "name": "Azərbaycanca",
+  "ort": "az_AZ",
+  "untertitel": "İş vaxtı vərəqləri, yerindəcə imzalanır",
+  "zumInhalt": "Məzmuna keç",
+  "sprache": "Dil",
+  "menue": "Səhifələr",
+  "nav": {
+    "start": "Başlanğıc",
+    "support": "Kömək",
+    "datenschutz": "Məxfilik",
+    "impressum": "Hüquqi məlumat",
+    "agb": "Ümumi şərtlər"
+  },
+  "start": {
+    "titel": "HourNote: iş vaxtı vərəqini doldurun, imzaladın və PDF kimi göndərin",
+    "beschreibung": "HourNote müxtəlif yerlərdə işləyənlər üçün iş vaxtı vərəqi tətbiqidir. Saatları daxil edin, yerində imzaladın və PDF-i paylaşın. Bir dəfə 9,99 €, abunə yoxdur.",
+    "h1": "İş vaxtı vərəqiniz elə yerindəcə imzalanır",
+    "lead": "Saatları daxil edin, telefonda imzaladın və hazır vərəqi PDF kimi göndərin. Müxtəlif yerlərdə işləyənlər üçün.",
+    "kurz": [
+      "Bir dəfə 9,99 €, abunə yoxdur",
+      "Birinci vərəq pulsuzdur",
+      "Məlumatlar telefonunuzda, hesabsız"
+    ],
+    "bilder": {
+      "start": "Bu həftənin saatları ilə başlanğıc səhifə",
+      "zettel": "Günləri və həftəlik cəmi ilə iş vaxtı vərəqi",
+      "unterschrift": "Barmaqla imza",
+      "vorschau": "Hazır PDF-in önizləməsi"
+    },
+    "bilderHinweis": "Şəkillər tətbiqdəndir. Bütün adlar və saatlar uydurmadır.",
+    "wegTitel": "Necə işləyir",
+    "weg": [
+      [
+        "Daxil edin",
+        "Başlanğıc, son və fasilə kifayətdir. Eyni günləri bir dəfəyə doldurun, saatları tətbiq toplayır, gecə növbələrində də. “Həftəni yoxla” imzadan əvvəl nəyin çatışmadığını göstərir."
+      ],
+      [
+        "İmzaladın",
+        "Siz və iş yeriniz telefonda barmaqla imzalayırsınız. Sonra vərəq kilidlənir."
+      ],
+      [
+        "Göndərin",
+        "PDF-i e-poçtla və ya WhatsApp-la göndərin, yaxud çap edin. Nüsxəniz arxivdə qalır."
+      ]
+    ],
+    "kannTitel": "HourNote nə bacarır",
+    "kann": [
+      [
+        "orte",
+        "Bir neçə iş yeri",
+        "Hər birini bir dəfə daxil edin və həmişə istifadə edin. Bir neçə yerdə keçən həftə bir vərəqə və ya ayrı-ayrı vərəqlərə sığır."
+      ],
+      [
+        "felder",
+        "Bütün sahələr üçün",
+        "Qulluq, tikinti, texnika, təmizlik, mühafizə və digərləri: yalnız lazım olan xanaları yandırın, məsələn, sifariş, material və ya yol vaxtı."
+      ],
+      [
+        "zwei",
+        "İki nüsxə",
+        "Şirkət bütün məlumatları alır. İş yeri yol, işçi nömrəsi, avtomobil nişanı, xərclər və fotolar olmadan vərəq alır."
+      ],
+      [
+        "belege",
+        "Xərclər və fotolar",
+        "Qəbz fotoları ilə xərclər və görülmüş işin şəkilləri şirkətiniz üçün PDF-ə əlavə olunur."
+      ],
+      [
+        "team",
+        "Komanda vərəqi",
+        "Eyni yerdə bir neçə nəfər üçün bir vərəq, məsələn, tikinti meydançasında."
+      ],
+      [
+        "ueber",
+        "Əlavə iş və əlavə ödənişlər",
+        "Müqavilənizdən saatları və əlavə ödənişləri daxil edin. Tətbiq əlavə iş saatlarını və əlavə ödənişli saatları sayır."
+      ],
+      [
+        "monat",
+        "Ay və il",
+        "Müqavilə saatları, əlavə iş, gecə, bazar və bayram saatları, diaqramlarla. Əmək haqqı vərəqəsi ilə müqayisə etmək asandır."
+      ],
+      [
+        "glocke",
+        "Xatırlatmalar",
+        "İstəsəniz, telefon sizə növbəti növbəni, çatışmayan saatları və imzaları, habelə təhvil müddətlərini xatırladır."
+      ],
+      [
+        "papier",
+        "Kağızda da",
+        "Boş vərəq çap edin və əl ilə doldurun. Doldurulmuş kağız vərəqi foto kimi saxlaya bilərsiniz."
+      ]
+    ],
+    "planTitel": "Planlaşdırın, qeyd edin, baxın",
+    "plan": [
+      [
+        "zeit",
+        "Vaxt qeydi",
+        "Başlanğıc, fasilə və son bir toxunuşla. Tətbiqi bağlasanız da, gedən qeyd itmir."
+      ],
+      [
+        "plan",
+        "Növbə planı",
+        "Rəngləri və qısaltmaları ilə öz növbələriniz. Günləri və bütöv həftələri önizləmə ilə köçürün, plan yeni vərəqləri əvvəlcədən doldurur. Adi həftəni şablon kimi saxlayın və sonra yenidən istifadə edin."
+      ],
+      [
+        "urlaub",
+        "Məzuniyyət və əvəz istirahəti",
+        "Məzuniyyət hüququ, keçən ildən qalan və qalan günlər bir yerdə. Əlavə iş üçün əvəz istirahəti və öz yoxluq növləriniz də var."
+      ],
+      [
+        "kalender",
+        "Təqvimdə",
+        "İstəsəniz, növbələriniz telefonun təqvimində də görünür. Növbəni dəyişsəniz, hadisə də dəyişir."
+      ],
+      [
+        "widget",
+        "Əsas ekranda",
+        "Vidcet növbəti növbəni, bu həftənin saatlarını və müqavilə saatlarına nə qədər qaldığını göstərir."
+      ],
+      [
+        "versand",
+        "Tez göndərilir",
+        "Alıcı, mövzu və mətn saxlanılıb. PDF-i və alıcını bir daha görürsünüz və hər göndərməni özünüz təsdiqləyirsiniz."
+      ]
+    ],
+    "datenTitel": "Məlumatlarınız telefonunuzda durur",
+    "datenText": "Hesab yoxdur, bizim serverimiz yoxdur, reklam və izləmə yoxdur. Daxil etdiklərinizi görə bilmirik. Telefondan yalnız özünüz paylaşdığınız, çap etdiyiniz və ya ehtiyat nüsxəsini çıxardığınız çıxır.",
+    "datenLink": "Məxfilik siyasətini oxuyun",
+    "preisTitel": "Bir dəfə 9,99 €, abunə yoxdur",
+    "frei": "Pulsuz",
+    "freiPunkte": [
+      "İmzalar və PDF ilə birlikdə birinci vərəqiniz",
+      "Çap üçün bir boş vərəq",
+      "Növbə planı, icmallar və ehtiyat nüsxə",
+      "Daxil edilənlərə baxmaq, onları dəyişmək, paylaşmaq və silmək"
+    ],
+    "voll": "Tam versiya",
+    "preis": "9,99 €",
+    "einmalig": "bir dəfə",
+    "vollPunkte": [
+      "İstənilən sayda vərəq",
+      "Həftədə istənilən sayda iş yeri",
+      "Çap üçün istənilən sayda boş vərəq",
+      "Bir ödəniş, abunə yoxdur"
+    ],
+    "preisFuss": "Almaniya üçün qiymət. Başqa ölkələrdə fərqli ola bilər. Dəqiq qiyməti mağaza alışdan əvvəl göstərir.",
+    "mehr": "Tez-tez verilən suallar və əlaqə"
+  },
+  "support": {
+    "titel": "HourNote üçün kömək",
+    "beschreibung": "HourNote üçün kömək: alış, istifadə və ehtiyat nüsxə haqqında tez-tez verilən suallar və əlaqə məlumatları.",
+    "h1": "Kömək",
+    "lead": "Burada tez-tez verilən suallara cavablar var. Sizinki yoxdursa, bizə yazın.",
+    "rolle": "Təsisçi · Sanus Consult",
+    "motivation": "Şirkətlərin verdiyi kağız iş vaxtı vərəqlərindən asılı olmağın nə qədər yorucu olduğunu öz təcrübəmdən bilirəm. Bəzən vərəq olmur, bəzən əvvəlcə axtarmaq lazım gəlir. Ona görə zəif yerləri birbaşa tanıyıram. Buna görə HourNote-u yaratmağa qərar verdim.",
+    "email": "E-poçt",
+    "telefon": "Telefon",
+    "land": "Almaniya",
+    "hinweis": "Nəsə düz işləməsə, cihazın modeli, əməliyyat sisteminin versiyası və bunun nə vaxt baş verdiyinin qısa təsviri bizə kömək edir. Zəhmət olmasa bizə doldurulmuş vərəqlər göndərməyin.",
+    "faqTitel": "Tez-tez verilən suallar",
+    "faq": [
+      [
+        "Alış və qiymət",
+        [
+          [
+            "HourNote neçəyədir?",
+            "HourNote bir dəfə 9,99 €. Bir dəfə ödəyirsiniz və tam versiyadan əlavə xərcsiz istifadə edirsiniz. Abunə yoxdur. Tətbiqi əvvəlcə pulsuz sınaya bilərsiniz. Qiymət Almaniya üçündür. Başqa ölkələrdə fərqli ola bilər, mağaza onu alışdan əvvəl göstərir."
+          ],
+          [
+            "Nə pulsuzdur?",
+            "Yükləmə, ilk iş vaxtı vərəqiniz və çap üçün bir boş vərəq. Birinci vərəq bir iş yerində bir həftəni əhatə edir, imzalar və PDF daxil olmaqla."
+          ],
+          [
+            "Almadan nədən istifadə edə bilərəm?",
+            "Daxil etdiyiniz hər şeyə həmişə baxa, onu dəyişə, paylaşa, ehtiyat nüsxəsini çıxara və silə bilərsiniz. Növbə planı, məzuniyyət, statistika, xatırlatmalar, təqvim və vidcet də pulsuz qalır. Tam versiya hər növbəti vərəq üçün, o cümlədən eyni həftədə ikinci iş yeri üçün və çap üçün digər boş vərəqlərə lazımdır."
+          ],
+          [
+            "Yeni telefonum var. Yenidən almalıyam?",
+            "Xeyr, eyni mağazada eyni hesabdan istifadə etdikcə. “Parametrlər” › “Tam versiya” açın və “Alışı bərpa et” üzərinə toxunun. Alışı Apple ilə Google arasında köçürmək olmur."
+          ],
+          [
+            "Pulumu necə geri ala bilərəm?",
+            "Alışı mağaza həyata keçirir, ona görə pulun qaytarılmasını Apple-da reportaproblem.apple.com ünvanında və ya Google Play hesabınızda tələb edin. Alınmasa, bizə yazın."
+          ]
+        ]
+      ],
+      [
+        "İş vaxtı vərəqi və imza",
+        [
+          [
+            "İş yeri necə imzalayır?",
+            "Telefonunuzu bir anlıq verin. Həmin şəxs adını yazır və barmağı ilə imzalayır. İş yeriniz yalnız kağızda imzalayırsa, vərəqi çap edin və sonra arxivdə “Kağızda imzalanıb” ilə saxlayın."
+          ],
+          [
+            "Şirkətim telefondakı imzanı qəbul edir?",
+            "Buna şirkətiniz qərar verir, ona görə birinci tapşırıqdan əvvəl soruşmaq yaxşıdır. Kağızda imza tələb edirsə, hər vərəqi çap edə bilərsiniz."
+          ],
+          [
+            "İmzalanmış vərəqi hələ dəyişə bilərəm?",
+            "Bəli, “Dəyişdir” ilə. İmzalanmış versiya saxlanılır. Siz yenisinə başlayırsınız və onu hər iki tərəf yenidən imzalamalıdır. Beləliklə imza həmişə vərəqdəki saatlara uyğun olur."
+          ],
+          [
+            "Tətbiq gecə növbələrini və fasilələri necə sayır?",
+            "Son başlanğıcdan əvvəldirsə, növbə gecə yarısını keçir. O, başladığı günə aid sayılır. Fasilələri müddət kimi və ya saatlarla daxil edirsiniz, onlar çıxılır."
+          ],
+          [
+            "Tətbiq əlavə iş saatlarını və əlavə ödənişləri hesablayır?",
+            "Bəli, müqavilənizdən və ya kollektiv müqavilədən özünüz daxil etdiyiniz dəyərlərlə. Tətbiq heç bir faiz təklif etmir və yoxlamır. O, pulu yox, saatları sayır. Bunların heç biri PDF-də görünmür; icmal yalnız sizin üçündür."
+          ],
+          [
+            "Kağız vərəqin fotosunu çəkə bilərəm?",
+            "Bəli. Fotonu uyğun həftəyə və iş yerinə qoyursunuz. Tətbiq onu oxumur. Cəm və aylıq icmal düz olsun deyə, saatları özünüz daxil edin."
+          ],
+          [
+            "Vərəqləri e-poçtla necə göndərim?",
+            "“Həftə” › “E-poçtla göndər” altında. Vərəqləri və alıcını seçin, göndərməzdən əvvəl kimə nə getdiyini görürsünüz. Sonra e-poçt proqramınız açılır; göndərən siz özünüzsünüz. Alıcıları “Parametrlər” › “Kontaktlar və seçilmişlər” altında saxlayın."
+          ],
+          [
+            "Hər həftə hər şeyi yenidən daxil etməliyəm?",
+            "Xeyr. Tətbiq adi yerləri, növbələri və fasilələri təklif edir. Təklifə toxunmayana qədər heç nə daxil edilmir. “Kontaktlar və seçilmişlər” içində tez-tez istifadə etdiklərinizi ulduzla işarələyin, onlar hər seçimdə birinci durur."
+          ],
+          [
+            "Tətbiq hansı peşələr üçündür?",
+            "Saatlarını müxtəlif yerlərdə təsdiqlətməli olan hər kəs üçün. “Parametrlər” içində sahənizi seçin, uyğun xanalar yanır. Hər xananı ayrıca dəyişə bilərsiniz."
+          ],
+          [
+            "Adi həftəni saxlaya bilərəm?",
+            "Bəli. Vərəqi açın və “Nümunə həftə kimi saxla” üzərinə toxunun. Yalnız saatlar, fasilələr və iş yerləri köçürülür, imzalar və ya qəbzlər heç vaxt. “Növbə planı” › “Nümunə həftələr” altında həftəni yenidən daxil edirsiniz. Saatlar yalnız siz yoxlayandan sonra işlənmiş sayılır."
+          ],
+          [
+            "Vərəqdə nəyinsə çatışmadığını necə bilirəm?",
+            "Vərəqdə “Həftəni yoxla” üzərinə toxunun. Orada çatışmayan məlumatlar, üst-üstə düşən saatlar və plandan fərqlər göstərilir. Şirkətinizin nə tələb etdiyini “Parametrlər” › “Kontaktlar və seçilmişlər” altında, işəgötürənin qeydində daxil edirsiniz."
+          ]
+        ]
+      ],
+      [
+        "Növbə planı və vaxt qeydi",
+        [
+          [
+            "Növbə planı necə işləyir?",
+            "Başlanğıc səhifədə “Növbə planı” açın və növbələrinizi daxil edin. “Günləri köçür” ilə günləri, həftələri və ya bütöv bir ardıcıllığı köçürürsünüz, istəsəniz, bir neçə dəfə. Tətbiq yeni vərəqləri plana əsasən doldurur. Gün fərqli keçibsə, onu sadəcə dəyişin."
+          ],
+          [
+            "Tətbiq iş vaxtımı gedişatda ölçə bilər?",
+            "Bəli, başlanğıc səhifədə “Vaxtı qeyd et” ilə. Başlayanda, fasilələrdə və sonda toxunun. Tətbiqi bağlasanız və ya telefonu yenidən başlatsanız da, vaxt getməyə davam edir. Sonda hər şeyi yoxlayıb vərəqə daxil edirsiniz."
+          ],
+          [
+            "Məzuniyyətimi necə izləyim?",
+            "“Növbə planı” içində “Məzuniyyət və əvəz istirahəti” açın və məzuniyyət hüququnuzu daxil edin. Nə qədər qaldığını tətbiq hesablayır. Hüququnuz müqavilənizdə yazılıb; tətbiq heç nə təklif etmir."
+          ],
+          [
+            "Xəstəlik günlərini daxil etsəm, kim görür?",
+            "Yalnız siz. Məlumat könüllüdür və PDF-də, vidcetdə və ya təqvimdə görünmür."
+          ],
+          [
+            "Növbələrim telefonun təqviminə necə düşür?",
+            "Bunu “Parametrlər” › “Telefonunuzun təqvimi” altında yandırın və təqvim seçin. Tətbiqdə növbəni dəyişsəniz, hadisə də dəyişir. Təqvimdə etdiyiniz dəyişikliklər tətbiqə qayıtmır. Təqviminiz hesabla, məsələn, Apple və ya Google ilə sinxronlaşdırılırsa, növbələr orada da görünür."
+          ],
+          [
+            "Vidcet var?",
+            "Bəli, iPhone və Android üçün. Əsas ekrana basıb saxlayın və vidcetlər arasından HourNote seçin. Orada növbəti növbəniz və həftənin saatları görünür. Əsas ekranınıza baxan hər kəs də bunu görə bilər. Vidcet iş yerini yalnız siz yandırsanız göstərir."
+          ],
+          [
+            "Saatlarımı cədvəl kimi ala bilərəm?",
+            "Bəli. “Statistika” açın və “Cədvəl kimi paylaş” üzərinə toxunun. Cədvəl Excel və Numbers kimi proqramlarda açılır və bütün növbələri əhatə edir."
+          ]
+        ]
+      ],
+      [
+        "Məlumatlar və ehtiyat nüsxə",
+        [
+          [
+            "Məlumatlarım telefonda qalır?",
+            "Bəli. Qeydləriniz telefonunuzda saxlanılır və bizə göndərilmir. Hesab və bizim serverimiz yoxdur, ona görə onları görə bilmirik. Yalnız özünüz paylaşdığınız, çap etdiyiniz və ya ehtiyat nüsxəsini çıxardığınız ötürülür. Telefonunuz Apple və ya Google-un cihaz ehtiyat nüsxəsindən istifadə edirsə, qeydləriniz ora daxil ola bilər."
+          ],
+          [
+            "Tətbiqi kilidləyə bilərəm?",
+            "Bəli. “Parametrlər” içində Face ID, Touch ID, barmaq izi və ya cihazın kodunu yandırın. Tətbiq onu açılanda və fasilədən sonra soruşur."
+          ],
+          [
+            "Vərəqlərimin ehtiyat nüsxəsini necə çıxarım?",
+            "“Parametrlər” içində “Ehtiyat nüsxə çıxar” üzərinə toxunun və faylı etibar etdiyiniz yerdə saxlayın. Fayl şifrələnməyib, imzalar və fotolar da içindədir. O, yalnız nüsxə çıxaranda parol qoysanız qorunur."
+          ],
+          [
+            "Yeni telefona necə keçim?",
+            "Köhnə cihazda ehtiyat nüsxə çıxarın, faylı yenisinə ötürün və orada “Parametrlər” içində “Ehtiyat nüsxəni bərpa et” üzərinə toxunun. Tam versiyanız varsa, əvvəlcə orada alışı bərpa edin. Əks halda yalnız pulsuz vərəq qayıdır."
+          ],
+          [
+            "Tətbiqi silsəm, nə olur?",
+            "Qeydləriniz də cihazdan silinir. Əvvəlcə ehtiyat nüsxə çıxarın."
+          ]
+        ]
+      ],
+      [
+        "Cihazlar və dillər",
+        [
+          [
+            "HourNote hansı cihazlarda işləyir?",
+            "Əməliyyat sistemi 16 və ya daha yeni olan iPhone və iPad-lərdə, həmçinin Android 8 və ya daha yeni versiyalı Android cihazlarda."
+          ],
+          [
+            "Yazını böyüdə bilərəm?",
+            "Bəli, cihazınızın parametrlərində, ekran və ya xüsusi imkanlar bölməsində. Tətbiq həmin ölçüyə uyğunlaşır."
+          ],
+          [
+            "Xatırlatma gəlmir. Səbəb nədir?",
+            "Onları “Parametrlər” › “Xatırlatmalar” altında yandırın və cihazın parametrlərində tətbiqə bildirişlərə icazə verin. Batareyaya qənaət rejimi onları gecikdirə bilər."
+          ],
+          [
+            "HourNote hansı dillərdə var?",
+            "98 dildə, bu vebsaytdakı dillərlə eyni. PDF-in dilini tətbiqin dilindən ayrıca seçirsiniz."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Tətbiq hansı peşələr üçündür?",
+      "Saatlarını müxtəlif yerlərdə təsdiqlətməli olan hər kəs üçün. “Parametrlər” içində sahənizi seçin, uyğun xanalar yanır. Hər xananı ayrıca dəyişə bilərsiniz."
+    ],
+    "krank": [
+      "Xəstəlik günlərini daxil etsəm, kim görür?",
+      "Yalnız siz. Məlumat könüllüdür və PDF-də, vidcetdə və ya təqvimdə görünmür."
+    ],
+    "widgetOrt": "Vidcet iş yerini yalnız siz yandırsanız göstərir."
+  },
+  "datenschutz": {
+    "titel": "HourNote-un məxfilik siyasəti",
+    "beschreibung": "HourNote tətbiqi və bu vebsayt üçün məxfilik siyasəti.",
+    "h1": "Məxfilik siyasəti",
+    "lead": "HourNote tətbiqi və bu vebsayt üçün."
+  },
+  "impressum": {
+    "titel": "HourNote-un hüquqi məlumatı",
+    "beschreibung": "HourNote tətbiqinin və bu vebsaytın hüquqi məlumatı.",
+    "h1": "Hüquqi məlumat",
+    "lead": "HourNote tətbiqi və bu vebsayt üçün."
+  },
+  "agb": {
+    "titel": "HourNote: Ümumi şərtlər",
+    "beschreibung": "HourNote: Pulsuz istifadə və tam versiya, Alış və ödəniş, Müqavilədən imtina haqqında təlimat, İmtina formasının nümunəsi.",
+    "h1": "Ümumi şərtlər"
+  },
+  "webDatenschutz": {
+    "titel": "Bu vebsayt",
+    "absaetze": [
+      "Vebsayt GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA şirkətinin GitHub Pages xidmətində yerləşir. Səhifəni açanda GitHub öz jurnallarında texniki cəhətdən zəruri məlumatları emal edir, o cümlədən IP ünvanınızı, vaxtı, açılan səhifəni, brauzeri və əməliyyat sistemini.",
+      "Bu, vebsaytın əlçatan və təhlükəsiz olması üçün zəruridir. Hüquqi əsas bununla bağlı qanuni marağımızdır (GDPR, maddə 6, bənd 1, yarımbənd (f)). Bu jurnalların həcminə və müddətinə təsir edə bilmirik. Bu zaman məlumatlar ABŞ-a ötürülə bilər. Ətraflı GitHub-un məxfilik siyasətində (docs.github.com/site-policy).",
+      "Vebsayt kukilər qoymur, ziyarətçiləri saymır və başqa təminatçılardan şrift, şəkil və ya skript yükləmir. Xarici səhifənin qaydaları yalnız ora aparan keçidə toxunduqda keçərli olur."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Keçidlər",
+    "absaetze": [
+      "Bu vebsaytda başqa təminatçıların səhifələrinə keçidlər var. Onların məzmununa həmin təminatçılar cavabdehdir. Keçidlər qoyulanda heç bir qanun pozuntusu aşkar edilməyib. Belə hal bizə məlum olsa, keçidi silirik."
+    ]
+  },
+  "fehlt": {
+    "titel": "Səhifə tapılmadı",
+    "text": "Bu səhifə yoxdur və ya daha mövcud deyil.",
+    "link": "Başlanğıc səhifəyə"
+  },
+  "storeApple": "HourNote-u App Store-dan yükləyin",
+  "storeGoogle": "HourNote-u Google Play-dən yükləyin"
+}

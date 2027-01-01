@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Ulwazi ngokwe-§ 5 DDG (uMthetho Wezinsizakalo Zedijithali waseJalimane)",
+      "absaetze": [
+        "{firma}\nUmnikazi: {inhaber}\n{strasse}\n{ort}\nGermany"
+      ]
+    },
+    {
+      "titel": "Ukuxhumana",
+      "absaetze": [
+        "Ucingo: {telefon}\nI-imeyili: {email}"
+      ]
+    },
+    {
+      "titel": "Intela Yentengo (VAT)",
+      "absaetze": [
+        "Inombolo kamazisi ye-VAT ngokwe-§ 27 a yoMthetho waseJalimane Wentela Yentengo: {ustId}"
+      ]
+    },
+    {
+      "titel": "Obhekele okuqukethwe ngokwe-§ 18 (2) MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Ukuxazululwa kwezingxabano zabathengi",
+      "absaetze": [
+        "Asiphoqelekile futhi asizimisele ukubamba iqhaza ezinkambisweni zokuxazulula izingxabano phambi kwebhodi labathengi lokulamula."
+      ]
+    },
+    {
+      "titel": "Ukuzibophezela kokuqukethwe",
+      "absaetze": [
+        "Okuqukethwe yilolu hlelo lokusebenza kudalwe ngokucophelela. Nokho, asikwazi ukuqinisekisa ukuthi kulungile, kuphelele noma kusesikhathini.",
+        "I-{app} ikusiza ukurekhoda nokuhlanganisa amahora okusebenza. Uhlelo lokusebenza aluthathi indawo yezeluleko zomthetho noma zentela. Hlola okufakile ngaphambi kokusayina ishidi lamahora noma ukulidlulisa."
+      ]
+    },
+    {
+      "titel": "Ilungelo lokushicilela",
+      "absaetze": [
+        "Imibhalo, izithombe nekhodi yohlelo yalolu hlelo lokusebenza kuvikelwe ngumthetho waseJalimane welungelo lokushicilela. Ukukopisha, ukuhlela nokusabalalisa ngaphezu kwemikhawulo yomthetho welungelo lokushicilela kudinga imvume ebhaliwe yomhlinzeki. Amashidi akho amahora angawakho futhi ungawasebenzisa ngendlela othanda ngayo."
+      ]
+    },
+    {
+      "titel": "Kugcine ukubuyekezwa",
+      "absaetze": [
+        "December 2026. Uma izinguqulo zezilimi zihluka, kusebenza inguqulo yesiJalimane ngaphandle uma umthetho ophoqelekile usho okunye."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Ngamafuphi",
+      "absaetze": [
+        "I-{app} igcina amashidi akho amahora kudivayisi yakho. Ayikho i-akhawunti futhi asinayo iseva yohlelo lokusebenza. Asikwazi ukubona okufakile.",
+        "Kudluliswa kuphela lokho owabelana ngakho, okuphrintayo noma owenza isipele sakho wena. Uhlelo lokusebenza alunazo izikhangiso nokuhlaziywa kokusetshenziswa."
+      ]
+    },
+    {
+      "titel": "Obhekele ukucutshungulwa kwedatha",
+      "absaetze": [
+        "{firma}\nUmnikazi: {inhaber}\n{strasse}\n{ort}\nGermany\nUcingo: {telefon}\nI-imeyili: {email}",
+        "Sibhekele ukucubungula esikwenza thina, isibonelo uma usithumelela i-imeyili. Okufakwe ohlelweni lokusebenza kusezandleni zakho wedwa."
+      ]
+    },
+    {
+      "titel": "Iyiphi idatha esohlelweni lokusebenza",
+      "absaetze": [
+        "Uhlelo lokusebenza lugcina kuphela lokho okufakayo. Yonke imininingwane ingeyokuzithandela. Eshidini lamahora udinga okungenani igama, indawo yokusebenza namahora okusebenza.",
+        "Iphrofayela: igama, isikhundla, inkampani, inombolo yocingo, inombolo yesisebenzi nenombolo yokubhaliswa kwemoto.",
+        "Izindawo zokusebenza: igama, ikheli, inombolo yocingo, umnyango noma isikhungo sezindleko, umuntu wokuxhumana nesikhundla sakhe, izoni yesikhathi nebanga.",
+        "Amashidi amahora: usuku, isiqalo, isiphetho nokuphumula, igama leshifu, amanothi nezinkundla ozivulayo, njengebanga lohambo, isikhathi sohambo, isikhathi sokulindela umsebenzi, umsebenzi, umsebenzi owenziwe nezinto zokwakha.",
+        "Uhlelo lwamashifu nekhefu: amashifu ahleliwe nezikhathi nendawo yokusebenza, izinsuku zokuphumula, amakhefu, isikhathi sokuphumula esikhundleni se-ovathayimu, izinhlobo zakho zokungabi khona, ikhefu olitholayo namanothi akho ngakho. Lokhu kufaka nezifanekiso zamaviki ezilondoloziwe.",
+        "Izinsuku zokugula kuphela uma uzifaka. Lena yimininingwane ngempilo yakho. Isebenzela uhlolojikelele lwakho kuphela futhi ayiveli ku-PDF, kuwijethi, ezazisweni noma kukhalenda lefoni yakho.",
+        "Oxhumana nabo: igama, indima, inombolo yocingo nekheli le-imeyili labaqashi, abantu bokuxhumana nabamukeli, kanye neminyango neminqamulajuqu yokuhambisa. Kubaqashi, nenombolo yakho yesisebenzi, umnyango, umsebenzi nokuthi yimiphi imininingwane abayidingayo eshidini lamahora.",
+        "Ukurekhoda isikhathi nokuthumela: isiqalo nokuphumula kokurekhoda okuqhubekayo, nokuthi uthumele nini yiliphi ishidi lamahora kuliphi ikheli.",
+        "Izindleko nezithombe: usuku, injongo, inani nohlobo lwemali lwezindleko, izithombe zamarisidi, zomsebenzi wakho nezamashidi amahora angamaphepha, namagama akho achaza izithombe.",
+        "Ithimba: amagama namahora okusebenza abantu obafaka eshidini lamahora okwabelwana ngalo.",
+        "Imininingwane yenkontileka: amahora okuvunyelwene ngawo, izinkokhelo ezengeziwe namaholidi omphakathi, uma ukufaka. Uhlelo lokusebenza lukusebenzisa kuphela ukubala uhlolojikelele lwakho. Akuveli ku-PDF.",
+        "Amasiginesha anegama, indima nosuku.",
+        "Uhlolojikelele lwenyanga: amahora owafaka avela esiliphini sakho seholo.",
+        "Izilungiselelo: isibonelo ulimi, ukubukeka, umkhakha, amashifu nesikhathi sezikhumbuzi."
+      ]
+    },
+    {
+      "titel": "Ukugcinwa kudivayisi yakho",
+      "absaetze": [
+        "Konke okufakiwe kugcinwa endaweni evikelwe yohlelo lokusebenza kudivayisi yakho. Uhlelo lokusebenza alukuthumeli kithi noma kwabanye abantu. Lusebenza ngaphandle kwe-inthanethi; ukuthenga kuphela okudinga uxhumo.",
+        "Ukufinyelela kule ndawo yokugcina kuyadingeka ukuze uhlelo lokusebenza lwenze lokho okucela kulo (§ 25 (2) no. 2 TDDDG).",
+        "Uma usebenzisa isipele sedivayisi sesistimu yakho yokusebenza, njengesipele se-Apple se-iCloud noma isipele se-akhawunti yakho ye-Google, idatha yohlelo lokusebenza ingase ifakwe njengeyezinye izinhlelo zokusebenza. Unquma kuzilungiselelo zedivayisi yakho ukuthi lesi sipele siyasebenza yini. Kusebenza imigomo ye-Apple noma ye-Google. Asinakho ukufinyelela kuso.",
+        "Uhlelo lokusebenza alunayo iphasiwedi yalo. Sicela uvikele idivayisi yakho ngokukhiya isikrini."
+      ]
+    },
+    {
+      "titel": "Amasiginesha",
+      "absaetze": [
+        "Amasiginesha agcinwa njengemigqa edwetshiwe ukuze avele eshidini lamahora. Uhlelo lokusebenza alurekhodi ingcindezi noma ijubane. Aluqhathanisi amasiginesha futhi aluboni muntu ngawo.",
+        "Isiginesha ngayinye ingeyeshidi lamahora elilodwa ngqo. Uhlelo lokusebenza aluyinikezi kunoma yiliphi elinye."
+      ]
+    },
+    {
+      "titel": "Ikhamera nezithombe",
+      "absaetze": [
+        "Isithombe singena ohlelweni lokusebenza kuphela uma usithatha noma usikhetha wena. Ukuze kwenzeke lokhu, uhlelo lokusebenza luvula ikhamera noma isikhethi sezithombe sedivayisi yakho. Alusesheli ezithombeni zakho futhi lubona kuphela isithombe osikhethayo.",
+        "Ngaphambi kokulondoloza, uhlelo lokusebenza lunciphisa isithombe futhi lusidale kabusha. Indawo neminye imininingwane eyengezwe ikhamera kuyasuswa. Uhlelo lokusebenza alufundi lutho esithombeni, ngisho nezikhathi noma amanani, futhi aluboni bantu.",
+        "Izithombe zigcinwa endaweni yokugcina yohlelo lokusebenza. Uma ususa isithombe, izindleko noma ishidi lamahora, uhlelo lokusebenza lususa nesithombe esingesakho. Okokuqala emtatsheni wakho wezithombe akuthinteki."
+      ]
+    },
+    {
+      "titel": "Imininingwane ngabanye abantu",
+      "absaetze": [
+        "Ishidi lamahora lingase liqukathe imininingwane yabanye, njengegama, indima nesiginesha yomuntu oqinisekisa amahora akho. Faka kuphela lokho okudingwa yishidi lamahora. Nguwe obhekele le mininingwane, futhi ekusetshenzisweni komsebenzi mhlawumbe nenkampani yakho.",
+        "Londoloza kuphela oxhumana nabo obadingayo emashidini akho amahora, okungcono amakheli omsebenzi.",
+        "Uma ugcina ishidi lamahora lethimba, liqukethe amagama namahora okusebenza ozakwenu. Hlola nenkampani yakho kusengaphambili ukuthi uvumelekile yini ukwenza lokhu, futhi udlulisele ishidi lamahora kuphela kulabo eliqondiswe kubo.",
+        "Ungathathi izithombe zanoma ubani ngaphandle kwemvume yakhe noma okuyimfihlo, njengamadokhumenti amakhasimende noma izindawo lapho kunqatshelwe ukuthwebula.",
+        "Ungafaki imininingwane ngeziguli, ngabahlali noma ngamakhasimende engafanele ukuba seshidini lamahora."
+      ]
+    },
+    {
+      "titel": "Uma wabelana, uphrinta noma wenza isipele",
+      "absaetze": [
+        "Uma wabelana, uhlelo lokusebenza lunikeza i-PDF eqediwe ohlelweni lokusebenza olukhethayo, isibonelo uhlelo lwe-imeyili noma i-WhatsApp. Uma uphrinta, iya kusevisi yokuphrinta yedivayisi yakho. Kusukela lapho kusebenza imigomo yalowo mhlinzeki neyomamukeli.",
+        "Uma uthumela nge-imeyili, uhlelo lokusebenza luvula uhlelo lwakho lwe-imeyili nomamukeli, isihloko, umbhalo ne-PDF. Kufanele uyithumele wena. Uhlelo lokusebenza alufinyeleli ebhokisini lakho leposi futhi alufundi ma-imeyili.",
+        "Ikhophi yendawo yokusebenza ayinalo ibanga lohambo, isikhathi sokungabi sekhaya, inombolo yesisebenzi, inombolo yokubhaliswa kwemoto, izindleko noma izithombe. Ikhophi yenkampani yakho iyakufaka. Uma kunethimba eshidini lamahora, womabili amakhophi aqukethe amagama nezikhathi zalo zokusebenza.",
+        "“Yenza isipele sedatha” kudala ifayela elinakho konke okufakiwe, amasiginesha nezithombe. Alibethelwe. Ligcine endaweni oyethembayo. Livikeleka kuphela uma usetha iphasiwedi lapho wenza isipele.",
+        "“Khiphela i-{lohnApp} amahora” kudala ifayela lohlelo lwethu lokuhlola iholo. Ishifu ngayinye iqukethe usuku, izikhathi, ukuphumula, igama leshifu, indawo yokusebenza, izoni yesikhathi nenkampani, kanye nomazisi wezinhlamvu ezingasho lutho olunye uhlelo lokusebenza olubona ngawo ishifu. Igama lakho, amasiginesha, izithombe, amanothi nemininingwane yethimba akufakiwe. Leli fayela nalo alibethelwe. Unquma wena ukuthi liya kuphi."
+      ]
+    },
+    {
+      "titel": "Izimvume nezaziso",
+      "absaetze": [
+        "Uhlelo lokusebenza lucela imvume yokuthumela izaziso kuphela uma uvula isikhumbuzi. Idivayisi yakho ihlela izikhumbuzi ngokwayo, ngaphandle kweseva. Isaziso singabonisa ishifu, isikhathi, indawo yokusebenza nomqashi. Kuye ngezilungiselelo zedivayisi yakho lokhu kubonakala esikrinini sokukhiya.",
+        "Uhlelo lokusebenza lusebenzisa ikhamera nezithombe kuphela uma wengeza isithombe. Kuye ngedivayisi yakho, uzocelwa imvume yokusebenzisa ikhamera. Uhlelo lokusebenza alufinyeleli endaweni yakho, kumakrofoni yakho noma encwadini yamakheli yedivayisi yakho.",
+        "Uma uvula lokhu, uhlelo lokusebenza luvuleka kuphela nge-Face ID, i-Touch ID, izigxivizo zeminwe noma ikhodi yedivayisi yakho. Isistimu yokusebenza yenza lokho kuhlola. Uhlelo lokusebenza lwazi kuphela ukuthi kuphumelele yini futhi alutholi idatha yobuso noma yezigxivizo zeminwe.",
+        "Ikhalenda: uhlelo lokusebenza lucela ukufinyelela kukhalenda lakho kuphela uma uvula lokhu. Lufaka amashifu akho lapho futhi lushintshe noma lususe kuphela imicimbi eluyidale lona. Indawo yokusebenza namakhefu kwengezwa kuphela uma ukukhetha. Aluhlaziyi eminye imicimbi futhi aluyithumeli ndawo. Uma ikhalenda lingele-akhawunti, isibonelo ye-Apple, ye-Google noma yenkampani yakho, idivayisi yakho idlulisela amashifu nalapho. Noma ubani ongabona lelo khalenda bese ewabona nawo.",
+        "Iwijethi: uma uyibeka esikrinini sakho sasekhaya, ishifu yakho elandelayo, amahora eviki nokurekhodwa kwesikhathi okuqhubekayo kubonakala obala lapho, ngisho noma uhlelo lokusebenza lukhiyiwe. Ibonisa indawo yokusebenza kuphela uma ukuvula lokhu."
+      ]
+    },
+    {
+      "titel": "Azikho izikhangiso, akukho ukulandelelwa",
+      "absaetze": [
+        "Uhlelo lokusebenza alunazo izikhangiso, ukuhlaziywa kokusetshenziswa nomazisi abangasetshenziswa ukukubona. Asidali amaphrofayela futhi asithathi zinqumo ezizenzakalelayo."
+      ]
+    },
+    {
+      "titel": "App Store ne-Google Play",
+      "absaetze": [
+        "Uthola uhlelo lokusebenza ku-App Store ye-Apple noma ku-Google Play. Uma ulanda, ukhokha futhi ubuyekeza, umqhubi wesitolo ucubungula idatha njenge-akhawunti yakho yekhasimende, imininingwane yokukhokha nesikhathi. Nguye obhekele lokhu. Kusebenza izinqubomgomo zobumfihlo ze-Apple (apple.com/legal/privacy) neze-Google (policies.google.com/privacy).",
+        "Abaqhubi basinikeza imibiko yokuthengisa, futhi singabona imininingwane yama-oda ngamanye njengenombolo ye-oda, isikhathi, inani nezwe, isibonelo ukuze siphathe ukubuyiselwa kwemali. Asitholi mininingwane yokukhokha njengezinombolo ze-akhawunti noma zamakhadi. Izisekelo zomthetho yi-Art. 6 (1) (b) GDPR (inkontileka) ne-(c) GDPR (izibopho zentela).",
+        "Uma uvumele idivayisi yakho ukuthi yabelane ngedatha yokuxilonga nabathuthukisi bezinhlelo zokusebenza, i-Apple ne-Google zisinikeza imibiko yokuphahlazeka. Iqukethe imininingwane yobuchwepheshe njengemodeli yedivayisi nenguqulo yesistimu yokusebenza, kodwa ayinawo amashidi amahora. Isisekelo somthetho yintshisekelo yethu esemthethweni ohlelweni lokusebenza olusebenza kahle (Art. 6 (1) (f) GDPR). Ungakuvala lokhu kuzilungiselelo zedivayisi yakho noma nini.",
+        "Uma ulinganisela uhlelo lokusebenza, uthumela isibuyekezo sakho ku-Apple noma ku-Google. Iwindi lalokhu lingase livele ngokwalo kanye, lapho uvula ingobo yomlando kamuva. Ungakuvala lokhu kuzilungiselelo. Uhlelo lokusebenza alwazi ukuthi usigcwalisile yini. Singafunda futhi siphendule izibuyekezo ezishicilelwe njengawo wonke umuntu."
+      ]
+    },
+    {
+      "titel": "Ukuthenga ohlelweni lokusebenza",
+      "absaetze": [
+        "Ishidi lamahora lokuqala ohlelweni lokusebenza neshidi elilodwa elingenalutho lokuphrinta kumahhala. Uthenga inguqulo egcwele nge-App Store noma nge-Google Play. Uhlelo lokusebenza lubuza lapho intengo nokuthi uyithengile yini inguqulo egcwele. Lesi sicelo senzeka phakathi kwedivayisi yakho ne-Apple noma i-Google, hhayi ngeseva yethu. Amashidi akho amahora awadluliselwa.",
+        "Kudivayisi yakho, uhlelo lokusebenza lukhumbula ukuthi inguqulo egcwele ithengiwe yini nokuthi ishidi lamahora lamahhala neshidi lamahhala elingenalutho kusetshenzisiwe yini. Lokhu kuyagcinwa ngisho noma ususa yonke idatha, ukuze ukuthenga kwakho kungalahleki. Inothi ngokuthenga liyanyamalala uma ususa uhlelo lokusebenza. Inothi lokuthi amashidi amahhala asesetshenzisiwe lihlala kudivayisi ngisho noma ususa uhlelo lokusebenza: ku-Keychain ku-iPhone, nakumasevisi e-Google Play ku-Android. Uma kungenjalo angaphinde abe mahhala njalo lapho uhlelo lokusebenza lufakwa kabusha. Leli nothi alinayo imininingwane ngawe, futhi asilitholi. Lokhu kufinyelela kuyadingeka ukuze uhlelo lokusebenza lwenze lokho okufuna ukuthi lukwenze (§ 25 (2) no. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Uma usibhalela",
+      "absaetze": [
+        "Uma usithumelela i-imeyili, sicubungula ikheli lakho nokuqukethwe ukuze siphendule. Isisekelo somthetho yi-Art. 6 (1) (b) GDPR uma kuphathelene nokuthenga kwakho, uma kungenjalo yi-Art. 6 (1) (f) GDPR. Intshisekelo yethu esemthethweni ukuphendula imibuzo nokwenza ngcono uhlelo lokusebenza.",
+        "Uma uvula i-imeyili ngaphakathi kohlelo lokusebenza, inguqulo yohlelo lokusebenza, imodeli yedivayisi, isistimu yokusebenza nolimi kusuke sekugcwalisiwe. Uma uhoxa ekuthengeni, kunalokho iqukethe igama lakho futhi, uma ulinikeza, inombolo ye-oda. Ubona konke kusengaphambili futhi uyithumela wena i-imeyili.",
+        "Ibhokisi lethu leposi lisingathwa yi-Google (Gmail). Idatha ingase idluliselwe e-USA. Imininingwane ikunqubomgomo yobumfihlo ye-Google (policies.google.com/privacy).",
+        "Sisusa imilayezo ngokushesha nje lapho singasayidingi futhi singekho isikhathi sokugcina esibekwe ngumthetho. Sicela ungasithumeleli amashidi amahora agcwalisiwe."
+      ]
+    },
+    {
+      "titel": "Idatha igcinwa isikhathi esingakanani",
+      "absaetze": [
+        "Okufakile kuhlala kudivayisi uze ukususe. Ungasusa amashidi amahora, izindawo zokusebenza namashifu ngakunye, noma yonke idatha kanyekanye ngaphansi kokuthi “Izilungiselelo”. Uma ususa uhlelo lokusebenza, idatha yalo nayo iyasuswa kudivayisi. Kusala kuphela inothi ngamashidi amahora amahhala, bheka “Ukuthenga ohlelweni lokusebenza”.",
+        "Lokhu akuthinti amakhophi owenze ngaphambili: ama-PDF owabelene ngawo, ama-imeyili athunyelwe, amafayela esipele nezipele zedivayisi. Uhlelo lokusebenza lususa amashifu kukhalenda lefoni yakho uma uvala ikhalenda ohlelweni lokusebenza noma ususa yonke idatha. Uma ususa uhlelo lokusebenza kuphela, ahlala kukhalenda."
+      ]
+    },
+    {
+      "titel": "Amalungelo akho",
+      "absaetze": [
+        "Unelungelo lokufinyelela (Art. 15 GDPR), lokulungisa (Art. 16), lokususa (Art. 17), lokukhawulela ukucubungula (Art. 18) nelokuthuthwa kwedatha (Art. 20).",
+        "Usebenzisa lawa malungelo ngokuqondile wena mayelana nokufakwe ohlelweni lokusebenza: uyakubuka, ukushintshe, wenze isipele futhi ukususe kudivayisi yakho. Asikwazi ukusiza ngalokhu ngoba asinakho. Kukho konke okunye, umlayezo ongahlelekile oya ku-{email} wanele."
+      ]
+    },
+    {
+      "titel": "Ilungelo lokuphikisa",
+      "absaetze": [
+        "Uma sicubungula idatha ngesisekelo sentshisekelo esemthethweni (Art. 6 (1) (f) GDPR), ungaphikisa noma nini ngezizathu eziphathelene nesimo sakho esithile (Art. 21 GDPR). Umlayezo ongahlelekile oya ku-{email} wanele."
+      ]
+    },
+    {
+      "titel": "Ilungelo lokukhalaza",
+      "absaetze": [
+        "Ungakhalaza esiphathimandleni sokuvikelwa kwedatha, isibonelo lapho uhlala noma usebenza khona. Isiphathimandla esisengamele thina nguKhomishana Wombuso Wokuvikelwa Kwedatha Nenkululeko Yolwazi wase-Rhineland-Palatinate, eJalimane."
+      ]
+    },
+    {
+      "titel": "Izinguquko",
+      "absaetze": [
+        "Sibuyekeza le nqubomgomo uma uhlelo lokusebenza noma umthetho ushintsha. Uhlala uthola inguqulo yamanje lapha ohlelweni lokusebenza.",
+        "Kugcine ukubuyekezwa: December 2026. Uma izinguqulo zezilimi zihluka, kusebenza inguqulo yesiJalimane ngaphandle uma umthetho ophoqelekile usho okunye."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Ukusebenza nomhlinzeki",
+      "absaetze": [
+        "Le migomo isebenza ohlelweni lokusebenza i-{app} nasekuthengweni kwenguqulo egcwele. Umhlinzeki yilo:",
+        "{firma}\nUmnikazi: {inhaber}\n{strasse}\n{ort}\nGermany\nUcingo: {telefon}\nI-imeyili: {email}",
+        "Ulanda uhlelo lokusebenza ku-App Store ye-Apple noma ku-Google Play. Imigomo yesitolo nayo iyasebenza, futhi ku-App Store kusebenza isivumelwano selayisense esijwayelekile se-Apple sezinhlelo zokusebenza. Amalungelo akho asemthethweni njengomthengi ahlala engathintekile kuzo zonke izimo."
+      ]
+    },
+    {
+      "titel": "Okwenziwa uhlelo lokusebenza",
+      "absaetze": [
+        "Nge-{app} urekhoda amahora okusebenza, uthole ukuqinisekiswa kwawo bese uwadlulisela njenge-PDF. Uhlelo lokusebenza lubala ngalokho okufakayo. Hlola imininingwane yakho ngaphambi kokusayina noma ukudlulisa ishidi lamahora.",
+        "Inkampani yakho nendawo yakho yokusebenza bazinqumela bona ukuthi bayayamukela yini isiginesha yasefonini. Uhlelo lokusebenza aluthathi indawo yezeluleko zomthetho noma zentela."
+      ]
+    },
+    {
+      "titel": "Ukusebenzisa mahhala nenguqulo egcwele",
+      "absaetze": [
+        "Ishidi lamahora elilodwa, okusho iviki elilodwa endaweni yokusebenza eyodwa, neshidi elilodwa elingenalutho lokuphrinta kumahhala. Ungabuka, ushintshe, wabelane, wenze isipele futhi ususe okufakile noma nini.",
+        "Inguqulo egcwele ithengwa kanye, akukhona ukubhalisa. Ikuvumela ukuthi udale noma yimaphi amashidi amahora futhi uphrinte noma yimaphi amashidi angenalutho. Isebenza ku-akhawunti yesitolo oyithenge ngayo. Ayikwazi ukudluliselwa phakathi kwe-Apple ne-Google."
+      ]
+    },
+    {
+      "titel": "Ukuthenga nokukhokha",
+      "absaetze": [
+        "Isitolo sikubonisa intengo ehlanganisa izintela ngaphambi kokuthenga. Inkontileka iyavalwa lapho uqinisekisa ukuthenga esitolo futhi isitolo sikwamukela. Ukhokha nge-akhawunti yakho yesitolo futhi uthola nerisidi khona.",
+        "Ku-App Store, i-Apple isebenza njengomenzeli wokuthengisa. Uma uthenga ku-Google Play Endaweni Yezomnotho YaseYurophu, imigomo ye-Google isho ukuthi wenza inkontileka yokuthenga ne-Google Commerce Limited.",
+        "Inguqulo egcwele ivulwa ngokushesha ngemva kokuthenga."
+      ]
+    },
+    {
+      "titel": "Imiyalelo yokuhoxa",
+      "absaetze": [
+        "Ilungelo lokuhoxa",
+        "Unelungelo lokuhoxa kule nkontileka kungakapheli izinsuku ezingu-14 ngaphandle kokunikeza isizathu. Isikhathi sokuhoxa siphela ngemva kwezinsuku ezingu-14 kusukela ngosuku inkontileka eyenziwe ngalo.",
+        "Ukuze usebenzise ilungelo lakho lokuhoxa, kufanele usazise ({firma}, {inhaber}, {strasse}, {ort}, Germany, ucingo: {telefon}, i-imeyili: {email}) ngesinqumo sakho sokuhoxa kule nkontileka ngesitatimende esicacile (isib. incwadi ethunyelwe ngeposi noma i-imeyili). Ungasebenzisa ifomu eliyisibonelo lokuhoxa elinamathiselwe, kodwa akuphoqelekile.",
+        "Ungasebenzisa nelungelo lakho lokuhoxa ku-inthanethi ohlelweni lokusebenza ngaphansi kokuthi “{einstellungen}” › “{widerruf}”. Uma usebenzisa lesi sici se-inthanethi, sizokuthumelela ngaphandle kokulibala, endleleni yokugcina ulwazi ehlala njalo (isib. nge-imeyili), ukuqinisekiswa kokwamukelwa okuhlanganisa okuqukethwe yisitatimende sokuhoxa nosuku nesikhathi esitholwe ngaso.",
+        "Ukuze uhlangabezane nomnqamulajuqu wokuhoxa, kwanele ukuthi uthumele ukuxhumana kwakho mayelana nokusebenzisa kwakho ilungelo lokuhoxa ngaphambi kokuphela kwesikhathi sokuhoxa.",
+        "Imiphumela yokuhoxa",
+        "Uma uhoxa kule nkontileka, sizokubuyisela zonke izinkokhelo esizithole kuwe, ngaphandle kokulibala okungafanele futhi kunoma yikuphi kungakapheli izinsuku ezingu-14 kusukela ngosuku esaziswe ngalo ngesinqumo sakho sokuhoxa kule nkontileka. Sizobuyisela imali ngendlela yokukhokha efanayo naleyo oyisebenzise ekuthengeni kokuqala, ngaphandle uma uvume ngokucacile okunye; kunoma yikuphi, ngeke ukhokhiswe zimali ngenxa yalokhu kubuyiselwa."
+      ]
+    },
+    {
+      "titel": "Ukuhoxa nge-Apple nange-Google",
+      "absaetze": [
+        "Ukhokhe ngesitolo, ngakho nemali ibuyiselwa ngaso. Kushesha kakhulu uma ucela ukubuyiselwa kwemali nalapho: nge-Apple ku-reportaproblem.apple.com, nge-Google ku-akhawunti yakho ye-Google Play. Uma lokho kungasebenzi, sibhalele futhi sizokusingatha."
+      ]
+    },
+    {
+      "titel": "Ifomu eliyisibonelo lokuhoxa",
+      "absaetze": [
+        "Gcwalisa futhi ubuyisele leli fomu kuphela uma ufisa ukuhoxa enkontilekeni.",
+        "Kwabakwa-{firma}, {inhaber}, {strasse}, {ort}, Germany, i-imeyili: {email}\nMina/Thina (*) ngiyazisa/siyazisa (*) lapha ukuthi ngiyahoxa/siyahoxa (*) enkontilekeni yami/yethu (*) yokuthengwa kwezimpahla ezilandelayo (*)/yokuhlinzekwa kwesevisi elandelayo (*)\nI-odwe ngomhla ka-(*)/yamukelwe ngomhla ka-(*)\nIgama lomthengi (labathengi)\nIkheli lomthengi (labathengi)\nIsiginesha yomthengi (yabathengi) (kuphela uma leli fomu lithunyelwa ngephepha)\nUsuku",
+        "(*) Susa okungasebenzi."
+      ]
+    },
+    {
+      "titel": "Ilungelo lokusebenzisa",
+      "absaetze": [
+        "Ungasebenzisa uhlelo lokusebenza kumadivayisi akho ngasese nasemsebenzini. Ungalukopisha, ulushintshe noma uluthengise futhi kuphela lapho umthetho uvuma khona. Amashidi akho amahora angawakho."
+      ]
+    },
+    {
+      "titel": "Izibuyekezo namaphutha",
+      "absaetze": [
+        "Sihlinzeka ngezibuyekezo ezidingekayo ukuze uhlelo lokusebenza lusebenze njengoba kuvunyelwene futhi luhlale luphephile. Zifake ngokushesha nje uma zisesitolo. Uma uhlelo lokusebenza lunephutha, amalungelo akho asemthethweni ayasebenza. Sicela usibhalele ku-{email} uma kunjalo."
+      ]
+    },
+    {
+      "titel": "Idatha yakho",
+      "absaetze": [
+        "Okufakile kukudivayisi yakho, hhayi kithi. Ngakho asikwazi ukukubuyisela. Kwenzele isipele njalo nge-“{sichern}” futhi ugcine amashidi akho amahora isikhathi eside njengoba uwadinga."
+      ]
+    },
+    {
+      "titel": "Umthwalo wemfanelo",
+      "absaetze": [
+        "Sinomthwalo wemfanelo ongenamkhawulo ngezenzo zamabomu nobudedengu obukhulu, ngokulimala kokuphila, komzimba noma kwempilo, ngaphansi koMthetho waseJalimane Womthwalo Wemfanelo Ngemikhiqizo nangezinga esinikeze ngalo isiqinisekiso.",
+        "Ezimweni zobudedengu obuvamile sinomthwalo wemfanelo kuphela uma sephula isibopho inkontileka engenakufezwa ngaphandle kwaso futhi ongathembela kuso. Umthwalo wemfanelo bese ukhawulelwa emonakalweni ojwayelekile nongabonwa kusengaphambili kulolu hlobo lwenkontileka. Uma kungenjalo asinawo umthwalo wemfanelo ngobudedengu obuvamile."
+      ]
+    },
+    {
+      "titel": "Izinguquko",
+      "absaetze": [
+        "Uma sishintsha le migomo, inguqulo entsha isebenza ekuthengeni kwakamuva. Ekuthengeni osukwenzile, kuyaqhubeka kusebenza imigomo ebisebenza ngaleso sikhathi."
+      ]
+    },
+    {
+      "titel": "Umthetho nezingxabano",
+      "absaetze": [
+        "Kusebenza umthetho waseJalimane, ngaphandle kweSivumelwano Sezizwe Ezihlangene Ngezinkontileka Zokuthengiswa Kwezimpahla Emhlabeni Jikelele. Uma uhlala kwelinye izwe, ugcina ukuvikeleka okunikezwa yimithetho ephoqelekile yalelo zwe.",
+        "Asiphoqelekile ukubamba iqhaza ezinkambisweni zokuxazulula izingxabano phambi kwebhodi labathengi lokulamula futhi asilibambi iqhaza kuzo."
+      ]
+    },
+    {
+      "titel": "Kugcine ukubuyekezwa",
+      "absaetze": [
+        "December 2026. Uma izinguqulo zezilimi zihluka, kusebenza inguqulo yesiJalimane ngaphandle uma umthetho ophoqelekile usho okunye."
+      ]
+    }
+  ]
+}

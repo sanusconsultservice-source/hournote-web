@@ -1,0 +1,366 @@
+{
+  "name": "Kurdî (Kurmancî)",
+  "ort": "ku_TR",
+  "untertitel": "Forma saetan, li cih îmzekirî",
+  "zumInhalt": "Biçe naverokê",
+  "sprache": "Ziman",
+  "menue": "Rûpel",
+  "nav": {
+    "start": "Destpêk",
+    "support": "Alîkarî",
+    "datenschutz": "Siyaseta nepeniyê",
+    "impressum": "Agahiyên weşanger",
+    "agb": "Mercên giştî"
+  },
+  "start": {
+    "titel": "HourNote: forma saetan dagire, îmze bike û wek PDF bişîne",
+    "beschreibung": "HourNote sepana forma saetan e ji bo kesên ku li cihên kar ên diguherin dixebitin. Saetan binivîse, li cih bide îmzekirin û PDF parve bike. 9,99 € carekê, bê abonetî.",
+    "h1": "Forma te ya saetan, li cih îmzekirî",
+    "lead": "Saetan binivîse, li ser telefonê bide îmzekirin û forma amade wek PDF bişîne. Ji bo kesên ku li cihên kar ên diguherin dixebitin.",
+    "kurz": [
+      "9,99 € carekê, bê abonetî",
+      "Forma pêşîn belaş e",
+      "Dane li ser telefona te dimînin, hesab ne hewce ye"
+    ],
+    "bilder": {
+      "start": "Rûpela destpêkê bi saetên vê hefteyê",
+      "zettel": "Forma saetan bi roj û koma hefteyê",
+      "unterschrift": "Îmzekirin bi tiliyê",
+      "vorschau": "Pêşdîtina PDF a amade"
+    },
+    "bilderHinweis": "Wêne ji sepanê. Hemû nav û saet çêkirî ne.",
+    "wegTitel": "Çawa dixebite",
+    "weg": [
+      [
+        "Binivîse",
+        "Destpêk, dawî û navber bes in. Rojên wek hev bi carekê dagire, û sepan saetan kom dike, li ser nîvê şevê re jî. “Hefteyê kontrol bike” berî îmzeyê nîşan dide ku çi hîn kêm e."
+      ],
+      [
+        "Bide îmzekirin",
+        "Tu û cihê kar li ser telefonê bi tiliyê îmze dikin. Piştre form kilîtkirî ye."
+      ],
+      [
+        "Bişîne",
+        "PDF bi e-nameyê an WhatsApp bişîne, an çap bike. Kopiya te di arşîvê de dimîne."
+      ]
+    ],
+    "kannTitel": "Tiştên ku HourNote dikare",
+    "kann": [
+      [
+        "orte",
+        "Gelek cihên kar",
+        "Her yekî carekê binivîse û her gav bi kar bîne. Hefteyeke li gelek cihan li ser formeke hevpar an li ser formên cuda bi cih dibe."
+      ],
+      [
+        "felder",
+        "Ji bo hemû beşên kar",
+        "Lênêrîn, avahîsazî, teknîk, paqijî, ewlehî û hwd.: tenê qadên ku tu hewce dikî veke, mînak sipariş, materyal an dema rê."
+      ],
+      [
+        "zwei",
+        "Du kopî",
+        "Şîrket hemû agahiyan werdigire. Cihê kar formekê bê rê, hejmara xebatkar, plakaya wesayîtê, lêçûn û wêne werdigire."
+      ],
+      [
+        "belege",
+        "Lêçûn û wêne",
+        "Lêçûn bi wêneyê fîşê û wêneyên karê qedandî dikevin PDF ya ji bo şîrketa te."
+      ],
+      [
+        "team",
+        "Forma tîmê",
+        "Formek ji bo gelek kesan li heman cihî, mînak li şantiyeyê."
+      ],
+      [
+        "ueber",
+        "Saetên zêde û zêdeheq",
+        "Saetên armanc û zêdeheqên peymana xwe binivîse. Sepan wê demê saetên zêde û saetên bi zêdeheq dihejmêre."
+      ],
+      [
+        "monat",
+        "Meh û sal",
+        "Saetên armanc, saetên zêde û saetên şevê, yekşemê û betlaneyên fermî bi grafîkan. Bi vî awayî bi bordroyê re berawirdkirin hêsan e."
+      ],
+      [
+        "glocke",
+        "Bîranîn",
+        "Heke tu bixwazî, telefona te şîfta din, saet û îmzeyên kêm û mohletên radestkirinê tîne bîra te."
+      ],
+      [
+        "papier",
+        "Li ser kaxezê jî",
+        "Formeke vala çap bike û bi destan dagire. Tu dikarî formeke kaxezî ya dagirtî wek wêne tomar bikî."
+      ]
+    ],
+    "planTitel": "Plan bike, tomar bike, bibîne",
+    "plan": [
+      [
+        "zeit",
+        "Tomarkirina demê",
+        "Destpêk, navber û dawî bi tikandinekê. Tomarkirina ku dimeşe dimîne, heke tu sepanê bigirî jî."
+      ],
+      [
+        "plan",
+        "Plan",
+        "Şîftên te bi reng û kurteyê. Tu roj û hefteyên tevahî bi pêşdîtinê kopî dikî, û plan formên nû ji berê ve dadigire. Hefteyeke tîpîk wek şablon tomar bike û paşê dîsa bi kar bîne."
+      ],
+      [
+        "urlaub",
+        "Îzin û betlane",
+        "Mafê îznê, îzna ji sala berê û rojên mayî li cihekî. Her wiha îzna li şûna saetên zêde û cureyên te yên nehatinê."
+      ],
+      [
+        "kalender",
+        "Di salnameyê de",
+        "Heke tu bixwazî, şîftên te di salnameya telefona te de jî xuya dibin. Heke tu şîftekê biguherînî, bûyer jî diguhere."
+      ],
+      [
+        "widget",
+        "Li ser ekrana sereke",
+        "Widget şîfta te ya din, saetên vê hefteyê û çiqas ji bo saetên armanc maye nîşan dide."
+      ],
+      [
+        "versand",
+        "Zû hatî şandin",
+        "Wergir, mijar û nivîs tomarkirî ne. Tu PDF û wergir dîsa dibînî û her şandinê bi xwe piştrast dikî."
+      ]
+    ],
+    "datenTitel": "Daneyên te li ser telefona te ne",
+    "datenText": "Hesab tune, servera me tune, reklam tune, şopandin tune. Em nikarin nivîsên te bibînin. Ji telefonê tenê ew derdikeve ku tu bi xwe parve dikî, çap dikî an yedek dikî.",
+    "datenLink": "Siyaseta nepeniyê bixwîne",
+    "preisTitel": "9,99 € carekê, bê abonetî",
+    "frei": "Belaş",
+    "freiPunkte": [
+      "Forma pêşîn, bi îmze û PDF",
+      "Formeke vala ji bo çapkirinê",
+      "Plana şîftan, statîstîk û kopiya yedek",
+      "Nivîsên heyî bibîne, biguherîne, parve bike û jê bibe"
+    ],
+    "voll": "Guhertoya tam",
+    "preis": "9,99 €",
+    "einmalig": "carekê",
+    "vollPunkte": [
+      "Çiqas form ku tu bixwazî",
+      "Di hefteyê de çiqas cihên kar ku tu bixwazî",
+      "Çiqas formên vala ku tu bixwazî ji bo çapkirinê",
+      "Dayîneke yekcarî, bê abonetî"
+    ],
+    "preisFuss": "Biha li Almanyayê. Li welatên din dikare cuda be. Dikan berî kirînê bihayê rast nîşanî te dide.",
+    "mehr": "Pirsên pir caran û têkilî"
+  },
+  "support": {
+    "titel": "Alîkarî ji bo HourNote",
+    "beschreibung": "Alîkarî ji bo HourNote: pirsên pir caran li ser kirîn, bikaranîn û kopiya yedek, û têkilî.",
+    "h1": "Alîkarî",
+    "lead": "Li vir tu bersivên pirsên pir caran dibînî. Heke ya te tune be, ji me re binivîse.",
+    "rolle": "Damezrîner · Sanus Consult",
+    "motivation": "Ez ji tecrubeya xwe dizanim ku girêdayîbûna bi formên saetan ên kaxezî yên şîrketê çiqas aciz dike. Carinan ew nemabûn, carinan divabû pêşî werin anîn. Ango ez van pirsgirêkan ji jiyana xwe nas dikim. Ji ber vê min biryar da ku HourNote çêkim.",
+    "email": "E-name",
+    "telefon": "Telefon",
+    "land": "Almanya",
+    "hinweis": "Di rewşa xeletiyê de modela amûrê, guhertoya pergalê û vegotineke kurt a kengî ew çêdibe alîkariya me dikin. Ji kerema xwe formên saetan ên dagirtî ji me re neşîne.",
+    "faqTitel": "Pirsên pir caran",
+    "faq": [
+      [
+        "Kirîn û biha",
+        [
+          [
+            "Bihayê HourNote çi ye?",
+            "HourNote 9,99 € carekê ye. Tu carekê pere didî û piştre guhertoya tam bê lêçûnên din bi kar tînî. Abonetî tune ye. Berî wê tu dikarî sepanê belaş biceribînî. Biha ji bo Almanyayê derbas dibe. Li welatên din ew dikare cuda be, û dikan berî kirînê wî nîşanî te dide."
+          ],
+          [
+            "Çi belaş e?",
+            "Daxistin, forma te ya yekem û formeke vala ji bo çapkirinê. Forma yekem hefteyekê li yek cihê kar digire, bi îmze û PDF."
+          ],
+          [
+            "Ez bê kirînê hê çi dikarim bi kar bînim?",
+            "Tu her tim dikarî her tiştê ku te nivîsandiye bibînî, biguherînî, parve bikî, yedek bikî û jê bibî. Plana şîftan, îzin, statîstîk, bîranîn, salname û widget jî belaş dimînin. Ji bo her forma din guhertoya tam pêwîst e, cihê kar ê duyem di heman hefteyê de jî, û ji bo formên vala yên din ên ji bo çapkirinê."
+          ],
+          [
+            "Telefoneke min a nû heye. Divê ez dîsa bikirim?",
+            "Na, heta ku tu heman hesabî di heman dikanê de bi kar bînî. “Mîheng” › “Guhertoya tam” veke û li “Kirînê vegerîne” bitikîne. Kirîn di navbera Apple û Google de nayên veguhastin."
+          ],
+          [
+            "Ez çawa pereyê xwe paşve distînim?",
+            "Dikan kirînê bi rê ve dibe, ji ber vê yekê ji kerema xwe vegerandina pereyan ji Apple li reportaproblem.apple.com an di hesabê xwe yê Google Play de bixwaze. Eger ew nexebite, ji me re binivîse."
+          ]
+        ]
+      ],
+      [
+        "Formên saetan û îmze",
+        [
+          [
+            "Cihê kar çawa îmze dike?",
+            "Telefona xwe ji bo demeke kurt bide. Kes navê xwe dinivîse û bi tiliyê îmze dike. Eger cihê kar ê te tenê li ser kaxezê îmze bike, formê çap bike û paşê wê bi “Li ser kaxezê îmzekirî” bixe arşîvê."
+          ],
+          [
+            "Şîrketa min dê îmzeya li ser telefonê qebûl bike?",
+            "Ew li gorî şîrketa te ye, ji bo vê çêtir e ku tu berî karê xwe yê yekem bipirsî. Eger ew îmzeya li ser kaxezê bixwaze, tu dikarî her formê çap bikî."
+          ],
+          [
+            "Ez hê dikarim formeke îmzekirî biguherînim?",
+            "Erê, bi “Biguherîne”. Guhertoya îmzekirî dimîne. Tu yeke nû dest pê dikî, divê her du alî wê dîsa îmze bikin. Bi vî awayî îmze her tim bi saetên li ser formê re li hev dike."
+          ],
+          [
+            "Sepan şîftên şevê û navberan çawa dihesibîne?",
+            "Eger dawî ji destpêkê zûtir be, şîft nîvê şevê derbas dike. Ew ji bo roja ku tê de dest pê kiriye tê hejmartin. Navberan wek dirêjahî an bi saetan dinivîsî, û ew tên derxistin."
+          ],
+          [
+            "Sepan saetên zêde û zêdeheqan hesab dike?",
+            "Erê, bi nirxên ku tu bi xwe ji peyman an peymana xwe ya komî dinivîsî. Sepan tu rêjeyan pêşniyar an kontrol nake. Ew saetan dihejmêre, ne pereyan. Tiştek ji vê di PDFê de xuya nabe; nêrîna giştî tenê ji bo te ye."
+          ],
+          [
+            "Ez dikarim wêneya formeke kaxezî bikişînim?",
+            "Erê. Tu wêneyê li jêr hefte û cihê kar ê rast datînî. Sepan wê naxwîne. Saetan bi xwe binivîse, da ku tevahî û nêrîna mehê rast bin."
+          ],
+          [
+            "Ez çawa forman bi e-nameyê dişînim?",
+            "Di “Hefte” › “Bi e-nameyê bişîne” de. Form û wergirekî hilbijêre, û berî şandinê tu dibînî ka çi diçe kê. Paşê bernameya te ya e-nameyê vedibe; e-nameyê tu bi xwe dişînî. Wergiran di “Mîheng” › “Têkilî” de tomar bike."
+          ],
+          [
+            "Ma divê ez her hefte her tiştî ji nû ve binivîsim?",
+            "Na. Sepan cihên kar, şîft û navberên te yên asayî pêşniyar dike. Heta ku tu li pêşniyarekê nexî, tiştek nayê nivîsîn. Yên ku tu pir bi kar tînî di “Têkilî” de bi stêrkê nîşan bike, ew di her hilbijartinê de li jor in."
+          ],
+          [
+            "Sepan ji bo kîjan karan e?",
+            "Ji bo her kesê ku divê saetên xwe li cihên kar ên diguherin bide piştrastkirin. Di “Mîheng” de beşa xwe hilbijêre, û qadên guncaw vedibin. Tu dikarî qadan yek bi yek biguherînî."
+          ],
+          [
+            "Ez dikarim hefteyeke tîpîk tomar bikim?",
+            "Erê. Formekê veke û li “Wek hefteya nimûne tomar bike” bitikîne. Tenê saet, navber û cihên kar tên kopîkirin, qet îmze an fîş na. Di “Plan” › “Hefteyên nimûne” de tu hefteyê dîsa dinivîsî. Saet tenê piştî ku tu wan kontrol bikî wek kirî tên hejmartin."
+          ],
+          [
+            "Ez çawa fêm dikim ku tiştek di formê de kêm e?",
+            "Di formê de li “Hefteyê kontrol bike” bitikîne. Ew agahiyên kêm, saetên dikevin ser hev û cudahiyên ji planê rêz dike. Tiştê ku şîrketa te dixwaze tu di “Mîheng” › “Têkilî” de, li cem kardar dinivîsî."
+          ]
+        ]
+      ],
+      [
+        "Plana şîftan û tomarkirina demê",
+        [
+          [
+            "Plana şîftan çawa dixebite?",
+            "Li rûpela destpêkê “Plan” veke û şîftên xwe binivîse. Bi “Rojan kopî bike” tu roj, hefte an şablonek tam kopî dikî, eger bixwazî çend caran. Sepan planê ji bo dagirtina formên nû bi kar tîne. Eger rojek cuda derbas bibe, tenê wê biguherîne."
+          ],
+          [
+            "Sepan dikare karê min dema ku didome bipîve?",
+            "Erê, bi “Demê tomar bike” li rûpela destpêkê. Di destpêkê de, ji bo navberan û di dawiyê de bitikîne. Dem didome heke tu sepanê bigirî an telefonê ji nû ve vekî jî. Di dawiyê de tu her tiştî kontrol dikî û di formê de dinivîsî."
+          ],
+          [
+            "Ez çawa îzna xwe dişopînim?",
+            "Di “Plan” de “Îzin û betlane” veke û mafê xwe binivîse. Sepan hesab dike ka çi maye. Mafê xwe tu di peymana xwe de dibînî; sepan yekê pêşniyar nake."
+          ],
+          [
+            "Dema ez rojên nexweşiyê binivîsim, kî wan dibîne?",
+            "Tenê tu. Ev agahî bi dilxwazî ye û di PDF, widget an salnameyê de xuya nabe."
+          ],
+          [
+            "Şîftên min çawa dikevin salnameya telefona min?",
+            "Wê di “Mîheng” › “Salnameya telefona te” de veke û salnameyekê hilbijêre. Eger tu di sepanê de şîftekê biguherînî, bûyer jî diguhere. Guhertinên di salnameyê de venagerin sepanê. Heke salnameya te bi hesabekî re were hevdemkirin, mînak li ba Apple an Google, şîft li wir jî xuya dibin."
+          ],
+          [
+            "Widget heye?",
+            "Erê, ji bo iPhone û Android. Li ekrana sereke demekê pê bike û di nav widgetan de HourNote hilbijêre. Ew şîfta te ya paşîn û saetên hefteyê nîşan dide. Her kesê ku li ekrana te ya sereke dinêre jî dikare vê bibîne. Di widget de cihê kar xuya nabe, heke tu vê bi xwe venekî."
+          ],
+          [
+            "Ma ez dikarim saetên xwe wek tablo bistînim?",
+            "Erê. “Statîstîk” veke û li “Wek tablo parve bike” bixe. Tablo di bernameyên wek Excel û Numbers de vedibe û hemû şîft tê de ne."
+          ]
+        ]
+      ],
+      [
+        "Dane û kopiya yedek",
+        [
+          [
+            "Daneyên min li ser telefona min dimînin?",
+            "Erê. Nivîsên te li ser telefona te tên parastin û ji me re nayên şandin. Hesab û servereke me tune, ji ber vê yekê em nikarin wan bibînin. Tenê tiştê ku tu bi xwe parve, çap an yedek dikî derdikeve. Eger telefona te yedekkirina amûrê ya Apple an Google bi kar bîne, dibe ku nivîsên te tê de bin."
+          ],
+          [
+            "Ez dikarim sepanê kilît bikim?",
+            "Erê. Di “Mîheng” de Face ID, Touch ID, şopa tiliyê an koda amûra xwe veke. Paşê sepan dema vekirinê û piştî navberekê wê dipirse."
+          ],
+          [
+            "Ez çawa formên xwe yedek dikim?",
+            "Di “Mîheng” de li “Daneyan yedek bike” bitikîne û pelî li cihekî ku tu pê bawer î biparêze. Pel nehatiye şîfrekirin û îmze û wêneyan jî digire. Ew tenê gava ku tu dema yedekkirinê şîfreyekê deynî parastî ye."
+          ],
+          [
+            "Ez çawa derbasî telefoneke nû dibim?",
+            "Daneyên xwe li ser amûra kevn yedek bike, pelî bibe ser ya nû û li wir di “Mîheng” de li “Kopiya yedek vegerîne” bitikîne. Eger guhertoya tam a te hebe, pêşî kirîna xwe li wir vegerîne. Wekî din tenê forma belaş vedigere."
+          ],
+          [
+            "Eger ez sepanê jê bibim çi dibe?",
+            "Nivîsên te jî ji amûrê tên jêbirin. Pêşî kopiyeke yedek çêke."
+          ]
+        ]
+      ],
+      [
+        "Amûr û ziman",
+        [
+          [
+            "HourNote li ser kîjan amûran dixebite?",
+            "Li ser iPhone û iPadên bi guhertoya 16 a pergala xebitandinê an nûtir, û amûrên Android ên bi Android 8 an nûtir."
+          ],
+          [
+            "Ez dikarim nivîsê mezintir bikim?",
+            "Erê, di mîhengên amûra xwe de, di beşa ekranê an gihîştinê de. Sepan wê mezinahiyê dişopîne."
+          ],
+          [
+            "Bîranîn ji min re nayên. Çima?",
+            "Wan di “Mîheng” › “Bîranîn” de veke û di mîhengên amûra xwe de ji bo sepanê destûra agahdariyan bide. Teserûfa bateriyê dikare wan dereng bixe."
+          ],
+          [
+            "HourNote bi kîjan zimanan heye?",
+            "Bi 98 zimanan, wek vê malperê. Zimanê PDF tu ji zimanê sepanê cuda hildibijêrî."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Sepan ji bo kîjan karan e?",
+      "Ji bo her kesê ku divê saetên xwe li cihên kar ên diguherin bide piştrastkirin. Di “Mîheng” de beşa xwe hilbijêre, û qadên guncaw vedibin. Tu dikarî qadan yek bi yek biguherînî."
+    ],
+    "krank": [
+      "Dema ez rojên nexweşiyê binivîsim, kî wan dibîne?",
+      "Tenê tu. Ev agahî bi dilxwazî ye û di PDF, widget an salnameyê de xuya nabe."
+    ],
+    "widgetOrt": "Di widget de cihê kar xuya nabe, heke tu vê bi xwe venekî."
+  },
+  "datenschutz": {
+    "titel": "Siyaseta nepeniyê ya HourNote",
+    "beschreibung": "Siyaseta nepeniyê ji bo sepana HourNote û vê malperê.",
+    "h1": "Siyaseta nepeniyê",
+    "lead": "Ji bo sepana HourNote û vê malperê derbas dibe."
+  },
+  "impressum": {
+    "titel": "Agahiyên weşanger ên HourNote",
+    "beschreibung": "Agahiyên weşanger ji bo sepana HourNote û vê malperê.",
+    "h1": "Agahiyên weşanger",
+    "lead": "Ji bo sepana HourNote û vê malperê derbas dibe."
+  },
+  "agb": {
+    "titel": "HourNote: Mercên giştî",
+    "beschreibung": "HourNote: Bikaranîna belaş û guhertoya tam, Kirîn û dayîn, Agahdarî li ser vekişînê, Forma nimûne ya vekişînê.",
+    "h1": "Mercên giştî"
+  },
+  "webDatenschutz": {
+    "titel": "Ev malper",
+    "absaetze": [
+      "Ev malper li ser GitHub Pages e, xizmeteke GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Dema tu rûpelekê vedikî, GitHub daneyên teknîkî yên pêwîst di tomarên serverê de dixebitîne, wek navnîşana te ya IP, dem, rûpela vekirî, gerok û pergala xebitandinê.",
+      "Ev pêwîst e da ku malper vebe û ewle bimîne. Bingeha qanûnî berjewendiya me ya rewa ya di vê de ye (xala 6 (1) (f) GDPR). Em ne li ser berfirehiya tomaran û ne jî li ser dema parastina wan biryar didin. Dane dikarin biçin DYA. Hûragahî di siyaseta nepeniyê ya GitHub de ne (docs.github.com/site-policy).",
+      "Malper cookie dananîne, serdanan napîve û font, wêne an script ji pêşkêşkarên din bar nake. Tenê dema tu li girêdanên derve bixî, qaîdeyên wan rûpelan derbas dibin."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Girêdan",
+    "absaetze": [
+      "Li ser vê malperê girêdanên ber bi rûpelên pêşkêşkarên din ve hene. Ji naveroka wan ew bi xwe berpirsiyar in. Dema girêdan hatin danîn, tu binpêkirina qanûnê nedihat dîtin. Heke em pê bihesin, em wan girêdanan radikin."
+    ]
+  },
+  "fehlt": {
+    "titel": "Rûpel nehat dîtin",
+    "text": "Ev rûpel tune ye an êdî tune ye.",
+    "link": "Biçe rûpela destpêkê"
+  },
+  "storeApple": "HourNote ji App Store daxîne",
+  "storeGoogle": "HourNote ji Google Play daxîne"
+}

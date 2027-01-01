@@ -1,0 +1,366 @@
+{
+  "name": "Oʻzbekcha",
+  "ort": "uz_UZ",
+  "untertitel": "Ish vaqti varaqlari, joyida imzolanadi",
+  "zumInhalt": "Mazmunga oʻtish",
+  "sprache": "Til",
+  "menue": "Sahifalar",
+  "nav": {
+    "start": "Boshlanish",
+    "support": "Yordam",
+    "datenschutz": "Maxfiylik",
+    "impressum": "Nashr maʼlumotlari",
+    "agb": "Umumiy shartlar"
+  },
+  "start": {
+    "titel": "HourNote: ish vaqti varagʻini toʻldiring, imzolating va PDF sifatida yuboring",
+    "beschreibung": "HourNote turli joylarda ishlaydiganlar uchun ish vaqti varagʻi ilovasi. Soatlarni kiriting, joyida imzolating va PDF faylni ulashing. Bir marta 9,99 €, obuna yoʻq.",
+    "h1": "Ish vaqti varagʻingiz shu joyning oʻzida imzolanadi",
+    "lead": "Soatlarni kiriting, telefonda imzolating va tayyor varaqni PDF sifatida yuboring. Turli joylarda ishlaydiganlar uchun.",
+    "kurz": [
+      "Bir marta 9,99 €, obuna yoʻq",
+      "Birinchi varaq bepul",
+      "Maʼlumotlar telefoningizda, hisobsiz"
+    ],
+    "bilder": {
+      "start": "Shu hafta soatlari bilan boshlangʻich sahifa",
+      "zettel": "Kunlari va haftalik yigʻindisi bilan ish vaqti varagʻi",
+      "unterschrift": "Barmoq bilan imzo",
+      "vorschau": "Tayyor PDF faylni oldindan koʻrish"
+    },
+    "bilderHinweis": "Rasmlar ilovadan. Barcha ism va vaqtlar oʻylab topilgan.",
+    "wegTitel": "Qanday ishlaydi",
+    "weg": [
+      [
+        "Kiriting",
+        "Boshlanish, tugash va tanaffus yetarli. Bir xil kunlarni bir yoʻla toʻldiring, soatlarni ilova qoʻshadi, tungi smenalarda ham. “Haftani tekshirish” imzolashdan oldin nima yetishmasligini koʻrsatadi."
+      ],
+      [
+        "Imzolating",
+        "Siz va ish joyingiz telefonda barmoq bilan imzolaysiz. Keyin varaq qulflanadi."
+      ],
+      [
+        "Yuboring",
+        "PDF faylni elektron pochta yoki WhatsApp orqali yuboring yoki chop eting. Nusxangiz arxivda qoladi."
+      ]
+    ],
+    "kannTitel": "HourNote nimalarni bajaradi",
+    "kann": [
+      [
+        "orte",
+        "Bir necha ish joyi",
+        "Har birini bir marta kiriting va doim foydalaning. Bir necha joydagi hafta bitta varaqqa yoki alohida varaqlarga sigʻadi."
+      ],
+      [
+        "felder",
+        "Barcha sohalar uchun",
+        "Parvarish, qurilish, texnika, tozalash, qoʻriqlash va boshqalar: faqat kerakli kataklarni yoqing, masalan, buyurtma, material yoki yoʻl vaqti."
+      ],
+      [
+        "zwei",
+        "Ikki nusxa",
+        "Kompaniya barcha maʼlumotlarni oladi. Ish joyi yoʻl, xodim raqami, avtomobil raqami, xarajat va suratlarsiz varaq oladi."
+      ],
+      [
+        "belege",
+        "Xarajatlar va suratlar",
+        "Chek suratlari bilan xarajatlar va bajarilgan ish suratlari kompaniyangiz uchun PDF faylga qoʻshiladi."
+      ],
+      [
+        "team",
+        "Jamoa varagʻi",
+        "Bitta joydagi bir necha kishi uchun bitta varaq, masalan, qurilish maydonida."
+      ],
+      [
+        "ueber",
+        "Ortiqcha ish va ustamalar",
+        "Shartnomangizdagi soatlar va ustamalarni kiriting. Ilova ortiqcha ish soatlari va ustamali soatlarni sanaydi."
+      ],
+      [
+        "monat",
+        "Oy va yil",
+        "Shartnoma soatlari, ortiqcha ish, tungi, yakshanba va bayram soatlari, diagrammalar bilan. Oylik varaqasi bilan taqqoslash oson."
+      ],
+      [
+        "glocke",
+        "Eslatmalar",
+        "Xohlasangiz, telefon sizga keyingi smena, yetishmayotgan soat va imzolar hamda topshirish muddatlarini eslatadi."
+      ],
+      [
+        "papier",
+        "Qogʻozda ham",
+        "Boʻsh varaqni chop etib, qoʻlda toʻldiring. Toʻldirilgan qogʻoz varaqni surat sifatida saqlashingiz mumkin."
+      ]
+    ],
+    "planTitel": "Rejalang, qayd eting, koʻring",
+    "plan": [
+      [
+        "zeit",
+        "Vaqt qaydi",
+        "Boshlanish, tanaffus va tugash bir bosishda. Ilovani yopsangiz ham, ketayotgan qayd yoʻqolmaydi."
+      ],
+      [
+        "plan",
+        "Smenalar rejasi",
+        "Rang va qisqartmalari bilan oʻz smenalaringiz. Kunlar va butun haftalarni oldindan koʻrib koʻchiring, reja yangi varaqlarni oldindan toʻldiradi. Odatdagi haftani andoza sifatida saqlang va keyin yana ishlating."
+      ],
+      [
+        "urlaub",
+        "Taʼtil va evaziga dam",
+        "Taʼtil huquqi, oʻtgan yildan qolgani va qolgan kunlar bir joyda. Ortiqcha ish evaziga dam va oʻz yoʻqlik turlaringiz ham bor."
+      ],
+      [
+        "kalender",
+        "Taqvimda",
+        "Xohlasangiz, smenalaringiz telefon taqvimida ham chiqadi. Smenani oʻzgartirsangiz, tadbir ham oʻzgaradi."
+      ],
+      [
+        "widget",
+        "Bosh ekranda",
+        "Vidjet keyingi smenani, shu hafta soatlarini va shartnoma soatlarigacha qancha qolganini koʻrsatadi."
+      ],
+      [
+        "versand",
+        "Tez yuboriladi",
+        "Qabul qiluvchi, mavzu va matn saqlangan. PDF va qabul qiluvchini yana bir marta koʻrasiz va har bir yuborishni oʻzingiz tasdiqlaysiz."
+      ]
+    ],
+    "datenTitel": "Maʼlumotlaringiz telefoningizda turadi",
+    "datenText": "Hisob yoʻq, bizning serverimiz yoʻq, reklama va kuzatuv yoʻq. Kiritganlaringizni koʻra olmaymiz. Telefondan faqat oʻzingiz ulashgan, chop etgan yoki zaxiralaganingiz chiqadi.",
+    "datenLink": "Maxfiylik siyosatini oʻqing",
+    "preisTitel": "Bir marta 9,99 €, obuna yoʻq",
+    "frei": "Bepul",
+    "freiPunkte": [
+      "Imzolar va PDF bilan birinchi varagʻingiz",
+      "Chop etish uchun bitta boʻsh varaq",
+      "Smenalar rejasi, umumiy koʻrinishlar va zaxira nusxa",
+      "Kiritilganlarni koʻrish, oʻzgartirish, ulashish va oʻchirish"
+    ],
+    "voll": "Toʻliq versiya",
+    "preis": "9,99 €",
+    "einmalig": "bir marta",
+    "vollPunkte": [
+      "Istalgancha varaq",
+      "Haftasiga istalgancha ish joyi",
+      "Chop etish uchun istalgancha boʻsh varaq",
+      "Bitta toʻlov, obuna yoʻq"
+    ],
+    "preisFuss": "Germaniya uchun narx. Boshqa mamlakatlarda farq qilishi mumkin. Aniq narxni doʻkon xariddan oldin koʻrsatadi.",
+    "mehr": "Koʻp beriladigan savollar va aloqa"
+  },
+  "support": {
+    "titel": "HourNote uchun yordam",
+    "beschreibung": "HourNote uchun yordam: xarid, foydalanish va zaxira nusxa haqida koʻp beriladigan savollar va aloqa maʼlumotlari.",
+    "h1": "Yordam",
+    "lead": "Bu yerda koʻp beriladigan savollarga javoblar bor. Sizniki boʻlmasa, bizga yozing.",
+    "rolle": "Asoschi · Sanus Consult",
+    "motivation": "Kompaniyalar beradigan qogʻoz ish vaqti varaqlariga bogʻliq boʻlish qanchalik charchatishini oʻz tajribamdan bilaman. Baʼzan varaqlar boʻlmaydi, baʼzan avval qidirish kerak boʻladi. Shuning uchun zaif tomonlarini bevosita bilaman. Shu sababli HourNote yaratishga qaror qildim.",
+    "email": "Elektron pochta",
+    "telefon": "Telefon",
+    "land": "Germaniya",
+    "hinweis": "Biror narsa notoʻgʻri ishlasa, qurilma modeli, operatsion tizim versiyasi va bu qachon yuz berishining qisqa tavsifi bizga yordam beradi. Iltimos, bizga toʻldirilgan varaqlarni yubormang.",
+    "faqTitel": "Koʻp beriladigan savollar",
+    "faq": [
+      [
+        "Xarid va narx",
+        [
+          [
+            "HourNote qancha turadi?",
+            "HourNote bir marta 9,99 €. Bir marta toʻlaysiz va toʻliq versiyadan qoʻshimcha xarajatsiz foydalanasiz. Obuna yoʻq. Ilovani avval bepul sinab koʻrishingiz mumkin. Narx Germaniya uchun. Boshqa mamlakatlarda farq qilishi mumkin, doʻkon uni xariddan oldin koʻrsatadi."
+          ],
+          [
+            "Nima bepul?",
+            "Yuklab olish, birinchi ish vaqti varagʻingiz va chop etish uchun bitta boʻsh varaq. Birinchi varaq bitta ish joyidagi bir haftani qamraydi, imzolar va PDF bilan."
+          ],
+          [
+            "Xarid qilmasdan nimalardan foydalana olaman?",
+            "Kiritgan hamma narsangizni doim koʻrishingiz, oʻzgartirishingiz, ulashishingiz, zaxira nusxasini olishingiz va oʻchirishingiz mumkin. Smenalar rejasi, taʼtil, statistika, eslatmalar, taqvim va vidjet ham bepul qoladi. Toʻliq versiya har bir keyingi varaq uchun, jumladan, oʻsha haftadagi ikkinchi ish joyi uchun hamda chop etish uchun boshqa boʻsh varaqlarga kerak."
+          ],
+          [
+            "Yangi telefonim bor. Qayta sotib olishim kerakmi?",
+            "Yoʻq, oʻsha doʻkonda oʻsha hisobdan foydalansangiz. “Sozlamalar” › “Toʻliq versiya”ni ochib, “Xaridni tiklash”ni bosing. Xaridni Apple va Google oʻrtasida koʻchirib boʻlmaydi."
+          ],
+          [
+            "Pulimni qanday qaytarib olaman?",
+            "Xaridni doʻkon amalga oshiradi, shuning uchun pulni qaytarishni Apple’da reportaproblem.apple.com manzilida yoki Google Play hisobingizda soʻrang. Boʻlmasa, bizga yozing."
+          ]
+        ]
+      ],
+      [
+        "Ish vaqti varagʻi va imzo",
+        [
+          [
+            "Ish joyi qanday imzolaydi?",
+            "Telefoningizni bir zum bering. Oʻsha odam ismini yozib, barmogʻi bilan imzolaydi. Ish joyingiz faqat qogʻozda imzolasa, varaqni chop eting va keyin arxivga “Qogʻozda imzolangan” bilan saqlang."
+          ],
+          [
+            "Kompaniyam telefondagi imzoni qabul qiladimi?",
+            "Buni kompaniyangiz hal qiladi, shuning uchun birinchi ishdan oldin soʻragan maʼqul. Qogʻozda imzo talab qilsa, har bir varaqni chop etishingiz mumkin."
+          ],
+          [
+            "Imzolangan varaqni hali oʻzgartira olamanmi?",
+            "Ha, “Oʻzgartirish” bilan. Imzolangan versiya saqlanadi. Siz yangisini boshlaysiz va uni ikkala tomon qayta imzolashi kerak. Shunda imzo doim varaqdagi soatlarga mos boʻladi."
+          ],
+          [
+            "Ilova tungi smena va tanaffuslarni qanday sanaydi?",
+            "Tugash boshlanishdan oldin boʻlsa, smena yarim tundan oʻtadi. U boshlangan kunga tegishli. Tanaffuslarni davomiylik sifatida yoki vaqtlari bilan kiritasiz, ular chegiriladi."
+          ],
+          [
+            "Ilova ortiqcha ish soatlari va ustamalarni hisoblaydimi?",
+            "Ha, shartnomangiz yoki jamoa shartnomasidan oʻzingiz kiritgan qiymatlar bilan. Ilova hech qanday foiz taklif qilmaydi va tekshirmaydi. U pulni emas, soatlarni sanaydi. Bularning hech biri PDF faylda chiqmaydi; umumiy koʻrinish faqat siz uchun."
+          ],
+          [
+            "Qogʻoz varaqni suratga olsam boʻladimi?",
+            "Ha. Suratni tegishli hafta va ish joyiga qoʻyasiz. Ilova uni oʻqimaydi. Yigʻindi va oylik umumiy koʻrinish toʻgʻri boʻlishi uchun soatlarni oʻzingiz kiriting."
+          ],
+          [
+            "Varaqlarni elektron pochta bilan qanday yuboraman?",
+            "“Hafta” › “Elektron pochta orqali yuborish” ostida. Varaqlar va qabul qiluvchini tanlang, yuborishdan oldin kimga nima ketishini koʻrasiz. Keyin pochta dasturingiz ochiladi; oʻzingiz yuborasiz. Qabul qiluvchilarni “Sozlamalar” › “Kontaktlar va sevimlilar” ostida saqlang."
+          ],
+          [
+            "Har hafta hammasini qaytadan kiritishim kerakmi?",
+            "Yoʻq. Ilova odatdagi joy, smena va tanaffuslarni taklif qiladi. Taklifni bosmaguningizcha hech narsa kiritilmaydi. “Kontaktlar va sevimlilar” ichida koʻp ishlatadiganlaringizni yulduzcha bilan belgilang, ular har tanlovda birinchi turadi."
+          ],
+          [
+            "Ilova qaysi kasblar uchun?",
+            "Soatlarini turli joylarda tasdiqlatishi kerak boʻlgan har kim uchun. “Sozlamalar” ichida sohangizni tanlang, mos kataklar yoqiladi. Har bir katakni alohida oʻzgartirishingiz mumkin."
+          ],
+          [
+            "Odatdagi haftani saqlay olamanmi?",
+            "Ha. Varaqni ochib, “Namuna hafta sifatida saqlash”ni bosing. Faqat vaqtlar, tanaffuslar va ish joylari koʻchiriladi, imzo yoki cheklar hech qachon. “Smenalar rejasi” › “Namuna haftalar” ostida haftani yana kiritasiz. Vaqtlar faqat siz tekshirganingizdan keyin ishlangan hisoblanadi."
+          ],
+          [
+            "Varaqda nimadir yetishmasligini qanday bilaman?",
+            "Varaqda “Haftani tekshirish”ni bosing. U yetishmayotgan maʼlumotlar, ustma-ust tushgan vaqtlar va rejadan farqlarni koʻrsatadi. Kompaniyangiz nimani talab qilishini “Sozlamalar” › “Kontaktlar va sevimlilar” ostida, ish beruvchi yozuvida kiritasiz."
+          ]
+        ]
+      ],
+      [
+        "Smenalar rejasi va vaqt qaydi",
+        [
+          [
+            "Smenalar rejasi qanday ishlaydi?",
+            "Boshlangʻich sahifada “Smenalar rejasi”ni ochib, smenalaringizni kiriting. “Kunlarni nusxalash” bilan kunlar, haftalar yoki butun bir ketma-ketlikni koʻchirasiz, xohlasangiz, bir necha marta. Ilova yangi varaqlarni reja boʻyicha oldindan toʻldiradi. Kun boshqacha oʻtgan boʻlsa, uni shunchaki oʻzgartiring."
+          ],
+          [
+            "Ilova ish vaqtimni ish davomida oʻlchay oladimi?",
+            "Ha, boshlangʻich sahifada “Vaqtni qayd etish” bilan. Boshlashda, tanaffuslarda va oxirida bosing. Ilovani yopsangiz yoki telefonni qayta yoqsangiz ham, vaqt ketaveradi. Oxirida hammasini tekshirib, varaqqa kiritasiz."
+          ],
+          [
+            "Taʼtilimni qanday kuzataman?",
+            "“Smenalar rejasi” ichida “Taʼtil va evaziga dam”ni ochib, taʼtil huquqingizni kiriting. Qancha qolganini ilova hisoblaydi. Huquqingiz shartnomangizda yozilgan; ilova hech narsa taklif qilmaydi."
+          ],
+          [
+            "Kasallik kunlarini kiritsam, kim koʻradi?",
+            "Faqat siz. Maʼlumot ixtiyoriy va PDF faylda, vidjetda yoki taqvimda chiqmaydi."
+          ],
+          [
+            "Smenalarim telefon taqvimiga qanday tushadi?",
+            "Buni “Sozlamalar” › “Telefoningiz kalendari” ostida yoqing va taqvimni tanlang. Ilovada smenani oʻzgartirsangiz, tadbir ham oʻzgaradi. Taqvimdagi oʻzgarishlar ilovaga qaytmaydi. Taqvimingiz hisob bilan, masalan, Apple yoki Google bilan sinxronlansa, smenalar u yerda ham chiqadi."
+          ],
+          [
+            "Vidjet bormi?",
+            "Ha, iPhone va Android uchun. Bosh ekranni bosib turing va vidjetlar orasidan HourNoteni tanlang. Unda keyingi smenangiz va hafta soatlari koʻrinadi. Bosh ekraningizga qaragan har kim buni ham koʻra oladi. Vidjet ish joyini faqat siz yoqsangiz koʻrsatadi."
+          ],
+          [
+            "Soatlarimni jadval sifatida olsam boʻladimi?",
+            "Ha. “Statistika”ni ochib, “Jadval sifatida ulashish”ni bosing. Jadval Excel va Numbers kabi dasturlarda ochiladi va barcha smenalarni oʻz ichiga oladi."
+          ]
+        ]
+      ],
+      [
+        "Maʼlumotlar va zaxira nusxa",
+        [
+          [
+            "Maʼlumotlarim telefonda qoladimi?",
+            "Ha. Yozuvlaringiz telefoningizda saqlanadi va bizga yuborilmaydi. Hisob ham, bizning serverimiz ham yoʻq, shuning uchun ularni koʻra olmaymiz. Faqat oʻzingiz ulashgan, chop etgan yoki zaxiralaganingiz uzatiladi. Telefoningiz Apple yoki Google qurilma zaxirasidan foydalansa, yozuvlaringiz unga kirishi mumkin."
+          ],
+          [
+            "Ilovani qulflay olamanmi?",
+            "Ha. “Sozlamalar” ichida Face ID, Touch ID, barmoq izi yoki qurilma kodini yoqing. Ilova uni ochilganda va tanaffusdan keyin soʻraydi."
+          ],
+          [
+            "Varaqlarimning zaxira nusxasini qanday olaman?",
+            "“Sozlamalar” ichida “Zaxira nusxa olish”ni bosing va faylni ishonchli joyda saqlang. Fayl shifrlanmagan, unda imzolar va suratlar ham bor. U faqat nusxa olishda parol qoʻysangiz himoyalanadi."
+          ],
+          [
+            "Yangi telefonga qanday oʻtaman?",
+            "Eski qurilmada zaxira nusxa oling, faylni yangisiga oʻtkazing va u yerda “Sozlamalar” ichida “Zaxira nusxani tiklash”ni bosing. Toʻliq versiyangiz boʻlsa, avval u yerda xaridni tiklang. Aks holda faqat bepul varaq qaytadi."
+          ],
+          [
+            "Ilovani oʻchirsam, nima boʻladi?",
+            "Yozuvlaringiz ham qurilmadan oʻchadi. Avval zaxira nusxa oling."
+          ]
+        ]
+      ],
+      [
+        "Qurilmalar va tillar",
+        [
+          [
+            "HourNote qaysi qurilmalarda ishlaydi?",
+            "Operatsion tizimi 16 yoki undan yangi boʻlgan iPhone va iPad’larda hamda Android 8 yoki undan yangi Android qurilmalarida."
+          ],
+          [
+            "Yozuvni kattalashtira olamanmi?",
+            "Ha, qurilma sozlamalarida, ekran yoki maxsus imkoniyatlar boʻlimida. Ilova oʻsha oʻlchamga moslashadi."
+          ],
+          [
+            "Eslatma kelmayapti. Nima uchun?",
+            "Ularni “Sozlamalar” › “Eslatmalar” ostida yoqing va qurilma sozlamalarida ilovaga bildirishnomalarga ruxsat bering. Batareya tejash rejimi ularni kechiktirishi mumkin."
+          ],
+          [
+            "HourNote qaysi tillarda bor?",
+            "98 tilda, bu veb-saytdagi tillar bilan bir xil. PDF tilini ilova tilidan alohida tanlaysiz."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Ilova qaysi kasblar uchun?",
+      "Soatlarini turli joylarda tasdiqlatishi kerak boʻlgan har kim uchun. “Sozlamalar” ichida sohangizni tanlang, mos kataklar yoqiladi. Har bir katakni alohida oʻzgartirishingiz mumkin."
+    ],
+    "krank": [
+      "Kasallik kunlarini kiritsam, kim koʻradi?",
+      "Faqat siz. Maʼlumot ixtiyoriy va PDF faylda, vidjetda yoki taqvimda chiqmaydi."
+    ],
+    "widgetOrt": "Vidjet ish joyini faqat siz yoqsangiz koʻrsatadi."
+  },
+  "datenschutz": {
+    "titel": "HourNote maxfiylik siyosati",
+    "beschreibung": "HourNote ilovasi va bu veb-sayt uchun maxfiylik siyosati.",
+    "h1": "Maxfiylik siyosati",
+    "lead": "HourNote ilovasi va bu veb-sayt uchun."
+  },
+  "impressum": {
+    "titel": "HourNote nashr maʼlumotlari",
+    "beschreibung": "HourNote ilovasi va bu veb-saytning nashr maʼlumotlari.",
+    "h1": "Nashr maʼlumotlari",
+    "lead": "HourNote ilovasi va bu veb-sayt uchun."
+  },
+  "agb": {
+    "titel": "HourNote: Umumiy shartlar",
+    "beschreibung": "HourNote: Bepul foydalanish va toʻliq versiya, Xarid va toʻlov, Shartnomadan voz kechish haqida yoʻriqnoma, Voz kechish shakli namunasi.",
+    "h1": "Umumiy shartlar"
+  },
+  "webDatenschutz": {
+    "titel": "Bu veb-sayt",
+    "absaetze": [
+      "Veb-sayt GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA kompaniyasining GitHub Pages xizmatida joylashgan. Sahifani ochganingizda GitHub oʻz jurnallarida texnik jihatdan zarur maʼlumotlarni, jumladan, IP manzilingiz, vaqt, ochilgan sahifa, brauzer va operatsion tizimni qayta ishlaydi.",
+      "Bu veb-sayt ochiq va xavfsiz boʻlishi uchun zarur. Huquqiy asos: bundagi qonuniy manfaatimiz (GDPR 6-modda 1-qism (f) bandi). Bu jurnallarning hajmi va muddatiga taʼsir qila olmaymiz. Bunda maʼlumotlar AQShga uzatilishi mumkin. Batafsil GitHub maxfiylik siyosatida (docs.github.com/site-policy).",
+      "Veb-sayt cookie-fayllar qoʻymaydi, tashrif buyuruvchilarni sanamaydi va boshqa provayderlardan shrift, rasm yoki skript yuklamaydi. Tashqi sahifaning qoidalari faqat unga olib boradigan havolani bosganingizda amal qiladi."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Havolalar",
+    "absaetze": [
+      "Bu veb-saytda boshqa provayderlarning sahifalariga havolalar bor. Ularning mazmuniga oʻsha provayderlar javobgar. Havolalar qoʻyilganda hech qanday qonunbuzarlik aniqlanmagan. Bunday holat bizga maʼlum boʻlsa, havolani olib tashlaymiz."
+    ]
+  },
+  "fehlt": {
+    "titel": "Sahifa topilmadi",
+    "text": "Bu sahifa yoʻq yoki endi mavjud emas.",
+    "link": "Boshlangʻich sahifaga"
+  },
+  "storeApple": "HourNote ilovasini App Store’dan yuklab oling",
+  "storeGoogle": "HourNote ilovasini Google Play’dan yuklab oling"
+}

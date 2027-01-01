@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Të dhëna sipas § 5 DDG (Ligji gjerman për shërbimet digjitale)",
+      "absaetze": [
+        "{firma}\nPronari: {inhaber}\n{strasse}\n{ort}\nGjermani"
+      ]
+    },
+    {
+      "titel": "Kontakti",
+      "absaetze": [
+        "Telefoni: {telefon}\nEmaili: {email}"
+      ]
+    },
+    {
+      "titel": "Tatimi mbi vlerën e shtuar",
+      "absaetze": [
+        "Numri i identifikimit të TVSH-së sipas § 27 a të Ligjit gjerman për tatimin mbi qarkullimin: {ustId}"
+      ]
+    },
+    {
+      "titel": "Përgjegjës për përmbajtjen sipas § 18 par. 2 MStV (Traktati ndërshtetëror gjerman i medias)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Zgjidhja e mosmarrëveshjeve me konsumatorët",
+      "absaetze": [
+        "Nuk jemi të detyruar dhe as të gatshëm të marrim pjesë në procedura për zgjidhjen e mosmarrëveshjeve para një organi pajtimi për konsumatorët."
+      ]
+    },
+    {
+      "titel": "Përgjegjësia për përmbajtjen",
+      "absaetze": [
+        "Përmbajtja e këtij aplikacioni u krijua me kujdes. Megjithatë nuk mund të garantojmë që është e saktë, e plotë dhe e përditësuar.",
+        "{app} ndihmon në regjistrimin dhe mbledhjen e kohës së punës. Aplikacioni nuk zëvendëson këshillën ligjore ose tatimore. Kontrolloni të dhënat para se të nënshkruani ose përcillni një fletë pune."
+      ]
+    },
+    {
+      "titel": "E drejta e autorit",
+      "absaetze": [
+        "Tekstet, imazhet dhe kodi i programit të këtij aplikacioni mbrohen nga e drejta gjermane e autorit. Kopjimi, përpunimi dhe shpërndarja përtej kufijve të së drejtës së autorit kërkojnë pëlqimin me shkrim të ofruesit. Fletët tuaja të punës ju përkasin juve dhe mund t’i përdorni si të doni."
+      ]
+    },
+    {
+      "titel": "Gjendja",
+      "absaetze": [
+        "Dhjetor 2026. Nëse versionet gjuhësore ndryshojnë, vlen versioni në gjermanisht, përveç kur ligji i detyrueshëm parashikon ndryshe."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Shkurtimisht",
+      "absaetze": [
+        "{app} i ruan fletët tuaja të punës në pajisjen tuaj. Nuk ka llogari dhe nuk kemi server për aplikacionin. Shënimet tuaja nuk mund t’i shohim.",
+        "Del jashtë vetëm ajo që e ndani, printoni ose ruani vetë si kopje. Aplikacioni nuk përmban reklama dhe as analitikë."
+      ]
+    },
+    {
+      "titel": "Kontrolluesi",
+      "absaetze": [
+        "{firma}\nPronari: {inhaber}\n{strasse}\n{ort}\nGjermani\nTelefoni: {telefon}\nEmaili: {email}",
+        "Jemi përgjegjës për përpunimin që kryejmë vetë, për shembull kur na dërgoni një email. Shënimet në aplikacion janë vetëm në duart tuaja."
+      ]
+    },
+    {
+      "titel": "Cilat të dhëna ndodhen në aplikacion",
+      "absaetze": [
+        "Aplikacioni ruan vetëm atë që shënoni. Të gjitha të dhënat janë vullnetare. Për një fletë pune duhen të paktën një emër, një vend pune dhe koha e punës.",
+        "Profili: emri, titulli i punës, firma, numri i telefonit, numri i personelit dhe targa e automjetit.",
+        "Vendet e punës: emri, adresa, numri i telefonit, reparti ose qendra e kostos, personi i kontaktit dhe funksioni, zona kohore dhe largësia.",
+        "Fletët e punës: data, fillimi, fundi dhe pushimet, emri i turnit, shënime dhe fushat që aktivizoni, si largësia e udhëtimit, koha e udhëtimit, gatishmëria, porosia, puna e kryer dhe materiali.",
+        "Plani i turneve dhe pushimet: turnet e planifikuara me orare dhe vend pune, ditët e lira, pushimet, koha e lirë për orë jashtë orarit, llojet tuaja të mungesave, e drejta juaj e pushimeve dhe shënimet tuaja për to. Këtu përfshihen edhe modelet e ruajtura të javëve.",
+        "Ditët e sëmundjes vetëm nëse i shënoni. Këto janë të dhëna për shëndetin tuaj. Shërbejnë vetëm për përmbledhjen tuaj dhe nuk shfaqen as në PDF, as në miniaplikacion, as në njoftime dhe as në kalendarin e telefonit.",
+        "Kontaktet: emri, roli, numri i telefonit dhe adresa e emailit të punëdhënësve, personave të kontaktit dhe marrësve, si dhe repartet dhe afatet e dorëzimit. Te punëdhënësit edhe numri juaj i personelit, reparti, porosia dhe të dhënat që kërkojnë në fletën e punës.",
+        "Matja e kohës dhe dërgimi: fillimi dhe pushimet e matjes në vazhdim, si dhe kur cilën fletë pune e dërguat në cilën adresë.",
+        "Shpenzimet dhe fotot: data, arsyeja, shuma dhe monedha e një shpenzimi, foto të faturave, të punës suaj dhe të fletëve të punës në letër, dhe përshkrimet tuaja.",
+        "Ekipi: emrat dhe koha e punës e njerëzve që shënoni në një fletë të përbashkët pune.",
+        "Të dhënat e kontratës: orët e kontraktuara, shtesat dhe festat zyrtare, nëse i shënoni. Aplikacioni llogarit prej tyre vetëm përmbledhjen tuaj. Ato nuk shfaqen në PDF.",
+        "Nënshkrimet me emër, funksion dhe datë.",
+        "Përmbledhja mujore: orët që shënoni nga fletëpagesa juaj.",
+        "Cilësimet: për shembull gjuha, pamja, dega, turnet dhe ora e kujtesave."
+      ]
+    },
+    {
+      "titel": "Ruajtja në pajisje",
+      "absaetze": [
+        "Të gjitha shënimet ndodhen në hapësirën e mbrojtur të aplikacionit në pajisjen tuaj. Aplikacioni nuk i dërgon as te ne, as te të tretë. Funksionon pa internet; lidhja duhet vetëm për blerjen.",
+        "Qasja në këtë hapësirë është e nevojshme që aplikacioni të bëjë atë që i kërkoni (§ 25 par. 2 nr. 2 TDDDG, ligj gjerman).",
+        "Nëse përdorni kopjen rezervë të pajisjes nga sistemi juaj operativ, si kopja iCloud e Apple ose kopja në llogarinë tuaj Google, të dhënat e aplikacionit mund të përfshihen në të si ato të aplikacioneve të tjera. Nëse kjo kopje është e ndezur, e caktoni në cilësimet e pajisjes. Vlejnë kushtet e Apple ose Google. Ne nuk kemi qasje në të.",
+        "Aplikacioni nuk ka fjalëkalim të vetin. Ju lutemi mbrojeni pajisjen me kyçjen e ekranit."
+      ]
+    },
+    {
+      "titel": "Nënshkrimet",
+      "absaetze": [
+        "Nënshkrimet ruhen si vija të vizatuara që të shfaqen në fletën e punës. Aplikacioni nuk regjistron shtypjen ose shpejtësinë. Nuk i krahason nënshkrimet dhe nuk njeh askënd prej tyre.",
+        "Çdo nënshkrim i përket saktësisht një flete pune. Aplikacioni nuk e ofron për asnjë tjetër."
+      ]
+    },
+    {
+      "titel": "Kamera dhe fotot",
+      "absaetze": [
+        "Një foto hyn në aplikacion vetëm nëse e bëni ose e zgjidhni vetë. Për këtë aplikacioni hap kamerën ose zgjedhësin e imazheve të pajisjes suaj. Nuk kërkon nëpër fotot tuaja dhe sheh vetëm imazhin që zgjidhni.",
+        "Para ruajtjes aplikacioni e zvogëlon imazhin dhe e krijon nga e para. Vendndodhja dhe të dhënat e tjera shtesë të kamerës hiqen. Aplikacioni nuk lexon asgjë nga imazhi, as orare e as shuma, dhe nuk njeh njerëz.",
+        "Fotot ndodhen në hapësirën e aplikacionit. Nëse fshini një foto, një shpenzim ose fletën e punës, aplikacioni fshin edhe imazhin përkatës. Origjinali në bibliotekën tuaj të fotove nuk preket."
+      ]
+    },
+    {
+      "titel": "Të dhëna për persona të tjerë",
+      "absaetze": [
+        "Në një fletë pune mund të ketë të dhëna për të tjerë, si emri, funksioni dhe nënshkrimi i personit që konfirmon orët tuaja. Shënoni vetëm atë që i duhet fletës. Për këto të dhëna jeni përgjegjës ju, dhe në përdorim profesional ndoshta edhe firma juaj.",
+        "Ruani vetëm kontaktet që ju duhen për fletët e punës, mundësisht adresa pune.",
+        "Nëse mbani një fletë pune për një ekip, në të ndodhen emrat dhe koha e punës e kolegëve tuaj. Sqaroni më parë me firmën nëse ju lejohet dhe përcilleni fletën vetëm te ata për të cilët është.",
+        "Mos fotografoni njerëz pa pëlqimin e tyre dhe as asgjë konfidenciale, si dokumente klientësh ose zona ku fotografimi është i ndaluar.",
+        "Mos shënoni të dhëna për pacientë, banorë ose klientë që nuk i përkasin një flete pune."
+      ]
+    },
+    {
+      "titel": "Kur ndani, printoni ose bëni kopje",
+      "absaetze": [
+        "Kur ndani, aplikacioni ia jep PDF-në e gatshme aplikacionit që zgjidhni, për shembull një aplikacioni emaili ose WhatsApp. Kur printoni, ajo shkon te shërbimi i printimit i pajisjes suaj. Që nga ai çast vlejnë kushtet e atij ofruesi dhe të marrësit.",
+        "Kur dërgoni me email, aplikacioni hap programin tuaj të emailit me marrësin, temën, tekstin dhe PDF-në. Dërgimin duhet ta bëni vetë. Aplikacioni nuk ka qasje në kutinë tuaj postare dhe nuk lexon emaile.",
+        "Kopja për vendin e punës nuk përmban largësi udhëtimi, kohë mungese, numër personeli, targë, shpenzime apo foto. Kopja për firmën tuaj i përmban. Nëse në fletë ka një ekip, të dyja kopjet përmbajnë emrat dhe kohën e tij të punës.",
+        "“Ruaj të dhënat” krijon një skedar me të gjitha shënimet, nënshkrimet dhe fotot. Nuk është i koduar. Ruajeni në një vend ku keni besim. Mbrohet vetëm nëse caktoni një fjalëkalim kur bëni kopjen.",
+        "“Eksporto orët për {lohnApp}” krijon një skedar për aplikacionin tonë të kontrollit të pagës. Për çdo turn ai përmban datën, oraret, pushimet, emrin e turnit, vendin e punës, zonën kohore dhe firmën, si dhe një kod me shenja pa kuptim, me të cilin aplikacioni tjetër e njeh turnin. Emri juaj, nënshkrimet, fotot, shënimet dhe të dhënat e ekipit nuk janë në të. As ky skedar nuk është i koduar. Ku shkon, e vendosni ju."
+      ]
+    },
+    {
+      "titel": "Lejet dhe njoftimet",
+      "absaetze": [
+        "Aplikacioni kërkon leje për njoftime vetëm kur ndizni një kujtesë. Kujtesat i planifikon vetë pajisja, pa server. Në njoftim mund të shfaqen turni, ora, vendi i punës dhe punëdhënësi. Sipas cilësimeve të pajisjes kjo duket në ekranin e kyçur.",
+        "Aplikacioni e përdor kamerën dhe fotot vetëm kur shtoni një foto. Sipas pajisjes do t’ju kërkohet leja për kamerën. Aplikacioni nuk ka qasje në vendndodhjen, mikrofonin ose librin e adresave të pajisjes.",
+        "Nëse e ndizni këtë, aplikacioni hapet vetëm me Face ID, Touch ID, gjurmën e gishtit ose kodin e pajisjes. Kontrollin e kryen sistemi operativ. Aplikacioni merr vesh vetëm nëse pati sukses dhe nuk merr të dhëna të fytyrës ose gjurmës.",
+        "Kalendari: aplikacioni kërkon qasje në kalendar vetëm nëse e ndizni këtë. Ai shënon atje turnet tuaja dhe ndryshon ose fshin vetëm ngjarjet që ka krijuar vetë. Vendi i punës dhe pushimet shtohen vetëm nëse e zgjidhni. Ngjarjet e tjera nuk i analizon dhe nuk i dërgon askund. Nëse kalendari i përket një llogarie, për shembull te Apple, Google ose firma juaj, pajisja i bart turnet edhe atje. Atëherë mund t’i shohë kushdo që e sheh atë kalendar.",
+        "Miniaplikacioni: nëse e vendosni në ekranin bazë, atje duken hapur turni juaj i ardhshëm, orët e javës dhe matja e kohës në vazhdim, edhe kur aplikacioni është i kyçur. Vendin e punës e tregon vetëm nëse e ndizni këtë."
+      ]
+    },
+    {
+      "titel": "Pa reklama, pa gjurmim",
+      "absaetze": [
+        "Aplikacioni nuk përmban reklama, analitikë dhe as identifikues me të cilët mund të njiheni. Nuk krijojmë profile dhe nuk marrim vendime të automatizuara."
+      ]
+    },
+    {
+      "titel": "App Store dhe Google Play",
+      "absaetze": [
+        "Aplikacionin e merrni nga App Store i Apple ose nga Google Play. Gjatë shkarkimit, pagesës dhe përditësimit operatori i dyqanit përpunon të dhëna si llogaria juaj e klientit, të dhënat e pagesës dhe koha. Për këtë përgjigjet ai. Vlejnë politikat e privatësisë të Apple (apple.com/legal/privacy) dhe Google (policies.google.com/privacy).",
+        "Operatorët na japin raporte shitjesh dhe te porositë e veçanta mund të shohim të dhëna si numri i porosisë, koha, shuma dhe shteti, për shembull për të trajtuar një rimbursim. Të dhëna pagese si numra llogarish ose kartash nuk marrim. Bazat ligjore janë neni 6 par. 1 shkronja b GDPR (kontrata) dhe shkronja c GDPR (detyrimet tatimore).",
+        "Nëse i keni lejuar pajisjes të ndajë të dhëna diagnostike me zhvilluesit e aplikacioneve, Apple dhe Google na japin raporte ndërprerjesh. Ato përmbajnë të dhëna teknike si modeli i pajisjes dhe versioni i sistemit operativ, por jo fletë pune. Baza ligjore është interesi ynë i ligjshëm që aplikacioni të funksionojë si duhet (neni 6 par. 1 shkronja f GDPR). Këtë mund ta fikni në çdo kohë në cilësimet e pajisjes.",
+        "Nëse e vlerësoni aplikacionin, e dërgoni vlerësimin te Apple ose Google. Dritarja për këtë mund të shfaqet vetë një herë, kur ta hapni më vonë arkivin. Këtë mund ta fikni te cilësimet. Aplikacioni nuk merr vesh nëse e keni plotësuar. Vlerësimet e publikuara mund t’i lexojmë dhe t’u përgjigjemi si të gjithë të tjerët."
+      ]
+    },
+    {
+      "titel": "Blerja në aplikacion",
+      "absaetze": [
+        "Fleta e parë e punës në aplikacion dhe një fletë pune bosh për printim janë falas. Versionin e plotë e blini përmes App Store ose Google Play. Aplikacioni pyet atje për çmimin dhe nëse e keni blerë versionin e plotë. Kjo kërkesë shkon mes pajisjes suaj dhe Apple ose Google, jo përmes një serveri tonin. Fletët tuaja të punës nuk transmetohen.",
+        "Në pajisje aplikacioni mban mend nëse versioni i plotë është blerë dhe nëse fleta falas e punës dhe fleta falas bosh janë përdorur. Kjo mbetet edhe nëse i fshini të gjitha të dhënat, që blerja juaj të mos humbasë. Shënimi për blerjen zhduket kur e hiqni aplikacionin. Shënimi që fletët falas janë përdorur mbetet në pajisje edhe nëse e hiqni aplikacionin: në iPhone te Keychain, në Android te shërbimet e Google Play. Përndryshe ato do të ishin sërish falas pas çdo riinstalimi. Ky shënim nuk përmban të dhëna për ju dhe ne nuk e marrim. Kjo qasje është e nevojshme që aplikacioni të bëjë atë që i kërkoni (§ 25 par. 2 nr. 2 TDDDG, ligj gjerman)."
+      ]
+    },
+    {
+      "titel": "Kur na shkruani",
+      "absaetze": [
+        "Nëse na dërgoni një email, përpunojmë adresën tuaj dhe përmbajtjen për t’u përgjigjur. Baza ligjore është neni 6 par. 1 shkronja b GDPR nëse bëhet fjalë për blerjen tuaj, përndryshe neni 6 par. 1 shkronja f GDPR. Interesi ynë i ligjshëm është t’u përgjigjemi kërkesave dhe ta përmirësojmë aplikacionin.",
+        "Nëse e hapni emailin nga aplikacioni, janë plotësuar tashmë versioni i aplikacionit, modeli i pajisjes, sistemi operativ dhe gjuha. Nëse tërhiqeni nga një blerje, në vend të tyre është emri juaj dhe, nëse e jepni, numri i porosisë. Gjithçka e shihni më parë dhe emailin e dërgoni vetë.",
+        "Kutia jonë postare është te Google (Gmail). Të dhënat mund të kalojnë në SHBA. Më shumë për këtë gjeni te politika e privatësisë e Google (policies.google.com/privacy).",
+        "Mesazhet i fshijmë sapo të mos na duhen më dhe nëse nuk ka afat ligjor ruajtjeje. Ju lutemi mos na dërgoni fletë pune të plotësuara."
+      ]
+    },
+    {
+      "titel": "Sa kohë mbeten të dhënat",
+      "absaetze": [
+        "Shënimet tuaja mbeten në pajisje derisa t’i fshini. Fletë pune, vende pune dhe turne të veçanta mund t’i fshini një nga një, dhe te “Cilësimet” edhe të gjitha të dhënat njëherësh. Nëse e hiqni aplikacionin, edhe të dhënat e tij fshihen nga pajisja. Mbetet vetëm shënimi për fletët falas të punës, shihni “Blerja në aplikacion”.",
+        "Kjo nuk prek kopjet që keni bërë më parë: PDF të ndara, emaile të dërguara, skedarë rezervë dhe kopje të pajisjes. Turnet në kalendarin e telefonit aplikacioni i fshin kur e fikni kalendarin në aplikacion ose i fshini të gjitha të dhënat. Nëse vetëm e hiqni aplikacionin, ato mbeten në kalendar."
+      ]
+    },
+    {
+      "titel": "Të drejtat tuaja",
+      "absaetze": [
+        "Keni të drejtën e qasjes (neni 15 GDPR), korrigjimit (neni 16), fshirjes (neni 17), kufizimit të përpunimit (neni 18) dhe bartshmërisë së të dhënave (neni 20).",
+        "Këto të drejta për shënimet në aplikacion i ushtroni drejtpërdrejt vetë: në pajisjen tuaj i shihni, ndryshoni, ruani si kopje dhe fshini. Ne nuk mund të ndihmojmë për këtë, sepse nuk i kemi. Për gjithçka tjetër mjafton një mesazh i lirë te {email}."
+      ]
+    },
+    {
+      "titel": "E drejta e kundërshtimit",
+      "absaetze": [
+        "Nëse përpunojmë të dhëna në bazë të një interesi të ligjshëm (neni 6 par. 1 shkronja f GDPR), mund të kundërshtoni në çdo kohë për arsye që lidhen me situatën tuaj të veçantë (neni 21 GDPR). Mjafton një mesazh i lirë te {email}."
+      ]
+    },
+    {
+      "titel": "E drejta e ankesës",
+      "absaetze": [
+        "Mund të ankoheni te një autoritet për mbrojtjen e të dhënave, për shembull atje ku jetoni ose punoni. Për ne është kompetent Komisioneri i landit për mbrojtjen e të dhënave dhe lirinë e informacionit të Rajnland-Pfalcit, Gjermani."
+      ]
+    },
+    {
+      "titel": "Ndryshimet",
+      "absaetze": [
+        "Këtë politikë e përshtatim kur ndryshon aplikacioni ose ligji. Versionin në fuqi e gjeni gjithmonë këtu në aplikacion.",
+        "Gjendja: dhjetor 2026. Nëse versionet gjuhësore ndryshojnë, vlen versioni në gjermanisht, përveç kur ligji i detyrueshëm parashikon ndryshe."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Zbatimi dhe ofruesi",
+      "absaetze": [
+        "Këto kushte vlejnë për aplikacionin {app} dhe për blerjen e versionit të plotë. Ofruesi është:",
+        "{firma}\nPronari: {inhaber}\n{strasse}\n{ort}\nGjermani\nTelefoni: {telefon}\nEmaili: {email}",
+        "Aplikacionin e shkarkoni nga App Store i Apple ose nga Google Play. Vlejnë gjithashtu kushtet e atij dyqani, dhe te App Store kontrata standarde e licencës së Apple për aplikacione. Të drejtat tuaja ligjore si konsumator mbeten në çdo rast të paprekura."
+      ]
+    },
+    {
+      "titel": "Çfarë bën aplikacioni",
+      "absaetze": [
+        "Me {app} regjistroni kohën e punës, kërkoni konfirmimin e saj dhe e përcillni si PDF. Aplikacioni llogarit me atë që shënoni. Kontrolloni të dhënat para se të nënshkruani ose përcillni një fletë pune.",
+        "Firma juaj dhe vendi juaj i punës vendosin vetë nëse e pranojnë një nënshkrim në telefon. Aplikacioni nuk zëvendëson këshillën ligjore ose tatimore."
+      ]
+    },
+    {
+      "titel": "Përdorimi falas dhe versioni i plotë",
+      "absaetze": [
+        "Një fletë pune, pra një javë në një vend pune, dhe një fletë bosh për printim janë falas. Atë që keni shënuar mund ta shihni, ndryshoni, ndani, ruani si kopje dhe fshini gjithmonë.",
+        "Versioni i plotë është blerje e vetme, jo abonim. Me të krijoni sa të doni fletë pune dhe printoni sa të doni fletë bosh. Vlen për llogarinë e dyqanit me të cilën keni blerë. Nuk mund të bartet mes Apple dhe Google."
+      ]
+    },
+    {
+      "titel": "Blerja dhe pagesa",
+      "absaetze": [
+        "Dyqani jua tregon çmimin me tatime para blerjes. Kontrata lidhet kur e konfirmoni blerjen në dyqan dhe dyqani e pranon. Paguani përmes llogarisë suaj të dyqanit dhe prej andej merrni edhe faturën.",
+        "Te App Store, Apple ndërmjetëson shitjen. Nëse blini përmes Google Play në Zonën Ekonomike Evropiane, sipas kushteve të Google kontratën e blerjes e lidhni me Google Commerce Limited.",
+        "Versioni i plotë zhbllokohet menjëherë pas blerjes."
+      ]
+    },
+    {
+      "titel": "Udhëzim për të drejtën e tërheqjes",
+      "absaetze": [
+        "E drejta e tërheqjes",
+        "Keni të drejtë të tërhiqeni nga kjo kontratë brenda 14 ditësh pa dhënë asnjë arsye. Afati i tërheqjes përfundon pas 14 ditësh nga dita e lidhjes së kontratës.",
+        "Për të ushtruar të drejtën e tërheqjes, duhet të na njoftoni ({firma}, {inhaber}, {strasse}, {ort}, Gjermani, telefoni: {telefon}, emaili: {email}) me një deklaratë të qartë (p.sh. një letër e dërguar me postë ose një email) për vendimin tuaj për t’u tërhequr nga kjo kontratë. Mund të përdorni formularin model të bashkëlidhur të tërheqjes, por kjo nuk është e detyrueshme.",
+        "Të drejtën tuaj të tërheqjes mund ta ushtroni edhe online në aplikacion te “{einstellungen}” › “{widerruf}”. Nëse e përdorni këtë funksion online, do t’ju dërgojmë pa vonesë në një mjet të qëndrueshëm (p.sh. me email) një konfirmim marrjeje me përmbajtjen e deklaratës së tërheqjes dhe datën e orën e marrjes së saj.",
+        "Për të respektuar afatin e tërheqjes, mjafton ta dërgoni njoftimin për ushtrimin e së drejtës së tërheqjes para përfundimit të afatit të tërheqjes.",
+        "Pasojat e tërheqjes",
+        "Nëse tërhiqeni nga kjo kontratë, do t’ju kthejmë të gjitha pagesat që kemi marrë nga ju, pa vonesë të paarsyeshme dhe në çdo rast jo më vonë se 14 ditë nga dita kur jemi njoftuar për vendimin tuaj për t’u tërhequr nga kjo kontratë. Kthimin do ta kryejmë me të njëjtin mjet pagese që keni përdorur në transaksionin fillestar, përveç nëse keni rënë shprehimisht dakord ndryshe; në çdo rast, për këtë kthim nuk do të keni asnjë shpenzim."
+      ]
+    },
+    {
+      "titel": "Tërheqja te Apple dhe Google",
+      "absaetze": [
+        "Keni paguar përmes dyqanit, prandaj edhe kthimi bëhet përmes tij. Më shpejt është nëse e kërkoni edhe atje: te Apple në reportaproblem.apple.com, te Google në llogarinë tuaj të Google Play. Nëse kjo nuk funksionon, na shkruani dhe ne kujdesemi për të."
+      ]
+    },
+    {
+      "titel": "Formulari model i tërheqjes",
+      "absaetze": [
+        "Plotësojeni dhe kthejeni këtë formular vetëm nëse doni të tërhiqeni nga kontrata.",
+        "Për {firma}, {inhaber}, {strasse}, {ort}, Gjermani, emaili: {email}\nMe këtë njoftoj/njoftojmë (*) se tërhiqem/tërhiqemi (*) nga kontrata ime/jonë (*) për blerjen e mallrave të mëposhtme (*)/për ofrimin e shërbimit të mëposhtëm (*)\nPorositur më (*)/marrë më (*)\nEmri i konsumatorit/konsumatorëve\nAdresa e konsumatorit/konsumatorëve\nNënshkrimi i konsumatorit/konsumatorëve (vetëm nëse ky formular dorëzohet në letër)\nData",
+        "(*) Fshini atë që nuk vlen."
+      ]
+    },
+    {
+      "titel": "E drejta e përdorimit",
+      "absaetze": [
+        "Mund ta përdorni aplikacionin në pajisjet tuaja privatisht dhe për punë. Ta kopjoni, ndryshoni ose rishisni ju lejohet vetëm kur e lejon ligji. Fletët tuaja të punës ju përkasin juve."
+      ]
+    },
+    {
+      "titel": "Përditësimet dhe të metat",
+      "absaetze": [
+        "Ofrojmë përditësimet e nevojshme që aplikacioni të funksionojë siç është rënë dakord dhe të mbetet i sigurt. Instalojini sapo të jenë në dyqan. Nëse aplikacioni ka një të metë, vlejnë të drejtat tuaja ligjore. Në atë rast na shkruani te {email}."
+      ]
+    },
+    {
+      "titel": "Të dhënat tuaja",
+      "absaetze": [
+        "Shënimet tuaja janë në pajisjen tuaj, jo te ne. Prandaj nuk mund t’i rikthejmë. Ruajini rregullisht me “{sichern}” dhe mbajini fletët e punës për aq kohë sa ju duhen."
+      ]
+    },
+    {
+      "titel": "Përgjegjësia",
+      "absaetze": [
+        "Përgjigjemi pa kufizim për dashjen dhe pakujdesinë e rëndë, për dëmtimin e jetës, trupit ose shëndetit, sipas Ligjit gjerman për përgjegjësinë për produktet dhe në masën që kemi dhënë një garanci.",
+        "Te pakujdesia e lehtë përgjigjemi vetëm nëse shkelim një detyrim pa të cilin kontrata nuk mund të përmbushet dhe tek i cili mund të mbështeteni. Përgjegjësia kufizohet atëherë në dëmin që është tipik dhe i parashikueshëm për një kontratë të tillë. Përndryshe nuk përgjigjemi për pakujdesi të lehtë."
+      ]
+    },
+    {
+      "titel": "Ndryshimet",
+      "absaetze": [
+        "Nëse i ndryshojmë këto kushte, versioni i ri vlen për blerjet e mëvonshme. Për një blerje të bërë tashmë vazhdojnë të vlejnë kushtet që ishin në fuqi atëherë."
+      ]
+    },
+    {
+      "titel": "E drejta dhe mosmarrëveshjet",
+      "absaetze": [
+        "Zbatohet e drejta gjermane, duke përjashtuar Konventën e OKB-së për shitjen ndërkombëtare të mallrave. Nëse jetoni në një shtet tjetër, e ruani mbrojtjen që ju japin dispozitat e tij të detyrueshme.",
+        "Nuk jemi të detyruar të marrim pjesë në procedura për zgjidhjen e mosmarrëveshjeve para një organi pajtimi për konsumatorët dhe nuk marrim pjesë në to."
+      ]
+    },
+    {
+      "titel": "Gjendja",
+      "absaetze": [
+        "Dhjetor 2026. Nëse versionet gjuhësore ndryshojnë, vlen versioni në gjermanisht, përveç kur ligji i detyrueshëm parashikon ndryshe."
+      ]
+    }
+  ]
+}

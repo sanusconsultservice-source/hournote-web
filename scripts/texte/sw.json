@@ -1,0 +1,366 @@
+{
+  "name": "Kiswahili",
+  "ort": "sw_KE",
+  "untertitel": "Karatasi za saa, zilizosainiwa mahali pa kazi",
+  "zumInhalt": "Nenda kwenye maudhui",
+  "sprache": "Lugha",
+  "menue": "Kurasa",
+  "nav": {
+    "start": "Mwanzo",
+    "support": "Msaada",
+    "datenschutz": "Faragha",
+    "impressum": "Taarifa za mchapishaji",
+    "agb": "Masharti"
+  },
+  "start": {
+    "titel": "HourNote: jaza, saini na utume karatasi ya saa kama PDF",
+    "beschreibung": "HourNote ni programu ya karatasi za saa kwa kila anayefanya kazi katika maeneo tofauti. Ingiza saa zako, pata saini papo hapo na ushiriki PDF. 9,99 € mara moja, bila usajili wa malipo.",
+    "h1": "Karatasi yako ya saa, imesainiwa papo hapo",
+    "lead": "Ingiza saa zako, pata saini kwenye simu na utume karatasi iliyokamilika kama PDF. Kwa kila anayefanya kazi katika maeneo tofauti.",
+    "kurz": [
+      "9,99 € mara moja, bila usajili wa malipo",
+      "Karatasi ya kwanza ya saa ni bure",
+      "Data iko kwenye simu yako, bila akaunti"
+    ],
+    "bilder": {
+      "start": "Ukurasa wa mwanzo wenye saa za wiki hii",
+      "zettel": "Karatasi ya saa yenye siku na jumla ya wiki",
+      "unterschrift": "Saini kwa kidole",
+      "vorschau": "Hakikisho la PDF iliyokamilika"
+    },
+    "bilderHinweis": "Picha kutoka kwenye programu. Majina na saa zote ni za kubuni.",
+    "wegTitel": "Jinsi inavyofanya kazi",
+    "weg": [
+      [
+        "Ingiza",
+        "Mwanzo, mwisho na mapumziko vinatosha. Siku zinazofanana unazijaza kwa pamoja na programu hujumlisha saa, hata za zamu za usiku. “Kagua wiki” hukuonyesha kabla ya kusaini kile ambacho bado kinakosekana."
+      ],
+      [
+        "Pata saini",
+        "Wewe na mahali pako pa kazi mnasaini kwa kidole kwenye simu. Baada ya hapo karatasi hufungwa."
+      ],
+      [
+        "Tuma",
+        "Tuma PDF kwa barua pepe au WhatsApp, au uichapishe. Nakala yako inabaki kwenye kumbukumbu."
+      ]
+    ],
+    "kannTitel": "HourNote inaweza nini",
+    "kann": [
+      [
+        "orte",
+        "Maeneo kadhaa ya kazi",
+        "Kila moja unaliweka mara moja na kulitumia kila mara. Wiki katika maeneo kadhaa inatosha kwenye karatasi moja ya pamoja au karatasi tofauti."
+      ],
+      [
+        "felder",
+        "Kwa sekta zote",
+        "Uuguzi, ujenzi, ufundi, usafi, ulinzi na nyinginezo: washa tu sehemu unazohitaji, kwa mfano agizo, vifaa au muda wa safari."
+      ],
+      [
+        "zwei",
+        "Nakala mbili",
+        "Kampuni hupata data zote. Mahali pa kazi hupata karatasi bila safari, namba ya mfanyakazi, namba ya gari, gharama na picha."
+      ],
+      [
+        "belege",
+        "Gharama na picha",
+        "Gharama zenye picha ya risiti na picha za kazi iliyofanywa huambatishwa kwenye PDF ya kampuni yako."
+      ],
+      [
+        "team",
+        "Karatasi ya timu",
+        "Karatasi moja kwa watu kadhaa mahali pamoja pa kazi, kwa mfano kwenye eneo la ujenzi."
+      ],
+      [
+        "ueber",
+        "Saa za ziada na nyongeza",
+        "Ingiza saa za mkataba na nyongeza kutoka kwenye mkataba wako. Kisha programu huhesabu saa za ziada na saa zenye nyongeza."
+      ],
+      [
+        "monat",
+        "Mwezi na mwaka",
+        "Saa za mkataba, za ziada, za usiku, za Jumapili na za sikukuu pamoja na chati. Hivyo ni rahisi kuzilinganisha na hati ya mshahara."
+      ],
+      [
+        "glocke",
+        "Vikumbusho",
+        "Ukitaka, simu hukukumbusha zamu inayofuata, saa na saini zinazokosekana na tarehe za mwisho za kuwasilisha."
+      ],
+      [
+        "papier",
+        "Hata kwenye karatasi",
+        "Chapisha karatasi tupu na uijaze kwa mkono. Karatasi iliyojazwa unaweza kuihifadhi kama picha."
+      ]
+    ],
+    "planTitel": "Panga, rekodi, angalia",
+    "plan": [
+      [
+        "zeit",
+        "Kurekodi muda",
+        "Mwanzo, mapumziko na mwisho kwa mguso mmoja. Rekodi inayoendelea hubaki hata ukifunga programu."
+      ],
+      [
+        "plan",
+        "Ratiba ya zamu",
+        "Zamu zako zenye rangi na kifupisho. Siku na wiki nzima unazinakili ukiwa na hakikisho, na ratiba hujaza karatasi mpya mapema. Hifadhi wiki ya kawaida kama kiolezo na uiingize tena baadaye."
+      ],
+      [
+        "urlaub",
+        "Likizo na mapumziko",
+        "Haki ya likizo, siku zilizohamishwa na siku zilizobaki kwa mtazamo mmoja. Pia mapumziko badala ya saa za ziada na aina zako za kutokuwepo."
+      ],
+      [
+        "kalender",
+        "Kwenye kalenda",
+        "Ukitaka, zamu huonekana pia kwenye kalenda ya simu. Ukibadilisha zamu, ingizo hubadilika pia."
+      ],
+      [
+        "widget",
+        "Kwenye skrini ya mwanzo",
+        "Wijeti huonyesha zamu inayofuata, saa za wiki hii na kiasi kinachobaki kufikia saa za mkataba."
+      ],
+      [
+        "versand",
+        "Imetumwa mara moja",
+        "Mpokeaji, mada na maandishi vimehifadhiwa. Unaona PDF na mpokeaji tena na unathibitisha kila utumaji wewe mwenyewe."
+      ]
+    ],
+    "datenTitel": "Data yako iko kwenye simu yako",
+    "datenText": "Bila akaunti, bila seva yetu, bila matangazo na bila ufuatiliaji. Hatuwezi kuona maingizo yako. Kinachotoka kwenye simu ni kile tu unachoshiriki, kuchapisha au kuhifadhi nakala wewe mwenyewe.",
+    "datenLink": "Soma sera ya faragha",
+    "preisTitel": "9,99 € mara moja, bila usajili wa malipo",
+    "frei": "Bure",
+    "freiPunkte": [
+      "Karatasi yako ya kwanza ya saa, yenye saini na PDF",
+      "Karatasi moja tupu ya kuchapisha",
+      "Ratiba ya zamu, muhtasari na hifadhi rudufu",
+      "Kutazama, kubadilisha, kushiriki na kufuta ulichoingiza"
+    ],
+    "voll": "Toleo kamili",
+    "preis": "9,99 €",
+    "einmalig": "mara moja",
+    "vollPunkte": [
+      "Karatasi za saa nyingi kadiri unavyotaka",
+      "Maeneo ya kazi kwa wiki mengi kadiri unavyotaka",
+      "Karatasi tupu za kuchapisha nyingi kadiri unavyotaka",
+      "Unalipa mara moja, bila usajili wa malipo"
+    ],
+    "preisFuss": "Bei nchini Ujerumani. Inaweza kuwa tofauti katika nchi nyingine. Duka hukuonyesha bei kamili kabla ya kununua.",
+    "mehr": "Maswali ya mara kwa mara na mawasiliano"
+  },
+  "support": {
+    "titel": "Msaada wa HourNote",
+    "beschreibung": "Msaada wa HourNote: maswali ya mara kwa mara kuhusu ununuzi, matumizi na hifadhi rudufu, pamoja na mawasiliano.",
+    "h1": "Msaada",
+    "lead": "Hapa kuna majibu ya maswali ya mara kwa mara. Kama lako halipo, tuandikie.",
+    "rolle": "Mwanzilishi · Sanus Consult",
+    "motivation": "Najua kwa uzoefu wangu jinsi inavyokera kutegemea karatasi za kampuni. Wakati mwingine karatasi haikuwepo, wakati mwingine nililazimika kuitafuta kwanza. Kwa hiyo nayajua mapungufu kwa uzoefu wangu mwenyewe. Ndiyo sababu niliamua kutengeneza HourNote.",
+    "email": "Barua pepe",
+    "telefon": "Simu",
+    "land": "Ujerumani",
+    "hinweis": "Hitilafu ikitokea, hutusaidia kujua aina ya kifaa, toleo la mfumo wa uendeshaji na maelezo mafupi ya lini inatokea. Tafadhali usitutumie karatasi za saa zilizojazwa.",
+    "faqTitel": "Maswali ya mara kwa mara",
+    "faq": [
+      [
+        "Ununuzi na bei",
+        [
+          [
+            "HourNote inagharimu kiasi gani?",
+            "HourNote inagharimu 9,99 € mara moja. Unalipa mara moja kisha unatumia toleo kamili bila gharama nyingine. Hakuna usajili wa malipo. Kabla ya hapo unaweza kujaribu programu bure. Bei hii ni ya Ujerumani. Katika nchi nyingine inaweza kuwa tofauti, na duka huionyesha kabla ya kununua."
+          ],
+          [
+            "Nini ni bure?",
+            "Upakuaji, karatasi yako ya kwanza ya saa na karatasi moja tupu ya kuchapisha. Karatasi ya kwanza ya saa inahusu wiki moja katika mahali pamoja pa kazi, pamoja na saini na PDF."
+          ],
+          [
+            "Ninaweza kutumia nini bado bila kununua?",
+            "Unaweza daima kutazama, kubadilisha, kushiriki, kuhifadhi nakala na kufuta kila ulichoweka. Ratiba ya zamu, likizo, takwimu, vikumbusho, kalenda na wijeti pia vinabaki bure. Unahitaji toleo kamili kwa kila karatasi ya saa inayofuata, ikiwemo mahali pa pili pa kazi katika wiki hiyohiyo, na kwa karatasi tupu zaidi za kuchapisha."
+          ],
+          [
+            "Nina simu mpya. Je, lazima ninunue tena?",
+            "Hapana, mradi unatumia akaunti ileile katika duka lilelile. Fungua “Mipangilio” › “Toleo kamili” na uguse “Rejesha ununuzi”. Ununuzi hauwezi kuhamishwa kati ya Apple na Google."
+          ],
+          [
+            "Ninarudishiwaje pesa zangu?",
+            "Duka ndilo linaloshughulikia ununuzi, kwa hiyo omba kurudishiwa pesa kwa Apple kwenye reportaproblem.apple.com au kwenye akaunti yako ya Google Play. Isipofanikiwa, tuandikie."
+          ]
+        ]
+      ],
+      [
+        "Karatasi za saa na saini",
+        [
+          [
+            "Mahali pa kazi panasaini vipi?",
+            "Mpe mhusika simu yako kwa muda mfupi. Anaandika jina lake na kusaini kwa kidole. Kama mahali pako pa kazi husaini kwenye karatasi tu, chapisha karatasi ya saa kisha uiweke kwenye kumbukumbu kwa “Imesainiwa kwenye karatasi”."
+          ],
+          [
+            "Je, kampuni yangu itakubali saini ya kwenye simu?",
+            "Hilo linaamuliwa na kampuni yako, kwa hiyo ni vyema kuuliza kabla ya kazi ya kwanza. Kama inahitaji saini kwenye karatasi, unaweza kuchapisha kila karatasi ya saa."
+          ],
+          [
+            "Je, bado ninaweza kubadilisha karatasi ya saa iliyosainiwa?",
+            "Ndiyo, kwa “Badilisha”. Toleo lililosainiwa linabaki. Unaanza jipya, ambalo pande zote mbili lazima zisaini tena. Hivyo saini daima inalingana na saa zilizo kwenye karatasi."
+          ],
+          [
+            "Programu inahesabuje zamu za usiku na mapumziko?",
+            "Kama mwisho ni mapema kuliko mwanzo, zamu inavuka usiku wa manane. Inahesabiwa kwenye siku ilipoanza. Mapumziko unayaweka kama muda au kwa nyakati, na yanatolewa."
+          ],
+          [
+            "Je, programu inahesabu saa za ziada na nyongeza?",
+            "Ndiyo, kwa thamani unazoweka mwenyewe kutoka mkataba wako au mkataba wa pamoja. Programu haipendekezi wala kukagua viwango. Inahesabu saa, si pesa. Hakuna chochote kati ya haya kinachoonekana kwenye PDF; muhtasari ni wako tu."
+          ],
+          [
+            "Je, ninaweza kupiga picha karatasi ya saa ya karatasi halisi?",
+            "Ndiyo. Unaiweka picha chini ya wiki na mahali sahihi pa kazi. Programu haiisomi. Weka saa mwenyewe ili jumla na muhtasari wa mwezi viwe sahihi."
+          ],
+          [
+            "Ninatumaje karatasi za saa kwa barua pepe?",
+            "Chini ya “Wiki” › “Tuma kwa barua pepe”. Chagua karatasi za saa na mpokeaji, na kabla ya kutuma unaona nini kinakwenda kwa nani. Kisha programu yako ya barua pepe inafunguka; barua pepe unaituma mwenyewe. Wapokeaji unawahifadhi chini ya “Mipangilio” › “Anwani na vipendwa”."
+          ],
+          [
+            "Je, lazima niingize kila kitu upya kila wiki?",
+            "Hapana. Programu hukupendekezea maeneo ya kazi, zamu na mapumziko ya kawaida. Hakuna kinachoingizwa hadi ukiguse. Kile unachohitaji mara nyingi kiwekee nyota kwenye “Anwani na vipendwa” na kitakuwa cha kwanza katika kila uchaguzi."
+          ],
+          [
+            "Programu ni kwa kazi zipi?",
+            "Kwa kila anayethibitishiwa saa zake katika maeneo tofauti. Kwenye “Mipangilio” chagua sekta yako na sehemu zinazofaa huwashwa. Kila sehemu unaweza kuibadilisha peke yake."
+          ],
+          [
+            "Je, ninaweza kuhifadhi wiki ya kawaida?",
+            "Ndiyo. Fungua karatasi ya saa na uguse “Hifadhi kama wiki ya mfano”. Zinanakiliwa nyakati, mapumziko na mahali pa kazi tu, kamwe si saini au risiti. Chini ya “Ratiba ya zamu” › “Wiki za mfano” unaiweka wiki tena. Nyakati zinahesabiwa kuwa zimefanyiwa kazi baada tu ya wewe kuzikagua."
+          ],
+          [
+            "Ninajuaje kama kitu kinakosekana kwenye karatasi ya saa?",
+            "Gusa “Kagua wiki” kwenye karatasi ya saa. Inaorodhesha maelezo yanayokosekana, nyakati zinazoingiliana na tofauti na ratiba. Kile ambacho kampuni yako inahitaji unakiweka chini ya “Mipangilio” › “Anwani na vipendwa” kwenye mwajiri."
+          ]
+        ]
+      ],
+      [
+        "Ratiba ya zamu na kurekodi muda",
+        [
+          [
+            "Ratiba ya zamu inafanyaje kazi?",
+            "Fungua “Ratiba ya zamu” kwenye ukurasa wa mwanzo na uweke zamu zako. Kwa “Nakili siku” unahamisha siku, wiki au mpangilio mzima, hata mara kadhaa ukitaka. Programu inatumia ratiba kujaza mapema karatasi mpya za saa. Kama siku ilikwenda tofauti, ibadilishe tu."
+          ],
+          [
+            "Je, programu inaweza kupima muda ninapofanya kazi?",
+            "Ndiyo, kwa “Pima muda” kwenye ukurasa wa mwanzo. Gusa mwanzoni, kwa mapumziko na mwishoni. Muda unaendelea hata ukifunga programu au ukiwasha upya simu. Mwishoni unakagua yote na kuyaweka kwenye karatasi ya saa."
+          ],
+          [
+            "Ninafuatiliaje likizo yangu?",
+            "Fungua “Likizo na mapumziko” kwenye “Ratiba ya zamu” na uweke haki yako ya likizo. Programu inahesabu kilichobaki. Haki yako imeandikwa kwenye mkataba; programu haipendekezi chochote."
+          ],
+          [
+            "Nani anaona nikiingiza siku za ugonjwa?",
+            "Wewe tu. Taarifa hii ni ya hiari na haionekani kwenye PDF, wala kwenye wijeti au kalenda."
+          ],
+          [
+            "Zamu zangu zinaingiaje kwenye kalenda ya simu?",
+            "Washa hilo chini ya “Mipangilio” › “Kalenda ya simu yako” na uchague kalenda. Ukibadilisha zamu kwenye programu, tukio pia linabadilika. Mabadiliko yaliyofanywa kwenye kalenda hayarudi kwenye programu. Kalenda yako ikisawazishwa na akaunti, kwa mfano ya Apple au Google, zamu huonekana huko pia."
+          ],
+          [
+            "Je, kuna wijeti?",
+            "Ndiyo, kwa iPhone na Android. Gusa na ushikilie skrini ya mwanzo na uchague HourNote kati ya wijeti. Inaonyesha zamu yako inayofuata na saa za wiki. Yeyote anayetazama skrini yako ya mwanzo anaweza kuona hili pia. Mahali pa kazi huonekana kwenye wijeti ikiwa tu utawasha hilo."
+          ],
+          [
+            "Je, naweza kupata saa zangu kama jedwali?",
+            "Ndiyo. Fungua “Takwimu” na uguse “Shiriki kama jedwali”. Jedwali linaweza kufunguliwa kwa programu kama Excel na Numbers na lina zamu zote."
+          ]
+        ]
+      ],
+      [
+        "Data na nakala rudufu",
+        [
+          [
+            "Je, data yangu inabaki kwenye simu yangu?",
+            "Ndiyo. Maingizo yako yanahifadhiwa kwenye simu yako na hayatumwi kwetu. Hakuna akaunti wala seva yetu, kwa hiyo hatuwezi kuyaona. Kinachotoka ni kile tu unachoshiriki, kuchapisha au kuhifadhi nakala mwenyewe. Kama simu yako inatumia nakala rudufu ya kifaa ya Apple au Google, maingizo yako yanaweza kujumuishwa humo."
+          ],
+          [
+            "Je, ninaweza kufunga programu kwa kufuli?",
+            "Ndiyo. Kwenye “Mipangilio”, washa Face ID, Touch ID, alama ya kidole au nambari ya siri ya kifaa. Programu kisha inaiomba unapoifungua na baada ya mapumziko."
+          ],
+          [
+            "Ninahifadhije nakala ya karatasi zangu za saa?",
+            "Gusa “Tengeneza nakala rudufu” kwenye “Mipangilio” na uweke faili mahali unapopaamini. Faili haijasimbwa na pia ina saini na picha. Inalindwa tu ukiweka nenosiri wakati wa kuhifadhi nakala."
+          ],
+          [
+            "Ninahamiaje kwenye simu mpya?",
+            "Hifadhi nakala ya data kwenye kifaa cha zamani, hamisha faili kwenye kipya na uguse huko “Rejesha nakala rudufu” kwenye “Mipangilio”. Kama una toleo kamili, rejesha kwanza ununuzi wako huko. Vinginevyo inarudi karatasi ya saa ya bure tu."
+          ],
+          [
+            "Nini kinatokea nikifuta programu?",
+            "Maingizo yako yanafutwa pia kwenye kifaa. Kwanza tengeneza nakala rudufu."
+          ]
+        ]
+      ],
+      [
+        "Vifaa na lugha",
+        [
+          [
+            "HourNote inafanya kazi kwenye vifaa gani?",
+            "Kwenye iPhone na iPad zenye toleo la 16 la mfumo wa uendeshaji au jipya zaidi, na vifaa vya Android vyenye Android 8 au mpya zaidi."
+          ],
+          [
+            "Je, ninaweza kukuza maandishi?",
+            "Ndiyo, kwenye mipangilio ya kifaa chako chini ya skrini au ufikivu. Programu inafuata ukubwa huo."
+          ],
+          [
+            "Sipati vikumbusho. Kwa nini?",
+            "Viwashe chini ya “Mipangilio” › “Vikumbusho” na uruhusu arifa za programu kwenye mipangilio ya kifaa chako. Kiokoa betri kinaweza kuzichelewesha."
+          ],
+          [
+            "HourNote inapatikana kwa lugha zipi?",
+            "Kwa lugha 98, zilezile za tovuti hii. Lugha ya PDF unaichagua tofauti na lugha ya programu."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Programu ni kwa kazi zipi?",
+      "Kwa kila anayethibitishiwa saa zake katika maeneo tofauti. Kwenye “Mipangilio” chagua sekta yako na sehemu zinazofaa huwashwa. Kila sehemu unaweza kuibadilisha peke yake."
+    ],
+    "krank": [
+      "Nani anaona nikiingiza siku za ugonjwa?",
+      "Wewe tu. Taarifa hii ni ya hiari na haionekani kwenye PDF, wala kwenye wijeti au kalenda."
+    ],
+    "widgetOrt": "Mahali pa kazi huonekana kwenye wijeti ikiwa tu utawasha hilo."
+  },
+  "datenschutz": {
+    "titel": "Sera ya faragha ya HourNote",
+    "beschreibung": "Sera ya faragha ya programu ya HourNote na ya tovuti hii.",
+    "h1": "Sera ya faragha",
+    "lead": "Inahusu programu ya HourNote na tovuti hii."
+  },
+  "impressum": {
+    "titel": "Taarifa za kisheria za HourNote",
+    "beschreibung": "Taarifa za kisheria za programu ya HourNote na za tovuti hii.",
+    "h1": "Taarifa za mchapishaji",
+    "lead": "Zinahusu programu ya HourNote na tovuti hii."
+  },
+  "agb": {
+    "titel": "HourNote: Masharti",
+    "beschreibung": "HourNote: Matumizi ya bure na toleo kamili, Ununuzi na malipo, Maelezo kuhusu haki ya kujiondoa, Fomu ya mfano ya kujiondoa.",
+    "h1": "Masharti"
+  },
+  "webDatenschutz": {
+    "titel": "Tovuti hii",
+    "absaetze": [
+      "Tovuti imehifadhiwa kwenye GitHub Pages, huduma ya GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Marekani. Unapofungua ukurasa, GitHub huchakata kwenye kumbukumbu za seva data zinazohitajika kiufundi, zikiwemo anwani yako ya IP, wakati, ukurasa uliofunguliwa, kivinjari na mfumo wa uendeshaji.",
+      "Hilo linahitajika ili tovuti ipatikane na ifanye kazi kwa usalama. Msingi wa kisheria ni maslahi yetu halali katika hilo (Kifungu cha 6 (1) (f) GDPR). Hatuna uwezo juu ya kiasi na muda wa kuhifadhi kumbukumbu hizo. Katika mchakato huo data inaweza kuhamishiwa Marekani. Maelezo zaidi yako kwenye sera ya faragha ya GitHub (docs.github.com/site-policy).",
+      "Tovuti haiweki vidakuzi, haipimi ziara na haipakii fonti, picha au hati za watoa huduma wengine. Ni pale tu unapogusa kiungo cha ukurasa wa nje ndipo masharti ya ukurasa huo hutumika."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Viungo",
+    "absaetze": [
+      "Tovuti hii ina viungo vya kurasa za watoa huduma wengine. Watoa huduma hao ndio wanaowajibika kwa maudhui yake. Viungo vilipowekwa, hakukuwa na ukiukaji wa sheria ulioonekana. Tukifahamu ukiukaji wowote, tutaondoa kiungo hicho."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ukurasa haujapatikana",
+    "text": "Ukurasa huu haupo au haupo tena.",
+    "link": "Nenda mwanzo"
+  },
+  "storeApple": "Pakua HourNote kwenye App Store",
+  "storeGoogle": "Pakua HourNote kwenye Google Play"
+}

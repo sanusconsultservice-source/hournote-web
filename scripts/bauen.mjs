@@ -4,14 +4,17 @@ import { ADRESSE, ANBIETER, APP_NAME, LOHN_APP, STORES } from './angaben.mjs';
 
 /** Reihenfolge in der Sprachauswahl. Neue Sprache: texte/<kürzel>.json, recht/<kürzel>.json und die Bilder dazulegen, hier eintragen. */
 const SPRACHEN = [
-  'de', 'en', 'es', 'ca', 'fr', 'pt', 'it', 'nl', 'da', 'sv', 'nb', 'fi', 'pl', 'cs', 'sk', 'sl', 'hr', 'hu', 'ro', 'el', 'tr', 'ru', 'uk', 'ar', 'he', 'fa', 'ur',
-  'hi', 'bn', 'gu', 'pa', 'mr', 'or', 'ta', 'te', 'kn', 'ml', 'th', 'vi', 'id', 'ms', 'zh', 'zh-Hant', 'ja', 'ko',
+  'de', 'en', 'es', 'ca', 'gl', 'eu', 'fr', 'pt', 'it', 'sc', 'fur', 'co', 'ro', 'la', 'eo', 'nl', 'af', 'fy', 'da', 'sv', 'nb', 'nn', 'is', 'fi',
+  'et', 'lv', 'lt', 'pl', 'cs', 'sk', 'sl', 'hr', 'bs', 'sr', 'mk', 'bg', 'sq', 'el', 'hu', 'mt', 'ga', 'cy', 'tr', 'az', 'ru', 'uk', 'be', 'ka',
+  'hy', 'kk', 'ky', 'uz', 'tg', 'mn', 'ar', 'he', 'fa', 'ps', 'ku', 'ckb', 'ur', 'hi', 'bn', 'as', 'ne', 'si', 'gu', 'pa', 'mr', 'or', 'ta', 'te',
+  'kn', 'ml', 'th', 'lo', 'km', 'my', 'vi', 'id', 'ms', 'jv', 'fil', 'ceb', 'mg', 'sw', 'am', 'so', 'ha', 'yo', 'zu', 'sn', 'rw', 'ht', 'zh',
+  'zh-Hant', 'ja', 'ko',
 ];
 /** Kennung im HTML, wo sie vom Kürzel abweicht. */
-const KENNUNG = { pt: 'pt-BR', zh: 'zh-Hans' };
-const RECHTS_NACH_LINKS = ['ar', 'fa', 'ur', 'he'];
+const KENNUNG = { pt: 'pt-BR', zh: 'zh-Hans', sr: 'sr-Latn' };
+const RECHTS_NACH_LINKS = ['ar', 'fa', 'ur', 'he', 'ps', 'ckb'];
 /** Fraunces kann nur Latein. Dort stehen auch Überschriften in der Textschrift (siehe style.css). */
-const OHNE_FRAUNCES = ['ru', 'uk', 'el', 'ar', 'fa', 'ur', 'he', 'hi', 'bn', 'gu', 'pa', 'mr', 'or', 'ta', 'te', 'kn', 'ml', 'th', 'zh', 'zh-Hant', 'ja', 'ko'];
+const OHNE_FRAUNCES = ['ru', 'uk', 'be', 'bg', 'mk', 'kk', 'ky', 'mn', 'tg', 'ha', 'el', 'hy', 'ka', 'am', 'he', 'ar', 'fa', 'ur', 'ps', 'ckb', 'hi', 'bn', 'as', 'ne', 'si', 'gu', 'pa', 'mr', 'or', 'ta', 'te', 'kn', 'ml', 'my', 'km', 'lo', 'th', 'zh', 'zh-Hant', 'ja', 'ko'];
 const DATEI = { start: 'index.html', support: 'support.html', datenschutz: 'privacy.html', impressum: 'legal-notice.html', agb: 'terms.html' };
 const DATEI_DE = { ...DATEI, datenschutz: 'datenschutz.html', impressum: 'impressum.html', agb: 'agb.html' };
 

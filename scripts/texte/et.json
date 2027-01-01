@@ -1,0 +1,366 @@
+{
+  "name": "Eesti",
+  "ort": "et_EE",
+  "untertitel": "Tööajalehed, kohapeal allkirjastatud",
+  "zumInhalt": "Liigu sisu juurde",
+  "sprache": "Keel",
+  "menue": "Lehed",
+  "nav": {
+    "start": "Avaleht",
+    "support": "Abi",
+    "datenschutz": "Privaatsus",
+    "impressum": "Väljaandja andmed",
+    "agb": "Tingimused"
+  },
+  "start": {
+    "titel": "HourNote: täida, allkirjasta ja saada tööajaleht PDF-ina",
+    "beschreibung": "HourNote on tööajalehtede rakendus kõigile, kes töötavad eri kohtades. Kanna tunnid sisse, võta kohapeal allkiri ja jaga PDF-i. 9,99 € ühekordselt, ilma tellimuseta.",
+    "h1": "Sinu tööajaleht, kohe kohapeal allkirjastatud",
+    "lead": "Kanna tunnid sisse, võta allkiri telefonis ja saada valmis leht PDF-ina. Kõigile, kes töötavad eri kohtades.",
+    "kurz": [
+      "9,99 € ühekordselt, ilma tellimuseta",
+      "Esimene tööajaleht tasuta",
+      "Andmed sinu telefonis, ilma kontota"
+    ],
+    "bilder": {
+      "start": "Avaleht selle nädala tundidega",
+      "zettel": "Tööajaleht päevade ja nädala kogusummaga",
+      "unterschrift": "Allkiri sõrmega",
+      "vorschau": "Valmis PDF-i eelvaade"
+    },
+    "bilderHinweis": "Pildid rakendusest. Kõik nimed ja tunnid on välja mõeldud.",
+    "wegTitel": "Nii see käib",
+    "weg": [
+      [
+        "Kanna sisse",
+        "Piisab algusest, lõpust ja pausist. Ühesugused päevad täidad korraga ja rakendus liidab tunnid kokku, ka öövahetuste puhul. „Kontrolli nädalat“ näitab enne allkirjastamist, mis veel puudu on."
+      ],
+      [
+        "Võta allkiri",
+        "Sina ja sinu töökoht allkirjastate telefonis sõrmega. Pärast seda on leht lukus."
+      ],
+      [
+        "Saada edasi",
+        "Saada PDF e-posti või WhatsAppiga või prindi see välja. Sinu eksemplar jääb arhiivi."
+      ]
+    ],
+    "kannTitel": "Mida HourNote oskab",
+    "kann": [
+      [
+        "orte",
+        "Mitu töökohta",
+        "Iga töökoha lood üks kord ja kasutad seda edaspidigi. Nädal mitmes kohas mahub ühisele lehele või eraldi lehtedele."
+      ],
+      [
+        "felder",
+        "Kõigile valdkondadele",
+        "Hooldus, ehitus, tehnika, koristus, turve ja muu: lülita sisse ainult need väljad, mida vajad, näiteks tellimus, materjal või sõiduaeg."
+      ],
+      [
+        "zwei",
+        "Kaks eksemplari",
+        "Firma saab kõik andmed. Töökoht saab lehe ilma sõidu, töötaja numbri, autonumbri, kulude ja fotodeta."
+      ],
+      [
+        "belege",
+        "Kulud ja fotod",
+        "Kulud koos tšeki fotoga ja pildid tehtud tööst lisatakse sinu firma PDF-ile."
+      ],
+      [
+        "team",
+        "Meeskonna leht",
+        "Üks leht mitmele inimesele samas töökohas, näiteks ehitusplatsil."
+      ],
+      [
+        "ueber",
+        "Ületunnid ja lisatasud",
+        "Kanna sisse normtunnid ja lisatasud oma lepingust. Seejärel loendab rakendus ületunnid ja lisatasuga tunnid."
+      ],
+      [
+        "monat",
+        "Kuu ja aasta",
+        "Normtunnid, ületunnid, öö-, pühapäeva- ja pühadetunnid koos graafikutega. Nii on neid lihtne palgalehega võrrelda."
+      ],
+      [
+        "glocke",
+        "Meeldetuletused",
+        "Soovi korral tuletab telefon meelde järgmist vahetust, puuduvaid tunde ja allkirju ning esitamise tähtaegu."
+      ],
+      [
+        "papier",
+        "Ka paberil",
+        "Prindi tühi leht ja täida see käsitsi. Täidetud paberlehe saad salvestada fotona."
+      ]
+    ],
+    "planTitel": "Planeeri, pane kirja, vaata üle",
+    "plan": [
+      [
+        "zeit",
+        "Tööaja mõõtmine",
+        "Algus, paus ja lõpp ühe puudutusega. Käimasolev mõõtmine säilib ka siis, kui sulged rakenduse."
+      ],
+      [
+        "plan",
+        "Vahetuste graafik",
+        "Oma vahetused värvi ja lühendiga. Päevi ja terveid nädalaid kopeerid eelvaatega ning graafik täidab uued lehed ette. Tavapärase nädala salvesta mallina ja kanna hiljem uuesti sisse."
+      ],
+      [
+        "urlaub",
+        "Puhkus ja vaba aeg",
+        "Puhkuseõigus, ülekantud ja allesjäänud päevad ühe pilguga. Lisaks ületundide eest vaba aeg ja oma puudumise liigid."
+      ],
+      [
+        "kalender",
+        "Kalendris",
+        "Soovi korral ilmuvad vahetused ka telefoni kalendrisse. Kui muudad vahetust, muutub ka kanne."
+      ],
+      [
+        "widget",
+        "Avakuval",
+        "Vidin näitab järgmist vahetust, selle nädala tunde ja seda, kui palju on normtundidest puudu."
+      ],
+      [
+        "versand",
+        "Hetkega saadetud",
+        "Saaja, teema ja tekst on salvestatud. PDF-i ja saajat näed veel kord ning iga saatmise kinnitad ise."
+      ]
+    ],
+    "datenTitel": "Sinu andmed on sinu telefonis",
+    "datenText": "Ilma kontota, ilma meie serverita, ilma reklaami ja jälgimiseta. Meie sinu kandeid näha ei saa. Telefonist väljub ainult see, mida sa ise jagad, prindid või varundad.",
+    "datenLink": "Loe privaatsusteadet",
+    "preisTitel": "9,99 € ühekordselt, ilma tellimuseta",
+    "frei": "Tasuta",
+    "freiPunkte": [
+      "Sinu esimene tööajaleht koos allkirjade ja PDF-iga",
+      "Üks tühi leht printimiseks",
+      "Vahetuste graafik, kokkuvõtted ja varukoopia",
+      "Kannete vaatamine, muutmine, jagamine ja kustutamine"
+    ],
+    "voll": "Täisversioon",
+    "preis": "9,99 €",
+    "einmalig": "ühekordselt",
+    "vollPunkte": [
+      "Nii palju tööajalehti, kui soovid",
+      "Nii palju töökohti nädalas, kui soovid",
+      "Nii palju tühje lehti printimiseks, kui soovid",
+      "Maksad üks kord, ilma tellimuseta"
+    ],
+    "preisFuss": "Hind Saksamaal. Teistes riikides võib see erineda. Pood näitab täpset hinda enne ostu.",
+    "mehr": "Korduvad küsimused ja kontakt"
+  },
+  "support": {
+    "titel": "HourNote’i abi",
+    "beschreibung": "HourNote’i abi: korduvad küsimused ostmise, kasutamise ja varundamise kohta ning kontaktandmed.",
+    "h1": "Abi",
+    "lead": "Siin on vastused korduvatele küsimustele. Kui sinu küsimust pole, kirjuta meile.",
+    "rolle": "Asutaja · Sanus Consult",
+    "motivation": "Tean omast kogemusest, kui ebameeldiv on sõltuda firmade paberlehtedest. Mõnikord lehte polnudki, mõnikord tuli mul see kõigepealt üles otsida. Seepärast tunnen nõrku kohti omast käest. Nii otsustasingi luua HourNote’i.",
+    "email": "E-post",
+    "telefon": "Telefon",
+    "land": "Saksamaa",
+    "hinweis": "Vea korral aitavad meid seadme mudel, operatsioonisüsteemi versioon ja lühike kirjeldus, millal viga tekib. Palun ära saada meile täidetud tööajalehti.",
+    "faqTitel": "Korduvad küsimused",
+    "faq": [
+      [
+        "Ost ja hind",
+        [
+          [
+            "Kui palju HourNote maksab?",
+            "HourNote maksab 9,99 € ühekordselt. Maksad üks kord ja kasutad seejärel täisversiooni ilma lisakuludeta. Tellimust ei ole. Enne seda saad rakendust tasuta proovida. Hind kehtib Saksamaal. Teistes riikides võib see erineda ja pood näitab seda enne ostu."
+          ],
+          [
+            "Mis on tasuta?",
+            "Allalaadimine, sinu esimene tööajaleht ja üks tühi tööajaleht printimiseks. Esimene tööajaleht hõlmab üht nädalat ühes töökohas koos allkirjade ja PDF-iga."
+          ],
+          [
+            "Mida saan ilma ostmata edasi kasutada?",
+            "Kõike, mille oled sisestanud, saad alati vaadata, muuta, jagada, varundada ja kustutada. Ka vahetuste graafik, puhkus, statistika, meeldetuletused, kalender ja vidin jäävad tasuta. Täisversiooni vajad iga järgmise tööajalehe jaoks, ka sama nädala teise töökoha jaoks, ning lisanduvate tühjade lehtede printimiseks."
+          ],
+          [
+            "Mul on uus telefon. Kas pean uuesti ostma?",
+            "Ei, kui kasutad samas poes sama kontot. Ava „Seaded“ › „Täisversioon“ ja puuduta „Taasta ost“. Ostu ei saa Apple’i ja Google’i vahel üle kanda."
+          ],
+          [
+            "Kuidas raha tagasi saada?",
+            "Ostu haldab pood, seega taotle raha tagasi Apple’ilt aadressil reportaproblem.apple.com või oma Google Play kontol. Kui see ei õnnestu, kirjuta meile."
+          ]
+        ]
+      ],
+      [
+        "Tööajalehed ja allkirjad",
+        [
+          [
+            "Kuidas töökohas alla kirjutatakse?",
+            "Anna telefon hetkeks üle. Inimene sisestab oma nime ja annab allkirja sõrmega. Kui sinu töökohas kirjutatakse alla ainult paberil, prindi tööajaleht ja pane see siis arhiivi valikuga „Allkirjastatud paberil“."
+          ],
+          [
+            "Kas minu ettevõte tunnustab telefonis antud allkirja?",
+            "Selle otsustab sinu ettevõte, seega küsi parem enne esimest tööülesannet. Kui vaja on allkirja paberil, saad iga tööajalehe printida."
+          ],
+          [
+            "Kas saan allkirjastatud tööajalehte veel muuta?",
+            "Jah, valikuga „Muuda“. Allkirjastatud versioon jääb alles. Alustad uut versiooni, mille mõlemad pooled peavad uuesti allkirjastama. Nii vastab allkiri alati tööajalehe tundidele."
+          ],
+          [
+            "Kuidas rakendus öövahetusi ja pause arvestab?",
+            "Kui lõpp on varasem kui algus, kestab vahetus üle südaöö. See läheb arvesse päeval, mil see algas. Pausid sisestad kestusena või kellaaegadega ja need arvatakse maha."
+          ],
+          [
+            "Kas rakendus arvutab ületunde ja lisatasusid?",
+            "Jah, väärtustega, mille sisestad ise oma lepingust või kollektiivlepingust. Rakendus määrasid ei paku ega kontrolli. See loeb tunde, mitte raha. Midagi sellest pole PDF-is, ülevaade on ainult sinu jaoks."
+          ],
+          [
+            "Kas saan paberil tööajalehte pildistada?",
+            "Jah. Foto lisad õige nädala ja töökoha juurde. Rakendus seda ei loe. Sisesta tunnid ise, et kogusumma ja kuuülevaade oleksid õiged."
+          ],
+          [
+            "Kuidas tööajalehti meiliga saata?",
+            "Jaotises „Nädal“ › „Saada e-postiga“. Vali tööajalehed ja saaja ning enne saatmist näed, mis kellele läheb. Seejärel avaneb sinu meiliprogramm, meili saadad ise. Saajad salvestad jaotises „Seaded“ › „Kontaktid ja lemmikud“."
+          ],
+          [
+            "Kas pean igal nädalal kõik uuesti sisse kandma?",
+            "Ei. Rakendus pakub tavapäraseid töökohti, vahetusi ja pause. Midagi ei kanta sisse enne, kui seda puudutad. Mida sageli vajad, märgi tärniga jaotises „Kontaktid ja lemmikud“ ja see on igas valikus esimene."
+          ],
+          [
+            "Millistele ametitele rakendus sobib?",
+            "Kõigile, kelle tunde kinnitatakse eri kohtades. Vali jaotises „Seaded“ oma valdkond ja sobivad väljad lülituvad sisse. Iga välja saad eraldi muuta."
+          ],
+          [
+            "Kas saan tavalise nädala salvestada?",
+            "Jah. Ava tööajaleht ja puuduta „Salvesta näidisnädalana“. Kopeeritakse ainult ajad, pausid ja töökohad, mitte kunagi allkirju ega tšekke. Jaotises „Vahetuste graafik“ › „Näidisnädalad“ sisestad nädala uuesti. Ajad lähevad töötatuna arvesse alles siis, kui oled need üle kontrollinud."
+          ],
+          [
+            "Kuidas märgata, et tööajalehel on midagi puudu?",
+            "Puuduta tööajalehel „Kontrolli nädalat“. See loetleb puuduvad andmed, kattuvad ajad ja erinevused graafikust. Selle, mida sinu ettevõte nõuab, sisestad jaotises „Seaded“ › „Kontaktid ja lemmikud“ tööandja juures."
+          ]
+        ]
+      ],
+      [
+        "Vahetuste graafik ja tööaja mõõtmine",
+        [
+          [
+            "Kuidas vahetuste graafik töötab?",
+            "Ava avalehel „Vahetuste graafik“ ja sisesta oma vahetused. Valikuga „Kopeeri päevi“ kannad üle päevi, nädalaid või terve mustri, soovi korral mitu korda. Graafiku põhjal eeltäidab rakendus uued tööajalehed. Kui mõni päev läks teisiti, muuda seda lihtsalt."
+          ],
+          [
+            "Kas rakendus saab aega mõõta, kui ma töötan?",
+            "Jah, valikuga „Mõõda aega“ avalehel. Puuduta alguses, pauside ajal ja lõpus. Aeg jookseb edasi ka siis, kui sulged rakenduse või taaskäivitad telefoni. Lõpus kontrollid kõik üle ja sisestad tööajalehele."
+          ],
+          [
+            "Kuidas oma puhkusel silma peal hoida?",
+            "Ava jaotises „Vahetuste graafik“ „Puhkus ja vaba aeg“ ja sisesta, kui palju sulle ette on nähtud. Rakendus arvutab jäägi. Sinu puhkuseõigus on kirjas lepingus, rakendus midagi ei paku."
+          ],
+          [
+            "Kes näeb, kui kannan sisse haiguspäevi?",
+            "Ainult sina. See kanne on vabatahtlik ega ilmu PDF-is, vidinas ega kalendris."
+          ],
+          [
+            "Kuidas minu vahetused telefoni kalendrisse jõuavad?",
+            "Lülita see sisse jaotises „Seaded“ › „Sinu telefoni kalender“ ja vali kalender. Kui muudad rakenduses vahetust, muutub ka sündmus. Kalendris tehtud muudatused rakendusse tagasi ei tule. Kui sinu kalender sünkroonitakse kontoga, näiteks Apple’i või Google’i omaga, ilmuvad vahetused ka sinna."
+          ],
+          [
+            "Kas on olemas vidin?",
+            "Jah, nii iPhone’i kui ka Androidi jaoks. Hoia sõrme avakuval ja vali vidinate seast HourNote. See näitab sinu järgmist vahetust ja nädala tunde. Seda näeb ka igaüks, kes sinu avakuva vaatab. Töökoht on vidinas näha ainult siis, kui selle sisse lülitad."
+          ],
+          [
+            "Kas saan oma tunnid tabelina?",
+            "Jah. Ava „Statistika“ ja puuduta „Jaga tabelina“. Tabeli saab avada selliste programmidega nagu Excel ja Numbers ning selles on kõik vahetused."
+          ]
+        ]
+      ],
+      [
+        "Andmed ja varukoopia",
+        [
+          [
+            "Kas minu andmed jäävad telefoni?",
+            "Jah. Sinu kirjed salvestatakse sinu telefonis ja meile neid ei saadeta. Pole kontot ega meie serverit, seega me neid näha ei saa. Edasi läheb ainult see, mida ise jagad, prindid või varundad. Kui sinu telefon kasutab Apple’i või Google’i seadmevarundust, võivad sinu kirjed selles sisalduda."
+          ],
+          [
+            "Kas saan rakenduse lukustada?",
+            "Jah. Lülita jaotises „Seaded“ sisse Face ID, Touch ID, sõrmejälg või seadme pääsukood. Seejärel küsib rakendus seda avamisel ja pärast pausi."
+          ],
+          [
+            "Kuidas tööajalehti varundada?",
+            "Puuduta jaotises „Seaded“ „Tee varukoopia“ ja hoia faili kohas, mida usaldad. Fail pole krüpteeritud ning sisaldab ka allkirju ja fotosid. See on kaitstud ainult siis, kui määrad varundamisel parooli."
+          ],
+          [
+            "Kuidas uuele telefonile üle minna?",
+            "Tee vanas seadmes varukoopia, vii fail uude ja puuduta seal jaotises „Seaded“ „Taasta varukoopia“. Kui sul on täisversioon, taasta seal kõigepealt ost. Muidu tuleb tagasi ainult tasuta tööajaleht."
+          ],
+          [
+            "Mis juhtub, kui kustutan rakenduse?",
+            "Siis kustutatakse sinu kirjed ka seadmest. Tee enne varukoopia."
+          ]
+        ]
+      ],
+      [
+        "Seadmed ja keeled",
+        [
+          [
+            "Millistes seadmetes HourNote töötab?",
+            "iPhone’ides ja iPadides operatsioonisüsteemi versiooniga 16 või uuemaga ning Androidi seadmetes Androidi versiooniga 8 või uuemaga."
+          ],
+          [
+            "Kas saan teksti suurendada?",
+            "Jah, seadme seadetes ekraani või hõlbustuse all. Rakendus järgib seda suurust."
+          ],
+          [
+            "Ma ei saa meeldetuletusi. Miks?",
+            "Lülita need sisse jaotises „Seaded“ › „Meeldetuletused“ ja luba seadme seadetes rakenduse teavitused. Akusäästurežiim võib neid edasi lükata."
+          ],
+          [
+            "Mis keeltes on HourNote saadaval?",
+            "98 keeles, samades mis see veebisait. PDF-i keele valid eraldi rakenduse keelest."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Millistele ametitele rakendus sobib?",
+      "Kõigile, kelle tunde kinnitatakse eri kohtades. Vali jaotises „Seaded“ oma valdkond ja sobivad väljad lülituvad sisse. Iga välja saad eraldi muuta."
+    ],
+    "krank": [
+      "Kes näeb, kui kannan sisse haiguspäevi?",
+      "Ainult sina. See kanne on vabatahtlik ega ilmu PDF-is, vidinas ega kalendris."
+    ],
+    "widgetOrt": "Töökoht on vidinas näha ainult siis, kui selle sisse lülitad."
+  },
+  "datenschutz": {
+    "titel": "HourNote’i privaatsusteade",
+    "beschreibung": "Rakenduse HourNote ja selle veebisaidi privaatsusteade.",
+    "h1": "Privaatsuspoliitika",
+    "lead": "See kehtib rakenduse HourNote ja selle veebisaidi kohta."
+  },
+  "impressum": {
+    "titel": "HourNote’i õigusteave",
+    "beschreibung": "Rakenduse HourNote ja selle veebisaidi õigusteave.",
+    "h1": "Väljaandja andmed",
+    "lead": "See kehtib rakenduse HourNote ja selle veebisaidi kohta."
+  },
+  "agb": {
+    "titel": "HourNote: Tingimused",
+    "beschreibung": "HourNote: Tasuta kasutamine ja täisversioon, Ost ja maksmine, Teave taganemisõiguse kohta, Taganemisavalduse näidisvorm.",
+    "h1": "Tingimused"
+  },
+  "webDatenschutz": {
+    "titel": "See veebisait",
+    "absaetze": [
+      "Veebisaiti majutab GitHub Pages, ettevõtte GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA teenus. Kui avad lehe, töötleb GitHub logides tehniliselt vajalikke andmeid, sealhulgas sinu IP-aadressi, aega, avatud lehte, brauserit ja operatsioonisüsteemi.",
+      "See on vajalik, et veebisait oleks kättesaadav ja töötaks turvaliselt. Õiguslik alus on meie õigustatud huvi selle vastu (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f). Logide ulatust ja säilitamisaega me mõjutada ei saa. Seejuures võidakse andmeid edastada USA-sse. Lähemalt kirjutab sellest GitHubi privaatsusteade (docs.github.com/site-policy).",
+      "Veebisait ei kasuta küpsiseid, ei mõõda külastusi ega laadi teiste pakkujate fonte, pilte ega skripte. Alles siis, kui puudutad linki välisele lehele, kehtivad selle lehe tingimused."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Lingid",
+    "absaetze": [
+      "Sellel veebisaidil on linke teiste pakkujate lehtedele. Nende sisu eest vastutavad need pakkujad. Linkide lisamise ajal ei olnud õigusrikkumisi näha. Kui saame mõnest teada, eemaldame lingi."
+    ]
+  },
+  "fehlt": {
+    "titel": "Lehte ei leitud",
+    "text": "Seda lehte ei ole või ei ole seda enam.",
+    "link": "Avalehele"
+  },
+  "storeApple": "Laadi HourNote alla App Store’ist",
+  "storeGoogle": "Laadi HourNote alla Google Playst"
+}

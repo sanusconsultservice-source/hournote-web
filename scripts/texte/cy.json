@@ -1,0 +1,366 @@
+{
+  "name": "Cymraeg",
+  "ort": "cy_GB",
+  "untertitel": "Taflenni amser, wedi’u llofnodi yn y fan a’r lle",
+  "zumInhalt": "I’r cynnwys",
+  "sprache": "Iaith",
+  "menue": "Tudalennau",
+  "nav": {
+    "start": "Hafan",
+    "support": "Cymorth",
+    "datenschutz": "Preifatrwydd",
+    "impressum": "Hysbysiad cyfreithiol",
+    "agb": "Telerau"
+  },
+  "start": {
+    "titel": "HourNote: llenwi taflen amser, cael llofnod arni a’i hanfon fel PDF",
+    "beschreibung": "HourNote yw’r ap ar gyfer taflenni amser os ydych yn gweithio mewn lleoedd sy’n newid. Cofnodwch oriau, mynnwch lofnod arnynt yn y fan a’r lle a rhannwch y PDF. €9.99 unwaith, heb danysgrifiad.",
+    "h1": "Eich taflen amser, wedi’i llofnodi ar unwaith",
+    "lead": "Cofnodwch oriau, mynnwch lofnod arnynt ar eich ffôn ac anfonwch y daflen orffenedig fel PDF. I bawb sy’n gweithio mewn lleoedd sy’n newid.",
+    "kurz": [
+      "€9.99 unwaith, heb danysgrifiad",
+      "Mae’r daflen amser gyntaf am ddim",
+      "Data ar eich ffôn, dim cyfrif"
+    ],
+    "bilder": {
+      "start": "Tudalen gartref gydag oriau’r wythnos hon",
+      "zettel": "Taflen amser gyda’r diwrnodau a chyfanswm yr wythnos",
+      "unterschrift": "Llofnod â bys",
+      "vorschau": "Enghraifft o’r PDF gorffenedig"
+    },
+    "bilderHinweis": "Lluniau o’r ap. Mae’r holl enwau ac amseroedd yn rhai dychmygol.",
+    "wegTitel": "Sut mae’n gweithio",
+    "weg": [
+      [
+        "Cofnodi",
+        "Mae dechrau, diwedd ac egwyl yn ddigon. Rydych yn llenwi diwrnodau tebyg ar yr un pryd, ac mae’r ap yn adio’r oriau, gan gynnwys shifftiau nos. Mae “Gwirio’r wythnos” yn dangos i chi beth sydd ar goll cyn llofnodi."
+      ],
+      [
+        "Cael llofnod",
+        "Rydych chi a’r gweithle yn llofnodi â bys ar y ffôn. Wedyn mae’r daflen amser wedi’i chloi."
+      ],
+      [
+        "Anfon",
+        "Anfonwch y PDF drwy e-bost neu WhatsApp, neu argraffwch ef. Mae eich copi eich hun yn yr archif."
+      ]
+    ],
+    "kannTitel": "Beth y gall HourNote ei wneud",
+    "kann": [
+      [
+        "orte",
+        "Sawl gweithle",
+        "Rhowch bob lle unwaith a defnyddiwch ef dro ar ôl tro. Mae wythnos gyda sawl lle yn ffitio ar un daflen gyffredin neu ar daflenni ar wahân."
+      ],
+      [
+        "felder",
+        "Ar gyfer pob diwydiant",
+        "Gofal, adeiladu, technoleg, glanhau, diogelwch a mwy: trowch y meysydd sydd eu hangen arnoch ymlaen yn unig, er enghraifft tasg, deunyddiau neu amser teithio."
+      ],
+      [
+        "zwei",
+        "Dau gopi",
+        "Mae’r cwmni’n cael pob manylyn. Mae’r gweithle’n cael taflen heb bellter teithio, rhif staff, plât rhif, treuliau na lluniau."
+      ],
+      [
+        "belege",
+        "Treuliau a lluniau",
+        "Mae treuliau gyda llun o’r dderbynneb a lluniau o’r gwaith a wnaed yn mynd i’r PDF ar gyfer eich cwmni."
+      ],
+      [
+        "team",
+        "Taflen tîm",
+        "Un daflen ar gyfer sawl person yn yr un lle, er enghraifft ar safle adeiladu."
+      ],
+      [
+        "ueber",
+        "Goramser a thâl ychwanegol",
+        "Rhowch oriau contract a thâl ychwanegol o’ch contract. Yna mae’r ap yn cyfrif goramser ac oriau â thâl ychwanegol."
+      ],
+      [
+        "monat",
+        "Mis a blwyddyn",
+        "Oriau contract, goramser, oriau nos, dydd Sul a gwyliau cyhoeddus gyda siartiau. Mae hyn yn ei gwneud yn hawdd eu cymharu â’ch slip cyflog."
+      ],
+      [
+        "glocke",
+        "Nodiadau atgoffa",
+        "Os dymunwch, mae’r ffôn yn eich atgoffa am y shifft nesaf, am oriau a llofnodion sydd ar goll ac am ddyddiadau cau cyflwyno."
+      ],
+      [
+        "papier",
+        "Ar bapur hefyd",
+        "Argraffwch daflen amser wag a’i llenwi â llaw. Gallwch gadw taflen bapur wedi’i llenwi fel llun."
+      ]
+    ],
+    "planTitel": "Cynllunio, cofnodi, gwirio",
+    "plan": [
+      [
+        "zeit",
+        "Cofnodi amser",
+        "Dechrau, egwyl a diwedd ag un tap. Mae recordiad sy’n rhedeg yn aros, hyd yn oed os byddwch yn cau’r ap."
+      ],
+      [
+        "plan",
+        "Rota",
+        "Eich mathau eich hun o shifft gyda lliw a byrfodd. Rydych yn copïo diwrnodau ac wythnosau cyfan gyda rhagolwg, ac mae’r rota’n llenwi taflenni amser newydd ymlaen llaw. Gallwch gadw wythnos nodweddiadol fel templed a’i rhoi eto yn ddiweddarach."
+      ],
+      [
+        "urlaub",
+        "Gwyliau ac amser rhydd",
+        "Eich hawl gwyliau, y diwrnodau a gariwyd ymlaen a’r hyn sydd ar ôl, mewn un lle. Hefyd amser i ffwrdd yn lle goramser a’ch mathau eich hun o absenoldeb."
+      ],
+      [
+        "kalender",
+        "Yn y calendr",
+        "Os dymunwch, mae eich shifftiau hefyd yng nghalendr eich ffôn. Os newidiwch shifft, mae’r digwyddiad yn newid hefyd."
+      ],
+      [
+        "widget",
+        "Ar y sgrin gartref",
+        "Mae’r teclyn yn dangos y shifft nesaf, oriau’r wythnos hon a faint sydd ar goll o hyd o’r oriau contract."
+      ],
+      [
+        "versand",
+        "Wedi’i hanfon yn gyflym",
+        "Mae derbynnydd, pwnc a thestun wedi’u cadw. Rydych yn gweld y PDF a’r derbynnydd unwaith eto ac yn cadarnhau pob anfoniad eich hun."
+      ]
+    ],
+    "datenTitel": "Mae eich data ar eich ffôn",
+    "datenText": "Dim cyfrif, dim gweinydd gennym, dim hysbysebion a dim olrhain. Ni allwn weld eich data. Dim ond yr hyn rydych yn ei rannu, ei argraffu neu’n gwneud copi wrth gefn ohono eich hun sy’n gadael y ffôn.",
+    "datenLink": "Darllen y polisi preifatrwydd",
+    "preisTitel": "€9.99 unwaith, heb danysgrifiad",
+    "frei": "Am ddim",
+    "freiPunkte": [
+      "Eich taflen amser gyntaf, gyda llofnodion a PDF",
+      "Un daflen amser wag i’w hargraffu",
+      "Rota, trosolygon a chopi wrth gefn",
+      "Gweld, newid, rhannu a dileu eich cofnodion"
+    ],
+    "voll": "Fersiwn llawn",
+    "preis": "€9.99",
+    "einmalig": "unwaith",
+    "vollPunkte": [
+      "Cynifer o daflenni amser ag y dymunwch",
+      "Cynifer o weithleoedd yr wythnos ag y dymunwch",
+      "Cynifer o daflenni amser gwag i’w hargraffu ag y dymunwch",
+      "Un taliad, dim tanysgrifiad"
+    ],
+    "preisFuss": "Pris yn yr Almaen. Gall fod yn wahanol mewn gwledydd eraill. Mae’r siop yn dangos yr union bris i chi cyn i chi brynu.",
+    "mehr": "Cwestiynau cyffredin a chyswllt"
+  },
+  "support": {
+    "titel": "Cymorth ar gyfer HourNote",
+    "beschreibung": "Cymorth ar gyfer HourNote: cwestiynau cyffredin am brynu, defnyddio a chopi wrth gefn, a manylion cyswllt.",
+    "h1": "Cymorth",
+    "lead": "Yma fe welwch atebion i gwestiynau cyffredin. Os nad yw eich cwestiwn yma, ysgrifennwch atom.",
+    "rolle": "Sylfaenydd · Sanus Consult",
+    "motivation": "Gwn o’m profiad fy hun mor lletchwith yw dibynnu ar daflenni papur y cwmni. Weithiau nid oedd rhai ar gael, weithiau roedd rhaid i mi chwilio amdanynt yn gyntaf. Dyna pam yr wyf yn adnabod y gwendidau o brofiad. Dyna’r rheswm y gwnes HourNote.",
+    "email": "E-bost",
+    "telefon": "Ffôn",
+    "land": "Yr Almaen",
+    "hinweis": "Os oes gwall, mae model y ddyfais, fersiwn y system weithredu a disgrifiad byr o bryd mae’r gwall yn digwydd yn ein helpu. Peidiwch ag anfon taflenni amser wedi’u llenwi atom.",
+    "faqTitel": "Cwestiynau cyffredin",
+    "faq": [
+      [
+        "Prynu a phris",
+        [
+          [
+            "Faint mae HourNote yn ei gostio?",
+            "Mae HourNote yn costio €9.99 unwaith. Rydych yn talu unwaith ac wedyn yn defnyddio’r fersiwn llawn heb gostau pellach. Nid oes tanysgrifiad. Yn gyntaf gallwch roi cynnig ar yr ap am ddim. Mae’r pris yn berthnasol i’r Almaen. Gall fod yn wahanol mewn gwledydd eraill, ac mae’r siop yn ei ddangos i chi cyn i chi brynu."
+          ],
+          [
+            "Beth sydd am ddim?",
+            "Y lawrlwythiad, eich taflen amser gyntaf ac un daflen amser wag i’w hargraffu. Mae’r daflen amser gyntaf yn cynnwys un wythnos mewn un gweithle, gyda llofnodion a PDF."
+          ],
+          [
+            "Beth y gallaf ei ddefnyddio o hyd heb brynu?",
+            "Gallwch bob amser weld, newid, rhannu, gwneud copi wrth gefn a dileu popeth rydych wedi’i gofnodi. Mae’r rota shifftiau, gwyliau, ystadegau, nodiadau atgoffa, calendr a theclyn yn aros am ddim hefyd. Mae angen y fersiwn llawn arnoch ar gyfer pob taflen amser bellach, gan gynnwys ail weithle yn yr un wythnos, ac ar gyfer taflenni amser gwag pellach i’w hargraffu."
+          ],
+          [
+            "Mae gennyf ffôn newydd. A oes rhaid i mi brynu eto?",
+            "Nac oes, cyhyd â’ch bod yn defnyddio’r un cyfrif yn yr un siop. Agorwch “Gosodiadau” › “Fersiwn llawn” a thapiwch “Adfer pryniant”. Ni ellir symud pryniannau rhwng Apple a Google."
+          ],
+          [
+            "Sut mae cael ad-daliad?",
+            "Y siop sy’n ymdrin â’r pryniant, felly gofynnwch am ad-daliad gan Apple yn reportaproblem.apple.com neu yn eich cyfrif Google Play. Os nad yw hynny’n gweithio, ysgrifennwch atom."
+          ]
+        ]
+      ],
+      [
+        "Taflenni amser a llofnodion",
+        [
+          [
+            "Sut mae’r gweithle’n llofnodi?",
+            "Estynnwch eich ffôn am eiliad. Mae’r person yn rhoi ei enw ac yn llofnodi â bys. Os yw eich gweithle’n llofnodi ar bapur yn unig, argraffwch y daflen amser ac yna ei rhoi yn yr archif gyda “Wedi’i llofnodi ar bapur”."
+          ],
+          [
+            "A fydd fy nghwmni’n derbyn llofnod ar ffôn?",
+            "Eich cwmni sydd i benderfynu hynny, felly y peth gorau yw gofyn cyn eich aseiniad cyntaf. Os oes angen llofnod ar bapur arno, gallwch argraffu pob taflen amser."
+          ],
+          [
+            "A allaf newid taflen amser wedi’i llofnodi o hyd?",
+            "Gallwch, gyda “Gwneud newidiadau”. Cedwir y fersiwn a lofnodwyd. Byddwch yn dechrau un newydd, a rhaid i’r ddwy ochr ei llofnodi eto. Fel hyn mae’r llofnod bob amser yn cyfateb i’r oriau ar y daflen amser."
+          ],
+          [
+            "Sut mae’r ap yn trin shifftiau nos ac egwyliau?",
+            "Os yw’r diwedd yn gynharach na’r dechrau, mae’r shifft yn rhedeg heibio hanner nos. Mae’n cyfrif tuag at y diwrnod y dechreuodd. Rydych yn rhoi egwyliau fel hyd neu gydag amseroedd, a chânt eu tynnu."
+          ],
+          [
+            "A yw’r ap yn cyfrifo goramser a thâl ychwanegol?",
+            "Ydy, gan ddefnyddio’r gwerthoedd rydych yn eu rhoi eich hun o’ch contract neu’ch cydgytundeb. Nid yw’r ap yn awgrymu nac yn gwirio unrhyw gyfraddau. Mae’n cyfrif oriau, nid arian. Nid oes dim o hyn yn ymddangos yn y PDF; i chi’n unig y mae’r trosolwg."
+          ],
+          [
+            "A allaf dynnu llun o daflen amser bapur?",
+            "Gallwch. Rydych yn cadw’r llun o dan yr wythnos a’r gweithle cywir. Nid yw’r ap yn ei ddarllen. Rhowch yr oriau eich hun er mwyn i’r cyfanswm a’r trosolwg misol fod yn gywir."
+          ],
+          [
+            "Sut mae anfon taflenni amser drwy e-bost?",
+            "O dan “Wythnos” › “Anfon drwy e-bost”. Dewiswch daflenni amser a derbynnydd, a chyn anfon rydych yn gweld beth sy’n mynd at bwy. Yna mae eich rhaglen e-bost yn agor; chi sy’n anfon yr e-bost. Cadwch dderbynwyr o dan “Gosodiadau” › “Cysylltiadau”."
+          ],
+          [
+            "A oes rhaid i mi roi popeth eto bob wythnos?",
+            "Nac oes. Mae’r ap yn awgrymu eich gweithleoedd, shifftiau ac egwyliau arferol. Ni chofnodir dim nes i chi dapio’r awgrym. Rhowch seren i’r hyn rydych yn ei ddefnyddio’n aml o dan “Cysylltiadau”, ac yna mae ar y brig ym mhob dewis."
+          ],
+          [
+            "Ar gyfer pa alwedigaethau y mae’r ap?",
+            "Ar gyfer pawb y mae angen cadarnhau eu horiau mewn lleoedd sy’n newid. Dewiswch eich diwydiant yn y “Gosodiadau”, ac mae’r meysydd addas yn troi ymlaen. Gallwch hefyd newid pob maes ar wahân."
+          ],
+          [
+            "A allaf gadw wythnos nodweddiadol?",
+            "Gallwch. Agorwch daflen amser a thapiwch “Cadw fel templed wythnos”. Dim ond amseroedd, egwyliau a gweithleoedd a gopïir, byth llofnodion na derbynebau. O dan “Rota” › “Templedi wythnos” rydych yn rhoi’r wythnos eto. Dim ond ar ôl i chi eu gwirio y mae’r amseroedd yn cyfrif fel gwaith a wnaed."
+          ],
+          [
+            "Sut mae sylwi os oes rhywbeth ar goll ar y daflen amser?",
+            "Tapiwch “Gwirio’r wythnos” yn y daflen amser. Mae’n rhestru manylion sydd ar goll, amseroedd sy’n gorgyffwrdd a gwahaniaethau o’r rota. Rydych yn rhoi’r hyn y mae eich cwmni’n ei fynnu o dan “Gosodiadau” › “Cysylltiadau” yng nghofnod y cyflogwr."
+          ]
+        ]
+      ],
+      [
+        "Rota a chofnodi amser",
+        [
+          [
+            "Sut mae’r rota shifftiau’n gweithio?",
+            "Agorwch “Rota” ar y dudalen gartref a rhowch eich shifftiau. Gyda “Copïo diwrnodau” rydych yn trosglwyddo diwrnodau, wythnosau neu batrwm cyfan, sawl gwaith os dymunwch. Mae’r ap yn defnyddio’r rota i lenwi taflenni amser newydd ymlaen llaw. Os oedd diwrnod yn wahanol, newidiwch ef."
+          ],
+          [
+            "A all yr ap amseru fy ngwaith wrth iddo redeg?",
+            "Gall, gyda “Cofnodi amser” ar y dudalen gartref. Tapiwch ar y dechrau, ar gyfer egwyliau ac ar y diwedd. Mae’r amser yn dal i redeg hyd yn oed os byddwch yn cau’r ap neu’n ailgychwyn eich ffôn. Ar y diwedd rydych yn gwirio popeth ac yn ei roi yn y daflen amser."
+          ],
+          [
+            "Sut mae cadw golwg ar fy ngwyliau?",
+            "Agorwch “Gwyliau ac amser rhydd” yn “Rota” a rhowch eich hawl. Mae’r ap yn cyfrifo beth sydd ar ôl. Byddwch yn dod o hyd i’r hawl yn eich contract; nid yw’r ap yn awgrymu un."
+          ],
+          [
+            "Pwy sy’n gweld os byddaf yn rhoi diwrnodau salwch?",
+            "Chi yn unig. Mae’r manylyn yn wirfoddol ac nid yw’n ymddangos yn y PDF, yn y teclyn nac yn y calendr."
+          ],
+          [
+            "Sut mae fy shifftiau’n cyrraedd calendr fy ffôn?",
+            "Trowch ef ymlaen o dan “Gosodiadau” › “Calendr eich ffôn” a dewiswch galendr. Os newidiwch shifft yn yr ap, mae’r digwyddiad yn newid hefyd. Nid yw newidiadau a wneir yn y calendr yn dod yn ôl i’r ap. Os caiff eich calendr ei gysoni â chyfrif, er enghraifft gydag Apple neu Google, mae’r shifftiau’n ymddangos yno hefyd."
+          ],
+          [
+            "A oes teclyn?",
+            "Oes, ar gyfer iPhone ac Android. Cyffyrddwch â’r sgrin gartref a’i dal a dewiswch HourNote ymhlith y teclynnau. Mae’n dangos eich shifft nesaf ac oriau’r wythnos. Gall unrhyw un sy’n edrych ar eich sgrin gartref weld hyn hefyd. Dim ond os trowch hynny ymlaen y mae’r gweithle i’w weld yn y teclyn."
+          ],
+          [
+            "A allaf gael fy oriau fel tabl?",
+            "Gallwch. Agorwch “Ystadegau” a thapiwch “Rhannu fel taenlen”. Mae’r tabl yn agor mewn rhaglenni megis Excel a Numbers, ac mae pob shifft ynddo."
+          ]
+        ]
+      ],
+      [
+        "Data a chopi wrth gefn",
+        [
+          [
+            "A yw fy nata’n aros ar fy ffôn?",
+            "Ydy. Caiff eich cofnodion eu storio ar eich ffôn ac ni chânt eu hanfon atom. Nid oes cyfrif na gweinydd gennym, felly ni allwn eu gweld. Dim ond yr hyn rydych yn ei rannu, ei argraffu neu’n gwneud copi wrth gefn ohono eich hun a drosglwyddir. Os yw eich ffôn yn defnyddio copi wrth gefn dyfais Apple neu Google, gall eich cofnodion fod wedi’u cynnwys ynddo."
+          ],
+          [
+            "A allaf gloi’r ap?",
+            "Gallwch. Yn “Gosodiadau”, trowch Face ID, Touch ID, ôl bys neu god pas eich dyfais ymlaen. Yna mae’r ap yn gofyn amdano pan fyddwch yn ei agor ac ar ôl saib."
+          ],
+          [
+            "Sut mae gwneud copi wrth gefn o’m taflenni amser?",
+            "Tapiwch “Gwneud copi wrth gefn” yn “Gosodiadau” a chadwch y ffeil yn rhywle rydych yn ymddiried ynddo. Nid yw’r ffeil wedi’i hamgryptio ac mae hefyd yn cynnwys llofnodion a lluniau. Dim ond os gosodwch gyfrinair wrth wneud y copi wrth gefn y mae wedi’i diogelu."
+          ],
+          [
+            "Sut mae symud i ffôn newydd?",
+            "Gwnewch gopi wrth gefn o’ch data ar yr hen ddyfais, trosglwyddwch y ffeil i’r un newydd a thapiwch “Adfer copi wrth gefn” yn “Gosodiadau” yno. Os oes gennych y fersiwn llawn, adferwch eich pryniant yno yn gyntaf. Fel arall dim ond y daflen amser am ddim sy’n dod yn ôl."
+          ],
+          [
+            "Beth sy’n digwydd os byddaf yn dileu’r ap?",
+            "Dilëir eich cofnodion o’r ddyfais hefyd. Gwnewch gopi wrth gefn yn gyntaf."
+          ]
+        ]
+      ],
+      [
+        "Dyfeisiau ac ieithoedd",
+        [
+          [
+            "Ar ba ddyfeisiau y mae HourNote yn rhedeg?",
+            "iPhones ac iPads gyda fersiwn 16 o’r system weithredu neu’n ddiweddarach, a dyfeisiau Android gydag Android 8 neu’n ddiweddarach."
+          ],
+          [
+            "A allaf wneud y testun yn fwy?",
+            "Gallwch, yng ngosodiadau eich dyfais o dan arddangos neu hygyrchedd. Mae’r ap yn dilyn y maint hwnnw."
+          ],
+          [
+            "Nid wyf yn cael unrhyw nodiadau atgoffa. Pam?",
+            "Trowch nhw ymlaen o dan “Gosodiadau” › “Nodiadau atgoffa” a chaniatewch hysbysiadau ar gyfer yr ap yng ngosodiadau eich dyfais. Gall arbedwr batri eu gohirio."
+          ],
+          [
+            "Ym mha ieithoedd y mae HourNote ar gael?",
+            "Mewn 98 iaith, yr un rhai ag ar y wefan hon. Rydych yn dewis iaith y PDF ar wahân i iaith yr ap."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Ar gyfer pa alwedigaethau y mae’r ap?",
+      "Ar gyfer pawb y mae angen cadarnhau eu horiau mewn lleoedd sy’n newid. Dewiswch eich diwydiant yn y “Gosodiadau”, ac mae’r meysydd addas yn troi ymlaen. Gallwch hefyd newid pob maes ar wahân."
+    ],
+    "krank": [
+      "Pwy sy’n gweld os byddaf yn rhoi diwrnodau salwch?",
+      "Chi yn unig. Mae’r manylyn yn wirfoddol ac nid yw’n ymddangos yn y PDF, yn y teclyn nac yn y calendr."
+    ],
+    "widgetOrt": "Dim ond os trowch hynny ymlaen y mae’r gweithle i’w weld yn y teclyn."
+  },
+  "datenschutz": {
+    "titel": "Polisi preifatrwydd HourNote",
+    "beschreibung": "Polisi preifatrwydd ar gyfer yr ap HourNote a’r wefan hon.",
+    "h1": "Polisi preifatrwydd",
+    "lead": "Yn berthnasol i’r ap HourNote ac i’r wefan hon."
+  },
+  "impressum": {
+    "titel": "Hysbysiad cyfreithiol HourNote",
+    "beschreibung": "Hysbysiad cyfreithiol ar gyfer yr ap HourNote a’r wefan hon.",
+    "h1": "Hysbysiad cyfreithiol",
+    "lead": "Yn berthnasol i’r ap HourNote ac i’r wefan hon."
+  },
+  "agb": {
+    "titel": "HourNote: Telerau",
+    "beschreibung": "HourNote: Defnydd am ddim a’r fersiwn llawn, Prynu a thalu, Cyfarwyddiadau ar ganslo’r contract, Ffurflen ganslo enghreifftiol.",
+    "h1": "Telerau"
+  },
+  "webDatenschutz": {
+    "titel": "Y wefan hon",
+    "absaetze": [
+      "Mae’r wefan wedi’i lletya gan GitHub Pages, gwasanaeth gan GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, UDA. Pan fyddwch yn agor tudalen, mae GitHub yn prosesu data sy’n dechnegol angenrheidiol yn ei logiau gweinydd, megis eich cyfeiriad IP, yr amser, y dudalen a agorwyd, y porwr a’r system weithredu.",
+      "Mae hyn yn angenrheidiol er mwyn i’r wefan fod ar gael ac yn ddiogel. Y sail gyfreithiol yw ein buddiant dilys yn hyn (Erthygl 6(1)(f) GDPR). Nid oes gennym ddylanwad ar gwmpas na chyfnod cadw’r logiau hyn. Gall data gael ei drosglwyddo i UDA. Mae rhagor ym mholisi preifatrwydd GitHub (docs.github.com/site-policy).",
+      "Nid yw’r wefan yn gosod cwcis, nid yw’n mesur ymweliadau ac nid yw’n llwytho ffontiau, lluniau na sgriptiau gan ddarparwyr eraill. Dim ond pan fyddwch yn tapio dolen i dudalen allanol y mae rheolau’r dudalen honno’n berthnasol."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Dolenni",
+    "absaetze": [
+      "Mae’r wefan hon yn cynnwys dolenni i dudalennau darparwyr eraill. Hwy eu hunain sy’n gyfrifol am eu cynnwys. Pan osodwyd y dolenni, nid oedd unrhyw dorri cyfraith i’w weld. Os clywn am un, byddwn yn tynnu’r ddolen."
+    ]
+  },
+  "fehlt": {
+    "titel": "Ni chafwyd hyd i’r dudalen",
+    "text": "Nid yw’r dudalen hon yn bodoli, neu nid yw’n bodoli mwyach.",
+    "link": "I’r dudalen gartref"
+  },
+  "storeApple": "Lawrlwytho HourNote yn yr App Store",
+  "storeGoogle": "Lawrlwytho HourNote ar Google Play"
+}

@@ -1,0 +1,366 @@
+{
+  "name": "Latina",
+  "ort": "la_VA",
+  "untertitel": "Schedae horarum, in ipso loco subscriptae",
+  "zumInhalt": "Ad contentum ire",
+  "sprache": "Lingua",
+  "menue": "Paginae",
+  "nav": {
+    "start": "Initium",
+    "support": "Auxilium",
+    "datenschutz": "Data tuenda",
+    "impressum": "Indicia editoris",
+    "agb": "Condiciones generales"
+  },
+  "start": {
+    "titel": "HourNote: schedam horarum comple, subscribi iube et ut PDF mitte",
+    "beschreibung": "HourNote applicatio schedarum horarum est tibi qui variis locis laboras. Horas inscribe, in loco subscribi iube et PDF communica. 9,99 € semel, sine subnotatione.",
+    "h1": "Scheda horarum tua, statim subscripta",
+    "lead": "Horas tuas inscribe, in telephono subscribi iube et schedam perfectam ut PDF mitte. Tibi qui variis locis laboras.",
+    "kurz": [
+      "9,99 € semel, sine subnotatione",
+      "Prima scheda horarum gratuita est",
+      "Data in telephono tuo, nulla ratio"
+    ],
+    "bilder": {
+      "start": "Pagina prima cum horis huius hebdomadis",
+      "zettel": "Scheda horarum cum diebus et summa hebdomadis",
+      "unterschrift": "Subscriptio digito facta",
+      "vorschau": "Prospectus PDF perfecti"
+    },
+    "bilderHinweis": "Imagines ex applicatione. Omnia nomina et horae ficta sunt.",
+    "wegTitel": "Quomodo fiat",
+    "weg": [
+      [
+        "Inscribere",
+        "Initium, finis et pausa sufficiunt. Dies aequales simul comples, et applicatio horas addit, etiam in stationibus nocturnis. “Hebdomadem inspicere” tibi ostendit quid ante subscriptionem desit."
+      ],
+      [
+        "Subscribi iubere",
+        "Tu et locus operis digito in telephono subscribitis. Deinde scheda clausa est."
+      ],
+      [
+        "Mittere",
+        "Mitte PDF per epistulam electronicam aut WhatsApp aut imprime id. Exemplar tuum in archivo manet."
+      ]
+    ],
+    "kannTitel": "Quid HourNote possit",
+    "kann": [
+      [
+        "orte",
+        "Plures loci operis",
+        "Omnem locum semel inscribe et semper iterum eo utere. Hebdomas cum pluribus locis in unam schedam communem aut in plures it."
+      ],
+      [
+        "felder",
+        "Ad omnia genera negotii",
+        "Cura aegrorum, aedificatio, technica, purgatio, custodia et plura: tantum campos excita quibus eges, exempli gratia mandatum, materiam aut tempus itineris."
+      ],
+      [
+        "zwei",
+        "Duo exemplaria",
+        "Societas tua omnia indicia accipit. Locus operis schedam sine via facta, numero operarii, signo vehiculi, impensis et photographematis accipit."
+      ],
+      [
+        "belege",
+        "Impensae et photographemata",
+        "Impensae cum photographemate apochae et photographemata operis facti in PDF ad societatem tuam insunt."
+      ],
+      [
+        "team",
+        "Scheda manus",
+        "Una scheda pluribus hominibus eodem loco, exempli gratia in aedificatione."
+      ],
+      [
+        "ueber",
+        "Horae additiciae et additamenta",
+        "Horas contractus et additamenta ex contractu tuo inscribe. Applicatio tum horas additicias et horas cum additamento computat."
+      ],
+      [
+        "monat",
+        "Mensis et annus",
+        "Horae contractus, horae additiciae, horae nocturnae, dominicae et dierum festorum cum descriptione. Sic facile cum ratione mercedis comparantur."
+      ],
+      [
+        "glocke",
+        "Admonitiones",
+        "Si vis, telephonum tuum te de proxima statione, de horis et subscriptionibus quae desunt et de terminis tradendi admonet."
+      ],
+      [
+        "papier",
+        "Etiam in charta",
+        "Schedam vacuam imprime et manu comple. Schedam chartaceam completam ut photographema custodire potes."
+      ]
+    ],
+    "planTitel": "Destinare, metiri, conspicere",
+    "plan": [
+      [
+        "zeit",
+        "Temporis mensura",
+        "Initium, pausa et finis uno tactu. Mensura currens pergit, etiam cum applicationem claudis."
+      ],
+      [
+        "plan",
+        "Ordo",
+        "Propria genera stationum cum colore et nota brevi. Dies et totas hebdomades cum prospectu describis, et ordo novas schedas ante complet. Hebdomadem solitam ut formam servare et postea iterum inscribere potes."
+      ],
+      [
+        "urlaub",
+        "Feriae et vacatio",
+        "Ius feriarum tuum, dies translati et reliqui uno loco. Praeterea vacatio pro horis additiciis et propria genera absentiae."
+      ],
+      [
+        "kalender",
+        "In calendario",
+        "Si vis, stationes tuae etiam in calendario telephoni tui apparent. Si stationem mutas, etiam eventus mutatur."
+      ],
+      [
+        "widget",
+        "In quadro primo",
+        "Fenestella proximam stationem, horas huius hebdomadis et quantum ad horas contractus desit ostendit."
+      ],
+      [
+        "versand",
+        "Celeriter missum",
+        "Destinatarius, res et textus servati sunt. PDF et destinatarium iterum vides et omnem missionem ipse confirmas."
+      ]
+    ],
+    "datenTitel": "Data tua in telephono tuo manent",
+    "datenText": "Nulla ratio, nullum servitorium nostrum, nulla praeconia et nulla vestigatio. Data tua videre non possumus. Telephonum tantum id relinquit quod ipse communicas, imprimis aut servas.",
+    "datenLink": "Declarationem de datis tuendis legere",
+    "preisTitel": "9,99 € semel, sine subnotatione",
+    "frei": "Gratuitum",
+    "freiPunkte": [
+      "Prima scheda horarum tua, cum subscriptionibus et PDF",
+      "Una scheda vacua ad imprimendum",
+      "Ordo stationum, conspectus et exemplar subsidiarium",
+      "Inscripta tua videre, mutare, communicare et delere"
+    ],
+    "voll": "Editio plena",
+    "preis": "9,99 €",
+    "einmalig": "semel",
+    "vollPunkte": [
+      "Quotlibet schedae horarum",
+      "Quotlibet loci operis in hebdomadem",
+      "Quotlibet schedae vacuae ad imprimendum",
+      "Una solutio, nulla subnotatio"
+    ],
+    "preisFuss": "Pretium in Germania. In aliis civitatibus aliud esse potest. Pretium accuratum taberna tibi ante emptionem ostendit.",
+    "mehr": "Quaestiones frequentes et contactus"
+  },
+  "support": {
+    "titel": "Auxilium de HourNote",
+    "beschreibung": "Auxilium de HourNote: quaestiones frequentes de emptione, usu et exemplari subsidiario, et contactus.",
+    "h1": "Auxilium",
+    "lead": "Hic responsa ad quaestiones frequentes invenis. Si tua deest, scribe nobis.",
+    "rolle": "Conditor · Sanus Consult",
+    "motivation": "Ipse expertus scio quam molestum sit a schedis chartaceis societatis pendere. Interdum nullae erant, interdum primum quaerendae erant. Ideo vitia ex usu meo novi. Haec causa est cur HourNote creaverim.",
+    "email": "Cursus electronicus",
+    "telefon": "Telephonum",
+    "land": "Germania",
+    "hinweis": "In erroribus nos adiuvant exemplar instrumenti, versio systematis operandi et brevis descriptio quando error accidat. Quaeso noli nobis schedas horarum completas mittere.",
+    "faqTitel": "Quaestiones frequentes",
+    "faq": [
+      [
+        "Emptio et pretium",
+        [
+          [
+            "Quanti constat HourNote?",
+            "HourNote 9,99 € semel constat. Semel solvis et deinde editione plena sine aliis sumptibus uteris. Subnotatio non est. Primum applicationem gratis temptare potes. Pretium in Germania valet. In aliis civitatibus aliud esse potest, et taberna id tibi ante emptionem ostendit."
+          ],
+          [
+            "Quid gratuitum est?",
+            "Applicatio ipsa, prima scheda horarum tua et una scheda vacua ad imprimendum. Prima scheda ad unam hebdomadem in uno loco operis valet, cum subscriptionibus et PDF."
+          ],
+          [
+            "Quibus sine emptione uti pergere possum?",
+            "Omnia quae inscripsisti semper videre, mutare, communicare, servare et delere potes. Ordo stationum quoque, feriae, statistica, admonitiones, calendarium et fenestella gratuita manent. Editione plena eges ad quamque aliam schedam horarum, etiam ad alterum locum operis eadem hebdomade, et ad alias schedas vacuas ad imprimendum."
+          ],
+          [
+            "Novum telephonum habeo. Debeone iterum emere?",
+            "Non debes, si eadem ratione in eadem taberna uteris. Aperi “Optiones” › “Editio plena” et “Emptionem restituere” tange. Inter Apple et Google emptiones transferri non possunt."
+          ],
+          [
+            "Quomodo pecuniam meam recipio?",
+            "Emptionem taberna curat. Ideo quaeso restitutionem pecuniae ab Apple apud reportaproblem.apple.com aut in ratione tua Google Play pete. Si hoc non succedit, scribe nobis."
+          ]
+        ]
+      ],
+      [
+        "Schedae horarum et subscriptio",
+        [
+          [
+            "Quomodo locus operis subscribit?",
+            "Telephonum tuum paulisper trade. Homo nomen suum inscribit et digito subscribit. Si locus operis tuus tantum in charta subscribit, schedam imprime et postea per “In charta subscripta” in archivum pone."
+          ],
+          [
+            "Accipitne societas mea subscriptionem in telephono?",
+            "Hoc societas tua decernit, ideo optime ante primam stationem interroga. Si subscriptionem in charta postulat, omnem schedam imprimere potes."
+          ],
+          [
+            "Possumne schedam subscriptam adhuc mutare?",
+            "Ita, per “Mutare”. Versio subscripta servatur. Novam incipis, quam utraque pars iterum subscribere debet. Sic subscriptio semper horis in scheda congruit."
+          ],
+          [
+            "Quomodo applicatio stationes nocturnas et pausas computat?",
+            "Si finis ante initium est, statio mediam noctem transit. Ad diem numeratur quo incepit. Pausas ut tempus aut cum horis inscribis, et deducuntur."
+          ],
+          [
+            "Computatne applicatio horas additicias et additamenta?",
+            "Ita, cum numeris quos ipse ex contractu tuo aut pacto collectivo inscribis. Applicatio nullos numeros proponit nec inspicit. Horas computat, non pecuniam. Nihil horum in PDF apparet; conspectus tantum tibi est."
+          ],
+          [
+            "Possumne schedam chartaceam photographare?",
+            "Ita. Photographema apud rectam hebdomadem et locum operis ponis. Applicatio id non legit. Horas ipse inscribe, ut summa et conspectus mensis recti sint."
+          ],
+          [
+            "Quomodo schedas per epistulam electronicam mitto?",
+            "Sub “Hebdomas” › “Per epistulam electronicam mittere”. Schedas et destinatarium elige, et antequam mittas vides quid ad quem eat. Deinde programma epistularum tuum aperitur; epistulam ipse mittis. Destinatarios sub “Optiones” › “Contactus” servas."
+          ],
+          [
+            "Debeone omni hebdomade omnia iterum inscribere?",
+            "Non debes. Applicatio solitos locos operis, stationes et pausas tuas proponit. Nihil inscribitur antequam propositum tangis. Quibus saepe uteris, stella sub “Contactus” nota, et in omni electione prima erunt."
+          ],
+          [
+            "Quibus operibus applicatio est?",
+            "Omnibus qui variis locis horas suas confirmari iubere debent. Genus negotii tui in “Optiones” elige, et campi apti excitabuntur. Quemque campum etiam singillatim mutare potes."
+          ],
+          [
+            "Possumne hebdomadem solitam servare?",
+            "Ita. Schedam horarum aperi et “Ut hebdomadem exemplarem servare” tange. Tantum horae, pausae et loci operis transferuntur, numquam subscriptiones aut apochae. Sub “Ordo” › “Hebdomades exemplares” hebdomadem iterum inscribis. Horae tum demum pro operatis habentur cum eas inspexisti."
+          ],
+          [
+            "Quomodo animadverto num aliquid in scheda desit?",
+            "Tange “Hebdomadem inspicere” in scheda. Indicia quae desunt, tempora quae inter se tegunt et discrepantias ab ordine ostendit. Quid societas tua postulet sub “Optiones” › “Contactus” apud conductorem inscribis."
+          ]
+        ]
+      ],
+      [
+        "Ordo stationum et temporis mensura",
+        [
+          [
+            "Quomodo ordo stationum se habet?",
+            "Aperi “Ordo” in pagina prima et stationes tuas inscribe. Per “Dies describere” dies, hebdomades aut totam seriem transfers, si vis pluries. Applicatio ex ordine novas schedas ante complet. Si dies aliter fuit, simpliciter eum muta."
+          ],
+          [
+            "Potestne applicatio tempus operis metiri dum laboro?",
+            "Ita, per “Tempus notare” in pagina prima. Tange in initio, in pausis et in fine. Tempus currere pergit, etiam si applicationem claudis aut telephonum iterum incipis. In fine omnia inspicis et in schedam accipis."
+          ],
+          [
+            "Quomodo ferias meas observo?",
+            "Aperi “Feriae et vacatio” in “Ordo” et ius tuum inscribe. Applicatio computat quid restet. Ius in contractu tuo invenis; applicatio id non proponit."
+          ],
+          [
+            "Quis videt cum dies morbi inscribo?",
+            "Tu solus. Indicium voluntarium est nec in PDF nec in fenestella nec in calendario apparet."
+          ],
+          [
+            "Quomodo stationes meae in calendarium telephoni veniunt?",
+            "Excita hoc sub “Optiones” › “Calendarium telephoni tui” et calendarium elige. Si stationem in applicatione mutas, etiam eventus mutatur. Mutationes in calendario factae in applicationem non redeunt. Si calendarium tuum cum ratione coniunctum est, exempli gratia apud Apple aut Google, stationes etiam illuc veniunt."
+          ],
+          [
+            "Estne fenestella?",
+            "Ita, ad iPhone et Android. Digitum in quadro primo tene et HourNote inter fenestellas elige. Proximam stationem tuam et horas hebdomadis ostendit. Hoc etiam videre potest qui quadrum primum tuum aspicit. Locus operis in fenestella tantum videtur si hoc excitas."
+          ],
+          [
+            "Possumne horas meas ut tabulam accipere?",
+            "Ita. Aperi “Statistica” et “Ut tabulam communicare” tange. Tabula in programmatis velut Excel et Numbers aperiri potest et omnem stationem continet."
+          ]
+        ]
+      ],
+      [
+        "Data et exemplar subsidiarium",
+        [
+          [
+            "Manentne data mea in telephono?",
+            "Ita. Inscripta tua in telephono tuo sunt nec ad nos mittuntur. Nulla ratio et nullum servitorium nostrum est, ideo ea videre non possumus. Tantum quod ipse communicas, imprimis aut servas traditur. Si telephonum tuum exemplari subsidiario instrumenti apud Apple aut Google utitur, inscripta tua in eo inesse possunt."
+          ],
+          [
+            "Possumne applicationem claudere?",
+            "Ita. Excita in “Optiones” Face ID, Touch ID, vestigium digiti aut codicem instrumenti. Applicatio tum id postulat cum aperitur et post pausam."
+          ],
+          [
+            "Quomodo schedas meas tuto servo?",
+            "Tange “Exemplar subsidiarium facere” in “Optiones” et documentum in loco cui confidis custodi. Documentum cryptatum non est et etiam subscriptiones et photographemata continet. Tantum protegitur si tesseram constituis cum servas."
+          ],
+          [
+            "Quomodo in novum telephonum migro?",
+            "In instrumento vetere data tua serva, documentum in novum transfer et ibi “Exemplar subsidiarium restituere” in “Optiones” tange. Si editionem plenam habes, primum ibi emptionem tuam restitue. Aliter tantum scheda gratuita redit."
+          ],
+          [
+            "Quid fit si applicationem deleo?",
+            "Inscripta tua tum etiam ex instrumento delentur. Antea exemplar subsidiarium fac."
+          ]
+        ]
+      ],
+      [
+        "Instrumenta et linguae",
+        [
+          [
+            "In quibus instrumentis HourNote currit?",
+            "iPhone et iPad cum versione 16 systematis operandi aut recentiore et instrumenta Android cum Android 8 aut recentiore."
+          ],
+          [
+            "Possumne litteras maiores facere?",
+            "Ita, in optionibus instrumenti tui sub quadro aut accessibilitate. Applicatio hanc magnitudinem sequitur."
+          ],
+          [
+            "Nullas admonitiones accipio. Cur?",
+            "Excita eas sub “Optiones” › “Admonitiones” et nuntios applicationis in optionibus instrumenti tui permitte. Modus parcendi pilae electricae eas morari potest."
+          ],
+          [
+            "Quibus linguis HourNote praesto est?",
+            "In 98 linguis, eisdem quibus haec pagina interretialis. Linguam PDF sine respectu linguae applicationis eligis."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Quibus operibus applicatio est?",
+      "Omnibus qui variis locis horas suas confirmari iubere debent. Genus negotii tui in “Optiones” elige, et campi apti excitabuntur. Quemque campum etiam singillatim mutare potes."
+    ],
+    "krank": [
+      "Quis videt cum dies morbi inscribo?",
+      "Tu solus. Indicium voluntarium est nec in PDF nec in fenestella nec in calendario apparet."
+    ],
+    "widgetOrt": "Locus operis in fenestella tantum videtur si hoc excitas."
+  },
+  "datenschutz": {
+    "titel": "Declaratio de datis tuendis HourNote",
+    "beschreibung": "Declaratio de datis tuendis applicationis HourNote et huius paginae interretialis.",
+    "h1": "De datis tuendis",
+    "lead": "Ad applicationem HourNote et ad hanc paginam interretialem pertinet."
+  },
+  "impressum": {
+    "titel": "Indicia editoris HourNote",
+    "beschreibung": "Indicia editoris applicationis HourNote et huius paginae interretialis.",
+    "h1": "Indicia editoris",
+    "lead": "Ad applicationem HourNote et ad hanc paginam interretialem pertinet."
+  },
+  "agb": {
+    "titel": "HourNote: Condiciones generales",
+    "beschreibung": "HourNote: Usus gratuitus et editio plena, Emptio et solutio, Institutio de recessu, Forma recessus exemplaris.",
+    "h1": "Condiciones generales"
+  },
+  "webDatenschutz": {
+    "titel": "Haec pagina interretialis",
+    "absaetze": [
+      "Pagina interretialis apud GitHub Pages est, ministerium a GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA praebitum. Cum paginam aperis, GitHub in commentariis servitorii sui indicia technice necessaria tractat, inter quae inscriptionem IP tuam, tempus, paginam apertam, navigatrum et systema operandi.",
+      "Hoc necessarium est ut pagina interretialis praesto et tuta sit. Fundamentum iuris est commodum nostrum legitimum in hac re (art. 6 al. 1 lit. f GDPR). In nostra potestate non est quam ampli hi commentarii sint et quam diu serventur. Data in Civitates Foederatas Americae transmitti possunt. Plura de hoc in declaratione de datis tuendis GitHub (docs.github.com/site-policy) scripta sunt.",
+      "Pagina interretialis nulla crustula ponit, visitationes non metitur nec typos, imagines aut scripta programmatum ab aliis praebitoribus onerat. Tum demum cum nexum ad alienam paginam tangis, regulae illius valent."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Nexus",
+    "absaetze": [
+      "Haec pagina interretialis nexus ad paginas aliorum praebitorum continet. De contento earum ipsi responsabiles sunt. Cum nexus positi sunt, nulla signa legis violatae erant. Si de aliqua cognoscimus, nexum removemus."
+    ]
+  },
+  "fehlt": {
+    "titel": "Pagina non inventa",
+    "text": "Haec pagina non exstat aut iam non exstat.",
+    "link": "Ad paginam primam"
+  },
+  "storeApple": "HourNote ex App Store accipere",
+  "storeGoogle": "HourNote ex Google Play accipere"
+}

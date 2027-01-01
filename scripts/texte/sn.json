@@ -1,0 +1,366 @@
+{
+  "name": "chiShona",
+  "ort": "sn_ZW",
+  "untertitel": "Mapepa emaawa, anosainwa ipapo ipapo",
+  "zumInhalt": "Pfuurirai kune zviri mukati",
+  "sprache": "Mutauro",
+  "menue": "Mapeji",
+  "nav": {
+    "start": "Kumba",
+    "support": "Rubatsiro",
+    "datenschutz": "Zvakavanzika",
+    "impressum": "Chiziviso chepamutemo",
+    "agb": "Mitemo nezvimiso"
+  },
+  "start": {
+    "titel": "HourNote: zadza, saina uye tumira pepa remaawa sePDF",
+    "beschreibung": "HourNote iapp yemapepa emaawa yevanhu vanoshanda panzvimbo dzinochinja. Nyorai maawa, aitei kuti asainwe ipapo mogovera PDF. 9,99 € kamwe chete, hapana kubhadhara pamwedzi.",
+    "h1": "Pepa renyu remaawa, rasainwa ipapo ipapo",
+    "lead": "Nyorai maawa, aitei kuti asainwe pafoni motumira pepa rapera sePDF. Yevanhu vanoshanda panzvimbo dzinochinja.",
+    "kurz": [
+      "9,99 € kamwe chete, hapana kubhadhara pamwedzi",
+      "Pepa remaawa rekutanga nderemahara",
+      "Data riri pafoni yenyu, hapana akaunti"
+    ],
+    "bilder": {
+      "start": "Peji rekutanga rine maawa evhiki rino",
+      "zettel": "Pepa remaawa rine mazuva nezvose zvevhiki",
+      "unterschrift": "Siginecha nemunwe",
+      "vorschau": "Kuona PDF yapera isati yatumirwa"
+    },
+    "bilderHinweis": "Mifananidzo inobva muapp. Mazita ose nemaawa ose ndezvekufungidzira.",
+    "wegTitel": "Mashandiro ayo",
+    "weg": [
+      [
+        "Nyora",
+        "Kutanga, kupera nezororo zvakakwana. Zadzai mazuva akafanana panguva imwe, app inobatanidza maawa, neemashifiti ehusiku. “Tarisa vhiki” inokuratidzai zvisipo musati masaina."
+      ],
+      [
+        "Ita kuti zvisainwe",
+        "Imi nenzvimbo yenyu yebasa munosaina nemunwe pafoni. Mushure mazvo pepa rinokiyiwa."
+      ],
+      [
+        "Tumira",
+        "Tumirai PDF neimeiri kana WhatsApp, kana kuidhinda. Kopi yenyu inosara pane zvakachengetwa."
+      ]
+    ],
+    "kannTitel": "Zvinogoneka neHourNote",
+    "kann": [
+      [
+        "orte",
+        "Nzvimbo dzebasa dzakawanda",
+        "Nyorai imwe neimwe kamwe chete, moishandisa nguva dzose. Vhiki rine nzvimbo dzakawanda rinokwana papepa rimwe kana pamapepa akasiyana."
+      ],
+      [
+        "felder",
+        "Yemarudzi ose ebasa",
+        "Kuchengeta varwere, kuvaka, mabasa emaoko, kuchenesa, kuchengetedza nezvimwe: batidzai chete nzvimbo dzamunoda, semuenzaniso basa rakapihwa, zvinhu zvakashandiswa kana nguva yerwendo."
+      ],
+      [
+        "zwei",
+        "Makopi maviri",
+        "Kambani inowana zvizere zvose. Nzvimbo yebasa inowana pepa risina rwendo, nhamba yemushandi, nhamba yemotokari, mari yakashandiswa nemifananidzo."
+      ],
+      [
+        "belege",
+        "Mari yakashandiswa nemifananidzo",
+        "Mari yakashandiswa nemufananidzo werisiti nemifananidzo yebasa rapera zvinoiswa muPDF yekambani yenyu."
+      ],
+      [
+        "team",
+        "Pepa rechikwata",
+        "Pepa rimwe revanhu vakawanda panzvimbo imwe chete, semuenzaniso panovakwa."
+      ],
+      [
+        "ueber",
+        "Maawa ekuwedzera nemari dzekuwedzera",
+        "Nyorai maawa anotarisirwa nemari dzekuwedzera kubva mukondirakiti yenyu. App inobva yaverenga maawa ekuwedzera nemaawa ane mari yekuwedzera."
+      ],
+      [
+        "monat",
+        "Mwedzi negore",
+        "Maawa anotarisirwa, maawa ekuwedzera nemaawa ehusiku, eSvondo neemazororo eruzhinji nemachati. Saizvozvo anoenzaniswa nepepa remuhoro zviri nyore."
+      ],
+      [
+        "glocke",
+        "Zviyeuchidzo",
+        "Kana muchida, foni yenyu inokuyeuchidzai nezveshifiti inotevera, maawa nemasiginecha zvisipo uye nezuva rekupedzisira rekutumira."
+      ],
+      [
+        "papier",
+        "Nepabepawo",
+        "Dhindai pepa risina chinhu morizadza neruoko. Pepa rakazadzwa munogona kurichengeta semufananidzo."
+      ]
+    ],
+    "planTitel": "Kuronga, kunyora, kuona zvose",
+    "plan": [
+      [
+        "zeit",
+        "Kuverenga nguva",
+        "Kutanga, mazororo nekupera nekubata kamwe chete. Kuverenga kuri kufamba kunoramba kuriko kunyange mukavhara app."
+      ],
+      [
+        "plan",
+        "Hurongwa",
+        "Mashifiti enyu ane mavara nepfupiso. Munokopa mazuva nemavhiki ose muchitanga maona, uye hurongwa hunozadza mapepa matsva. Chengetai vhiki renguva dzose setembureti morishandisa zvakare gare gare."
+      ],
+      [
+        "urlaub",
+        "Zororo",
+        "Zororo ramunofanira kupiwa, mazuva akasara egore rapfuura nemazuva asara panzvimbo imwe. Pamwe nezororo panzvimbo yemaawa nemarudzi enyu mega ekusavapo."
+      ],
+      [
+        "kalender",
+        "Mukarenda",
+        "Kana muchida, mashifiti enyu anobudawo mukarenda yefoni yenyu. Mukachinja shifiti, chakanyorwa mukarenda chinochinjawo."
+      ],
+      [
+        "widget",
+        "Pachiso chekutanga",
+        "Wijeti inoratidza shifiti yenyu inotevera, maawa evhiki rino uye zvasara kuti musvike pamaawa anotarisirwa."
+      ],
+      [
+        "versand",
+        "Kutumira nekukurumidza",
+        "Wekutumira, musoro nemashoko zvakachengetwa. Munotarisa PDF newekutumira zvakare mosimbisa kutumira kumwe nekumwe mega."
+      ]
+    ],
+    "datenTitel": "Data renyu riri pafoni yenyu",
+    "datenText": "Hapana akaunti, hatina sevha, hapana zvishambadziro kana kutevedzerwa. Hatigoni kuona zvamunonyora. Zvinobuda pafoni chete ndezvamunogovera, zvamunodhinda kana zvamunochengetedza mega.",
+    "datenLink": "Verengai mutemo wezvakavanzika",
+    "preisTitel": "9,99 € kamwe chete, hapana kubhadhara pamwedzi",
+    "frei": "Zvemahara",
+    "freiPunkte": [
+      "Pepa renyu rekutanga remaawa, rine masiginecha nePDF",
+      "Pepa rimwe risina chinhu rekudhinda",
+      "Hurongwa hwemashifiti, nhamba nekopi yekuchengetedza",
+      "Kuona, kuchinja, kugovera nekudzima zvamakanyora"
+    ],
+    "voll": "Vhezheni yakazara",
+    "preis": "9,99 €",
+    "einmalig": "kamwe chete",
+    "vollPunkte": [
+      "Mapepa emaawa chero akawanda sei",
+      "Nzvimbo dzebasa chero dzakawanda sei pavhiki",
+      "Mapepa asina chinhu chero akawanda sei ekudhinda",
+      "Kubhadhara kamwe chete, hapana kubhadhara pamwedzi"
+    ],
+    "preisFuss": "Mutengo wekuGermany. Mune dzimwe nyika unogona kusiyana. Chitoro chinokuratidzai mutengo chaiwo musati matenga.",
+    "mehr": "Mibvunzo inowanzobvunzwa nekutitaurira"
+  },
+  "support": {
+    "titel": "Rubatsiro rweHourNote",
+    "beschreibung": "Rubatsiro rweHourNote: mibvunzo inowanzobvunzwa pamusoro pekutenga, mashandisirwo nekopi yekuchengetedza, pamwe nekwamungatitaurira.",
+    "h1": "Rubatsiro",
+    "lead": "Pano munowana mhinduro dzemibvunzo inowanzobvunzwa. Kana wenyu usipo, tinyorerei.",
+    "rolle": "Muvambi · Sanus Consult",
+    "motivation": "Ndinoziva pachangu kuti zvinogumbura sei kuvimba nemapepa anopiwa nemakambani. Dzimwe nguva mapepa aisavapo, dzimwe nguva ndaitofanira kutanga ndanoatsvaga. Saka zvinonetsa izvi ndinozvinzwisisa kubva pane zvandakasangana nazvo. Ndicho chikonzero nei ndakafunga kugadzira HourNote.",
+    "email": "Imeiri",
+    "telefon": "Foni",
+    "land": "Germany",
+    "hinweis": "Kana paine dambudziko, zvinotibatsira kuziva mhando yemudziyo, vhezheni yesisitimu uye tsananguro pfupi yekuti rinobuda riini. Ndapota musatitumira mapepa emaawa akazadzwa.",
+    "faqTitel": "Mibvunzo inowanzobvunzwa",
+    "faq": [
+      [
+        "Kutenga nemutengo",
+        [
+          [
+            "HourNote inoita marii?",
+            "HourNote inoita 9,99 € kamwe chete. Munobhadhara kamwe moshandisa vhezheni yakazara pasina imwe mari. Hapana kubhadhara pamwedzi. Musati mabhadhara munogona kuedza app pemahara. Mutengo uyu ndewekuGermany. Mune dzimwe nyika unogona kusiyana, uye chitoro chinokuratidzai iwo musati matenga."
+          ],
+          [
+            "Chii chiri pemahara?",
+            "Kudhawunirodha, pepa renyu remaawa rekutanga nepepa rimwe risina chinhu rekudhinda. Pepa remaawa rekutanga rinobata vhiki rimwe panzvimbo yebasa imwe chete, rine masiginecha nePDF."
+          ],
+          [
+            "Chii chandinogona kuramba ndichishandisa ndisina kutenga?",
+            "Munogona nguva dzose kuona, kuchinja, kugovera, kuchengetedza nekudzima zvose zvamakanyora. Hurongwa hwemashifiti, zororo, nhamba, zviyeuchidzo, karenda newijeti zvinorambawo zviri zvemahara. Munoda vhezheni yakazara pepa remaawa rimwe nerimwe rinotevera, kusanganisira nzvimbo yebasa yechipiri muvhiki rimwe, uye pamamwe mapepa emaawa asina chinhu ekudhinda."
+          ],
+          [
+            "Ndine foni itsva. Ndinofanira kutenga zvakare here?",
+            "Kwete, chero muchishandisa akaunti imwe chete muchitoro chimwe chete. Vhurai “Marongero” › “Vhezheni yakazara” mobata “Dzosai zvakatengwa”. Zvakatengwa hazvigoni kufambiswa pakati peApple neGoogle."
+          ],
+          [
+            "Ndinodzorerwa sei mari yangu?",
+            "Chitoro ndicho chinobata kutenga, saka ndapota kumbirai kudzorerwa mari kuApple pareportaproblem.apple.com kana muakaunti yenyu yeGoogle Play. Kana izvi zvikasashanda, tinyorerei."
+          ]
+        ]
+      ],
+      [
+        "Mapepa emaawa nesiginecha",
+        [
+          [
+            "Nzvimbo yebasa inosaina sei?",
+            "Ipai munhu wacho foni yenyu kwekanguva. Iye anonyora zita rake osaina nemunwe. Kana nzvimbo yenyu yebasa ichingosaina pabepa chete, dhindai pepa remaawa mozoriisa pane zvakachengetwa ne“Rasainwa papepa”."
+          ],
+          [
+            "Kambani yangu ichabvuma siginecha yepafoni here?",
+            "Kambani yenyu ndiyo inosarudza, saka zviri nani kubvunza musati maenda kubasa rekutanga. Kana ichida siginecha yepabepa, munogona kudhinda mapepa emaawa ose."
+          ],
+          [
+            "Ndichiri kugona kuchinja pepa remaawa rakasainwa here?",
+            "Hongu, ne“Chinja”. Vhezheni yakasainwa inochengetwa. Munotanga itsva, inofanira kusainwa zvakare nemativi ose ari maviri. Saizvozvo siginecha inogara ichienderana nemaawa ari papepa."
+          ],
+          [
+            "App inobata sei mashifiti ehusiku nemazororo?",
+            "Kana kupera kuri kusati kwatanga, shifiti inopfuura pakati peusiku. Inoverengwa pazuva rayakatanga. Mazororo munoanyora senguva yaatora kana nenguva dzawo, uye anobviswa."
+          ],
+          [
+            "App inoverenga maawa ekuwedzera nemari dzekuwedzera here?",
+            "Hongu, nenhamba dzamunonyora mega kubva mukondirakiti yenyu kana muchibvumirano chevashandi vose. App haikurudziri kana kutarisa nhamba idzi. Inoverenga maawa, kwete mari. Hapana chazvo chinobuda muPDF; pfupiso ndeyenyu chete."
+          ],
+          [
+            "Ndinogona kutora mufananidzo wepepa remaawa rebepa here?",
+            "Hongu. Munoisa mufananidzo pasi pevhiki nenzvimbo yebasa zvakarurama. App haiuverengi. Nyorai maawa mega kuti zvose pamwe nepfupiso yemwedzi zvive zvakarurama."
+          ],
+          [
+            "Ndinotumira sei mapepa emaawa neimeiri?",
+            "Pana “Vhiki” › “Tumira neemail”. Sarudzai mapepa emaawa newekutumira, uye musati matumira munoona chinoenda kunaani. App yenyu yeimeiri inobva yavhurika; imeiri munoitumira mega. Chengetai vekutumira pana “Marongero” › “Vanhu”."
+          ],
+          [
+            "Ndinofanira kunyora zvose zvakare vhiki roga roga here?",
+            "Kwete. App inokurudzira nzvimbo dzebasa, mashifiti nemazororo enguva dzose. Hapana chinonyorwa kusvika mabata zano racho. Makai zvamunowanzoshandisa nenyeredzi pana “Vanhu”, zvinobva zvatanga kuonekwa pane zvose zvamunosarudza."
+          ],
+          [
+            "App yakagadzirirwa mabasa api?",
+            "Yakagadzirirwa munhu wese anoda kuti maawa ake asimbiswe panzvimbo dzinochinja. Sarudzai rudzi rwebasa renyu pana “Marongero”, panobva pabatidzwa nzvimbo dzakakodzera. Munogona kuchinja imwe neimwe."
+          ],
+          [
+            "Ndinogona kuchengeta vhiki renguva dzose here?",
+            "Hongu. Vhurai pepa remaawa mobata “Chengeta sevhiki yemuenzaniso”. Panokopwa nguva, mazororo nenzvimbo dzebasa chete, kwete masiginecha kana marisiti. Pana “Hurongwa” › “Mavhiki emuenzaniso” munoisa vhiki racho zvakare. Nguva dzinoverengwa sedzakashandwa chete kana madzitarisa."
+          ],
+          [
+            "Ndinoona sei kana pane chisipo papepa remaawa?",
+            "Batai “Tarisa vhiki” papepa remaawa. Inoratidza zvizere zvisipo, nguva dzinopindirana nemisiyano kubva pahurongwa. Zvinodiwa nekambani yenyu munozvinyora pana “Marongero” › “Vanhu” pamushandirwi."
+          ]
+        ]
+      ],
+      [
+        "Hurongwa hwemashifiti nekuverenga nguva",
+        [
+          [
+            "Hurongwa hwemashifiti hunoshanda sei?",
+            "Vhurai “Hurongwa” papeji rekutanga monyora mashifiti enyu. Ne“Kopa mazuva” munokopa mazuva, mavhiki kana hurongwa hwose, kakawanda kana muchida. App inoshandisa hurongwa kuzadza mapepa emaawa matsva. Kana rimwe zuva rakafamba zvakasiyana, ringochinjai."
+          ],
+          [
+            "App inogona kuverenga nguva yangu yebasa ndichishanda here?",
+            "Hongu, ne“Nyora nguva” papeji rekutanga. Batai pakutanga, pamazororo nepakupera. Nguva inoramba ichifamba kunyange mukavhara app kana kudzima nekubatidza foni. Pakupedzisira munotarisa zvose mozvinyora papepa remaawa."
+          ],
+          [
+            "Ndinotevera sei zororo rangu?",
+            "Vhurai “Zororo” mu“Hurongwa” monyora zororo ramunofanira kupiwa. App inoverenga rasara. Munowana huwandu hwacho mukondirakiti yenyu; app haikurudziri nhamba."
+          ],
+          [
+            "Ndiani anozviona kana ndikanyora mazuva ekurwara?",
+            "Imi chete. Chizere ichi chinopiwa nekuda kwenyu uye hachibudi muPDF, muwijeti kana mukarenda."
+          ],
+          [
+            "Mashifiti angu anopinda sei mukarenda yefoni yangu?",
+            "Zvibatidzei pana “Marongero” › “Karenda yefoni yenyu” mosarudza karenda. Mukachinja shifiti muapp, chakanyorwa mukarenda chinochinjawo. Zvakachinjwa mukarenda hazvidzoki muapp. Kana karenda yenyu ichifambiswa neakaunti, semuenzaniso yeApple kana yeGoogle, mashifiti anobudawo ikoko."
+          ],
+          [
+            "Pane wijeti here?",
+            "Hongu, yeiPhone neAndroid. Batai mukabatirira pachiso chekutanga mosarudza HourNote pakati pemawijeti. Inoratidza shifiti yenyu inotevera nemaawa evhiki. Ani naani anotarisa chiso chenyu chekutanga anogona kuonawo izvi. Nzvimbo yebasa inoonekwa muwijeti chete kana mukazvibatidza."
+          ],
+          [
+            "Ndinogona kuwana maawa angu setafura here?",
+            "Hongu. Vhurai “Nhamba” mobata “Goverana setafura”. Tafura inovhurika mumaapp akadai seExcel neNumbers uye ine mashifiti ose."
+          ]
+        ]
+      ],
+      [
+        "Data nekopi yekuchengetedza",
+        [
+          [
+            "Data rangu rinosara pafoni yangu here?",
+            "Hongu. Zvamunonyora zvinochengetwa pafoni yenyu uye hazvitumirwi kwatiri. Hapana akaunti uye hatina sevha, saka hatigoni kuzviona. Zvamunogovera, zvamunodhinda kana zvamunochengetedza mega chete ndizvo zvinobuda. Kana foni yenyu ichishandisa kopi yemudziyo yeApple kana yeGoogle, zvamunonyora zvinogona kunge zviri mairi."
+          ],
+          [
+            "Ndinogona kukiya app here?",
+            "Hongu. Mu“Marongero”, batidzai Face ID, Touch ID, chigunwe kana kodhi yemudziyo wenyu. App inobva yazvikumbira pamunoivhura uye mushure mekanguva."
+          ],
+          [
+            "Ndinochengetedza sei mapepa angu emaawa?",
+            "Batai “Chengetedza kopi yedata” mu“Marongero” mochengeta faira panzvimbo yamunovimba nayo. Faira racho harina kuvharwa uye rinewo masiginecha nemifananidzo. Rinochengetedzwa chete kana mukaisa pasiwedhi pakurichengeta."
+          ],
+          [
+            "Ndinotamira sei kufoni itsva?",
+            "Chengetedzai data renyu pamudziyo wekare, fambisai faira kumudziyo mutsva mobata “Dzosera kopi yekuchengetedza” mu“Marongero” ikoko. Kana mune vhezheni yakazara, tangai madzosa zvamakatenga ikoko. Kana zvisina kudaro panodzoka pepa remaawa remahara chete."
+          ],
+          [
+            "Chii chinoitika ndikadzima app?",
+            "Zvamakanyora zvinodzimwawo pamudziyo. Tangai magadzira kopi yekuchengetedza."
+          ]
+        ]
+      ],
+      [
+        "Midziyo nemitauro",
+        [
+          [
+            "HourNote inoshanda pamidziyo ipi?",
+            "PamaiPhone nemaiPad ane vhezheni 16 yesisitimu kana itsva, uye pamidziyo yeAndroid ine Android 8 kana itsva."
+          ],
+          [
+            "Ndinogona kukudza mabhii here?",
+            "Hongu, mumarongero emudziyo wenyu pachiso kana pakubatsira kushandisa. App inotevera saizi iyoyo."
+          ],
+          [
+            "Handisi kuwana zviyeuchidzo. Sei?",
+            "Zvibatidzei pana “Marongero” › “Zviyeuchidzo” uye bvumirai zviziviso zveapp mumarongero emudziyo wenyu. Kuchengetedza bhatiri kunogona kuzvinonotsa."
+          ],
+          [
+            "HourNote iripo mumitauro ipi?",
+            "Mumitauro 98, mimwe chete neiri pawebhusaiti ino. Mutauro wePDF munousarudza zvakasiyana nemutauro weapp."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "App yakagadzirirwa mabasa api?",
+      "Yakagadzirirwa munhu wese anoda kuti maawa ake asimbiswe panzvimbo dzinochinja. Sarudzai rudzi rwebasa renyu pana “Marongero”, panobva pabatidzwa nzvimbo dzakakodzera. Munogona kuchinja imwe neimwe."
+    ],
+    "krank": [
+      "Ndiani anozviona kana ndikanyora mazuva ekurwara?",
+      "Imi chete. Chizere ichi chinopiwa nekuda kwenyu uye hachibudi muPDF, muwijeti kana mukarenda."
+    ],
+    "widgetOrt": "Nzvimbo yebasa inoonekwa muwijeti chete kana mukazvibatidza."
+  },
+  "datenschutz": {
+    "titel": "Mutemo wezvakavanzika weHourNote",
+    "beschreibung": "Mutemo wezvakavanzika weapp yeHourNote newewebhusaiti ino.",
+    "h1": "Mutemo wezvakavanzika",
+    "lead": "Unoshanda paapp yeHourNote nepawebhusaiti ino."
+  },
+  "impressum": {
+    "titel": "Chiziviso chepamutemo cheHourNote",
+    "beschreibung": "Chiziviso chepamutemo cheapp yeHourNote nechewebhusaiti ino.",
+    "h1": "Chiziviso chepamutemo",
+    "lead": "Chinoshanda paapp yeHourNote nepawebhusaiti ino."
+  },
+  "agb": {
+    "titel": "HourNote: Mitemo nezvimiso",
+    "beschreibung": "HourNote: Kushandisa pemahara nevhezheni yakazara, Kutenga nekubhadhara, Mirayiridzo yekubuda mukondirakiti, Fomu remuenzaniso rekubuda mukondirakiti.",
+    "h1": "Mitemo nezvimiso"
+  },
+  "webDatenschutz": {
+    "titel": "Webhusaiti ino",
+    "absaetze": [
+      "Webhusaiti ino iri kuGitHub Pages, basa reGitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Pamunovhura peji, GitHub inoshandisa mumarogi data rinodiwa nehunyanzvi, kusanganisira kero yenyu yeIP, nguva, peji rakavhurwa, bhurawuza nesisitimu.",
+      "Izvi zvinodiwa kuti webhusaiti ivepo uye ive yakachengeteka. Hwaro hwemutemo chido chedu chiri pamutemo cheizvi (Art. 6 (1) (f) GDPR). Hatina simba pamusoro pehukuru kana nguva yemarogi aya. Data rinogona kuendeswa kuUSA. Zvimwe zviri mumutemo wezvakavanzika weGitHub (docs.github.com/site-policy).",
+      "Webhusaiti ino haiisi macookie, haiverengi vashanyi uye hairodhi mafondi, mifananidzo kana zvinyorwa zvekodhi zvevamwe vapi. Mitemo yerimwe peji inoshanda chete kana mukabata linki inoenda kupeji rekunze."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Malinki",
+    "absaetze": [
+      "Webhusaiti ino ine malinki anoenda kumapeji evamwe vapi. Vapi ivavo ndivo vane mutoro wezviri mukati mawo. Pakaiswa malinki, hapana kutyorwa kwemutemo kwaionekwa. Kana tikaziva nezvazvo, tinobvisa linki yacho."
+    ]
+  },
+  "fehlt": {
+    "titel": "Peji harina kuwanikwa",
+    "text": "Peji iri haripo kana harichisipo.",
+    "link": "Enda kupeji rekutanga"
+  },
+  "storeApple": "Dhawunirodha HourNote paApp Store",
+  "storeGoogle": "Dhawunirodha HourNote paGoogle Play"
+}

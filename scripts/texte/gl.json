@@ -1,0 +1,366 @@
+{
+  "name": "Galego",
+  "ort": "gl_ES",
+  "untertitel": "Follas de horas, asinadas no lugar",
+  "zumInhalt": "Ir ao contido",
+  "sprache": "Idioma",
+  "menue": "Páxinas",
+  "nav": {
+    "start": "Inicio",
+    "support": "Axuda",
+    "datenschutz": "Privacidade",
+    "impressum": "Aviso legal",
+    "agb": "Condicións xerais"
+  },
+  "start": {
+    "titel": "HourNote: cubre, asina e envía a folla de horas como PDF",
+    "beschreibung": "HourNote é a aplicación de follas de horas para quen traballa en lugares distintos. Introduce as horas, fai que as asinen no lugar e comparte o PDF. 9,99 € unha soa vez, sen subscrición.",
+    "h1": "A túa folla de horas, asinada alí mesmo",
+    "lead": "Introduce as horas, fai que as asinen no teléfono e envía a folla rematada como PDF. Para quen traballa en lugares distintos.",
+    "kurz": [
+      "9,99 € unha soa vez, sen subscrición",
+      "A primeira folla de horas é gratuíta",
+      "Datos no teu teléfono, sen conta"
+    ],
+    "bilder": {
+      "start": "Páxina de inicio coas horas desta semana",
+      "zettel": "Folla de horas cos días e a suma semanal",
+      "unterschrift": "Sinatura co dedo",
+      "vorschau": "Vista previa do PDF rematado"
+    },
+    "bilderHinweis": "Imaxes da aplicación. Todos os nomes e horas son inventados.",
+    "wegTitel": "Como funciona",
+    "weg": [
+      [
+        "Introducir",
+        "Abondan o inicio, o fin e a pausa. Cubre de vez os días iguais, e a aplicación suma as horas, tamén nas quendas de noite. «Revisar a semana» móstrache o que falta antes de asinar."
+      ],
+      [
+        "Facer asinar",
+        "Ti e o teu lugar de traballo asinades co dedo no teléfono. Despois a folla queda bloqueada."
+      ],
+      [
+        "Enviar",
+        "Envía o PDF por correo electrónico ou WhatsApp, ou imprímeo. A túa copia queda no arquivo."
+      ]
+    ],
+    "kannTitel": "Que sabe facer HourNote",
+    "kann": [
+      [
+        "orte",
+        "Varios lugares de traballo",
+        "Introduce cada un unha vez e úsao sempre. Unha semana en varios lugares cabe nunha folla común ou en follas separadas."
+      ],
+      [
+        "felder",
+        "Para todos os sectores",
+        "Coidados, construción, técnica, limpeza, seguridade e máis: activa só os campos que necesitas, por exemplo encargo, material ou tempo de viaxe."
+      ],
+      [
+        "zwei",
+        "Dúas copias",
+        "A empresa recibe todos os datos. O lugar de traballo recibe unha folla sen viaxe, número de persoal, matrícula, gastos nin fotos."
+      ],
+      [
+        "belege",
+        "Gastos e fotos",
+        "Os gastos coa foto do recibo e as imaxes do traballo rematado engádense ao PDF para a túa empresa."
+      ],
+      [
+        "team",
+        "Folla de equipo",
+        "Unha folla para varias persoas no mesmo lugar, por exemplo nunha obra."
+      ],
+      [
+        "ueber",
+        "Horas extra e complementos",
+        "Introduce as horas pactadas e os complementos do teu contrato. A aplicación conta entón as horas extra e as horas con complemento."
+      ],
+      [
+        "monat",
+        "Mes e ano",
+        "Horas pactadas, horas extra e horas de noite, domingo e festivo con gráficos. Así é doado comparalas coa nómina."
+      ],
+      [
+        "glocke",
+        "Recordatorios",
+        "Se queres, o teléfono lémbrache a seguinte quenda, as horas e sinaturas que faltan e os prazos de entrega."
+      ],
+      [
+        "papier",
+        "Tamén en papel",
+        "Imprime unha folla en branco e cúbrea á man. Unha folla de papel cuberta podes gardala como foto."
+      ]
+    ],
+    "planTitel": "Planificar, rexistrar, consultar",
+    "plan": [
+      [
+        "zeit",
+        "Rexistro de tempo",
+        "Inicio, pausa e fin cun toque. Un rexistro en marcha consérvase aínda que peches a aplicación."
+      ],
+      [
+        "plan",
+        "Plan de quendas",
+        "Quendas propias con cor e sigla. Copias días e semanas enteiras con vista previa, e o plan enche por adiantado as follas novas. Garda unha semana típica como modelo e vólvea usar máis adiante."
+      ],
+      [
+        "urlaub",
+        "Vacacións e compensación",
+        "O dereito a vacacións, os días arrastrados e os que quedan, xuntos nun sitio. Ademais, o descanso por horas extra e tipos de ausencia propios."
+      ],
+      [
+        "kalender",
+        "No calendario",
+        "Se queres, as quendas aparecen tamén no calendario do teu teléfono. Se cambias unha quenda, cambia tamén o evento."
+      ],
+      [
+        "widget",
+        "Na pantalla de inicio",
+        "O widget mostra a seguinte quenda, as horas desta semana e canto falta para as horas pactadas."
+      ],
+      [
+        "versand",
+        "Enviado nun momento",
+        "O destinatario, o asunto e o texto están gardados. Ves de novo o PDF e o destinatario e confirmas ti cada envío."
+      ]
+    ],
+    "datenTitel": "Os teus datos están no teu teléfono",
+    "datenText": "Sen conta, sen servidor noso, sen publicidade e sen seguimento. Non podemos ver os teus datos. Do teléfono só sae o que compartes, imprimes ou gardas en copia ti mesmo.",
+    "datenLink": "Ler a declaración de privacidade",
+    "preisTitel": "9,99 € unha soa vez, sen subscrición",
+    "frei": "Gratis",
+    "freiPunkte": [
+      "A túa primeira folla de horas, coas sinaturas e o PDF",
+      "Unha folla en branco para imprimir",
+      "Plan de quendas, resumos e copia de seguranza",
+      "Ver, cambiar, compartir e eliminar o que introduciches"
+    ],
+    "voll": "Versión completa",
+    "preis": "9,99 €",
+    "einmalig": "unha soa vez",
+    "vollPunkte": [
+      "Todas as follas de horas que queiras",
+      "Todos os lugares de traballo por semana que queiras",
+      "Todas as follas en branco para imprimir que queiras",
+      "Un só pagamento, sen subscrición"
+    ],
+    "preisFuss": "Prezo en Alemaña. Noutros países pode ser distinto. A tenda móstrache o prezo exacto antes de comprar.",
+    "mehr": "Preguntas frecuentes e contacto"
+  },
+  "support": {
+    "titel": "Axuda para HourNote",
+    "beschreibung": "Axuda para HourNote: preguntas frecuentes sobre a compra, o uso e a copia de seguranza, e datos de contacto.",
+    "h1": "Axuda",
+    "lead": "Aquí están as respostas ás preguntas frecuentes. Se falta a túa, escríbenos.",
+    "rolle": "Fundador · Sanus Consult",
+    "motivation": "Sei por experiencia o desagradable que é depender das follas en papel que dan as empresas. Ás veces non había follas, ás veces tiña que buscalas eu primeiro. Por iso coñezo de primeira man os puntos débiles. Por iso decidín crear HourNote.",
+    "email": "Correo electrónico",
+    "telefon": "Teléfono",
+    "land": "Alemaña",
+    "hinweis": "Se hai un erro, axúdannos o modelo do dispositivo, a versión do sistema operativo e unha breve descrición de cando aparece. Non nos envíes follas de horas cubertas.",
+    "faqTitel": "Preguntas frecuentes",
+    "faq": [
+      [
+        "Compra e prezo",
+        [
+          [
+            "Canto custa HourNote?",
+            "HourNote custa 9,99 € unha soa vez. Pagas unha vez e despois usas a versión completa sen máis custos. Non hai subscrición. Antes podes probar a aplicación gratis. O prezo vale para Alemaña. Noutros países pode ser distinto, e a tenda móstracho antes de comprar."
+          ],
+          [
+            "Que é gratis?",
+            "A descarga, a túa primeira folla de horas e unha folla en branco para imprimir. A primeira folla de horas vale para unha semana nun lugar de traballo, con sinaturas e PDF."
+          ],
+          [
+            "Que podo seguir usando sen comprar?",
+            "Podes ver, cambiar, compartir, gardar en copia e eliminar sempre todo o que introduciches. Tamén seguen sendo gratis o plan de quendas, as vacacións, as estatísticas, os recordatorios, o calendario e o widget. Necesitas a versión completa para cada folla de horas máis, tamén para un segundo lugar de traballo na mesma semana, e para máis follas en branco para imprimir."
+          ],
+          [
+            "Teño un teléfono novo. Teño que pagar outra vez?",
+            "Non, mentres uses a mesma conta na mesma tenda. Abre «Configuración» › «Versión completa» e toca «Restaurar a compra». Unha compra non se pode pasar entre Apple e Google."
+          ],
+          [
+            "Como recupero o meu diñeiro?",
+            "A compra faise a través da tenda. Por iso solicita o reembolso en Apple en reportaproblem.apple.com ou en Google na túa conta de Google Play. Se non funciona, escríbenos."
+          ]
+        ]
+      ],
+      [
+        "Follas de horas e sinatura",
+        [
+          [
+            "Como asina o lugar de traballo?",
+            "Dálle o teléfono un momento. A persoa introduce o seu nome e asina co dedo. Se no teu lugar de traballo só se asina en papel, imprime a folla e pásaa despois ao arquivo con «Asinada en papel»."
+          ],
+          [
+            "A miña empresa acepta unha sinatura no teléfono?",
+            "Iso decídeo a túa empresa. O mellor é preguntar antes do primeiro traballo. Se esixe sinatura en papel, podes imprimir cada folla de horas."
+          ],
+          [
+            "Podo cambiar despois unha folla asinada?",
+            "Si, con «Facer cambios». Consérvase a versión asinada. Empezas unha nova, que ambas as partes teñen que asinar outra vez. Así a sinatura corresponde sempre ás horas que figuran na folla."
+          ],
+          [
+            "Como calcula a aplicación as quendas de noite e as pausas?",
+            "Se o fin é anterior ao inicio, a quenda pasa da medianoite. Conta para o día en que empezou. As pausas introdúcelas como duración ou con horas, e réstanse."
+          ],
+          [
+            "A aplicación calcula as horas extra e os complementos?",
+            "Si, cos valores que introduces ti do teu contrato ou convenio. A aplicación non propón nin comproba ningunha porcentaxe. Conta horas, non cartos. Nada diso aparece no PDF; o resumo é só para ti."
+          ],
+          [
+            "Podo fotografar unha folla en papel?",
+            "Si. Gardas a foto na semana e no lugar de traballo correctos. A aplicación non a le. Introduce as horas ti, para que o total e o resumo mensual sexan correctos."
+          ],
+          [
+            "Como envío as follas de horas por correo?",
+            "En «Semana» › «Enviar por correo». Escolles follas de horas e destinatario e antes de enviar ves que vai a quen. Despois ábrese o teu programa de correo; o correo envíalo ti. Os destinatarios gárdalos en «Configuración» › «Contactos e favoritos»."
+          ],
+          [
+            "Teño que introducir todo de novo cada semana?",
+            "Non. A aplicación proponche os lugares, as quendas e as pausas habituais. Non se anota nada ata que tocas a proposta. Marca cunha estrela en «Contactos e favoritos» o que usas a miúdo e sairá o primeiro en cada selección."
+          ],
+          [
+            "Para que profesións é a aplicación?",
+            "Para quen ten que facer confirmar as súas horas en lugares distintos. Escolle o teu sector en «Configuración» e actívanse os campos axeitados. Podes cambiar cada campo por separado."
+          ],
+          [
+            "Podo gardar unha semana típica?",
+            "Si. Abre unha folla de horas e toca «Gardar como semana modelo». Só se copian horas, pausas e lugares de traballo, nunca sinaturas nin xustificantes. En «Plan de quendas» › «Semanas modelo» volves introducir a semana. As horas só contan como traballadas cando as revisas."
+          ],
+          [
+            "Como vexo se falta algo na folla de horas?",
+            "Toca «Revisar a semana» na folla de horas. Alí están os datos que faltan, as horas que se solapan e as diferenzas co plan. O que pide a túa empresa introdúcelo en «Configuración» › «Contactos e favoritos», no empregador."
+          ]
+        ]
+      ],
+      [
+        "Plan de quendas e rexistro de tempo",
+        [
+          [
+            "Como funciona o plan de quendas?",
+            "Abre «Plan de quendas» na páxina de inicio e introduce as túas quendas. Con «Copiar días» pasas días, semanas ou un patrón enteiro, se queres varias veces. A partir do plan, a aplicación cobre as novas follas de horas. Se un día foi distinto, cámbiao."
+          ],
+          [
+            "Pode a aplicación medir o meu tempo mentres traballo?",
+            "Si, con «Rexistrar tempo» na páxina de inicio. Toca ao empezar, nas pausas e ao rematar. O tempo segue contando mesmo se pechas a aplicación ou reinicias o teléfono. Ao final revisas todo e pásalo á folla de horas."
+          ],
+          [
+            "Como controlo as miñas vacacións?",
+            "No «Plan de quendas», abre «Vacacións e compensación» e introduce o que che corresponde. A aplicación calcula o que queda. O dereito está no teu contrato; a aplicación non propón ningún."
+          ],
+          [
+            "Quen ve se introduzo días de enfermidade?",
+            "Só ti. O dato é voluntario e non aparece nin no PDF, nin no widget, nin no calendario."
+          ],
+          [
+            "Como pasan as miñas quendas ao calendario do teléfono?",
+            "Actívao en «Configuración» › «Calendario do teléfono» e escolle un calendario. Se cambias unha quenda na aplicación, cambia tamén o evento. Os cambios no calendario non volven á aplicación. Se o teu calendario se sincroniza cunha conta, por exemplo de Apple ou Google, as quendas aparecen tamén alí."
+          ],
+          [
+            "Hai un widget?",
+            "Si, para iPhone e Android. Mantén premida a pantalla de inicio e escolle HourNote nos widgets. Mostra a túa próxima quenda e as horas da semana. Tamén o pode ver quen mire a túa pantalla de inicio. O lugar de traballo só se ve no widget se o activas."
+          ],
+          [
+            "Podo obter as miñas horas como táboa?",
+            "Si. Abre «Estatísticas» e toca «Compartir como táboa». A táboa ábrese en programas como Excel e Numbers e contén todas as quendas."
+          ]
+        ]
+      ],
+      [
+        "Datos e copia de seguranza",
+        [
+          [
+            "Os meus datos quedan no teléfono?",
+            "Si. Os teus datos están no teu teléfono e non se nos envían. Non hai conta nin servidor noso, por iso non os podemos ver. Só se entrega o que ti mesmo compartes, imprimes ou gardas en copia. Se no teu teléfono está activada a copia do dispositivo de Apple ou Google, poden estar incluídos nela."
+          ],
+          [
+            "Podo bloquear a aplicación?",
+            "Si. En «Configuración», activa Face ID, Touch ID, a impresión dixital ou o código do dispositivo. A aplicación pídeo entón ao abrir e despois dunha pausa."
+          ],
+          [
+            "Como fago copia das miñas follas de horas?",
+            "Toca «Facer copia de seguranza» en «Configuración» e garda o ficheiro nun lugar de confianza. O ficheiro non está cifrado e contén tamén sinaturas e fotos. Só está protexido se pos un contrasinal ao facer a copia."
+          ],
+          [
+            "Como paso a un teléfono novo?",
+            "Fai a copia no dispositivo antigo, pasa o ficheiro ao novo e toca alí «Restaurar copia de seguranza» en «Configuración». Se tes a versión completa, restaura antes a compra alí. Se non, só volve a folla de horas gratuíta."
+          ],
+          [
+            "Que pasa se elimino a aplicación?",
+            "Entón os teus datos tamén se eliminan do dispositivo. Fai antes unha copia de seguranza."
+          ]
+        ]
+      ],
+      [
+        "Dispositivos e idiomas",
+        [
+          [
+            "En que dispositivos funciona HourNote?",
+            "En iPhone e iPad desde a versión 16 do sistema operativo e en dispositivos con Android 8 ou posterior."
+          ],
+          [
+            "Podo poñer a letra máis grande?",
+            "Si, na configuración do teu dispositivo, en pantalla ou accesibilidade. A aplicación adáptase."
+          ],
+          [
+            "Non recibo recordatorios. Por que?",
+            "Actívaos en «Configuración» › «Recordatorios» e permite as notificacións da aplicación na configuración do dispositivo. Un aforro de batería pode atrasalas."
+          ],
+          [
+            "En que idiomas existe HourNote?",
+            "En 98 idiomas, os mesmos que nesta páxina web. O idioma do PDF escóllelo por separado do da aplicación."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Para que profesións é a aplicación?",
+      "Para quen ten que facer confirmar as súas horas en lugares distintos. Escolle o teu sector en «Configuración» e actívanse os campos axeitados. Podes cambiar cada campo por separado."
+    ],
+    "krank": [
+      "Quen ve se introduzo días de enfermidade?",
+      "Só ti. O dato é voluntario e non aparece nin no PDF, nin no widget, nin no calendario."
+    ],
+    "widgetOrt": "O lugar de traballo só se ve no widget se o activas."
+  },
+  "datenschutz": {
+    "titel": "Declaración de privacidade de HourNote",
+    "beschreibung": "Declaración de privacidade para a aplicación HourNote e esta páxina web.",
+    "h1": "Política de privacidade",
+    "lead": "Vale para a aplicación HourNote e para esta páxina web."
+  },
+  "impressum": {
+    "titel": "Aviso legal de HourNote",
+    "beschreibung": "Aviso legal da aplicación HourNote e desta páxina web.",
+    "h1": "Aviso legal",
+    "lead": "Vale para a aplicación HourNote e para esta páxina web."
+  },
+  "agb": {
+    "titel": "HourNote: Condicións xerais",
+    "beschreibung": "HourNote: Gratis e versión completa, Compra e pagamento, Información sobre o desistimento, Modelo de formulario de desistimento.",
+    "h1": "Condicións xerais"
+  },
+  "webDatenschutz": {
+    "titel": "Esta páxina web",
+    "absaetze": [
+      "A páxina web está aloxada en GitHub Pages, un servizo de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, EUA. Cando abres unha páxina, GitHub trata nos seus rexistros os datos tecnicamente necesarios, entre eles o teu enderezo IP, a hora, a páxina aberta, o navegador e o sistema operativo.",
+      "Isto é necesario para que a páxina web estea dispoñible e sexa segura. A base xurídica é o noso interese lexítimo niso (art. 6, ap. 1, letra f) RXPD). Non temos influencia no alcance nin na duración destes rexistros. Poden transferirse datos aos EUA. Máis información na declaración de privacidade de GitHub (docs.github.com/site-policy).",
+      "A páxina web non pon cookies, non mide visitas e non carga tipos de letra, imaxes nin scripts doutros provedores. Só cando tocas unha ligazón a unha páxina externa valen as regras desa páxina."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Ligazóns",
+    "absaetze": [
+      "Esta páxina web contén ligazóns a páxinas doutros provedores. Do seu contido responden eses provedores. Cando se puxeron as ligazóns non se apreciaban infraccións. Se sabemos dalgunha, quitamos a ligazón."
+    ]
+  },
+  "fehlt": {
+    "titel": "Páxina non atopada",
+    "text": "Esta páxina non existe ou xa non existe.",
+    "link": "Á páxina de inicio"
+  },
+  "storeApple": "Descarga HourNote na App Store",
+  "storeGoogle": "Descarga HourNote en Google Play"
+}

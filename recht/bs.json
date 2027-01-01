@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Podaci prema § 5 DDG (njemački Zakon o digitalnim uslugama)",
+      "absaetze": [
+        "{firma}\nVlasnik: {inhaber}\n{strasse}\n{ort}\nNemačka"
+      ]
+    },
+    {
+      "titel": "Kontakt",
+      "absaetze": [
+        "Telefon: {telefon}\nE-pošta: {email}"
+      ]
+    },
+    {
+      "titel": "Porez na promet",
+      "absaetze": [
+        "Identifikacioni broj za porez na promet prema § 27 a njemačkog Zakona o porezu na promet: {ustId}"
+      ]
+    },
+    {
+      "titel": "Odgovoran za sadržaj prema § 18 st. 2 MStV (njemački Međudržavni ugovor o medijima)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Rješavanje potrošačkih sporova",
+      "absaetze": [
+        "Nismo obavezni niti spremni da učestvujemo u postupcima rješavanja sporova pred tijelom za potrošačke sporove."
+      ]
+    },
+    {
+      "titel": "Odgovornost za sadržaj",
+      "absaetze": [
+        "Sadržaj ove aplikacije izrađen je pažljivo. Ipak ne možemo da garantujemo da je tačan, potpun i ažuran.",
+        "{app} pomaže pri bilježenju i sabiranju radnog vremena. Aplikacija ne zamjenjuje pravni ni poreski savjet. Provjerite svoje podatke prije nego što potpišete ili proslijedite radni list."
+      ]
+    },
+    {
+      "titel": "Autorsko pravo",
+      "absaetze": [
+        "Tekstovi, slike i programski kod ove aplikacije zaštićeni su njemačkim autorskim pravom. Umnožavanje, obrada i širenje izvan granica autorskog prava zahtijevaju pisanu saglasnost ponuđača. Vaši vlastiti radni listovi pripadaju vama i smijete ih koristiti po želji."
+      ]
+    },
+    {
+      "titel": "Stanje",
+      "absaetze": [
+        "Decembar 2026. Ako se jezičke verzije razlikuju, važi njemačka verzija, osim ako obavezni propisi ne nalažu drugačije."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Ukratko",
+      "absaetze": [
+        "{app} čuva vaše radne listove na vašem uređaju. Nema naloga i nemamo server za aplikaciju. Vaše unose ne možemo da vidimo.",
+        "Dalje ide samo ono što sami podijelite, odštampate ili sačuvate u rezervnoj kopiji. Aplikacija ne sadrži reklame ni analitiku."
+      ]
+    },
+    {
+      "titel": "Rukovalac",
+      "absaetze": [
+        "{firma}\nVlasnik: {inhaber}\n{strasse}\n{ort}\nNemačka\nTelefon: {telefon}\nE-pošta: {email}",
+        "Odgovorni smo za obradu koju sami vršimo, na primjer kada nam pošaljete imejl. Unosi u aplikaciji su samo u vašim rukama."
+      ]
+    },
+    {
+      "titel": "Koji se podaci nalaze u aplikaciji",
+      "absaetze": [
+        "Aplikacija čuva samo ono što unesete. Svi podaci su dobrovoljni. Za radni list su potrebni najmanje ime, radno mjesto i radno vrijeme.",
+        "Profil: ime, naziv posla, firma, broj telefona, kadrovski broj i registarska oznaka.",
+        "Radna mjesta: naziv, adresa, broj telefona, odjel ili mjesto troška, kontakt osoba i funkcija, vremenska zona i udaljenost.",
+        "Radni listovi: datum, početak, kraj i pauze, naziv smjene, napomene i polja koja uključite, na primjer put, vrijeme puta, dežurstvo, nalog, obavljeni rad i materijal.",
+        "Raspored i odmor: planirane smjene sa vremenima i radnim mjestom, slobodni dani, odmor, slobodno vrijeme za prekovremene sate, vlastite vrste odsustva, vaše pravo na odmor i vaše napomene uz to. Tu spadaju i sačuvani obrasci sedmica.",
+        "Dani bolovanja samo ako ih unesete. To su podaci o vašem zdravlju. Služe samo vašem pregledu i ne pojavljuju se ni u PDF-u, ni u vidžetu, ni u obavještenjima, ni u kalendaru telefona.",
+        "Kontakti: ime, uloga, broj telefona i adresa e-pošte poslodavaca, kontakt osoba i primalaca, kao i odjeli i rokovi za predaju. Kod poslodavaca i vaš kadrovski broj, odjel, nalog i podaci koje zahtijevaju na radnom listu.",
+        "Bilježenje vremena i slanje: početak i pauze tekućeg bilježenja, kao i kada ste koji radni list poslali na koju adresu.",
+        "Troškovi i fotografije: datum, svrha, iznos i valuta troška, fotografije računa, vašeg rada i papirnih radnih listova i vaši natpisi uz njih.",
+        "Tim: imena i radno vrijeme ljudi koje unesete na zajednički radni list.",
+        "Podaci iz ugovora: ugovoreni sati, dodaci i praznici, ako ih unesete. Aplikacija iz njih računa samo vaš pregled. Ne pojavljuju se u PDF-u.",
+        "Potpisi sa imenom, funkcijom i datumom.",
+        "Mjesečni pregled: sati koje unosite sa svog obračuna plate.",
+        "Postavke: na primjer jezik, izgled, djelatnost, smjene i vrijeme podsjetnika."
+      ]
+    },
+    {
+      "titel": "Čuvanje na uređaju",
+      "absaetze": [
+        "Svi unosi se nalaze u zaštićenom prostoru aplikacije na vašem uređaju. Aplikacija ih ne šalje ni nama ni trećima. Radi bez interneta, veza je potrebna samo za kupovinu.",
+        "Pristup ovom prostoru je neophodan da bi aplikacija radila ono što od nje tražite (§ 25 st. 2 br. 2 TDDDG, njemački zakon).",
+        "Ako koristite rezervnu kopiju uređaja svog operativnog sistema, na primjer iCloud rezervnu kopiju kompanije Apple ili kopiju na Google nalogu, podaci aplikacije mogu biti u njoj kao i podaci drugih aplikacija. Da li je ta kopija uključena, određujete u postavkama uređaja. Važe uvjeti kompanije Apple ili Google. Mi joj nemamo pristup.",
+        "Aplikacija nema vlastitu lozinku. Zaštitite svoj uređaj zaključavanjem ekrana."
+      ]
+    },
+    {
+      "titel": "Potpisi",
+      "absaetze": [
+        "Potpisi se čuvaju kao nacrtane linije da bi se pojavili na radnom listu. Aplikacija ne bilježi pritisak ni brzinu. Ne upoređuje potpise i ne prepoznaje nikoga po njima.",
+        "Svaki potpis pripada tačno jednom radnom listu. Aplikacija ga ne nudi ni za jedan drugi."
+      ]
+    },
+    {
+      "titel": "Kamera i fotografije",
+      "absaetze": [
+        "Fotografija dospijeva u aplikaciju samo ako je sami snimite ili izaberete. Za to aplikacija otvara kameru ili izbor slika vašeg uređaja. Ne pretražuje vaše fotografije i vidi samo sliku koju izaberete.",
+        "Prije čuvanja aplikacija smanjuje sliku i pravi je iznova. Lokacija i drugi dodatni podaci kamere pritom otpadaju. Aplikacija ne čita ništa sa slike, pa ni vremena ni iznose, i ne prepoznaje ljude.",
+        "Fotografije se nalaze u prostoru aplikacije. Ako izbrišete fotografiju, trošak ili radni list, aplikacija briše i pripadajuću sliku. Original u vašoj biblioteci fotografija ostaje netaknut."
+      ]
+    },
+    {
+      "titel": "Podaci o drugim osobama",
+      "absaetze": [
+        "Na radnom listu mogu stajati podaci o drugima, na primjer ime, funkcija i potpis osobe koja potvrđuje vaše sate. Unosite samo ono što je za radni list potrebno. Za te podatke odgovorni ste vi, a pri poslovnoj upotrebi možda i vaša firma.",
+        "Čuvajte samo kontakte koji su vam potrebni za radne listove, po mogućnosti poslovne adrese.",
+        "Ako vodite radni list za tim, na njemu su imena i radno vrijeme vaših kolega. Prethodno sa firmom razjasnite da li to smijete i proslijedite radni list samo onima kojima je namijenjen.",
+        "Ne fotografišite ljude bez njihove saglasnosti niti išta povjerljivo, na primjer dokumente klijenata ili prostore u kojima je fotografisanje zabranjeno.",
+        "Ne unosite podatke o pacijentima, stanarima ili klijentima koji ne spadaju na radni list."
+      ]
+    },
+    {
+      "titel": "Kada dijelite, štampate ili pravite kopiju",
+      "absaetze": [
+        "Pri dijeljenju aplikacija predaje gotov PDF aplikaciji koju izaberete, na primjer aplikaciji za e-poštu ili WhatsApp. Pri štampanju ide servisu za štampu vašeg uređaja. Od tog trenutka važe uvjeti tog ponuđača i primaoca.",
+        "Pri slanju imejlom aplikacija otvara vaš program za e-poštu sa primaocem, naslovom, tekstom i PDF-om. Poslati ga morate sami. Aplikacija nema pristup vašem sandučetu i ne čita imejlove.",
+        "Primjerak za radno mjesto ne sadrži put, vrijeme odsustva, kadrovski broj, registarsku oznaku, troškove ni fotografije. Primjerak za vašu firmu sadrži te podatke. Ako je na radnom listu tim, oba primjerka sadrže njegova imena i radno vrijeme.",
+        "„Sačuvaj podatke“ pravi datoteku sa svim unosima, potpisima i fotografijama. Nije šifrovana. Čuvajte je na mjestu kojem vjerujete. Zaštićena je samo ako pri pravljenju kopije zadate lozinku.",
+        "„Izvezi sate za {lohnApp}“ pravi datoteku za našu aplikaciju za provjeru plate. Za svaku smjenu sadrži datum, vremena, pauze, naziv smjene, radno mjesto, vremensku zonu i firmu, kao i oznaku od besmislenih znakova po kojoj druga aplikacija prepoznaje smjenu. Vaše ime, potpisi, fotografije, napomene i podaci o timu nisu u njoj. Ni ova datoteka nije šifrovana. Kuda ide, određujete vi."
+      ]
+    },
+    {
+      "titel": "Dozvole i obavještenja",
+      "absaetze": [
+        "Aplikacija traži dozvolu za obavještenja tek kada uključite podsjetnik. Podsjetnike planira sam uređaj, bez servera. U obavještenju mogu stajati smjena, vrijeme, radno mjesto i poslodavac. Zavisno od postavki uređaja to se vidi na zaključanom ekranu.",
+        "Aplikacija koristi kameru i fotografije samo kada dodajete fotografiju. Zavisno od uređaja, bit ćete upitani za dozvolu za kameru. Aplikacija ne pristupa vašoj lokaciji, mikrofonu ni adresaru uređaja.",
+        "Ako to uključite, aplikacija se otvara samo pomoću Face ID, Touch ID, otiska prsta ili šifre uređaja. Provjeru obavlja operativni sistem. Aplikacija saznaje samo da li je uspjela i ne dobija podatke o licu ni otisku prsta.",
+        "Kalendar: aplikacija traži pristup kalendaru samo ako to uključite. U njega upisuje vaše smjene i mijenja ili briše samo događaje koje je sama napravila. Radno mjesto i odmor dodaju se samo ako to izaberete. Druge događaje ne analizira i nikuda ih ne šalje. Ako kalendar pripada nalogu, na primjer kod kompanije Apple, Google ili kod vaše firme, uređaj prenosi smjene i tamo. Tada ih može vidjeti svako ko vidi taj kalendar.",
+        "Vidžet: ako ga stavite na početni ekran, tamo su vidljivi vaša sljedeća smjena, sati u sedmici i tekuće bilježenje vremena, čak i kada je aplikacija zaključana. Radno mjesto prikazuje samo ako to uključite."
+      ]
+    },
+    {
+      "titel": "Bez reklama, bez praćenja",
+      "absaetze": [
+        "Aplikacija ne sadrži reklame, analitiku ni identifikatore po kojima biste mogli biti prepoznati. Ne pravimo profile i ne donosimo automatizovane odluke."
+      ]
+    },
+    {
+      "titel": "App Store i Google Play",
+      "absaetze": [
+        "Aplikaciju preuzimate iz prodavnice App Store kompanije Apple ili sa Google Play. Pri preuzimanju, plaćanju i ažuriranju vlasnik prodavnice obrađuje podatke kao što su vaš korisnički nalog, podaci o plaćanju i vrijeme. Za to je odgovoran on. Važe pravila privatnosti kompanija Apple (apple.com/legal/privacy) i Google (policies.google.com/privacy).",
+        "Vlasnici prodavnica nam dostavljaju izvještaje o prodaji, a uz pojedinačne narudžbe možemo vidjeti podatke kao što su broj narudžbe, vrijeme, iznos i zemlja, na primjer da bismo obradili povraćaj novca. Podatke o plaćanju kao što su broj računa ili kartice ne dobijamo. Pravni osnovi su čl. 6 st. 1 tač. b GDPR (ugovor) i tač. c GDPR (poreske obaveze).",
+        "Ako ste uređaju dozvolili da dijeli dijagnostičke podatke sa programerima aplikacija, Apple i Google nam dostavljaju izvještaje o padovima. Sadrže tehničke podatke kao što su model uređaja i verzija operativnog sistema, ali ne i radne listove. Pravni osnov je naš legitimni interes da aplikacija ispravno radi (čl. 6 st. 1 tač. f GDPR). To možete isključiti u postavkama uređaja u svakom trenutku.",
+        "Ako ocijenite aplikaciju, recenziju predajete kompaniji Apple ili Google. Prozor za to može se jednom sam pojaviti, kada kasnije otvorite arhivu. To možete isključiti u postavkama. Aplikacija ne saznaje da li ste ga popunili. Objavljene recenzije možemo da čitamo i da na njih odgovaramo kao i svi drugi."
+      ]
+    },
+    {
+      "titel": "Kupovina u aplikaciji",
+      "absaetze": [
+        "Prvi radni list u aplikaciji i jedan prazan radni list za štampu su besplatni. Punu verziju kupujete preko prodavnice App Store ili Google Play. Aplikacija tamo pita za cijenu i da li ste kupili punu verziju. Taj upit ide između vašeg uređaja i kompanije Apple ili Google, a ne preko našeg servera. Vaši radni listovi se pritom ne prenose.",
+        "Na uređaju aplikacija pamti da li je puna verzija kupljena i da li su besplatni radni list i besplatni prazan list iskorišteni. To ostaje i kada izbrišete sve podatke, kako se vaša kupovina ne bi izgubila. Bilješka o kupovini nestaje kada uklonite aplikaciju. Bilješka da su besplatni listovi iskorišteni ostaje na uređaju i kada uklonite aplikaciju: na iPhone uređaju u Keychain-u, na Androidu kod usluga Google Play. Inače bi nakon svake nove instalacije ponovo bili besplatni. Ta bilješka ne sadrži podatke o vama i mi je ne dobijamo. Ovaj pristup je neophodan da bi aplikacija radila ono što od nje tražite (§ 25 st. 2 br. 2 TDDDG, njemački zakon)."
+      ]
+    },
+    {
+      "titel": "Kada nam pišete",
+      "absaetze": [
+        "Ako nam pošaljete imejl, obrađujemo vašu adresu i sadržaj da bismo odgovorili. Pravni osnov je čl. 6 st. 1 tač. b GDPR ako je riječ o vašoj kupovini, a inače čl. 6 st. 1 tač. f GDPR. Naš legitimni interes je da odgovaramo na upite i poboljšavamo aplikaciju.",
+        "Ako imejl otvorite iz aplikacije, već su upisani verzija aplikacije, model uređaja, operativni sistem i jezik. Ako odustajete od kupovine, umjesto toga stoji vaše ime i, ako ga navedete, broj narudžbe. Sve vidite unaprijed i imejl šaljete sami.",
+        "Naše sanduče je kod kompanije Google (Gmail). Podaci se pritom mogu prenijeti u SAD. Više o tome stoji u pravilima privatnosti kompanije Google (policies.google.com/privacy).",
+        "Poruke brišemo čim nam više nisu potrebne i ako ne postoji zakonski rok čuvanja. Ne šaljite nam popunjene radne listove."
+      ]
+    },
+    {
+      "titel": "Koliko dugo podaci ostaju",
+      "absaetze": [
+        "Vaši unosi ostaju na uređaju dok ih ne izbrišete. Pojedinačne radne listove, radna mjesta i smjene možete izbrisati posebno, a pod „Postavke“ i sve podatke odjednom. Ako uklonite aplikaciju, i njeni podaci se brišu sa uređaja. Ostaje samo bilješka o besplatnim radnim listovima, pogledajte „Kupovina u aplikaciji“.",
+        "To se ne odnosi na kopije koje ste ranije napravili: podijeljene PDF-ove, poslane imejlove, rezervne kopije i kopije uređaja. Smjene u kalendaru telefona aplikacija briše kada isključite kalendar u aplikaciji ili izbrišete sve podatke. Ako samo uklonite aplikaciju, one ostaju u kalendaru."
+      ]
+    },
+    {
+      "titel": "Vaša prava",
+      "absaetze": [
+        "Imate pravo na pristup (čl. 15 GDPR), ispravku (čl. 16), brisanje (čl. 17), ograničenje obrade (čl. 18) i prenosivost podataka (čl. 20).",
+        "Ta prava za unose u aplikaciji ostvarujete neposredno sami: na svom uređaju ih gledate, mijenjate, čuvate u kopiji i brišete. Mi vam pritom ne možemo pomoći jer ih nemamo. Za sve ostalo dovoljna je neformalna poruka na {email}."
+      ]
+    },
+    {
+      "titel": "Pravo na prigovor",
+      "absaetze": [
+        "Ako podatke obrađujemo na osnovu legitimnog interesa (čl. 6 st. 1 tač. f GDPR), možete u svakom trenutku uložiti prigovor iz razloga koji proizlaze iz vaše posebne situacije (čl. 21 GDPR). Dovoljna je neformalna poruka na {email}."
+      ]
+    },
+    {
+      "titel": "Pravo na pritužbu",
+      "absaetze": [
+        "Možete se žaliti organu za zaštitu podataka, na primjer tamo gdje živite ili radite. Za nas je nadležan pokrajinski povjerenik za zaštitu podataka i slobodu informacija Rajnske oblasti-Palatinata u Njemačkoj."
+      ]
+    },
+    {
+      "titel": "Izmjene",
+      "absaetze": [
+        "Ovu politiku prilagođavamo kada se promijene aplikacija ili pravni propisi. Važeću verziju uvijek nalazite ovdje u aplikaciji.",
+        "Stanje: decembar 2026. Ako se jezičke verzije razlikuju, važi njemačka verzija, osim ako obavezni propisi ne nalažu drugačije."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Važenje i ponuđač",
+      "absaetze": [
+        "Ovi uvjeti važe za aplikaciju {app} i za kupovinu pune verzije. Ponuđač je:",
+        "{firma}\nVlasnik: {inhaber}\n{strasse}\n{ort}\nNemačka\nTelefon: {telefon}\nE-pošta: {email}",
+        "Aplikaciju preuzimate iz prodavnice App Store kompanije Apple ili sa Google Play. Dodatno važe uvjeti te prodavnice, a kod prodavnice App Store standardni ugovor o licenci kompanije Apple za aplikacije. Vaša zakonska prava kao potrošača u svakom slučaju ostaju netaknuta."
+      ]
+    },
+    {
+      "titel": "Šta aplikacija radi",
+      "absaetze": [
+        "Pomoću aplikacije {app} bilježite radno vrijeme, dajete ga na potvrdu i prosljeđujete kao PDF. Aplikacija računa sa onim što unesete. Provjerite svoje podatke prije nego što potpišete ili proslijedite radni list.",
+        "Vaša firma i vaše radno mjesto sami odlučuju da li prihvataju potpis na telefonu. Aplikacija ne zamjenjuje pravni ni poreski savjet."
+      ]
+    },
+    {
+      "titel": "Besplatna upotreba i puna verzija",
+      "absaetze": [
+        "Jedan radni list, dakle jedna sedmica na jednom radnom mjestu, i jedan prazan list za štampu su besplatni. Ono što ste unijeli uvijek možete da gledate, mijenjate, dijelite, čuvate u kopiji i brišete.",
+        "Puna verzija je jednokratna kupovina, a ne pretplata. Sa njom pravite proizvoljno mnogo radnih listova i štampate proizvoljno mnogo praznih listova. Važi za nalog prodavnice preko kojeg ste kupili. Ne može se prenijeti između kompanija Apple i Google."
+      ]
+    },
+    {
+      "titel": "Kupovina i plaćanje",
+      "absaetze": [
+        "Cijenu sa porezima prodavnica vam prikazuje prije kupovine. Ugovor se zaključuje kada u prodavnici potvrdite kupovinu i prodavnica je prihvati. Plaćate preko svog naloga u prodavnici i odatle dobijate i račun.",
+        "U prodavnici App Store kompanija Apple posreduje u prodaji. Ako u Evropskom ekonomskom prostoru kupujete preko Google Play, prema uvjetima kompanije Google ugovor o kupovini zaključujete sa kompanijom Google Commerce Limited.",
+        "Puna verzija se otključava odmah nakon kupovine."
+      ]
+    },
+    {
+      "titel": "Pouka o pravu na odustanak",
+      "absaetze": [
+        "Pravo na odustanak",
+        "Imate pravo da odustanete od ovog ugovora u roku od 14 dana bez navođenja razloga. Rok za odustanak ističe nakon 14 dana od dana zaključenja ugovora.",
+        "Da biste ostvarili pravo na odustanak, morate nas ({firma}, {inhaber}, {strasse}, {ort}, Njemačka, telefon: {telefon}, e-pošta: {email}) nedvosmislenom izjavom (npr. pismom poslatim poštom ili e-poštom) obavijestiti o svojoj odluci da odustanete od ovog ugovora. Možete koristiti priloženi obrazac za odustanak, ali to nije obavezno.",
+        "Svoje pravo na odustanak možete ostvariti i onlajn u aplikaciji pod „{einstellungen}“ › „{widerruf}“. Ako koristite ovu onlajn funkciju, bez odlaganja ćemo vam na trajnom nosaču zapisa (npr. imejlom) poslati potvrdu o prijemu sa sadržajem izjave o odustanku i datumom i vremenom njenog prijema.",
+        "Da bi se poštovao rok za odustanak, dovoljno je da obavještenje o ostvarivanju prava na odustanak pošaljete prije isteka roka za odustanak.",
+        "Posljedice odustanka",
+        "Ako odustanete od ovog ugovora, vratit ćemo vam sve uplate koje smo od vas primili, bez nepotrebnog odlaganja, a u svakom slučaju najkasnije u roku od 14 dana od dana kada smo obaviješteni o vašoj odluci da odustanete od ovog ugovora. Povraćaj ćemo izvršiti istim sredstvom plaćanja koje ste koristili pri prvobitnoj transakciji, osim ako ste izričito pristali na nešto drugo; u svakom slučaju, zbog tog povraćaja nećete snositi nikakve troškove."
+      ]
+    },
+    {
+      "titel": "Odustanak kod kompanija Apple i Google",
+      "absaetze": [
+        "Platili ste preko prodavnice, zato i povraćaj ide preko nje. Najbrže je ako ga zatražite i tamo: kod kompanije Apple na reportaproblem.apple.com, a kod kompanije Google u svom nalogu za Google Play. Ako to ne uspije, pišite nam i mi ćemo se pobrinuti za to."
+      ]
+    },
+    {
+      "titel": "Obrazac za odustanak",
+      "absaetze": [
+        "Popunite i vratite ovaj obrazac samo ako želite odustati od ugovora.",
+        "Za {firma}, {inhaber}, {strasse}, {ort}, Njemačka, e-pošta: {email}\nOvim izjavljujem/izjavljujemo (*) da odustajem/odustajemo (*) od svog ugovora o kupovini sljedeće robe (*)/pružanju sljedeće usluge (*)\nNaručeno dana (*)/primljeno dana (*)\nIme potrošača\nAdresa potrošača\nPotpis potrošača (samo ako se ovaj obrazac dostavlja na papiru)\nDatum",
+        "(*) Nepotrebno precrtati."
+      ]
+    },
+    {
+      "titel": "Pravo korištenja",
+      "absaetze": [
+        "Aplikaciju smijete koristiti na svojim uređajima privatno i za posao. Kopirati, mijenjati ili dalje prodavati smijete je samo ako to zakon dozvoljava. Vaši radni listovi pripadaju vama."
+      ]
+    },
+    {
+      "titel": "Ažuriranja i nedostaci",
+      "absaetze": [
+        "Obezbjeđujemo ažuriranja koja su potrebna da bi aplikacija radila kako je dogovoreno i ostala sigurna. Instalirajte ih čim se pojave u prodavnici. Ako aplikacija ima nedostatak, važe vaša zakonska prava. U tom slučaju pišite nam na {email}."
+      ]
+    },
+    {
+      "titel": "Vaši podaci",
+      "absaetze": [
+        "Vaši unosi su na vašem uređaju, a ne kod nas. Zato ih ne možemo povratiti. Redovno pravite rezervnu kopiju pomoću „{sichern}“ i čuvajte radne listove onoliko dugo koliko su vam potrebni."
+      ]
+    },
+    {
+      "titel": "Odgovornost",
+      "absaetze": [
+        "Odgovaramo neograničeno za namjeru i grubu nepažnju, za povrede života, tijela ili zdravlja, prema njemačkom Zakonu o odgovornosti za proizvode i u mjeri u kojoj smo dali garanciju.",
+        "Kod obične nepažnje odgovaramo samo ako povredimo obavezu bez koje se ugovor ne može ispuniti i na koju smijete da se oslonite. Odgovornost je tada ograničena na štetu koja je za ovakav ugovor tipična i predvidiva. Inače za običnu nepažnju ne odgovaramo."
+      ]
+    },
+    {
+      "titel": "Izmjene",
+      "absaetze": [
+        "Ako izmijenimo ove uvjete, nova verzija važi za kasnije kupovine. Za već obavljenu kupovinu i dalje važe uvjeti koji su tada bili na snazi."
+      ]
+    },
+    {
+      "titel": "Pravo i sporovi",
+      "absaetze": [
+        "Važi njemačko pravo, uz isključenje Konvencije UN o međunarodnoj kupoprodaji robe. Ako živite u drugoj državi, zadržavate zaštitu koju vam pružaju tamošnji obavezni propisi.",
+        "Nismo obavezni da učestvujemo u postupcima rješavanja sporova pred tijelom za potrošačke sporove i u njima ne učestvujemo."
+      ]
+    },
+    {
+      "titel": "Stanje",
+      "absaetze": [
+        "Decembar 2026. Ako se jezičke verzije razlikuju, važi njemačka verzija, osim ako obavezni propisi ne nalažu drugačije."
+      ]
+    }
+  ]
+}

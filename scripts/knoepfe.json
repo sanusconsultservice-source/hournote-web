@@ -24,6 +24,66 @@
     "widerruf": "Desistir do contrato",
     "sichern": "Fazer backup"
   },
+  "ru": {
+    "einstellungen": "Настройки",
+    "widerruf": "Отказаться от договора",
+    "sichern": "Сохранить копию данных"
+  },
+  "zh": {
+    "einstellungen": "设置",
+    "widerruf": "撤回合同",
+    "sichern": "备份数据"
+  },
+  "ja": {
+    "einstellungen": "設定",
+    "widerruf": "契約を撤回",
+    "sichern": "データをバックアップ"
+  },
+  "hi": {
+    "einstellungen": "सेटिंग",
+    "widerruf": "अनुबंध वापस लें",
+    "sichern": "डेटा का बैकअप लें"
+  },
+  "ar": {
+    "einstellungen": "الإعدادات",
+    "widerruf": "الرجوع عن العقد",
+    "sichern": "نسخ البيانات احتياطيًا"
+  },
+  "ko": {
+    "einstellungen": "설정",
+    "widerruf": "계약 철회",
+    "sichern": "데이터 백업"
+  },
+  "id": {
+    "einstellungen": "Setelan",
+    "widerruf": "Batalkan kontrak",
+    "sichern": "Cadangkan data"
+  },
+  "vi": {
+    "einstellungen": "Cài đặt",
+    "widerruf": "Rút khỏi hợp đồng",
+    "sichern": "Sao lưu dữ liệu"
+  },
+  "th": {
+    "einstellungen": "ตั้งค่า",
+    "widerruf": "ยกเลิกสัญญา",
+    "sichern": "สำรองข้อมูล"
+  },
+  "bn": {
+    "einstellungen": "সেটিংস",
+    "widerruf": "চুক্তি প্রত্যাহার করুন",
+    "sichern": "ডেটা ব্যাকআপ করুন"
+  },
+  "ur": {
+    "einstellungen": "ترتیبات",
+    "widerruf": "معاہدہ منسوخ کریں",
+    "sichern": "ڈیٹا کا بیک اپ لیں"
+  },
+  "fa": {
+    "einstellungen": "تنظیمات",
+    "widerruf": "انصراف از قرارداد",
+    "sichern": "پشتیبان‌گیری از داده‌ها"
+  },
   "it": {
     "einstellungen": "Impostazioni",
     "widerruf": "Recedi dal contratto",
@@ -39,6 +99,21 @@
     "widerruf": "Odstąp od umowy",
     "sichern": "Utwórz kopię zapasową"
   },
+  "tr": {
+    "einstellungen": "Ayarlar",
+    "widerruf": "Sözleşmeden cay",
+    "sichern": "Verileri yedekle"
+  },
+  "uk": {
+    "einstellungen": "Параметри",
+    "widerruf": "Відмовитися від договору",
+    "sichern": "Створити резервну копію"
+  },
+  "ro": {
+    "einstellungen": "Setări",
+    "widerruf": "Retrage-te din contract",
+    "sichern": "Creează copie de siguranță"
+  },
   "cs": {
     "einstellungen": "Nastavení",
     "widerruf": "Odstoupit od smlouvy",
@@ -49,115 +124,40 @@
     "widerruf": "Elállás a szerződéstől",
     "sichern": "Biztonsági mentés"
   },
-  "ro": {
-    "einstellungen": "Setări",
-    "widerruf": "Retrage-te din contract",
-    "sichern": "Creează copie de siguranță"
-  },
-  "tr": {
-    "einstellungen": "Ayarlar",
-    "widerruf": "Sözleşmeden cay",
-    "sichern": "Verileri yedekle"
-  },
-  "ru": {
-    "einstellungen": "Настройки",
-    "widerruf": "Отказаться от договора",
-    "sichern": "Сохранить копию данных"
-  },
-  "uk": {
-    "einstellungen": "Параметри",
-    "widerruf": "Відмовитися від договору",
-    "sichern": "Створити резервну копію"
-  },
-  "ar": {
-    "einstellungen": "الإعدادات",
-    "widerruf": "الرجوع عن العقد",
-    "sichern": "نسخ البيانات احتياطيًا"
-  },
-  "fa": {
-    "einstellungen": "تنظیمات",
-    "widerruf": "انصراف از قرارداد",
-    "sichern": "پشتیبان‌گیری از داده‌ها"
-  },
-  "ur": {
-    "einstellungen": "ترتیبات",
-    "widerruf": "معاہدہ منسوخ کریں",
-    "sichern": "ڈیٹا کا بیک اپ لیں"
-  },
-  "hi": {
-    "einstellungen": "सेटिंग",
-    "widerruf": "अनुबंध वापस लें",
-    "sichern": "डेटा का बैकअप लें"
-  },
-  "bn": {
-    "einstellungen": "সেটিংস",
-    "widerruf": "চুক্তি প্রত্যাহার করুন",
-    "sichern": "ডেটা ব্যাকআপ করুন"
-  },
-  "th": {
-    "einstellungen": "ตั้งค่า",
-    "widerruf": "ยกเลิกสัญญา",
-    "sichern": "สำรองข้อมูล"
-  },
-  "vi": {
-    "einstellungen": "Cài đặt",
-    "widerruf": "Rút khỏi hợp đồng",
-    "sichern": "Sao lưu dữ liệu"
-  },
-  "id": {
-    "einstellungen": "Setelan",
-    "widerruf": "Batalkan kontrak",
-    "sichern": "Cadangkan data"
-  },
-  "zh": {
-    "einstellungen": "设置",
-    "widerruf": "撤回合同",
-    "sichern": "备份数据"
-  },
-  "ja": {
-    "einstellungen": "設定",
-    "widerruf": "契約を撤回",
-    "sichern": "データをバックアップ"
-  },
-  "ko": {
-    "einstellungen": "설정",
-    "widerruf": "계약 철회",
-    "sichern": "데이터 백업"
-  },
-  "ca": {
-    "einstellungen": "Configuració",
-    "widerruf": "Desistir del contracte",
-    "sichern": "Fes una còpia de seguretat"
-  },
   "da": {
     "einstellungen": "Indstillinger",
     "widerruf": "Fortryd købet",
     "sichern": "Sikkerhedskopiér data"
   },
-  "el": {
-    "einstellungen": "Ρυθμίσεις",
-    "widerruf": "Υπαναχώρηση από τη σύμβαση",
-    "sichern": "Αντίγραφο ασφαλείας"
+  "sv": {
+    "einstellungen": "Inställningar",
+    "widerruf": "Ångra köpet",
+    "sichern": "Säkerhetskopiera data"
+  },
+  "nb": {
+    "einstellungen": "Innstillinger",
+    "widerruf": "Angre kjøpet",
+    "sichern": "Sikkerhetskopier data"
   },
   "fi": {
     "einstellungen": "Asetukset",
     "widerruf": "Peruuta sopimus",
     "sichern": "Varmuuskopioi tiedot"
   },
+  "el": {
+    "einstellungen": "Ρυθμίσεις",
+    "widerruf": "Υπαναχώρηση από τη σύμβαση",
+    "sichern": "Αντίγραφο ασφαλείας"
+  },
+  "ca": {
+    "einstellungen": "Configuració",
+    "widerruf": "Desistir del contracte",
+    "sichern": "Fes una còpia de seguretat"
+  },
   "hr": {
     "einstellungen": "Postavke",
     "widerruf": "Jednostrani raskid ugovora",
     "sichern": "Izradi sigurnosnu kopiju"
-  },
-  "ms": {
-    "einstellungen": "Tetapan",
-    "widerruf": "Tarik balik kontrak",
-    "sichern": "Sandarkan data"
-  },
-  "nb": {
-    "einstellungen": "Innstillinger",
-    "widerruf": "Angre kjøpet",
-    "sichern": "Sikkerhetskopier data"
   },
   "sk": {
     "einstellungen": "Nastavenia",
@@ -169,15 +169,25 @@
     "widerruf": "Odstop od pogodbe",
     "sichern": "Varnostno kopiraj podatke"
   },
-  "sv": {
-    "einstellungen": "Inställningar",
-    "widerruf": "Ångra köpet",
-    "sichern": "Säkerhetskopiera data"
+  "ms": {
+    "einstellungen": "Tetapan",
+    "widerruf": "Tarik balik kontrak",
+    "sichern": "Sandarkan data"
   },
   "he": {
     "einstellungen": "הגדרות",
     "widerruf": "ביטול החוזה",
     "sichern": "גיבוי הנתונים"
+  },
+  "zh-Hant": {
+    "einstellungen": "設定",
+    "widerruf": "撤回合約",
+    "sichern": "備份資料"
+  },
+  "mr": {
+    "einstellungen": "सेटिंग्ज",
+    "widerruf": "करार मागे घ्या",
+    "sichern": "डेटाचा बॅकअप घ्या"
   },
   "gu": {
     "einstellungen": "સેટિંગ્સ",
@@ -188,21 +198,6 @@
     "einstellungen": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
     "widerruf": "ಒಪ್ಪಂದ ಹಿಂಪಡೆಯಿರಿ",
     "sichern": "ಡೇಟಾ ಬ್ಯಾಕಪ್ ಮಾಡಿ"
-  },
-  "ml": {
-    "einstellungen": "ക്രമീകരണങ്ങൾ",
-    "widerruf": "കരാറിൽ നിന്ന് പിന്മാറുക",
-    "sichern": "ഡാറ്റ ബാക്കപ്പ് ചെയ്യുക"
-  },
-  "mr": {
-    "einstellungen": "सेटिंग्ज",
-    "widerruf": "करार मागे घ्या",
-    "sichern": "डेटाचा बॅकअप घ्या"
-  },
-  "or": {
-    "einstellungen": "ସେଟିଂସ୍",
-    "widerruf": "ଚୁକ୍ତି ପ୍ରତ୍ୟାହାର କରନ୍ତୁ",
-    "sichern": "ଡାଟା ବ୍ୟାକଅପ୍ କରନ୍ତୁ"
   },
   "pa": {
     "einstellungen": "ਸੈਟਿੰਗਾਂ",
@@ -219,9 +214,279 @@
     "widerruf": "ఒప్పందాన్ని ఉపసంహరించుకోండి",
     "sichern": "డేటాను బ్యాకప్ చేయండి"
   },
-  "zh-Hant": {
-    "einstellungen": "設定",
-    "widerruf": "撤回合約",
-    "sichern": "備份資料"
+  "ml": {
+    "einstellungen": "ക്രമീകരണങ്ങൾ",
+    "widerruf": "കരാറിൽ നിന്ന് പിന്മാറുക",
+    "sichern": "ഡാറ്റ ബാക്കപ്പ് ചെയ്യുക"
+  },
+  "or": {
+    "einstellungen": "ସେଟିଂସ୍",
+    "widerruf": "ଚୁକ୍ତି ପ୍ରତ୍ୟାହାର କରନ୍ତୁ",
+    "sichern": "ଡାଟା ବ୍ୟାକଅପ୍ କରନ୍ତୁ"
+  },
+  "sr": {
+    "einstellungen": "Podešavanja",
+    "widerruf": "Odustani od ugovora",
+    "sichern": "Napravi rezervnu kopiju"
+  },
+  "bs": {
+    "einstellungen": "Postavke",
+    "widerruf": "Odustani od ugovora",
+    "sichern": "Napravi rezervnu kopiju"
+  },
+  "mk": {
+    "einstellungen": "Поставки",
+    "widerruf": "Откажи се од договорот",
+    "sichern": "Направи резервна копија"
+  },
+  "bg": {
+    "einstellungen": "Настройки",
+    "widerruf": "Отказ от договора",
+    "sichern": "Архивиране на данните"
+  },
+  "sq": {
+    "einstellungen": "Cilësimet",
+    "widerruf": "Tërhiqu nga kontrata",
+    "sichern": "Krijo kopje rezervë"
+  },
+  "lt": {
+    "einstellungen": "Nustatymai",
+    "widerruf": "Atsisakyti sutarties",
+    "sichern": "Sukurti atsarginę kopiją"
+  },
+  "lv": {
+    "einstellungen": "Iestatījumi",
+    "widerruf": "Atteikties no līguma",
+    "sichern": "Izveidot rezerves kopiju"
+  },
+  "et": {
+    "einstellungen": "Seaded",
+    "widerruf": "Tagane lepingust",
+    "sichern": "Tee varukoopia"
+  },
+  "is": {
+    "einstellungen": "Stillingar",
+    "widerruf": "Falla frá samningi",
+    "sichern": "Taka öryggisafrit"
+  },
+  "sw": {
+    "einstellungen": "Mipangilio",
+    "widerruf": "Jiondoe kwenye mkataba",
+    "sichern": "Tengeneza nakala rudufu"
+  },
+  "gl": {
+    "einstellungen": "Configuración",
+    "widerruf": "Desistir do contrato",
+    "sichern": "Facer copia de seguranza"
+  },
+  "af": {
+    "einstellungen": "Instellings",
+    "widerruf": "Herroep kontrak",
+    "sichern": "Rugsteun data"
+  },
+  "eu": {
+    "einstellungen": "Ezarpenak",
+    "widerruf": "Atzera egin kontratuan",
+    "sichern": "Egin datuen segurtasun-kopia"
+  },
+  "be": {
+    "einstellungen": "Налады",
+    "widerruf": "Адмовіцца ад дагавора",
+    "sichern": "Зрабіць рэзервовую копію"
+  },
+  "fil": {
+    "einstellungen": "Mga Setting",
+    "widerruf": "Umatras sa kontrata",
+    "sichern": "Mag-backup ng data"
+  },
+  "az": {
+    "einstellungen": "Parametrlər",
+    "widerruf": "Müqavilədən imtina et",
+    "sichern": "Ehtiyat nüsxə çıxar"
+  },
+  "uz": {
+    "einstellungen": "Sozlamalar",
+    "widerruf": "Shartnomadan voz kechish",
+    "sichern": "Zaxira nusxa olish"
+  },
+  "kk": {
+    "einstellungen": "Параметрлер",
+    "widerruf": "Шарттан бас тарту",
+    "sichern": "Деректердің көшірмесін жасау"
+  },
+  "hy": {
+    "einstellungen": "Կարգավորում",
+    "widerruf": "Հրաժարվել պայմանագրից",
+    "sichern": "Պահուստավորել տվյալները"
+  },
+  "ka": {
+    "einstellungen": "პარამეტრები",
+    "widerruf": "ხელშეკრულებაზე უარის თქმა",
+    "sichern": "მონაცემების სარეზერვო ასლი"
+  },
+  "ga": {
+    "einstellungen": "Socruithe",
+    "widerruf": "Tarraing siar ón gconradh",
+    "sichern": "Cúltacaigh sonraí"
+  },
+  "ky": {
+    "einstellungen": "Жөндөөлөр",
+    "widerruf": "Келишимден баш тартуу",
+    "sichern": "Маалыматты камдоо"
+  },
+  "mn": {
+    "einstellungen": "Тохиргоо",
+    "widerruf": "Гэрээнээс татгалзах",
+    "sichern": "Өгөгдөл нөөцлөх"
+  },
+  "ne": {
+    "einstellungen": "सेटिङ",
+    "widerruf": "सम्झौताबाट पछि हट्नुहोस्",
+    "sichern": "डेटा ब्याकअप गर्नुहोस्"
+  },
+  "si": {
+    "einstellungen": "සැකසීම්",
+    "widerruf": "ගිවිසුමෙන් ඉවත් වන්න",
+    "sichern": "දත්ත උපස්ථ කරන්න"
+  },
+  "as": {
+    "einstellungen": "ছেটিং",
+    "widerruf": "চুক্তিৰ পৰা আঁতৰি আহক",
+    "sichern": "তথ্যৰ বেকআপ লওক"
+  },
+  "my": {
+    "einstellungen": "ဆက်တင်များ",
+    "widerruf": "စာချုပ်မှ ရုပ်သိမ်းရန်",
+    "sichern": "ဒေတာ အရန်သိမ်းရန်"
+  },
+  "km": {
+    "einstellungen": "ការកំណត់",
+    "widerruf": "ដកខ្លួនចេញពីកិច្ចសន្យា",
+    "sichern": "បម្រុងទុកទិន្នន័យ"
+  },
+  "lo": {
+    "einstellungen": "ການຕັ້ງຄ່າ",
+    "widerruf": "ຖອນຕົວຈາກສັນຍາ",
+    "sichern": "ສຳຮອງຂໍ້ມູນ"
+  },
+  "am": {
+    "einstellungen": "ቅንብሮች",
+    "widerruf": "ከውሉ ተመለስ",
+    "sichern": "ውሂብን በምትኬ አስቀምጥ"
+  },
+  "zu": {
+    "einstellungen": "Izilungiselelo",
+    "widerruf": "Hoxa enkontilekeni",
+    "sichern": "Yenza isipele sedatha"
+  },
+  "ha": {
+    "einstellungen": "Saituna",
+    "widerruf": "Janye daga kwantiragi",
+    "sichern": "Yi kwafin ajiya"
+  },
+  "yo": {
+    "einstellungen": "Ètò",
+    "widerruf": "Yọwọ́ kúrò nínú àdéhùn",
+    "sichern": "Ṣe ẹ̀dà ìpamọ́ ìwífún"
+  },
+  "so": {
+    "einstellungen": "Dejinta",
+    "widerruf": "Ka noqo qandaraaska",
+    "sichern": "Kaydi nuqul xogta ah"
+  },
+  "sn": {
+    "einstellungen": "Marongero",
+    "widerruf": "Kubuda mukondirakiti",
+    "sichern": "Chengetedza kopi yedata"
+  },
+  "rw": {
+    "einstellungen": "Igenamiterere",
+    "widerruf": "Kwisubiraho ku masezerano",
+    "sichern": "Bika kopi y’amakuru"
+  },
+  "ht": {
+    "einstellungen": "Paramèt",
+    "widerruf": "Anile kontra a",
+    "sichern": "Fè kopi sekirite done yo"
+  },
+  "ceb": {
+    "einstellungen": "Mga setting",
+    "widerruf": "Bawion ang kontrata",
+    "sichern": "I-backup ang data"
+  },
+  "jv": {
+    "einstellungen": "Setelan",
+    "widerruf": "Batalake kontrak",
+    "sichern": "Cadangake data"
+  },
+  "mg": {
+    "einstellungen": "Fikirana",
+    "widerruf": "Foano ny fifanekena",
+    "sichern": "Hanao kopia fiarovana ny angona"
+  },
+  "ku": {
+    "einstellungen": "Mîheng",
+    "widerruf": "Ji peymanê vekişe",
+    "sichern": "Daneyan yedek bike"
+  },
+  "ckb": {
+    "einstellungen": "ڕێکخستنەکان",
+    "widerruf": "پاشگەزبوونەوە لە گرێبەست",
+    "sichern": "یەدەگکردنی داتاکان"
+  },
+  "ps": {
+    "einstellungen": "امستنې",
+    "widerruf": "له تړون څخه انصراف",
+    "sichern": "د معلوماتو بېک اپ"
+  },
+  "tg": {
+    "einstellungen": "Танзимот",
+    "widerruf": "Даст кашидан аз шартнома",
+    "sichern": "Нусхабардории маълумот"
+  },
+  "nn": {
+    "einstellungen": "Innstillingar",
+    "widerruf": "Gå frå avtalen",
+    "sichern": "Tryggingskopier data"
+  },
+  "fy": {
+    "einstellungen": "Ynstellingen",
+    "widerruf": "Oerienkomst werroppe",
+    "sichern": "Reservekopy meitsje"
+  },
+  "cy": {
+    "einstellungen": "Gosodiadau",
+    "widerruf": "Canslo’r contract",
+    "sichern": "Gwneud copi wrth gefn"
+  },
+  "mt": {
+    "einstellungen": "Settings",
+    "widerruf": "Irtira mill-kuntratt",
+    "sichern": "Agħmel kopja ta’ riżerva"
+  },
+  "eo": {
+    "einstellungen": "Agordoj",
+    "widerruf": "Retiriĝi de la kontrakto",
+    "sichern": "Fari sekurkopion"
+  },
+  "la": {
+    "einstellungen": "Optiones",
+    "widerruf": "A contractu recedere",
+    "sichern": "Exemplar subsidiarium facere"
+  },
+  "co": {
+    "einstellungen": "Preferenze",
+    "widerruf": "Ritirassi da u cuntrattu",
+    "sichern": "Salvaguardà i dati"
+  },
+  "sc": {
+    "einstellungen": "Optziones",
+    "widerruf": "Retzede dae su cuntratu",
+    "sichern": "Faghe una còpia de sos datos"
+  },
+  "fur": {
+    "einstellungen": "Impostazions",
+    "widerruf": "Recedi dal contrat",
+    "sichern": "Fâs une copie dai dâts"
   }
 }

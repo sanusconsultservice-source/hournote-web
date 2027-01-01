@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Fampahafantarana araka ny § 5 DDG (lalàna alemà momba ny tolotra nomerika)",
+      "absaetze": [
+        "{firma}\nTompony: {inhaber}\n{strasse}\n{ort}\nAlemaina"
+      ]
+    },
+    {
+      "titel": "Fifandraisana",
+      "absaetze": [
+        "Telefaonina: {telefon}\nMailaka: {email}"
+      ]
+    },
+    {
+      "titel": "Hetra amin’ny sanda ampiana",
+      "absaetze": [
+        "Laharana famantarana ny hetra amin’ny sanda ampiana araka ny § 27 a amin’ny lalàna alemà momba io hetra io: {ustId}"
+      ]
+    },
+    {
+      "titel": "Tompon’andraikitra amin’ny votoaty araka ny § 18 andalana faha-2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Famahana ady amin’ny mpanjifa",
+      "absaetze": [
+        "Tsy voatery ary tsy vonona handray anjara amin’ny famahana ady eo anatrehan’ny birao mpanelanelana ho an’ny mpanjifa izahay."
+      ]
+    },
+    {
+      "titel": "Andraikitra momba ny votoaty",
+      "absaetze": [
+        "Natao tamim-pitandremana ny votoatin’ity app ity. Na izany aza dia tsy afaka miantoka izahay fa marina, feno ary vaovao izany.",
+        "Manampy anao handraikitra sy hanambatra ny ora fiasana ny {app}. Tsy misolo torohevitra ara-dalàna na momba ny hetra ny app. Hamarino ny nampidirinao alohan’ny hanaovanao sonia taratasy na hanomezanao azy."
+      ]
+    },
+    {
+      "titel": "Zon’ny mpamorona",
+      "absaetze": [
+        "Voaaron’ny lalàna alemà momba ny zon’ny mpamorona ny lahatsoratra, sary ary kaodin’ity app ity. Mila fanekena an-tsoratra avy amin’ny mpamatsy ny fandikana, fanovana ary fizarana mihoatra ny ferana avelan’io lalàna io. Anao ny taratasy ora niasanao ary azonao ampiasaina malalaka."
+      ]
+    },
+    {
+      "titel": "Toetra tamin’ny",
+      "absaetze": [
+        "Desambra 2026. Raha misy tsy fitoviana ny fiteny samihafa dia ny kinova alemà no manan-kery, raha tsy misy lalàna tsy azo ivalozana milaza hafa."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Amin’ny fohy",
+      "absaetze": [
+        "Mitahiry ny taratasinao eo amin’ny fitaovanao ny {app}. Tsy misy kaonty ary tsy mampandeha servera ho an’ny app izahay. Tsy hitanay ny nampidirinao.",
+        "Izay zarainao, ataonao pirinty na ataonao kopia fiarovana ihany no mivoaka. Tsy misy dokam-barotra na fanadihadiana ny fampiasana ao amin’ny app."
+      ]
+    },
+    {
+      "titel": "Tompon’andraikitra",
+      "absaetze": [
+        "{firma}\nTompony: {inhaber}\n{strasse}\n{ort}\nAlemaina\nTelefaonina: {telefon}\nMailaka: {email}",
+        "Tompon’andraikitra amin’ny fanodinana ataonay izahay, ohatra rehefa mandefa mailaka aminay ianao. Ianao irery no mitana ny zavatra ampidirina ao amin’ny app."
+      ]
+    },
+    {
+      "titel": "Ny angona ao amin’ny app",
+      "absaetze": [
+        "Izay ampidirinao ihany no tehirizin’ny app. An-tsitrapo ny antsipiriany rehetra. Ho an’ny taratasy dia mila anarana, toeram-piasana ary ora fiasana farafahakeliny ianao.",
+        "Mombamomba: anarana, asa, orinasa, laharana telefaonina, laharan’ny mpiasa ary takelaka fiara.",
+        "Toeram-piasana: anarana, adiresy, laharana telefaonina, sampana na ivon-dany, olona ifandraisana sy ny andraikiny, faritra ora ary halavirana.",
+        "Taratasy: daty, fanombohana, fiafarana ary fiatoana, anaran’ny fotoam-piasana, naoty ary ny efajoro alefanao, toy ny halaviran-dalana, fotoana andehanana, fotoana fiandrasana antso, kaomandy, asa vita ary fitaovana lany.",
+        "Fandaharam-piasana sy fialan-tsasatra: fotoam-piasana voalahatra miaraka amin’ny ora sy toeram-piasana, andro tsy iasana, fialan-tsasatra, fitsaharana solon’ny ora fanampiny, karazana tsy fahatongavana manokana, ny zonao amin’ny fialan-tsasatra ary ny naotinao momba izany. Anisan’izany koa ny modely herinandro voatahiry.",
+        "Ny andro narariana raha ampidirinao ihany. Antsipiriany momba ny fahasalamanao ireo. Ho an’ny topi-masonao manokana ihany ireo ary tsy hita ao amin’ny PDF, widget, fampandrenesana na kalandrien’ny findainao.",
+        "Fifandraisana: anarana, andraikitra, laharana telefaonina ary adiresy mailaky ny mpampiasa, olona ifandraisana ary mpandray, miampy ny sampana sy fetr’andro fanomezana. Ho an’ny mpampiasa dia ny laharanao, sampana, asa ary izay antsipiriany takiny ao amin’ny taratasy koa.",
+        "Fandraisana ora sy fandefasana: fanombohana sy fiatoan’ny fandraisana mbola mandeha, ary ny fotoana nandefasanao izay taratasy tamin’izay adiresy.",
+        "Fandaniana sy sary: daty, antony, sanda ary vola nolaniana, sarin’ny rosia, sarin’ny asanao ary sarin’ny taratasy ora niasana, ary ny fanazavana nosoratanao.",
+        "Ekipa: anarana sy ora fiasan’ny olona ampidirinao ao amin’ny taratasy iombonana.",
+        "Antsipirian’ny fifanekena: ora tokony hatao, tombony ary andro fetim-pirenena, raha ampidirinao. Ny topi-masonao manokana ihany no kajian’ny app amin’izany. Tsy hita ao amin’ny PDF ireo.",
+        "Sonia miaraka amin’ny anarana, andraikitra ary daty.",
+        "Topi-maso isam-bolana: ny ora ampidirinao avy amin’ny taratasin-karamanao.",
+        "Fikirana: ohatra fiteny, endrika, sehatr’asa, fotoam-piasana ary ny oran’ny fampahatsiahivana."
+      ]
+    },
+    {
+      "titel": "Fitahirizana eo amin’ny fitaovana",
+      "absaetze": [
+        "Ao amin’ny fitahirizana voaaron’ny app eo amin’ny fitaovanao ny zavatra nampidirina rehetra. Tsy alefan’ny app aminay na amin’olon-kafa ireo. Mandeha tsy misy internet izy; ny fividianana ihany no mila fifandraisana.",
+        "Ilaina ny fidirana amin’io fitahirizana io mba hahafahan’ny app manao izay angatahinao (§ 25 andalana faha-2 laharana faha-2 TDDDG).",
+        "Raha mampiasa ny kopian’ny fitaovana an’ny rafitra ianao, toy ny kopia iCloud an’ny Apple na ny kopia ao amin’ny kaonty Google anao, dia mety ho tafiditra ao ny angon’ny app toy ny an’ny app hafa. Ianao no manapa-kevitra ao amin’ny fikiran’ny fitaovanao raha mandeha io kopia io. Ny fepetran’ny Apple na Google no manan-kery. Tsy manana fidirana amin’izany izahay.",
+        "Tsy manana teny miafina manokana ny app. Arovy amin’ny hidin’ny efijery ny fitaovanao azafady."
+      ]
+    },
+    {
+      "titel": "Sonia",
+      "absaetze": [
+        "Tehirizina ho tsipika voasoritra ny sonia mba hisehoany ao amin’ny taratasy. Tsy mandraikitra tsindry na hafainganana ny app. Tsy mampitaha sonia izy ary tsy mamantatra olona amin’izany.",
+        "An’ny taratasy iray ihany ny sonia tsirairay. Tsy atolotry ny app ho an’ny hafa izy."
+      ]
+    },
+    {
+      "titel": "Fakan-tsary sy sary",
+      "absaetze": [
+        "Tsy miditra ao amin’ny app ny sary raha tsy ianao no maka na mifidy azy. Amin’izany dia manokatra ny fakan-tsary na ny fifidianana sary amin’ny fitaovanao ny app. Tsy mikaroka ao amin’ny sarinao izy ary ny sary nofidinao ihany no hitany.",
+        "Alohan’ny hitahirizana dia ahenan’ny app ny sary ary foroniny indray. Esorina ny toerana nakana azy sy ny antsipiriany hafa nampian’ny fakan-tsary. Tsy mamaky na inona na inona avy amin’ny sary ny app, na ora na sanda, ary tsy mamantatra olona.",
+        "Ao amin’ny fitahirizan’ny app ny sary. Raha mamafa sary, fandaniana na taratasy ianao dia fafan’ny app koa ny sary mifandray aminy. Tsy voakasika ny tena sary ao amin’ny tahirin-tsarinao."
+      ]
+    },
+    {
+      "titel": "Antsipiriany momba ny olon-kafa",
+      "absaetze": [
+        "Mety ahitana antsipiriany momba ny hafa ny taratasy, toy ny anarana, andraikitra ary sonian’ilay manamafy ny oranao. Izay ilain’ny taratasy ihany no ampidiro. Ianao no tompon’andraikitra amin’ireo antsipiriany ireo, ary mety ny orinasanao koa raha ampiasaina amin’ny asa.",
+        "Izay fifandraisana ilainao amin’ny taratasinao ihany no tehirizo, tsara raha adiresy am-piasana.",
+        "Raha mitana taratasy ho an’ny ekipa ianao dia ao ny anarana sy ora fiasan’ny mpiara-miasa aminao. Anontanio mialoha ny orinasanao raha azonao atao izany, ary izay natokana hahazo ny taratasy ihany no omeo azy.",
+        "Aza maka sary olona tsy nanaiky ary aza maka sary zavatra miafina, toy ny taratasin’ny mpanjifa na toerana voarara ny maka sary.",
+        "Aza mampiditra antsipiriany momba ny marary, mponina na mpanjifa izay tsy tokony ho ao amin’ny taratasy."
+      ]
+    },
+    {
+      "titel": "Rehefa mizara, manao pirinty na manao kopia fiarovana ianao",
+      "absaetze": [
+        "Rehefa mizara ianao dia omen’ny app amin’ny app nofidinao ny PDF vita, ohatra app mailaka na WhatsApp. Rehefa manao pirinty ianao dia mankany amin’ny tolotra pirintin’ny fitaovanao izy. Manomboka eo dia ny fepetran’io mpamatsy io sy ny an’ny mpandray no manan-kery.",
+        "Rehefa mandefa amin’ny mailaka ianao dia sokafan’ny app ny programa mailakao miaraka amin’ny mpandray, lohateny, lahatsoratra ary PDF. Tsy maintsy ianao no mandefa azy. Tsy manana fidirana amin’ny boaty mailakao ny app ary tsy mamaky mailaka.",
+        "Tsy misy halaviran-dalana, fotoana tsy tao an-trano, laharan’ny mpiasa, takelaka fiara, fandaniana na sary ny kopia ho an’ny toeram-piasana. Ao amin’ny kopia ho an’ny orinasanao ireo. Raha misy ekipa ao amin’ny taratasy dia samy ahitana ny anarany sy ny ora fiasany ny kopia roa.",
+        "Ny “Hanao kopia fiarovana ny angona” dia mamorona rakitra misy ny nampidirina rehetra, sonia ary sary. Tsy voaaron’ny teny miafina izany. Tehirizo amin’ny toerana itokianao izy. Tsy voaaro izy raha tsy mametraka teny miafina ianao rehefa manao kopia.",
+        "Ny “Hamoaka ora ho an’ny {lohnApp}” dia mamorona rakitra ho an’ny app-nay fanamarinana karama. Isaky ny fotoam-piasana dia ao ny daty, ora, fiatoana, anaran’ny fotoam-piasana, toeram-piasana, faritra ora ary orinasa, miampy famantarana vita amin’ny litera tsy misy dikany hahafantaran’ny app iray hafa ny fotoam-piasana. Tsy ao ny anaranao, sonia, sary, naoty ary antsipirian’ny ekipa. Tsy voaaron’ny teny miafina koa ity rakitra ity. Ianao no manapa-kevitra hoe halefa aiza izy."
+      ]
+    },
+    {
+      "titel": "Alalana sy fampandrenesana",
+      "absaetze": [
+        "Tsy mangataka alalana handefa fampandrenesana ny app raha tsy mampandeha fampahatsiahivana ianao. Ny fitaovanao no mandahatra azy, tsy misy servera. Mety hampiseho ny fotoam-piasana, ora, toeram-piasana ary mpampiasa ny fampandrenesana. Araka ny fikiran’ny fitaovanao dia hita eo amin’ny efijery mihidy izany.",
+        "Tsy mampiasa ny fakan-tsary sy ny sary ny app raha tsy manampy sary ianao. Araka ny fitaovanao dia hangatahina alalana hampiasa ny fakan-tsary ianao. Tsy mampiasa ny toerana misy anao, ny mikrô na ny bokin’adiresin’ny fitaovanao ny app.",
+        "Raha alefanao izany dia tsy misokatra ny app raha tsy amin’ny Face ID, Touch ID, dian-tanana na kaodin’ny fitaovanao. Ny rafitra no manao ny fanamarinana. Ny hany fantatry ny app dia ny hoe tafita izany na tsia, ary tsy mahazo angona momba ny tarehy na dian-tanana izy.",
+        "Kalandrie: tsy mangataka fidirana amin’ny kalandrienao ny app raha tsy alefanao izany. Mampiditra ny fotoam-piasanao ao izy ary ny hetsika noforoniny ihany no ovainy na fafany. Tsy ampiana ny toeram-piasana sy ny fialan-tsasatra raha tsy tianao. Tsy mandinika na mandefa ny hetsika hafa izy. Raha an’ny kaonty iray ny kalandrie, ohatra ao amin’ny Apple, Google na ny orinasanao, dia alefan’ny fitaovanao any koa ny fotoam-piasana. Ho hitan’izay rehetra mahita io kalandrie io koa amin’izay ireo.",
+        "Widget: raha apetrakao eo amin’ny efijery fandraisana izy dia hita miharihary eo ny fotoam-piasanao manaraka, ny oran’ny herinandro ary ny fandraisana ora mandeha, na dia mihidy aza ny app. Tsy asehony ny toeram-piasana raha tsy alefanao izany."
+      ]
+    },
+    {
+      "titel": "Tsy misy dokam-barotra, tsy misy fanaraha-dia",
+      "absaetze": [
+        "Tsy misy dokam-barotra, fanadihadiana ny fampiasana na famantarana azo ahafantarana anao ao amin’ny app. Tsy mamorona mombamomba olona izahay ary tsy manao fanapahan-kevitra mandeha ho azy."
+      ]
+    },
+    {
+      "titel": "App Store sy Google Play",
+      "absaetze": [
+        "Avy amin’ny App Store an’ny Apple na Google Play no ahazoanao ny app. Rehefa misintona, mandoa ary manavao ianao dia manodina angona toy ny kaontinao, antsipirian’ny fandoavana ary fotoana ny mpitantana ny fivarotana. Izy no tompon’andraikitra amin’izany. Ny politikan’ny tsiambaratelon’ny Apple (apple.com/legal/privacy) sy Google (policies.google.com/privacy) no manan-kery.",
+        "Manome tatitra momba ny varotra anay ny mpitantana, ary hitanay ny antsipirian’ny kaomandy tsirairay toy ny laharana, fotoana, sanda ary firenena, ohatra hikarakarana famerenam-bola. Tsy mahazo antsipirian’ny fandoavana toy ny laharan’ny kaonty na karatra izahay. Ny fototra ara-dalàna dia ny andininy faha-6 andalana 1 litera b GDPR (fifanekena) sy litera c GDPR (adidy momba ny hetra).",
+        "Raha navelanao hizara angona fitiliana amin’ny mpamorona app ny fitaovanao dia manome anay tatitra momba ny fahatapahan’ny app ny Apple sy Google. Ahitana antsipiriany teknika toy ny modelin’ny fitaovana sy ny kinovan’ny rafitra ireo, fa tsy taratasy ora niasana. Ny fototra ara-dalàna dia ny tombontsoanay ara-dalàna hanana app mandeha tsara (andininy faha-6 andalana 1 litera f GDPR). Azonao vonoina ao amin’ny fikiran’ny fitaovanao na oviana na oviana izany.",
+        "Raha manombana ny app ianao dia any amin’ny Apple na Google no alefa ny hevitrao. Mety hiseho ho azy indray mandeha ny varavarankely amin’izany, rehefa manokatra ny tahiry ianao any aoriana. Azonao vonoina ao amin’ny fikirana izany. Tsy fantatry ny app raha namarana izany ianao. Azonay vakina sy valiana toy ny olon-drehetra ny hevitra navoaka."
+      ]
+    },
+    {
+      "titel": "Fividianana ao amin’ny app",
+      "absaetze": [
+        "Maimaim-poana ny taratasy voalohany ao amin’ny app sy ny taratasy banga iray hatao pirinty. Amin’ny App Store na Google Play no ividiananao ny kinova feno. Manontany any ny vidiny sy raha efa novidinao ny kinova feno ny app. Eo anelanelan’ny fitaovanao sy ny Apple na Google no andehanan’io fanontaniana io, fa tsy amin’ny serveranay. Tsy alefa ny taratasinao.",
+        "Eo amin’ny fitaovanao no itadidian’ny app raha novidina ny kinova feno ary raha lany ny taratasy maimaim-poana sy ny taratasy banga maimaim-poana. Mijanona izany na dia mamafa ny angona rehetra aza ianao, mba tsy ho very ny fividiananao. Miala ny fanamarihana momba ny fividianana rehefa esorinao ny app. Ny fanamarihana fa lany ny taratasy maimaim-poana dia mijanona eo amin’ny fitaovana na dia esorinao aza ny app: ao amin’ny Keychain amin’ny iPhone, ao amin’ny tolotra Google Play amin’ny Android. Raha tsy izany dia ho maimaim-poana indray ireo isaky ny apetraka indray ny app. Tsy misy antsipiriany momba anao io fanamarihana io, ary tsy mahazo azy izahay. Ilaina io fidirana io mba hahafahan’ny app manao izay tianao (§ 25 andalana faha-2 laharana faha-2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Rehefa manoratra aminay ianao",
+      "absaetze": [
+        "Raha mandefa mailaka aminay ianao dia manodina ny adiresinao sy ny votoatiny izahay mba hamaliana. Ny fototra ara-dalàna dia ny andininy faha-6 andalana 1 litera b GDPR raha momba ny fividiananao, raha tsy izany ny andininy faha-6 andalana 1 litera f GDPR. Ny tombontsoanay ara-dalàna dia ny mamaly fanontaniana sy manatsara ny app.",
+        "Raha avy ao amin’ny app no anokafanao ny mailaka dia efa fenoina ny kinovan’ny app, modelin’ny fitaovana, rafitra ary fiteny. Raha manafoana fividianana ianao dia ny anaranao no ao ary, raha omenao, ny laharan’ny kaomandy. Hitanao mialoha ny zava-drehetra ary ianao no mandefa ny mailaka.",
+        "Ao amin’ny Google (Gmail) ny boaty mailakay. Mety halefa any Etazonia ny angona. Ao amin’ny politikan’ny tsiambaratelon’ny Google ny antsipiriany (policies.google.com/privacy).",
+        "Fafanay ny hafatra raha vao tsy ilainay intsony ary tsy misy fe-potoana fitahirizana takin’ny lalàna. Aza mandefa taratasy ora niasana voafeno aminay azafady."
+      ]
+    },
+    {
+      "titel": "Ny faharetan’ny fitahirizana ny angona",
+      "absaetze": [
+        "Mijanona eo amin’ny fitaovana ny nampidirinao mandra-pamafanao azy. Azonao fafana tsirairay ny taratasy, toeram-piasana ary fotoam-piasana, na ny angona rehetra indray mandeha ao amin’ny “Fikirana”. Raha esorinao ny app dia fafana amin’ny fitaovana koa ny angony. Ny fanamarihana momba ny taratasy maimaim-poana ihany no mijanona, jereo ny “Fividianana ao amin’ny app”.",
+        "Tsy voakasik’izany ny kopia nataonao teo aloha: PDF nozaraina, mailaka nalefa, rakitra kopia fiarovana ary kopian’ny fitaovana. Fafan’ny app ao amin’ny kalandrien’ny findainao ny fotoam-piasana rehefa vonoinao ao amin’ny app ny kalandrie na fafanao ny angona rehetra. Raha ny app ihany no esorinao dia mijanona ao amin’ny kalandrie ireo."
+      ]
+    },
+    {
+      "titel": "Ny zonao",
+      "absaetze": [
+        "Manana zo hahazo ny angona (andininy faha-15 GDPR), hanitsy azy (andininy faha-16), hamafa azy (andininy faha-17), hametra ny fanodinana (andininy faha-18) ary hamindra ny angona (andininy faha-20) ianao.",
+        "Ianao mihitsy no mampihatra ireo zo ireo avy hatrany ho an’ny zavatra ao amin’ny app: mijery, manova, manao kopia ary mamafa azy eo amin’ny fitaovanao ianao. Tsy afaka manampy amin’izany izahay satria tsy manana azy. Ho an’ny hafa rehetra dia ampy ny hafatra tsotra any amin’ny {email}."
+      ]
+    },
+    {
+      "titel": "Zo hanohitra",
+      "absaetze": [
+        "Raha manodina angona mifototra amin’ny tombontsoa ara-dalàna izahay (andininy faha-6 andalana 1 litera f GDPR), dia azonao toherina na oviana na oviana izany noho ny antony avy amin’ny toe-javatra manokana misy anao (andininy faha-21 GDPR). Ampy ny hafatra tsotra any amin’ny {email}."
+      ]
+    },
+    {
+      "titel": "Zo hitaraina",
+      "absaetze": [
+        "Azonao atao ny mitaraina amin’ny manam-pahefana miaro ny angona, ohatra eo amin’ny toerana onenanao na iasanao. Ny tompon’andraikitra aminay dia ny kaomisera momba ny fiarovana ny angona sy ny fahalalahan’ny fampahalalam-baovao ao amin’ny fanjakan’i Rheinland-Pfalz, Alemaina."
+      ]
+    },
+    {
+      "titel": "Fanovana",
+      "absaetze": [
+        "Ampifanarahinay ity politika ity rehefa miova ny app na ny lalàna. Hitanao foana ato amin’ny app ny kinova manan-kery.",
+        "Toetra: Desambra 2026. Raha misy tsy fitoviana ny fiteny samihafa dia ny kinova alemà no manan-kery, raha tsy misy lalàna tsy azo ivalozana milaza hafa."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Sehatra sy mpamatsy",
+      "absaetze": [
+        "Manan-kery amin’ny app {app} sy amin’ny fividianana ny kinova feno ireto fepetra ireto. Ny mpamatsy dia:",
+        "{firma}\nTompony: {inhaber}\n{strasse}\n{ort}\nAlemaina\nTelefaonina: {telefon}\nMailaka: {email}",
+        "Avy amin’ny App Store an’ny Apple na amin’ny Google Play no isintonanao ny app. Manan-kery koa ny fepetran’ny fivarotana, ary ho an’ny App Store dia ny fifanarahana fahazoan-dalana mahazatra an’ny Apple ho an’ny app. Tsy voakitika na amin’inona na amin’inona ny zonao ara-dalàna amin’ny maha mpanjifa anao."
+      ]
+    },
+    {
+      "titel": "Izay ataon’ny app",
+      "absaetze": [
+        "Amin’ny {app} no andraketanao ora fiasana, anaovana fanamafisana azy ary anomezanao azy amin’ny PDF. Mikajy amin’ny nampidirinao ny app. Hamarino ny antsipiriany alohan’ny hanaovanao sonia na hanomezanao taratasy.",
+        "Ny orinasanao sy ny toeram-piasanao no manapa-kevitra raha manaiky sonia eo amin’ny finday. Tsy misolo torohevitra ara-dalàna na momba ny hetra ny app."
+      ]
+    },
+    {
+      "titel": "Maimaim-poana sy kinova feno",
+      "absaetze": [
+        "Maimaim-poana ny taratasy iray, izany hoe herinandro iray amin’ny toeram-piasana iray, sy ny taratasy banga iray hatao pirinty. Azonao jerena, ovaina, zaraina, atao kopia fiarovana ary fafana foana izay nampidirinao.",
+        "Fividianana indray mandeha ny kinova feno, fa tsy famandrihana. Amin’izany dia azonao foronina araka izay tianao ny taratasy ary azonao atao pirinty araka izay tianao ny taratasy banga. Ho an’ny kaonty fivarotana nividiananao izany. Tsy azo afindra eo anelanelan’ny Apple sy Google izy."
+      ]
+    },
+    {
+      "titel": "Fividianana sy fandoavana",
+      "absaetze": [
+        "Asehon’ny fivarotana anao ny vidiny anisan’izany ny hetra alohan’ny hividiananao. Tafatsangana ny fifanekena rehefa manamafy ny fividianana ao amin’ny fivarotana ianao ary ekeny izany. Amin’ny kaontinao ao amin’ny fivarotana no andoavanao ary avy any koa ny rosia.",
+        "Ao amin’ny App Store dia mpanelanelana amin’ny varotra ny Apple. Raha mividy ao amin’ny Google Play any amin’ny Faritra Ara-toekarena Eoropeanina ianao dia amin’ny Google Commerce Limited, araka ny fepetran’ny Google, no anaovanao ny fifanekena fividianana.",
+        "Sokafana avy hatrany aorian’ny fividianana ny kinova feno."
+      ]
+    },
+    {
+      "titel": "Fampahafantarana momba ny fanafoanana",
+      "absaetze": [
+        "Zo hanafoana",
+        "Manana zo hanafoana ity fifanekena ity ao anatin’ny efatra ambin’ny folo andro ianao, tsy mila milaza antony. Efatra ambin’ny folo andro manomboka amin’ny andro nanaovana ny fifanekena ny fe-potoana fanafoanana.",
+        "Raha hampihatra ny zonao hanafoana ianao dia tsy maintsy mampahafantatra anay ({firma}, {inhaber}, {strasse}, {ort}, Alemaina, telefaonina: {telefon}, mailaka: {email}) amin’ny fanambarana mazava (ohatra taratasy alefa amin’ny paositra na mailaka) ny fanapahan-kevitrao hanafoana ity fifanekena ity. Azonao ampiasaina ny modely fampahafantarana fanafoanana miaraka amin’ity, fa tsy voatery izany.",
+        "Azonao ampiharina an-tserasera koa ny zonao hanafoana, ao amin’ny app ao amin’ny “{einstellungen}” › “{widerruf}”. Raha mampiasa an’io fiasa an-tserasera io ianao dia handefa aminao tsy misy hatak’andro izahay, amin’ny fitahirizana maharitra (ohatra amin’ny mailaka), fanamafisana fandraisana misy ny votoatin’ny fanambarana fanafoanana sy ny daty ary ny ora nandraisana azy.",
+        "Mba hanajana ny fe-potoana fanafoanana dia ampy ny handefasanao ny fampahafantarana fa mampihatra ny zonao hanafoana ianao alohan’ny hahataperan’ny fe-potoana fanafoanana.",
+        "Vokatry ny fanafoanana",
+        "Raha manafoana ity fifanekena ity ianao dia tsy maintsy averinay aminao ny vola rehetra voarainay taminao, tsy misy hatak’andro ary ao anatin’ny efatra ambin’ny folo andro farany taty aoriana manomboka amin’ny andro nahazoanay ny fampahafantarana ny fanafoananao ity fifanekena ity. Mampiasa fomba fandoavana mitovy amin’ilay nampiasainao tamin’ny fifampiraharahana voalohany izahay amin’izany famerenana izany, raha tsy nisy fifanarahana hafa mazava taminao; na inona na inona mitranga dia tsy hakana sarany ianao noho izany famerenana izany."
+      ]
+    },
+    {
+      "titel": "Fanafoanana amin’ny Apple sy Google",
+      "absaetze": [
+        "Nandoa tamin’ny alalan’ny fivarotana ianao, ka any koa no andalovan’ny famerenam-bola. Ny haingana indrindra dia ny mangataka koa any: amin’ny Apple ao amin’ny reportaproblem.apple.com, amin’ny Google ao amin’ny kaontinao Google Play. Raha tsy mety izany dia manorata aminay ary hikarakara izany izahay."
+      ]
+    },
+    {
+      "titel": "Modely fampahafantarana fanafoanana",
+      "absaetze": [
+        "Raha te hanafoana ny fifanekena ihany ianao vao mameno sy mamerina ity taratasy ity.",
+        "Ho an’ny {firma}, {inhaber}, {strasse}, {ort}, Alemaina, mailaka: {email}\nAmin’ity no anafoanako/anafoananay (*) ny fifanekena nataoko/nataonay (*) momba ny fividianana ireto entana ireto (*)/ny fanomezana ity tolotra ity (*)\nNobaikoina tamin’ny (*)/voaray tamin’ny (*)\nAnaran’ny mpanjifa\nAdiresin’ny mpanjifa\nSonian’ny mpanjifa (raha amin’ny taratasy ihany no ampahafantarana)\nDaty",
+        "(*) Kosehy izay tsy mety."
+      ]
+    },
+    {
+      "titel": "Zo hampiasa",
+      "absaetze": [
+        "Azonao ampiasaina amin’ny fitaovanao ny app, na ho anao manokana na amin’ny asa. Tsy azonao adika, ovaina na amidy indray izy raha tsy avelan’ny lalàna. Anao ny taratasinao."
+      ]
+    },
+    {
+      "titel": "Fanavaozana sy lesoka",
+      "absaetze": [
+        "Omenay ny fanavaozana ilaina mba handehanan’ny app araka ny nifanarahana sy hijanonany ho azo antoka. Apetraho izy ireo raha vao ao amin’ny fivarotana. Raha manana lesoka ny app dia manan-kery ny zonao ara-dalàna. Manorata amin’ny {email} azafady raha izany."
+      ]
+    },
+    {
+      "titel": "Ny angonao",
+      "absaetze": [
+        "Eo amin’ny fitaovanao ny nampidirinao, fa tsy aty aminay. Koa tsy afaka mamerina azy izahay. Ataovy kopia fiarovana tsy tapaka amin’ny “{sichern}” ireo ary tehirizo ny taratasinao mandritra ny fotoana ilanao azy."
+      ]
+    },
+    {
+      "titel": "Andraikitra",
+      "absaetze": [
+        "Tompon’andraikitra tsy misy fetra izahay amin’ny fanahy iniana sy ny tsirambina lehibe, amin’ny fahavoazan’ny aina, vatana na fahasalamana, araka ny lalàna alemà momba ny andraikitra amin’ny vokatra ary araka izay niantohanay.",
+        "Raha tsirambina tsotra dia tsy tompon’andraikitra izahay raha tsy mandika adidy tsy azo anatanterahana ny fifanekena raha tsy misy azy ary azonao ianteherana. Ferana amin’ny fahavoazana mahazatra sy azo vinavinaina amin’ity karazana fifanekena ity amin’izay ny andraikitra. Ankoatra izay dia tsy tompon’andraikitra amin’ny tsirambina tsotra izahay."
+      ]
+    },
+    {
+      "titel": "Fanovana",
+      "absaetze": [
+        "Raha manova ireto fepetra ireto izahay dia manan-kery amin’ny fividianana aty aoriana ny kinova vaovao. Ho an’ny fividianana efa vita dia mbola manan-kery ny fepetra tamin’izany fotoana izany."
+      ]
+    },
+    {
+      "titel": "Lalàna sy fifandirana",
+      "absaetze": [
+        "Ny lalàna alemà no manan-kery, tsy anisan’izany ny Fifanarahan’ny Firenena Mikambana momba ny varotra entana iraisam-pirenena. Raha monina any amin’ny firenena hafa ianao dia mbola anao ny fiarovana omen’ny fitsipika tsy azo ivalozana any.",
+        "Tsy voatery handray anjara amin’ny famahana ady eo anatrehan’ny birao mpanelanelana ho an’ny mpanjifa izahay ary tsy mandray anjara amin’izany."
+      ]
+    },
+    {
+      "titel": "Toetra tamin’ny",
+      "absaetze": [
+        "Desambra 2026. Raha misy tsy fitoviana ny fiteny samihafa dia ny kinova alemà no manan-kery, raha tsy misy lalàna tsy azo ivalozana milaza hafa."
+      ]
+    }
+  ]
+}

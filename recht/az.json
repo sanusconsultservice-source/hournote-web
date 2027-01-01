@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Almaniyanın rəqəmsal xidmətlər haqqında qanununun (DDG) 5-ci maddəsinə əsasən məlumat",
+      "absaetze": [
+        "{firma}\nSahibi: {inhaber}\n{strasse}\n{ort}\nAlmaniya"
+      ]
+    },
+    {
+      "titel": "Əlaqə",
+      "absaetze": [
+        "Telefon: {telefon}\nE-poçt: {email}"
+      ]
+    },
+    {
+      "titel": "Əlavə dəyər vergisi",
+      "absaetze": [
+        "Almaniyanın əlavə dəyər vergisi haqqında qanununun 27a maddəsinə əsasən ƏDV identifikasiya nömrəsi: {ustId}"
+      ]
+    },
+    {
+      "titel": "Almaniyanın media haqqında dövlət müqaviləsinin (MStV) 18-ci maddəsinin 2-ci bəndinə əsasən məzmuna görə məsul şəxs",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "İstehlak mübahisələrinin həlli",
+      "absaetze": [
+        "Biz istehlak mübahisələri üzrə barışdırıcı orqan qarşısında mübahisələrin həlli prosedurunda iştirak etməyə nə borcluyuq, nə də hazırıq."
+      ]
+    },
+    {
+      "titel": "Məzmuna görə məsuliyyət",
+      "absaetze": [
+        "Bu tətbiqin məzmunu diqqətlə hazırlanıb. Lakin onun düzgünlüyünə, tamlığına və aktuallığına zəmanət verə bilmərik.",
+        "{app} iş saatlarını qeyd etməyə və toplamağa kömək edir. Tətbiq hüquqi və ya vergi məsləhətini əvəz etmir. Vərəqi imzalamazdan və ya ötürməzdən əvvəl qeydlərinizi yoxlayın."
+      ]
+    },
+    {
+      "titel": "Müəllif hüququ",
+      "absaetze": [
+        "Bu tətbiqin mətnləri, şəkilləri və proqram kodu Almaniyanın müəllif hüququ ilə qorunur. Onların müəllif hüququnun hədlərindən kənarda çoxaldılması, dəyişdirilməsi və yayılması üçün təminatçının yazılı razılığı lazımdır. Öz iş vaxtı vərəqləriniz sizə məxsusdur və onlardan istədiyiniz kimi istifadə edə bilərsiniz."
+      ]
+    },
+    {
+      "titel": "Son yenilənmə",
+      "absaetze": [
+        "Dekabr 2026. Dil versiyaları fərqlənərsə, məcburi qanun başqa cür tələb etmədikdə, alman dilindəki versiya əsas götürülür."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Qısaca",
+      "absaetze": [
+        "{app} iş vaxtı vərəqlərinizi cihazınızda saxlayır. Hesab yoxdur və tətbiq üçün server işlətmirik. Qeydlərinizi görə bilmirik.",
+        "Yalnız özünüz paylaşdığınız, çap etdiyiniz və ya ehtiyat nüsxəsini çıxardığınız ötürülür. Tətbiqdə reklam və istifadə təhlili yoxdur."
+      ]
+    },
+    {
+      "titel": "Nəzarətçi (məlumatların emalına cavabdeh)",
+      "absaetze": [
+        "{firma}\nSahibi: {inhaber}\n{strasse}\n{ort}\nAlmaniya\nTelefon: {telefon}\nE-poçt: {email}",
+        "Biz özümüz həyata keçirdiyimiz emala cavabdehik, məsələn, bizə e-poçt yazanda. Tətbiqdəki qeydlər yalnız sizin əlinizdədir."
+      ]
+    },
+    {
+      "titel": "Tətbiqdə hansı məlumatlar var",
+      "absaetze": [
+        "Tətbiq yalnız daxil etdiklərinizi saxlayır. Bütün məlumatlar könüllüdür. Vərəq üçün ən azı ad, iş yeri və iş saatları lazımdır.",
+        "Profil: ad, peşə, şirkət, telefon nömrəsi, işçi nömrəsi və avtomobilin qeydiyyat nişanı.",
+        "İş yerləri: ad, ünvan, telefon nömrəsi, şöbə və ya xərc mərkəzi, əlaqə şəxsi və vəzifəsi, saat qurşağı və məsafə.",
+        "Vərəqlər: tarix, başlanğıc, son və fasilələr, növbənin adı, qeydlər və yandırdığınız xanalar, məsələn, yol məsafəsi, yol vaxtı, növbətçilik vaxtı, sifariş, görülən iş və material.",
+        "Növbə planı və məzuniyyət: saatları və iş yeri ilə planlaşdırılan növbələr, boş günlər, məzuniyyət, əvəz istirahəti, öz yoxluq növləriniz, məzuniyyət hüququnuz və bunlara dair qeydləriniz. Saxlanmış həftə şablonları da bura daxildir.",
+        "Xəstəlik günləri yalnız siz daxil etsəniz. Bunlar sağlamlığınız haqqında məlumatlardır. Onlar yalnız öz icmalınız üçündür və nə PDF-də, nə vidcetdə, nə bildirişlərdə, nə də telefonunuzun təqvimində görünür.",
+        "Əlaqələr: işəgötürənlərin, əlaqə şəxslərinin və alıcıların adı, rolu, telefon nömrəsi və e-poçt ünvanı, həmçinin şöbələr və təhvil müddətləri. İşəgötürənlərdə həm də işçi nömrəniz, şöbə, sifariş və onun vərəqdə hansı məlumatları tələb etdiyi.",
+        "Vaxt qeydi və göndərmə: gedən qeydin başlanğıcı və fasilələri, həmçinin hansı vərəqi nə vaxt hansı ünvana göndərdiyiniz.",
+        "Xərclər və fotolar: xərcin tarixi, məqsədi, məbləği və valyutası, qəbzlərin, işinizin və kağız vərəqlərin fotoları, həmçinin başlıqlarınız.",
+        "Komanda: ortaq vərəqə yazdığınız şəxslərin adları və iş saatları.",
+        "Müqavilə məlumatları: daxil etsəniz, müqavilə saatları, əlavə ödənişlər və bayram günləri. Tətbiq onlardan yalnız öz icmalınızı hesablamaq üçün istifadə edir. Onlar PDF-də görünmür.",
+        "Ad, rol və tarixlə birlikdə imzalar.",
+        "Aylıq icmal: əmək haqqı vərəqənizdən daxil etdiyiniz saatlar.",
+        "Parametrlər: məsələn, dil, görünüş, sahə, növbələr və xatırlatmaların vaxtı."
+      ]
+    },
+    {
+      "titel": "Cihazda saxlama",
+      "absaetze": [
+        "Bütün qeydlər cihazınızda tətbiqin qorunan yaddaşında saxlanılır. Tətbiq onları nə bizə, nə də üçüncü şəxslərə göndərir. O, internetsiz işləyir; bağlantı yalnız alış üçün lazımdır.",
+        "Tətbiqin sizin istədiyinizi edə bilməsi üçün bu yaddaşa giriş zəruridir (Almaniyanın TDDDG qanunu, maddə 25, bənd 2, yarımbənd 2).",
+        "Əməliyyat sisteminizin cihaz ehtiyat nüsxəsindən, məsələn, Apple-ın iCloud nüsxəsindən və ya Google hesabınızdakı nüsxədən istifadə etsəniz, tətbiqin məlumatları digər tətbiqlərinki kimi ora daxil ola bilər. Bu nüsxənin çıxarılıb-çıxarılmamasını cihazınızın parametrlərində siz müəyyən edirsiniz. Apple və ya Google-un şərtləri tətbiq olunur. Bizim ona girişimiz yoxdur.",
+        "Tətbiqin öz parolu yoxdur. Zəhmət olmasa cihazınızı ekran kilidi ilə qoruyun."
+      ]
+    },
+    {
+      "titel": "İmzalar",
+      "absaetze": [
+        "İmzalar vərəqdə görünsün deyə çəkilmiş xətlər kimi saxlanılır. Tətbiq təzyiqi və sürəti qeyd etmir. İmzaları müqayisə etmir və onlara görə heç kimi tanımır.",
+        "Hər imza məhz bir vərəqə aiddir. Tətbiq onu başqa vərəq üçün təklif etmir."
+      ]
+    },
+    {
+      "titel": "Kamera və fotolar",
+      "absaetze": [
+        "Foto tətbiqə yalnız onu özünüz çəksəniz və ya seçsəniz düşür. Bunun üçün tətbiq cihazınızın kamerasını və ya şəkil seçimini açır. O, fotolarınızı axtarmır və yalnız seçdiyiniz şəkli görür.",
+        "Saxlamazdan əvvəl tətbiq şəkli kiçildir və onu yenidən yaradır. Çəkiliş yeri və kameranın əlavə etdiyi digər məlumatlar silinir. Tətbiq şəkildən heç nə oxumur, o cümlədən saatları və məbləğləri, və insanları tanımır.",
+        "Fotolar tətbiqin yaddaşındadır. Fotonu, xərci və ya vərəqi silsəniz, tətbiq ona aid şəkli də silir. Foto kitabxananızdakı əslinə toxunulmur."
+      ]
+    },
+    {
+      "titel": "Başqa şəxslər haqqında məlumatlar",
+      "absaetze": [
+        "Vərəqdə başqaları haqqında məlumat ola bilər, məsələn, saatlarınızı təsdiqləyən şəxsin adı, rolu və imzası. Yalnız vərəqə lazım olanı daxil edin. Bu məlumatlara görə siz, peşəkar istifadədə isə bəlkə də şirkətiniz məsuliyyət daşıyır.",
+        "Yalnız vərəqləriniz üçün lazım olan əlaqələri, ən yaxşısı iş ünvanlarını saxlayın.",
+        "Komanda üçün vərəq aparırsınızsa, orada həmkarlarınızın adları və iş saatları var. Bunu edə biləcəyinizi əvvəlcədən şirkətinizlə aydınlaşdırın və vərəqi yalnız aid olduğu şəxslərə verin.",
+        "Heç kimin razılığı olmadan fotosunu çəkməyin və məxfi olan heç nəyi, məsələn, müştəri sənədlərini və ya foto qadağan olunmuş yerləri çəkməyin.",
+        "Vərəqə aid olmayan pasiyent, sakin və ya müştəri məlumatlarını daxil etməyin."
+      ]
+    },
+    {
+      "titel": "Paylaşanda, çap edəndə və ya ehtiyat nüsxə çıxaranda",
+      "absaetze": [
+        "Paylaşanda tətbiq hazır PDF-i seçdiyiniz tətbiqə, məsələn, e-poçt tətbiqinə və ya WhatsApp-a verir. Çap edəndə o, cihazınızın çap xidmətinə gedir. Bundan sonra həmin təminatçının və alıcının şərtləri keçərlidir.",
+        "E-poçtla göndərəndə tətbiq alıcı, mövzu, mətn və PDF ilə e-poçt proqramınızı açır. Onu özünüz göndərməlisiniz. Tətbiqin poçt qutunuza girişi yoxdur və o, e-poçtları oxumur.",
+        "İş yeri üçün nüsxədə yol məsafəsi, kənarda olma vaxtı, işçi nömrəsi, avtomobil nişanı, xərclər və fotolar yoxdur. Şirkətiniz üçün nüsxədə bunlar var. Vərəqdə komanda varsa, hər iki nüsxədə onun adları və iş saatları olur.",
+        "“Ehtiyat nüsxə çıxar” bütün qeydlər, imzalar və fotolarla fayl yaradır. O, şifrələnməyib. Onu etibar etdiyiniz yerdə saxlayın. O, yalnız nüsxə çıxaranda parol qoysanız qorunur.",
+        "“{lohnApp} üçün saatları ixrac et” əmək haqqını yoxlamaq üçün tətbiqimizə fayl yaradır. Orada hər növbə üçün tarix, saatlar, fasilələr, növbənin adı, iş yeri, saat qurşağı və şirkət, həmçinin digər tətbiqin növbəni tanıdığı, mənasız işarələrdən ibarət identifikator olur. Adınız, imzalar, fotolar, qeydlər və komanda məlumatları daxil deyil. Bu fayl da şifrələnməyib. Onun hara getdiyinə siz qərar verirsiniz."
+      ]
+    },
+    {
+      "titel": "İcazələr və bildirişlər",
+      "absaetze": [
+        "Tətbiq bildiriş göndərmək icazəsini yalnız xatırlatma yandıranda istəyir. Xatırlatmaları cihazınız özü, serversiz planlaşdırır. Bildirişdə növbə, saat, iş yeri və işəgötürən görünə bilər. Cihazınızın parametrlərindən asılı olaraq bu, kilid ekranında görünür.",
+        "Tətbiq kameradan və fotolardan yalnız foto əlavə edəndə istifadə edir. Cihazdan asılı olaraq sizdən kameraya icazə istənilir. Tətbiq yerinizə, mikrofonunuza və cihazınızın ünvan kitabçasına müraciət etmir.",
+        "Bunu yandırsanız, tətbiq yalnız Face ID, Touch ID, barmaq izi və ya cihazın kodu ilə açılır. Yoxlamanı əməliyyat sistemi aparır. Tətbiq yalnız onun uğurlu olub-olmadığını öyrənir, üz və barmaq izi məlumatlarını almır.",
+        "Təqvim: tətbiq təqviminizə girişi yalnız bunu yandırsanız istəyir. O, növbələrinizi ora yazır və yalnız özünün yaratdığı hadisələri dəyişir və ya silir. İş yeri və məzuniyyət yalnız siz seçsəniz əlavə olunur. Başqa hadisələri təhlil etmir və heç yerə göndərmir. Təqvim Apple, Google və ya şirkətinizin hesabına aiddirsə, cihazınız növbələri ora da ötürür. Həmin təqvimi görən hər kəs onda onları da görə bilər.",
+        "Vidcet: onu əsas ekrana qoysanız, növbəti növbəniz, həftənin saatları və gedən vaxt qeydi orada açıq görünür, tətbiq kilidli olsa belə. İş yerini yalnız siz yandırsanız göstərir."
+      ]
+    },
+    {
+      "titel": "Reklam yoxdur, izləmə yoxdur",
+      "absaetze": [
+        "Tətbiqdə reklam, istifadə təhlili və sizi tanımağa imkan verən identifikatorlar yoxdur. Profil yaratmırıq və avtomatlaşdırılmış qərarlar qəbul etmirik."
+      ]
+    },
+    {
+      "titel": "App Store və Google Play",
+      "absaetze": [
+        "Tətbiqi Apple-ın App Store-undan və ya Google Play-dən alırsınız. Yükləmə, ödəniş və yenilənmə zamanı mağazanın operatoru müştəri hesabınız, ödəniş məlumatları və vaxt kimi məlumatları emal edir. Buna operator cavabdehdir. Apple (apple.com/legal/privacy) və Google (policies.google.com/privacy) məxfilik siyasətləri tətbiq olunur.",
+        "Operatorlar bizə satış hesabatları təqdim edir və biz ayrı-ayrı sifarişlərin sifariş nömrəsi, vaxtı, məbləği və ölkəsi kimi məlumatlarını görə bilirik, məsələn, pulun qaytarılmasını emal etmək üçün. Hesab və ya kart nömrələri kimi ödəniş məlumatlarını almırıq. Hüquqi əsaslar GDPR-ın 6-cı maddəsinin 1-ci bəndinin (b) yarımbəndi (müqavilə) və (c) yarımbəndidir (vergi öhdəlikləri).",
+        "Cihazınızda diaqnostika məlumatlarının tətbiq hazırlayanlarla paylaşılmasına icazə vermisinizsə, Apple və Google bizə qəza hesabatları təqdim edir. Orada cihaz modeli və əməliyyat sisteminin versiyası kimi texniki məlumatlar olur, iş vaxtı vərəqləri olmur. Hüquqi əsas düzgün işləyən tətbiqə qanuni marağımızdır (GDPR, maddə 6, bənd 1, yarımbənd (f)). Bunu istənilən vaxt cihazınızın parametrlərində söndürə bilərsiniz.",
+        "Tətbiqi qiymətləndirsəniz, rəyinizi Apple və ya Google-a verirsiniz. Bunun pəncərəsi sonradan arxivi açanda bir dəfə özü görünə bilər. Bunu parametrlərdə söndürə bilərsiniz. Tətbiq rəyi tamamlayıb-tamamlamadığınızı öyrənmir. Dərc olunmuş rəyləri hamı kimi biz də oxuya və onlara cavab verə bilərik."
+      ]
+    },
+    {
+      "titel": "Tətbiqdə alış",
+      "absaetze": [
+        "Tətbiqdə birinci vərəq və çap üçün bir boş vərəq pulsuzdur. Tam versiyanı App Store və ya Google Play vasitəsilə alırsınız. Tətbiq orada qiyməti və tam versiyanı alıb-almadığınızı soruşur. Bu sorğu cihazınızla Apple və ya Google arasında gedir, bizim serverimizdən keçmir. Vərəqləriniz ötürülmür.",
+        "Tətbiq cihazınızda tam versiyanın alınıb-alınmadığını və pulsuz vərəqin və pulsuz boş vərəqin istifadə olunub-olunmadığını yadda saxlayır. Alışınız itməsin deyə bu, bütün məlumatları silsəniz də qalır. Tətbiqi siləndə alış haqqında qeyd yox olur. Pulsuz vərəqlərin istifadə olunduğu haqqında qeyd isə tətbiqi silsəniz də cihazda qalır: iPhone-da Keychain-də, Android-də Google Play xidmətlərində. Əks halda onlar hər yenidən quraşdırmadan sonra yenə pulsuz olardı. Bu qeyddə sizin haqqınızda məlumat yoxdur və biz onu almırıq. Tətbiqin sizin istədiyinizi edə bilməsi üçün bu giriş zəruridir (TDDDG, maddə 25, bənd 2, yarımbənd 2)."
+      ]
+    },
+    {
+      "titel": "Bizə yazanda",
+      "absaetze": [
+        "Bizə e-poçt göndərsəniz, cavab vermək üçün ünvanınızı və məzmunu emal edirik. Hüquqi əsas, söhbət alışınızdan gedirsə, GDPR-ın 6-cı maddəsinin 1-ci bəndinin (b) yarımbəndi, əks halda (f) yarımbəndidir. Qanuni marağımız sorğulara cavab vermək və tətbiqi yaxşılaşdırmaqdır.",
+        "E-poçtu tətbiqin içindən açsanız, tətbiqin versiyası, cihaz modeli, əməliyyat sistemi və dil artıq yazılmış olur. Alışdan imtina etsəniz, onların əvəzinə adınız və göstərsəniz, sifariş nömrəsi olur. Hər şeyi əvvəlcədən görürsünüz və e-poçtu özünüz göndərirsiniz.",
+        "Poçt qutumuz Google-dadır (Gmail). Bu zaman məlumatlar ABŞ-a ötürülə bilər. Təfərrüatlar Google-un məxfilik siyasətindədir (policies.google.com/privacy).",
+        "Mesajları daha lazım olmayanda və qanuni saxlama müddəti olmayanda silirik. Zəhmət olmasa bizə doldurulmuş iş vaxtı vərəqləri göndərməyin."
+      ]
+    },
+    {
+      "titel": "Məlumatlar nə qədər qalır",
+      "absaetze": [
+        "Qeydləriniz siz silənə qədər cihazda qalır. Ayrı-ayrı vərəqləri, iş yerlərini və növbələri və ya “Parametrlər” altında bütün məlumatları birdən silə bilərsiniz. Tətbiqi silsəniz, onun məlumatları da cihazdan silinir. Yalnız pulsuz vərəqlər haqqında qeyd qalır, bax “Tətbiqdə alış”.",
+        "Bu, əvvəl yaratdığınız nüsxələrə aid deyil: paylaşılmış PDF-lər, göndərilmiş e-poçtlar, ehtiyat nüsxə faylları və cihaz nüsxələri. Tətbiqdə təqvimi söndürsəniz və ya bütün məlumatları silsəniz, tətbiq növbələri telefonunuzun təqvimindən silir. Yalnız tətbiqi silsəniz, onlar təqvimdə qalır."
+      ]
+    },
+    {
+      "titel": "Hüquqlarınız",
+      "absaetze": [
+        "Sizin məlumatlara giriş (GDPR, maddə 15), düzəliş (maddə 16), silinmə (maddə 17), emalın məhdudlaşdırılması (maddə 18) və məlumatların daşınması (maddə 20) hüququnuz var.",
+        "Tətbiqdəki qeydlər üçün bu hüquqlardan birbaşa özünüz istifadə edirsiniz: onlara cihazınızda baxır, onları dəyişir, ehtiyat nüsxəsini çıxarır və silirsiniz. Onlar bizdə olmadığı üçün burada kömək edə bilmərik. Qalan hər şey üçün {email} ünvanına sərbəst formada mesaj kifayətdir."
+      ]
+    },
+    {
+      "titel": "Etiraz hüququ",
+      "absaetze": [
+        "Məlumatları qanuni maraq əsasında emal etsək (GDPR, maddə 6, bənd 1, yarımbənd (f)), xüsusi vəziyyətinizdən irəli gələn səbəblərə görə istənilən vaxt etiraz edə bilərsiniz (GDPR, maddə 21). {email} ünvanına sərbəst formada mesaj kifayətdir."
+      ]
+    },
+    {
+      "titel": "Şikayət hüququ",
+      "absaetze": [
+        "Siz məlumatların mühafizəsi üzrə nəzarət orqanına, məsələn, yaşadığınız və ya işlədiyiniz yerdə şikayət edə bilərsiniz. Bizə nəzarət edən orqan Almaniyanın Reynland-Pfalts torpağının Məlumatların mühafizəsi və informasiya azadlığı üzrə müvəkkilidir."
+      ]
+    },
+    {
+      "titel": "Dəyişikliklər",
+      "absaetze": [
+        "Tətbiq və ya qanunlar dəyişəndə bu siyasəti yeniləyirik. Cari versiyanı həmişə burada, tətbiqdə tapa bilərsiniz.",
+        "Son yenilənmə: dekabr 2026. Dil versiyaları fərqlənərsə, məcburi qanun başqa cür tələb etmədikdə, alman dilindəki versiya əsas götürülür."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Əhatə dairəsi və təminatçı",
+      "absaetze": [
+        "Bu şərtlər {app} tətbiqinə və tam versiyanın alışına aiddir. Təminatçı:",
+        "{firma}\nSahibi: {inhaber}\n{strasse}\n{ort}\nAlmaniya\nTelefon: {telefon}\nE-poçt: {email}",
+        "Tətbiqi Apple-ın App Store-undan və ya Google Play-dən yükləyirsiniz. Mağazanın öz şərtləri, App Store-da isə Apple-ın tətbiqlər üçün standart lisenziya müqaviləsi də tətbiq olunur. İstehlakçı kimi qanuni hüquqlarınız hər halda toxunulmaz qalır."
+      ]
+    },
+    {
+      "titel": "Tətbiq nə edir",
+      "absaetze": [
+        "{app} ilə iş saatlarını qeyd edir, təsdiqlədir və PDF kimi ötürürsünüz. Tətbiq daxil etdiklərinizlə hesablayır. Vərəqi imzalamazdan və ya ötürməzdən əvvəl məlumatlarınızı yoxlayın.",
+        "Telefondakı imzanı qəbul edib-etməməyə şirkətiniz və iş yeriniz özləri qərar verir. Tətbiq hüquqi və ya vergi məsləhətini əvəz etmir."
+      ]
+    },
+    {
+      "titel": "Pulsuz istifadə və tam versiya",
+      "absaetze": [
+        "Bir vərəq, yəni bir iş yerində bir həftə, və çap üçün bir boş vərəq pulsuzdur. Daxil etdiklərinizə həmişə baxa, onları dəyişə, paylaşa, ehtiyat nüsxəsini çıxara və silə bilərsiniz.",
+        "Tam versiya birdəfəlik alışdır, abunə deyil. Onunla istənilən sayda vərəq yarada və istənilən sayda boş vərəq çap edə bilərsiniz. O, aldığınız mağaza hesabı üçün keçərlidir. Apple ilə Google arasında köçürmək olmur."
+      ]
+    },
+    {
+      "titel": "Alış və ödəniş",
+      "absaetze": [
+        "Mağaza alışdan əvvəl vergilər daxil olmaqla qiyməti göstərir. Müqavilə siz alışı mağazada təsdiqləyəndə və mağaza onu qəbul edəndə bağlanır. Mağaza hesabınızla ödəyirsiniz və qəbzi də oradan alırsınız.",
+        "App Store-da Apple satışda vasitəçi kimi çıxış edir. Avropa İqtisadi Zonasında Google Play-dən alsanız, Google-un şərtlərinə görə alqı-satqı müqaviləsini Google Commerce Limited ilə bağlayırsınız.",
+        "Tam versiya alışdan dərhal sonra açılır."
+      ]
+    },
+    {
+      "titel": "Müqavilədən imtina haqqında təlimat",
+      "absaetze": [
+        "Müqavilədən imtina hüququ",
+        "Siz səbəb göstərmədən 14 gün ərzində bu müqavilədən imtina etmək hüququna maliksiniz. İmtina müddəti müqavilənin bağlandığı gündən 14 gün sonra başa çatır.",
+        "İmtina hüququndan istifadə etmək üçün bu müqavilədən imtina qərarınız barədə bizə ({firma}, {inhaber}, {strasse}, {ort}, Almaniya, telefon: {telefon}, e-poçt: {email}) birmənalı bəyanatla (məsələn, poçtla göndərilmiş məktub və ya e-poçtla) məlumat verməlisiniz. Bunun üçün əlavə olunmuş imtina formasının nümunəsindən istifadə edə bilərsiniz, lakin bu, məcburi deyil.",
+        "İmtina hüququndan onlayn, tətbiqdə “{einstellungen}” › “{widerruf}” altında da istifadə edə bilərsiniz. Bu onlayn funksiyadan istifadə etsəniz, sizə gecikmədən, davamlı daşıyıcıda (məsələn, e-poçtla) imtina bəyanatının məzmununu və alındığı tarixi və saatı göstərən alınma təsdiqini göndərəcəyik.",
+        "İmtina müddətinə riayət etmək üçün imtina hüququndan istifadə barədə bildirişi müddət bitməzdən əvvəl göndərməyiniz kifayətdir.",
+        "İmtinanın nəticələri",
+        "Bu müqavilədən imtina etsəniz, sizdən aldığımız bütün ödənişləri gecikmədən, ən geci imtina bildirişinizin bizə çatdığı gündən 14 gün ərzində qaytarmalıyıq. Qaytarma üçün ilkin əməliyyatda istifadə etdiyiniz eyni ödəniş vasitəsindən istifadə edirik, sizinlə açıq şəkildə başqa cür razılaşdırılmayıbsa; bu qaytarmaya görə sizdən heç bir halda haqq tutulmur."
+      ]
+    },
+    {
+      "titel": "Apple və Google-da imtina",
+      "absaetze": [
+        "Mağaza vasitəsilə ödəmisiniz, ona görə pul da onun vasitəsilə qaytarılır. Ən tezi odur ki, geri ödənişi orada da tələb edəsiniz: Apple-da reportaproblem.apple.com ünvanında, Google-da Google Play hesabınızda. Alınmasa, bizə yazın, biz məşğul olarıq."
+      ]
+    },
+    {
+      "titel": "İmtina formasının nümunəsi",
+      "absaetze": [
+        "Bu formanı yalnız müqavilədən imtina etmək istəsəniz, doldurub geri göndərin.",
+        "Kimə: {firma}, {inhaber}, {strasse}, {ort}, Almaniya, e-poçt: {email}\nBununla mən/biz (*) aşağıdakı malların alışı (*)/aşağıdakı xidmətin göstərilməsi (*) üzrə mənim/bizim (*) bağladığım/bağladığımız müqavilədən imtina edirəm/edirik (*)\nSifariş tarixi (*)/alınma tarixi (*)\nİstehlakçının (istehlakçıların) adı\nİstehlakçının (istehlakçıların) ünvanı\nİstehlakçının (istehlakçıların) imzası (yalnız kağızda bildirildikdə)\nTarix",
+        "(*) Lazım olmayanı pozun."
+      ]
+    },
+    {
+      "titel": "İstifadə hüququ",
+      "absaetze": [
+        "Tətbiqdən öz cihazlarınızda şəxsi və iş məqsədilə istifadə edə bilərsiniz. Onu yalnız qanunun icazə verdiyi halda çoxalda, dəyişə və ya yenidən sata bilərsiniz. Vərəqləriniz sizə məxsusdur."
+      ]
+    },
+    {
+      "titel": "Yeniləmələr və qüsurlar",
+      "absaetze": [
+        "Tətbiqin razılaşdırıldığı kimi işləməsi və təhlükəsiz qalması üçün lazım olan yeniləmələri təqdim edirik. Onları mağazaya çıxan kimi quraşdırın. Tətbiqdə qüsur varsa, qanuni hüquqlarınız tətbiq olunur. Bu halda {email} ünvanına yazın."
+      ]
+    },
+    {
+      "titel": "Məlumatlarınız",
+      "absaetze": [
+        "Qeydləriniz bizdə yox, cihazınızdadır. Ona görə onları bərpa edə bilmərik. “{sichern}” ilə mütəmadi ehtiyat nüsxə çıxarın və vərəqlərinizi lazım olduğu müddətdə saxlayın."
+      ]
+    },
+    {
+      "titel": "Məsuliyyət",
+      "absaetze": [
+        "Qəsdə və kobud ehtiyatsızlığa, həyata, bədənə və ya sağlamlığa vurulan zərərə görə, Almaniyanın Məhsula görə məsuliyyət haqqında qanununa əsasən, habelə zəmanət verdiyimiz həddə biz məhdudiyyətsiz məsuliyyət daşıyırıq.",
+        "Adi ehtiyatsızlıqda yalnız onsuz müqavilənin yerinə yetirilə bilmədiyi və sizin etibar edə biləcəyiniz öhdəliyi pozsaq, məsuliyyət daşıyırıq. Onda məsuliyyət bu növ müqavilə üçün tipik olan və əvvəlcədən görülə bilən zərərlə məhdudlaşır. Qalan hallarda adi ehtiyatsızlığa görə məsuliyyət daşımırıq."
+      ]
+    },
+    {
+      "titel": "Dəyişikliklər",
+      "absaetze": [
+        "Bu şərtləri dəyişsək, yeni versiya sonrakı alışlara aid olur. Artıq etdiyiniz alış üçün o vaxt qüvvədə olan şərtlər qalır."
+      ]
+    },
+    {
+      "titel": "Hüquq və mübahisələr",
+      "absaetze": [
+        "Almaniya hüququ tətbiq olunur, Beynəlxalq Mal Alqı-Satqısı Müqavilələri haqqında BMT Konvensiyası istisna olmaqla. Başqa ölkədə yaşayırsınızsa, həmin ölkənin məcburi normalarının sizə verdiyi müdafiə saxlanılır.",
+        "Biz istehlak mübahisələri üzrə barışdırıcı orqan qarşısında mübahisələrin həlli prosedurunda iştirak etməyə borclu deyilik və iştirak etmirik."
+      ]
+    },
+    {
+      "titel": "Son yenilənmə",
+      "absaetze": [
+        "Dekabr 2026. Dil versiyaları fərqlənərsə, məcburi qanun başqa cür tələb etmədikdə, alman dilindəki versiya əsas götürülür."
+      ]
+    }
+  ]
+}

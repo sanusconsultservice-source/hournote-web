@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Datos segundo o § 5 DDG (lei alemá de servizos dixitais)",
+      "absaetze": [
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemaña"
+      ]
+    },
+    {
+      "titel": "Contacto",
+      "absaetze": [
+        "Teléfono: {telefon}\nCorreo electrónico: {email}"
+      ]
+    },
+    {
+      "titel": "Imposto sobre o valor engadido",
+      "absaetze": [
+        "Número de identificación do IVE segundo o § 27 a da lei alemá do IVE (UStG): {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable do contido segundo o § 18, ap. 2 MStV (tratado estatal alemán de medios)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Resolución de litixios de consumo",
+      "absaetze": [
+        "Non estamos obrigados nin dispostos a participar en procedementos de resolución de litixios ante unha entidade de arbitraxe de consumo."
+      ]
+    },
+    {
+      "titel": "Responsabilidade polo contido",
+      "absaetze": [
+        "O contido desta aplicación elaborouse con coidado. Non obstante, non podemos garantir que sexa correcto, completo e actual.",
+        "{app} axúdache a recoller e sumar as horas de traballo. A aplicación non substitúe o asesoramento xurídico nin fiscal. Comproba os teus datos antes de asinar ou entregar unha folla de horas."
+      ]
+    },
+    {
+      "titel": "Dereitos de autor",
+      "absaetze": [
+        "Os textos, as imaxes e o código de programa desta aplicación están protexidos polo dereito de autor alemán. A reprodución, a modificación e a difusión fóra dos límites do dereito de autor requiren o consentimento por escrito do provedor. As túas propias follas de horas son túas e podes usalas libremente."
+      ]
+    },
+    {
+      "titel": "Actualizado",
+      "absaetze": [
+        "Decembro de 2026. Se as versións nos distintos idiomas difiren, vale a versión alemá, salvo que a lei imperativa dispoña outra cousa."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "En resumo",
+      "absaetze": [
+        "{app} garda as túas follas de horas no teu dispositivo. Non hai conta e non temos ningún servidor para a aplicación. Non podemos ver os teus datos.",
+        "Só se entrega o que ti mesmo compartes, imprimes ou gardas en copia. A aplicación non contén publicidade nin análise."
+      ]
+    },
+    {
+      "titel": "Responsable do tratamento",
+      "absaetze": [
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemaña\nTeléfono: {telefon}\nCorreo electrónico: {email}",
+        "Somos responsables do tratamento que facemos nós mesmos, por exemplo cando nos escribes un correo. Os datos da aplicación están só nas túas mans."
+      ]
+    },
+    {
+      "titel": "Que datos hai na aplicación",
+      "absaetze": [
+        "A aplicación só garda o que introduces. Todos os datos son voluntarios. Para unha folla de horas fan falta polo menos un nome, un lugar de traballo e as horas de traballo.",
+        "Perfil: nome, profesión, empresa, número de teléfono, número de persoal e matrícula.",
+        "Lugares de traballo: nome, enderezo, teléfono, departamento ou centro de custo, persoa de contacto e función, fuso horario e distancia.",
+        "Follas de horas: data, inicio, fin e pausas, nome da quenda, observacións e os campos que actives, por exemplo traxecto, tempo de viaxe, garda, encargo, traballos e material.",
+        "Plan de quendas e vacacións: quendas previstas con horas e lugar de traballo, días libres, vacacións, descanso compensatorio, tipos propios de ausencia, o teu dereito a vacacións e as túas notas sobre iso. Tamén as semanas modelo gardadas.",
+        "As baixas, só se as introduces. Son datos sobre a túa saúde. Serven só para o teu propio control e non aparecen no PDF, nin no widget, nin nas notificacións, nin no calendario do teléfono.",
+        "Contactos: nome, función, teléfono e enderezo de correo de empregadores, persoas de contacto e destinatarios, ademais de departamentos e prazos de entrega. Nos empregadores, tamén o teu número de persoal, o departamento, a actividade e que datos piden na folla.",
+        "Rexistro de tempo e envío: inicio e pausas dun rexistro en marcha e cando enviaches que folla de horas a que enderezo.",
+        "Gastos e fotos: data, finalidade, importe e moeda dun gasto, fotos de xustificantes, do teu traballo e de follas en papel, e o texto que lles poñas.",
+        "Equipo: nomes e horas de traballo das persoas que introduces nunha folla conxunta.",
+        "Datos do contrato: horas pactadas, complementos e festivos, se os introduces. A aplicación só os usa para calcular o teu propio resumo. Non aparecen no PDF.",
+        "Sinaturas con nome, función e data.",
+        "Resumo mensual: as horas que introduces da túa nómina.",
+        "Configuración: por exemplo, idioma, aparencia, sector, quendas e a hora dos recordatorios."
+      ]
+    },
+    {
+      "titel": "Almacenamento no dispositivo",
+      "absaetze": [
+        "Todos os datos están no espazo protexido da aplicación no teu dispositivo. A aplicación non nos os envía a nós nin a terceiros. Funciona sen internet; só a compra necesita conexión.",
+        "O acceso a este espazo é necesario para que a aplicación faga o que lle pides (§ 25, ap. 2, n.º 2 TDDDG, lei alemá de protección de datos nos servizos dixitais).",
+        "Se usas a copia do dispositivo do teu sistema operativo, como a copia de iCloud de Apple ou a da túa conta de Google, os datos da aplicación poden estar incluídos, como os doutras aplicacións. Se esta copia se fai, decídelo na configuración do dispositivo. Aplícanse as condicións de Apple ou Google. Nós non temos acceso.",
+        "A aplicación non ten contrasinal propio. Protexe o teu dispositivo cun bloqueo de pantalla."
+      ]
+    },
+    {
+      "titel": "Sinaturas",
+      "absaetze": [
+        "As sinaturas gárdanse como liñas debuxadas para que aparezan na folla de horas. A aplicación non recolle presión nin velocidade. Non compara sinaturas nin identifica a ninguén por elas.",
+        "Cada sinatura pertence a unha única folla de horas. A aplicación non a ofrece para ningunha outra."
+      ]
+    },
+    {
+      "titel": "Cámara e fotos",
+      "absaetze": [
+        "Unha foto só entra na aplicación se a fas ou a escolles ti. Para iso a aplicación abre a cámara ou o selector de imaxes do teu dispositivo. Non busca nas túas fotos e só ve a imaxe que escolles.",
+        "Antes de gardar, a aplicación reduce a imaxe e créaa de novo. Así desaparecen o lugar e outros datos adicionais da cámara. A aplicación non le nada da imaxe, tampouco horas nin importes, e non identifica persoas.",
+        "As fotos están no espazo da aplicación. Se eliminas unha foto, un gasto ou a folla de horas, a aplicación elimina tamén a imaxe correspondente. O orixinal da túa fototeca non se ve afectado."
+      ]
+    },
+    {
+      "titel": "Datos doutras persoas",
+      "absaetze": [
+        "Nunha folla de horas pode haber datos doutras persoas, por exemplo o nome, a función e a sinatura de quen confirma as túas horas. Introduce só o que a folla necesita. Destes datos es ti responsable e, no uso profesional, quizais tamén a túa empresa.",
+        "Garda só os contactos que necesites para as túas follas de horas, de preferencia enderezos profesionais.",
+        "Se levas unha folla de horas para un equipo, nela están os nomes e as horas de traballo dos teus compañeiros. Aclara antes coa empresa que podes facelo e entrega a folla só a quen está destinada.",
+        "Non fotografes persoas sen o seu consentimento nin nada confidencial, como documentos de clientes ou zonas onde está prohibido facer fotos.",
+        "Non introduzas datos de pacientes, residentes ou clientes que non correspondan a unha folla de horas."
+      ]
+    },
+    {
+      "titel": "Cando compartes, imprimes ou gardas en copia",
+      "absaetze": [
+        "Ao compartir, a aplicación pasa o PDF rematado á aplicación que escollas, por exemplo unha de correo ou WhatsApp. Ao imprimir, vai ao servizo de impresión do teu dispositivo. Desde ese momento aplícanse as normas dese provedor e do destinatario.",
+        "Ao enviar por correo, a aplicación abre o teu programa de correo con destinatario, asunto, texto e PDF. Tes que envialo ti. A aplicación non ten acceso á túa caixa de correo e non le ningún correo.",
+        "O exemplar para o lugar de traballo non contén traxecto, ausencia, número de persoal, matrícula, gastos nin fotos. No exemplar para a túa empresa si están. Se na folla figura un equipo, os dous exemplares conteñen os seus nomes e horas de traballo.",
+        "«Facer copia de seguranza» crea un ficheiro con todos os datos, sinaturas e fotos. Non está cifrado. Gárdao nun lugar de confianza. Só está protexido se pos un contrasinal ao facer a copia.",
+        "«Exportar horas para {lohnApp}» crea un ficheiro para a nosa aplicación de comprobación do salario. Contén de cada quenda a data, as horas, as pausas, o nome da quenda, o lugar de traballo, o fuso horario e a empresa, ademais dun identificador de caracteres sen significado polo que a outra aplicación recoñece a quenda. O teu nome, as sinaturas, as fotos, as observacións e os datos do equipo non están incluídos. Este ficheiro tampouco está cifrado. Ti decides a onde vai."
+      ]
+    },
+    {
+      "titel": "Permisos e notificacións",
+      "absaetze": [
+        "A aplicación só pide permiso para as notificacións cando activas un recordatorio. Os recordatorios prográmaos o propio dispositivo, sen servidor. Na notificación poden figurar a quenda, a hora, o lugar de traballo e o empregador. Segundo a configuración do dispositivo, isto vese na pantalla de bloqueo.",
+        "A aplicación só usa a cámara e as fotos cando engades unha foto. Segundo o dispositivo, pídeseche permiso para a cámara. A aplicación non accede á túa localización, ao micrófono nin á axenda de contactos do dispositivo.",
+        "Se o activas, a aplicación só se abre con Face ID, Touch ID, impresión dixital ou o código do dispositivo. A comprobación faina o sistema operativo. A aplicación só sabe se saíu ben e non recibe datos da cara nin da impresión dixital.",
+        "Calendario: a aplicación só pide acceso ao teu calendario se o activas. Introduce alí as túas quendas e só cambia ou elimina eventos que creou ela mesma. O lugar de traballo e as vacacións só aparecen se ti queres. Non analiza outros eventos nin os envía a ningures. Se o calendario pertence a unha conta, por exemplo de Apple, Google ou da túa empresa, o teu dispositivo transmite tamén as quendas alí. Quen poida ver ese calendario verá entón tamén as quendas.",
+        "Widget: se o pos na pantalla de inicio, alí vense abertamente a túa próxima quenda, as horas da semana e un rexistro de tempo en marcha, mesmo coa aplicación bloqueada. O lugar de traballo só se mostra se o activas."
+      ]
+    },
+    {
+      "titel": "Sen publicidade, sen seguimento",
+      "absaetze": [
+        "A aplicación non contén publicidade, análise nin identificadores cos que se te poida recoñecer. Non creamos perfís nin tomamos decisións automatizadas."
+      ]
+    },
+    {
+      "titel": "App Store e Google Play",
+      "absaetze": [
+        "A aplicación obtela na App Store de Apple ou en Google Play. Ao descargar, pagar e actualizar, o operador da tenda trata datos como a túa conta de cliente, os datos de pagamento e a hora. Diso é responsable o operador. Aplícanse as declaracións de privacidade de Apple (apple.com/legal/privacy) e Google (policies.google.com/privacy).",
+        "Os operadores facilítannos informes de vendas, e podemos ver datos de pedidos concretos, como número de pedido, hora, importe e país, por exemplo para tramitar un reembolso. Non recibimos datos de pagamento como números de conta ou de tarxeta. As bases xurídicas son o art. 6, ap. 1, letra b) RXPD (contrato) e a letra c) RXPD (obrigas fiscais).",
+        "Se permitiches no teu dispositivo compartir datos de diagnóstico cos desenvolvedores, Apple e Google facilítannos informes de fallos. Conteñen datos técnicos como o modelo do dispositivo e a versión do sistema operativo, pero ningunha folla de horas. A base xurídica é o noso interese lexítimo nunha aplicación que funcione ben (art. 6, ap. 1, letra f) RXPD). Podes desactivalo cando queiras na configuración do dispositivo.",
+        "Se valoras a aplicación, envías a túa valoración a Apple ou Google. A xanela para iso pode aparecer unha vez soa, cando abras máis adiante o arquivo. Podes desactivalo na configuración. A aplicación non sabe se a cubriches. As valoracións publicadas podemos lelas e contestalas como calquera."
+      ]
+    },
+    {
+      "titel": "Compra na aplicación",
+      "absaetze": [
+        "A primeira folla de horas na aplicación e unha folla en branco para imprimir son gratuítas. A versión completa cómprala a través da App Store ou de Google Play. A aplicación pregunta alí o prezo e se compraches a versión completa. Esta consulta vai entre o teu dispositivo e Apple ou Google, non por un servidor noso. As túas follas de horas non se transmiten.",
+        "No teu dispositivo, a aplicación lembra se se comprou a versión completa e se se usaron a folla de horas gratuíta e a folla en branco gratuíta. Isto consérvase mesmo se eliminas todos os datos, para que a túa compra non se perda. A nota sobre a compra desaparece cando quitas a aplicación. A nota de que as follas gratuítas están usadas queda no dispositivo mesmo se quitas a aplicación: no iPhone no chaveiro, en Android nos servizos de Google Play. Se non, volverían ser gratuítas despois de cada reinstalación. Nesta nota non hai nada sobre ti, e nós non a recibimos. O acceso é necesario para que a aplicación faga o que queres dela (§ 25, ap. 2, n.º 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Cando nos escribes",
+      "absaetze": [
+        "Se nos mandas un correo, tratamos o teu enderezo e o contido para contestarche. A base xurídica é o art. 6, ap. 1, letra b) RXPD se se trata da túa compra; se non, o art. 6, ap. 1, letra f) RXPD. O noso interese lexítimo é contestar consultas e mellorar a aplicación.",
+        "Se abres o correo desde a aplicación, xa van postos a versión da aplicación, o modelo do dispositivo, o sistema operativo e o idioma. Nun desistimento figuran no seu lugar o teu nome e, se o indicas, o número de pedido. Velo todo antes e envías ti o correo.",
+        "A nosa caixa de correo está en Google (Gmail). Con iso poden transferirse datos aos EUA. Os detalles están na declaración de privacidade de Google (policies.google.com/privacy).",
+        "Eliminamos as mensaxes en canto deixamos de necesitalas e non hai ningunha obriga legal de conservalas. Non nos envíes follas de horas cubertas."
+      ]
+    },
+    {
+      "titel": "Canto tempo se conservan os datos",
+      "absaetze": [
+        "Os teus datos quedan no dispositivo ata que os eliminas. Podes eliminar follas de horas, lugares de traballo e quendas soltas ou todos os datos dunha vez en «Configuración». Se quitas a aplicación, os seus datos elimínanse tamén do dispositivo. Só queda a nota sobre as follas gratuítas, ver «Compra na aplicación».",
+        "Iso non afecta ás copias que fixeches antes: PDF compartidos, correos enviados, ficheiros de copia e copias do dispositivo. A aplicación elimina as quendas do calendario do teu teléfono cando desactivas o calendario na aplicación ou eliminas todos os datos. Se só quitas a aplicación, quedan no calendario."
+      ]
+    },
+    {
+      "titel": "Os teus dereitos",
+      "absaetze": [
+        "Tes dereito de acceso (art. 15 RXPD), de rectificación (art. 16), de supresión (art. 17), á limitación do tratamento (art. 18) e á portabilidade dos datos (art. 20).",
+        "Para os datos da aplicación exerces estes dereitos directamente ti: velos, cámbialos, gárdalos en copia e elimínalos no teu dispositivo. Nós non podemos axudar niso porque non os temos. Para todo o demais abonda unha mensaxe informal a {email}."
+      ]
+    },
+    {
+      "titel": "Dereito de oposición",
+      "absaetze": [
+        "Se tratamos datos sobre a base dun interese lexítimo (art. 6, ap. 1, letra f) RXPD), podes opoñerte en calquera momento por motivos relacionados coa túa situación particular (art. 21 RXPD). Abonda unha mensaxe informal a {email}."
+      ]
+    },
+    {
+      "titel": "Dereito de reclamación",
+      "absaetze": [
+        "Podes reclamar ante unha autoridade de protección de datos, por exemplo a do lugar onde vives ou traballas. A autoridade competente para nós é o comisionado estatal para a protección de datos e a liberdade de información de Renania-Palatinado, Alemaña."
+      ]
+    },
+    {
+      "titel": "Cambios",
+      "absaetze": [
+        "Adaptamos esta declaración cando cambian a aplicación ou a lei. A versión vixente está sempre aquí na aplicación.",
+        "Actualizado: decembro de 2026. Se as versións nos distintos idiomas difiren, vale a versión alemá, salvo que a lei imperativa dispoña outra cousa."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Ámbito e provedor",
+      "absaetze": [
+        "Estas condicións valen para a aplicación {app} e para a compra da versión completa. O provedor é:",
+        "{firma}\nTitular: {inhaber}\n{strasse}\n{ort}\nAlemaña\nTeléfono: {telefon}\nCorreo electrónico: {email}",
+        "A aplicación descárgala da App Store de Apple ou de Google Play. Alí aplícanse ademais as condicións da tenda, na App Store tamén o acordo de licenza estándar de Apple para aplicacións. Os teus dereitos legais como consumidor non se ven afectados en ningún caso."
+      ]
+    },
+    {
+      "titel": "Que fai a aplicación",
+      "absaetze": [
+        "Con {app} recolles horas de traballo, fas que as confirmen e entrégalas como PDF. A aplicación calcula co que introduces. Comproba os teus datos antes de asinar ou entregar unha folla de horas.",
+        "Se aceptan unha sinatura no teléfono decídeno a túa empresa e o teu lugar de traballo. A aplicación non substitúe o asesoramento xurídico nin fiscal."
+      ]
+    },
+    {
+      "titel": "Gratis e versión completa",
+      "absaetze": [
+        "Unha folla de horas, é dicir, unha semana nun lugar de traballo, e unha folla en branco para imprimir son gratuítas. O que introduciches podes velo, cambialo, compartilo, gardalo en copia e eliminalo sempre.",
+        "A versión completa é unha compra única, non unha subscrición. Con ela creas todas as follas de horas que queiras e imprimes todas as follas en branco que queiras. Vale para a conta da tenda coa que a compraches. Non se pode pasar entre Apple e Google."
+      ]
+    },
+    {
+      "titel": "Compra e pagamento",
+      "absaetze": [
+        "O prezo con impostos móstracho a tenda antes de comprar. O contrato perfecciónase cando confirmas a compra na tenda e a tenda a acepta. Pagas coa túa conta da tenda e recibes de alí tamén o recibo.",
+        "Na App Store, Apple actúa como axente da venda. Se compras en Google Play dentro do Espazo Económico Europeo, segundo as condicións de Google celebras o contrato de compra con Google Commerce Limited.",
+        "A versión completa desbloquéase inmediatamente despois da compra."
+      ]
+    },
+    {
+      "titel": "Información sobre o desistimento",
+      "absaetze": [
+        "Dereito de desistimento",
+        "Tes dereito a desistir deste contrato nun prazo de 14 días sen necesidade de xustificación. O prazo de desistimento expirará aos 14 días do día da celebración do contrato.",
+        "Para exercer o dereito de desistimento, debes notificarnos a nós ({firma}, {inhaber}, {strasse}, {ort}, Alemaña, teléfono: {telefon}, correo electrónico: {email}) a túa decisión de desistir do contrato mediante unha declaración inequívoca (por exemplo, unha carta enviada por correo postal ou un correo electrónico). Podes usar o modelo de formulario de desistimento que figura a continuación, aínda que o seu uso non é obrigatorio.",
+        "Podes exercer o teu dereito de desistimento tamén en liña na aplicación, en «{einstellungen}» › «{widerruf}». Se usas esta función en liña, enviarémosche sen demora nun soporte duradeiro (por exemplo, por correo electrónico) un aviso de recepción co contido da declaración de desistimento e coa data e a hora en que se recibiu.",
+        "Para cumprir o prazo de desistimento, abonda con que a comunicación relativa ao exercicio deste dereito se envíe antes de que venza o prazo.",
+        "Consecuencias do desistimento",
+        "En caso de desistimento do contrato, devolverémosche todos os pagamentos recibidos de ti sen ningunha demora indebida e, en todo caso, a máis tardar 14 días a partir da data en que se nos informe da túa decisión de desistir deste contrato. Efectuaremos o reembolso utilizando o mesmo medio de pagamento que empregaches na transacción inicial, salvo que acordases expresamente outra cousa; en todo caso, non terás ningún gasto como consecuencia do reembolso."
+      ]
+    },
+    {
+      "titel": "Desistimento en Apple e Google",
+      "absaetze": [
+        "Pagaches a través da tenda, por iso tamén a devolución vai por ela. O máis rápido é que solicites alí tamén o reembolso: en Apple en reportaproblem.apple.com, en Google na túa conta de Google Play. Se non funciona, escríbenos e ocuparémonos."
+      ]
+    },
+    {
+      "titel": "Modelo de formulario de desistimento",
+      "absaetze": [
+        "Cubre e envía este formulario só se queres desistir do contrato.",
+        "Á atención de {firma}, {inhaber}, {strasse}, {ort}, Alemaña, correo electrónico: {email}\nPola presente comunico/comunicamos (*) que desisto/desistimos (*) do meu/noso (*) contrato de venda dos seguintes bens (*)/de prestación do seguinte servizo (*)\nPedido o (*)/recibido o (*)\nNome do consumidor ou dos consumidores\nEnderezo do consumidor ou dos consumidores\nSinatura do consumidor ou dos consumidores (só se este formulario se presenta en papel)\nData",
+        "(*) Risque o que non proceda."
+      ]
+    },
+    {
+      "titel": "Dereito de uso",
+      "absaetze": [
+        "Podes usar a aplicación nos teus dispositivos para uso privado e profesional. Copiala, modificala ou revendela só podes se a lei o permite. As túas follas de horas son túas."
+      ]
+    },
+    {
+      "titel": "Actualizacións e defectos",
+      "absaetze": [
+        "Poñemos á disposición as actualizacións necesarias para que a aplicación funcione segundo o acordado e siga sendo segura. Instálaas en canto estean na tenda. Se a aplicación ten un defecto, tes os dereitos que recoñece a lei. Nese caso escribe a {email}."
+      ]
+    },
+    {
+      "titel": "Os teus datos",
+      "absaetze": [
+        "Os teus datos están no teu dispositivo, non con nós. Por iso non podemos recuperalos. Fai copias con regularidade con «{sichern}» e garda as túas follas de horas mentres as necesites."
+      ]
+    },
+    {
+      "titel": "Responsabilidade",
+      "absaetze": [
+        "Respondemos sen límite en caso de dolo e neglixencia grave, por danos á vida, ao corpo ou á saúde, segundo a lei alemá de responsabilidade por produtos e na medida en que asumísemos unha garantía.",
+        "En caso de neglixencia leve só respondemos se incumprimos unha obriga sen a que o contrato non se pode cumprir e na que podes confiar. A responsabilidade limítase entón ao dano que é típico e previsible neste tipo de contratos. Polo demais non respondemos por neglixencia leve."
+      ]
+    },
+    {
+      "titel": "Cambios",
+      "absaetze": [
+        "Se cambiamos estas condicións, a nova versión vale para compras posteriores. Para unha compra xa feita seguen valendo as condicións daquel momento."
+      ]
+    },
+    {
+      "titel": "Dereito aplicable e litixios",
+      "absaetze": [
+        "Aplícase o dereito alemán, coa exclusión da Convención das Nacións Unidas sobre os contratos de compravenda internacional de mercadorías. Se vives noutro país, conservas a protección que che dan as normas imperativas dese país.",
+        "Non estamos obrigados a participar en procedementos de resolución de litixios ante unha entidade de arbitraxe de consumo e non participamos neles."
+      ]
+    },
+    {
+      "titel": "Actualizado",
+      "absaetze": [
+        "Decembro de 2026. Se as versións nos distintos idiomas difiren, vale a versión alemá, salvo que a lei imperativa dispoña outra cousa."
+      ]
+    }
+  ]
+}

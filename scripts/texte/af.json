@@ -1,0 +1,366 @@
+{
+  "name": "Afrikaans",
+  "ort": "af_ZA",
+  "untertitel": "Urestate, op die plek geteken",
+  "zumInhalt": "Gaan na inhoud",
+  "sprache": "Taal",
+  "menue": "Bladsye",
+  "nav": {
+    "start": "Tuis",
+    "support": "Hulp",
+    "datenschutz": "Privaatheid",
+    "impressum": "Regskennisgewing",
+    "agb": "Bepalings en voorwaardes"
+  },
+  "start": {
+    "titel": "HourNote: vul urestaat in, teken en stuur as PDF",
+    "beschreibung": "HourNote is die urestaat-app vir almal wat op verskillende plekke werk. Voer ure in, laat dit op die plek teken en deel die PDF. 9,99 € eenmalig, geen intekening nie.",
+    "h1": "Jou urestaat, sommer dadelik geteken",
+    "lead": "Voer ure in, laat dit op die foon teken en stuur die voltooide urestaat as PDF. Vir almal wat op verskillende plekke werk.",
+    "kurz": [
+      "9,99 € eenmalig, geen intekening nie",
+      "Die eerste urestaat is gratis",
+      "Data op jou foon, geen rekening nie"
+    ],
+    "bilder": {
+      "start": "Tuisblad met hierdie week se ure",
+      "zettel": "Urestaat met dae en weektotaal",
+      "unterschrift": "Handtekening met die vinger",
+      "vorschau": "Voorskou van die voltooide PDF"
+    },
+    "bilderHinweis": "Prente uit die app. Alle name en ure is versin.",
+    "wegTitel": "So werk dit",
+    "weg": [
+      [
+        "Invoer",
+        "Begin, einde en pouse is genoeg. Vul eenderse dae op een slag in, en die app tel die ure bymekaar, ook by nagskofte. “Gaan die week na” wys jou voor die tekening wat nog ontbreek."
+      ],
+      [
+        "Laat teken",
+        "Jy en jou werkplek teken met die vinger op die foon. Daarna is die urestaat gesluit."
+      ],
+      [
+        "Stuur",
+        "Stuur die PDF per e-pos of WhatsApp, of druk dit. Jou kopie bly in die argief."
+      ]
+    ],
+    "kannTitel": "Wat HourNote kan doen",
+    "kann": [
+      [
+        "orte",
+        "Verskeie werkplekke",
+        "Voer elkeen een keer in en gebruik dit altyd weer. ’n Week by verskeie plekke pas op een gesamentlike urestaat of op aparte urestate."
+      ],
+      [
+        "felder",
+        "Vir alle bedrywe",
+        "Versorging, konstruksie, tegniek, skoonmaak, sekuriteit en meer: skakel net die velde aan wat jy nodig het, byvoorbeeld opdrag, materiaal of reistyd."
+      ],
+      [
+        "zwei",
+        "Twee kopieë",
+        "Die maatskappy kry alle besonderhede. Die werkplek kry ’n urestaat sonder reis, personeelnommer, registrasienommer, uitgawes en foto’s."
+      ],
+      [
+        "belege",
+        "Uitgawes en foto’s",
+        "Uitgawes met ’n foto van die kwitansie en prente van die voltooide werk word by die PDF vir jou maatskappy gevoeg."
+      ],
+      [
+        "team",
+        "Spanurestaat",
+        "Een urestaat vir verskeie mense by dieselfde plek, byvoorbeeld op ’n bouterrein."
+      ],
+      [
+        "ueber",
+        "Oortyd en toeslae",
+        "Voer die kontrakure en toeslae uit jou kontrak in. Die app tel dan oortyd en ure met ’n toeslag."
+      ],
+      [
+        "monat",
+        "Maand en jaar",
+        "Kontrakure, oortyd en nag-, Sondag- en vakansiedagure met grafieke. So kan jy dit maklik met die betaalstrokie vergelyk."
+      ],
+      [
+        "glocke",
+        "Herinnerings",
+        "As jy wil, herinner jou foon jou aan die volgende skof, aan ontbrekende ure en handtekeninge en aan sperdatums vir indiening."
+      ],
+      [
+        "papier",
+        "Ook op papier",
+        "Druk ’n leë urestaat en vul dit met die hand in. ’n Ingevulde urestaat op papier kan jy as foto bewaar."
+      ]
+    ],
+    "planTitel": "Beplan, teken aan, kyk na",
+    "plan": [
+      [
+        "zeit",
+        "Tydregistrasie",
+        "Begin, pouse en einde met een tik. ’n Meting wat loop, bly behoue selfs al maak jy die app toe."
+      ],
+      [
+        "plan",
+        "Skofrooster",
+        "Eie skofte met kleur en kode. Jy kopieer dae en hele weke met ’n voorskou, en die rooster vul nuwe urestate vooraf in. Bewaar ’n tipiese week as sjabloon en voeg dit later weer in."
+      ],
+      [
+        "urlaub",
+        "Verlof en tyd af",
+        "Verlofaanspraak, oorgedraagde verlof en oorblywende dae op een plek. Ook tyd af vir oortyd en eie soorte afwesigheid."
+      ],
+      [
+        "kalender",
+        "In die kalender",
+        "As jy wil, verskyn skofte ook in jou foon se kalender. As jy ’n skof verander, verander die inskrywing ook."
+      ],
+      [
+        "widget",
+        "Op die tuisskerm",
+        "Die widget wys die volgende skof, hierdie week se ure en hoeveel nog tot by die kontrakure ontbreek."
+      ],
+      [
+        "versand",
+        "Vinnig gestuur",
+        "Ontvanger, onderwerp en teks is gestoor. Jy sien die PDF en die ontvanger weer en bevestig self elke versending."
+      ]
+    ],
+    "datenTitel": "Jou data is op jou foon",
+    "datenText": "Geen rekening, geen bediener van ons, geen advertensies en geen nasporing nie. Ons kan nie jou inskrywings sien nie. Net wat jy self deel, druk of rugsteun, verlaat die foon.",
+    "datenLink": "Lees die privaatheidsverklaring",
+    "preisTitel": "9,99 € eenmalig, geen intekening nie",
+    "frei": "Gratis",
+    "freiPunkte": [
+      "Jou eerste urestaat, met handtekeninge en PDF",
+      "Een leë urestaat om te druk",
+      "Skofrooster, oorsigte en rugsteun",
+      "Bekyk, verander, deel en skrap wat jy ingevoer het"
+    ],
+    "voll": "Volledige weergawe",
+    "preis": "9,99 €",
+    "einmalig": "eenmalig",
+    "vollPunkte": [
+      "Soveel urestate as wat jy wil",
+      "Soveel werkplekke per week as wat jy wil",
+      "Soveel leë urestate om te druk as wat jy wil",
+      "Betaal een keer, geen intekening nie"
+    ],
+    "preisFuss": "Prys in Duitsland. In ander lande kan dit verskil. Die winkel wys jou die presiese prys voordat jy koop.",
+    "mehr": "Gereelde vrae en kontak"
+  },
+  "support": {
+    "titel": "Hulp vir HourNote",
+    "beschreibung": "Hulp vir HourNote: gereelde vrae oor aankoop, gebruik en rugsteun, en kontakbesonderhede.",
+    "h1": "Hulp",
+    "lead": "Hier is die antwoorde op gereelde vrae. As joune ontbreek, skryf vir ons.",
+    "rolle": "Stigter · Sanus Consult",
+    "motivation": "Ek weet uit eie ervaring hoe onaangenaam dit is om van maatskappye se papiervorms afhanklik te wees. Soms was daar geen vorms nie, soms moes ek dit eers self gaan soek. Ek ken die swak plekke dus uit eie ervaring. Daarom het ek besluit om HourNote te ontwikkel.",
+    "email": "E-pos",
+    "telefon": "Telefoon",
+    "land": "Duitsland",
+    "hinweis": "By ’n fout help die toestelmodel, die weergawe van die bedryfstelsel en ’n kort beskrywing van wanneer dit voorkom ons. Moet asseblief nie ingevulde urestate vir ons stuur nie.",
+    "faqTitel": "Gereelde vrae",
+    "faq": [
+      [
+        "Aankoop en prys",
+        [
+          [
+            "Wat kos HourNote?",
+            "HourNote kos 9,99 € eenmalig. Jy betaal een keer en gebruik daarna die volledige weergawe sonder verdere koste. Daar is geen intekening nie. Jy kan die app vooraf gratis probeer. Die prys geld vir Duitsland. In ander lande kan dit verskil, en die winkel wys dit vir jou voordat jy koop."
+          ],
+          [
+            "Wat is gratis?",
+            "Die aflaai, jou eerste urestaat en een leë urestaat om te druk. Die eerste urestaat geld vir een week by een werkplek, met handtekeninge en PDF."
+          ],
+          [
+            "Wat kan ek nog gebruik sonder om te koop?",
+            "Jy kan altyd alles wat jy ingevoer het, bekyk, verander, deel, rugsteun en skrap. Die skofrooster, verlof, statistiek, herinneringe, kalender en widget bly ook gratis. Jy het die volledige weergawe nodig vir elke verdere urestaat, ook vir ’n tweede werkplek in dieselfde week, en vir verdere leë urestate om te druk."
+          ],
+          [
+            "Ek het ’n nuwe foon. Moet ek weer betaal?",
+            "Nee, solank jy dieselfde rekening in dieselfde winkel gebruik. Maak “Instellings” › “Volledige weergawe” oop en tik op “Herstel aankoop”. ’n Aankoop kan nie tussen Apple en Google oorgedra word nie."
+          ],
+          [
+            "Hoe kry ek my geld terug?",
+            "Die aankoop loop deur die winkel. Vra die terugbetaling daarom by Apple op reportaproblem.apple.com of by Google in jou Google Play-rekening aan. As dit nie werk nie, skryf vir ons."
+          ]
+        ]
+      ],
+      [
+        "Urestate en handtekeninge",
+        [
+          [
+            "Hoe teken die werkplek?",
+            "Gee jou foon ’n oomblik aan. Die persoon voer hul naam in en teken met ’n vinger. As jou werkplek net op papier teken, druk die urestaat en skuif dit daarna met “Op papier onderteken” na die argief."
+          ],
+          [
+            "Aanvaar my maatskappy ’n handtekening op ’n foon?",
+            "Dit besluit jou maatskappy. Vra liewer voor jou eerste opdrag. As dit ’n handtekening op papier vereis, kan jy elke urestaat druk."
+          ],
+          [
+            "Kan ek ’n ondertekende urestaat nog verander?",
+            "Ja, met “Verander”. Die ondertekende weergawe bly behoue. Jy begin ’n nuwe een wat albei kante weer moet onderteken. So pas die handtekening altyd by die ure op die urestaat."
+          ],
+          [
+            "Hoe werk die app met nagskofte en pouses?",
+            "As die einde vroeër as die begin is, loop die skof oor middernag. Dit tel vir die dag waarop dit begin het. Jy voer pouses as duur of met tye in, en hulle word afgetrek."
+          ],
+          [
+            "Bereken die app oortyd en toeslae?",
+            "Ja, met die waardes wat jy self uit jou kontrak of kollektiewe ooreenkoms invoer. Die app stel geen tariewe voor nie en gaan hulle nie na nie. Dit tel ure, nie geld nie. Niks hiervan verskyn in die PDF nie; die oorsig is net vir jou."
+          ],
+          [
+            "Kan ek ’n papierstaat fotografeer?",
+            "Ja. Jy stoor die foto by die regte week en werkplek. Die app lees dit nie. Voer die ure self in sodat die totaal en die maandoorsig klop."
+          ],
+          [
+            "Hoe stuur ek urestate per e-pos?",
+            "Onder “Week” › “Stuur per e-pos”. Jy kies urestate en ’n ontvanger, en voor die stuur sien jy wat na wie gaan. Dan maak jou e-posprogram oop; jy stuur die e-pos self. Ontvangers stoor jy onder “Instellings” › “Kontakte en gunstelinge”."
+          ],
+          [
+            "Moet ek elke week alles weer invoer?",
+            "Nee. Die app stel jou gewone werkplekke, skofte en pouses voor. Niks word ingevul totdat jy op die voorstel tik nie. Merk wat jy dikwels gebruik onder “Kontakte en gunstelinge” met ’n ster, dan staan dit eerste in elke keuse."
+          ],
+          [
+            "Vir watter beroepe is die app?",
+            "Vir almal wat hul ure op verskillende plekke laat bevestig. Kies jou bedryf onder “Instellings”, en die regte velde word aangeskakel. Jy kan elke veld afsonderlik verander."
+          ],
+          [
+            "Kan ek ’n tipiese week stoor?",
+            "Ja. Maak ’n urestaat oop en tik op “Stoor as modelweek”. Net tye, pouses en werkplekke word oorgeneem, nooit handtekeninge of kwitansies nie. Onder “Skofrooster” › “Modelweke” voer jy die week weer in. Die tye tel eers as gewerk wanneer jy hulle nagaan."
+          ],
+          [
+            "Hoe merk ek as iets op die urestaat ontbreek?",
+            "Tik op “Gaan die week na” in die urestaat. Daar staan ontbrekende besonderhede, tye wat oorvleuel en verskille van die rooster. Wat jou maatskappy vereis, voer jy onder “Instellings” › “Kontakte en gunstelinge” by die werkgewer in."
+          ]
+        ]
+      ],
+      [
+        "Skofrooster en tydregistrasie",
+        [
+          [
+            "Hoe werk die skofrooster?",
+            "Maak “Skofrooster” op die tuisbladsy oop en voer jou skofte in. Met “Kopieer dae” dra jy dae, weke of ’n hele patroon oor, as jy wil verskeie kere. Die app gebruik die rooster om nuwe urestate vooraf in te vul. As ’n dag anders was, verander dit net."
+          ],
+          [
+            "Kan die app my tyd meet terwyl ek werk?",
+            "Ja, met “Teken tyd aan” op die tuisbladsy. Tik aan die begin, by pouses en aan die einde. Die tyd loop verder, ook as jy die app toemaak of jou foon herbegin. Aan die einde gaan jy alles na en voer dit in die urestaat in."
+          ],
+          [
+            "Hoe hou ek my verlof dop?",
+            "Maak “Verlof en tyd af” in die “Skofrooster” oop en voer jou aanspraak in. Die app bereken wat oor is. Die aanspraak staan in jou kontrak; die app stel geen voor nie."
+          ],
+          [
+            "Wie sien dit as ek siektedae invoer?",
+            "Net jy. Die inligting is vrywillig en verskyn nie in die PDF, die widget of die kalender nie."
+          ],
+          [
+            "Hoe kom my skofte in my foon se kalender?",
+            "Skakel dit onder “Instellings” › “Jou foon se kalender” aan en kies ’n kalender. As jy ’n skof in die app verander, verander die inskrywing saam. Veranderinge in die kalender kom nie terug na die app nie. As jou kalender met ’n rekening sinkroniseer, byvoorbeeld by Apple of Google, verskyn die skofte ook daar."
+          ],
+          [
+            "Is daar ’n widget?",
+            "Ja, vir iPhone en Android. Hou die tuisskerm ingedruk en kies HourNote by die widgets. Dit wys jou volgende skof en die ure van die week. Enigiemand wat na jou tuisskerm kyk, kan dit ook sien. Die werkplek is net op die widget sigbaar as jy dit aanskakel."
+          ],
+          [
+            "Kan ek my ure as ’n tabel kry?",
+            "Ja. Maak “Statistiek” oop en tik op “Deel as tabel”. Die tabel maak oop in programme soos Excel en Numbers en bevat alle skofte."
+          ]
+        ]
+      ],
+      [
+        "Data en rugsteun",
+        [
+          [
+            "Bly my data op my foon?",
+            "Ja. Jou inskrywings is op jou foon en word nie na ons gestuur nie. Daar is geen rekening en geen bediener van ons nie, daarom kan ons hulle nie sien nie. Net wat jy self deel, druk of rugsteun, word aangegee. As Apple of Google se toestelrugsteun op jou foon aan is, kan jou inskrywings daarin wees."
+          ],
+          [
+            "Kan ek die app sluit?",
+            "Ja. Skakel in “Instellings” Face ID, Touch ID, vingerafdruk of jou toestelkode aan. Die app vra dan daarvoor wanneer jy dit oopmaak en na ’n pouse."
+          ],
+          [
+            "Hoe rugsteun ek my urestate?",
+            "Tik op “Rugsteun data” in “Instellings” en bewaar die lêer op ’n plek wat jy vertrou. Die lêer is nie geënkripteer nie en bevat ook handtekeninge en foto’s. Dit is net beskerm as jy by die rugsteun ’n wagwoord stel."
+          ],
+          [
+            "Hoe skuif ek na ’n nuwe foon?",
+            "Rugsteun jou data op die ou toestel, bring die lêer na die nuwe een en tik daar in “Instellings” op “Sit rugsteun terug”. As jy die volledige weergawe het, herstel eers jou aankoop daar. Anders kom net die gratis urestaat terug."
+          ],
+          [
+            "Wat gebeur as ek die app skrap?",
+            "Dan word jou inskrywings ook van die toestel geskrap. Skep eers ’n rugsteun."
+          ]
+        ]
+      ],
+      [
+        "Toestelle en tale",
+        [
+          [
+            "Op watter toestelle werk HourNote?",
+            "Op iPhone en iPad met weergawe 16 van die bedryfstelsel of later en op toestelle met Android 8 of later."
+          ],
+          [
+            "Kan ek die teks groter maak?",
+            "Ja, in jou toestel se instellings onder skerm of toeganklikheid. Die app pas daarby aan."
+          ],
+          [
+            "Ek kry geen herinneringe nie. Hoekom?",
+            "Skakel hulle onder “Instellings” › “Herinneringe” aan en laat kennisgewings vir die app in jou toestel se instellings toe. ’n Batterybespaarder kan hulle vertraag."
+          ],
+          [
+            "In watter tale is HourNote beskikbaar?",
+            "In 98 tale, dieselfde as op hierdie webwerf. Jy kies die PDF se taal apart van die app se taal."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Vir watter beroepe is die app?",
+      "Vir almal wat hul ure op verskillende plekke laat bevestig. Kies jou bedryf onder “Instellings”, en die regte velde word aangeskakel. Jy kan elke veld afsonderlik verander."
+    ],
+    "krank": [
+      "Wie sien dit as ek siektedae invoer?",
+      "Net jy. Die inligting is vrywillig en verskyn nie in die PDF, die widget of die kalender nie."
+    ],
+    "widgetOrt": "Die werkplek is net op die widget sigbaar as jy dit aanskakel."
+  },
+  "datenschutz": {
+    "titel": "Privaatheidsverklaring vir HourNote",
+    "beschreibung": "Privaatheidsverklaring vir die app HourNote en hierdie webwerf.",
+    "h1": "Privaatheidsbeleid",
+    "lead": "Geld vir die app HourNote en vir hierdie webwerf."
+  },
+  "impressum": {
+    "titel": "Regskennisgewing vir HourNote",
+    "beschreibung": "Regskennisgewing vir die app HourNote en hierdie webwerf.",
+    "h1": "Regskennisgewing",
+    "lead": "Geld vir die app HourNote en vir hierdie webwerf."
+  },
+  "agb": {
+    "titel": "HourNote: Bepalings en voorwaardes",
+    "beschreibung": "HourNote: Gratis en volledige weergawe, Aankoop en betaling, Inligting oor herroeping, Modelvorm vir herroeping.",
+    "h1": "Bepalings en voorwaardes"
+  },
+  "webDatenschutz": {
+    "titel": "Hierdie webwerf",
+    "absaetze": [
+      "Die webwerf word deur GitHub Pages aangebied, ’n diens van GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, VSA. Wanneer jy ’n bladsy oopmaak, verwerk GitHub tegnies noodsaaklike data in loglêers, onder meer jou IP-adres, die tyd, die bladsy, die blaaier en die bedryfstelsel.",
+      "Dit is nodig sodat die webwerf beskikbaar en veilig is. Die regsgrondslag is ons regmatige belang daarby (art. 6 (1) (f) GDPR). Ons het geen invloed op die omvang en duur van hierdie loglêers nie. Data kan daarby na die VSA oorgedra word. Meer hieroor staan in GitHub se privaatheidsverklaring (docs.github.com/site-policy).",
+      "Die webwerf stel geen koekies nie, meet geen besoeke nie en laai geen lettertipes, prente of skripte van ander aanbieders nie. Eers wanneer jy op ’n skakel na ’n eksterne bladsy tik, geld daardie bladsy se reëls."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Skakels",
+    "absaetze": [
+      "Hierdie webwerf bevat skakels na bladsye van ander aanbieders. Daardie aanbieders is vir hul inhoud verantwoordelik. Toe die skakels geplaas is, was geen regskendings sigbaar nie. As ons van een te hore kom, verwyder ons die skakel."
+    ]
+  },
+  "fehlt": {
+    "titel": "Bladsy nie gevind nie",
+    "text": "Hierdie bladsy bestaan nie of bestaan nie meer nie.",
+    "link": "Na die tuisblad"
+  },
+  "storeApple": "Laai HourNote in die App Store af",
+  "storeGoogle": "Laai HourNote op Google Play af"
+}

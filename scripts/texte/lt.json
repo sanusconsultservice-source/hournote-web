@@ -1,0 +1,366 @@
+{
+  "name": "Lietuvių",
+  "ort": "lt_LT",
+  "untertitel": "Darbo laiko lapai, pasirašyti vietoje",
+  "zumInhalt": "Pereiti prie turinio",
+  "sprache": "Kalba",
+  "menue": "Puslapiai",
+  "nav": {
+    "start": "Pradžia",
+    "support": "Pagalba",
+    "datenschutz": "Privatumas",
+    "impressum": "Leidėjo duomenys",
+    "agb": "Sąlygos"
+  },
+  "start": {
+    "titel": "HourNote: užpildykite, pasirašykite ir išsiųskite darbo laiko lapą PDF formatu",
+    "beschreibung": "HourNote – darbo laiko lapų programėlė visiems, kurie dirba skirtingose vietose. Įrašykite valandas, gaukite parašą vietoje ir bendrinkite PDF. 9,99 € vieną kartą, be prenumeratos.",
+    "h1": "Jūsų darbo laiko lapas, pasirašytas iškart vietoje",
+    "lead": "Įrašykite valandas, gaukite parašą telefone ir išsiųskite paruoštą lapą PDF formatu. Visiems, kurie dirba skirtingose vietose.",
+    "kurz": [
+      "9,99 € vieną kartą, be prenumeratos",
+      "Pirmasis darbo laiko lapas nemokamas",
+      "Duomenys jūsų telefone, be paskyros"
+    ],
+    "bilder": {
+      "start": "Pradžios puslapis su šios savaitės valandomis",
+      "zettel": "Darbo laiko lapas su dienomis ir savaitės suma",
+      "unterschrift": "Parašas pirštu",
+      "vorschau": "Paruošto PDF peržiūra"
+    },
+    "bilderHinweis": "Vaizdai iš programėlės. Visi vardai ir valandos išgalvoti.",
+    "wegTitel": "Kaip tai veikia",
+    "weg": [
+      [
+        "Įrašykite",
+        "Pakanka pradžios, pabaigos ir pertraukos. Vienodas dienas užpildote iš karto, o programėlė susumuoja valandas, taip pat ir naktinių pamainų. „Patikrinti savaitę“ prieš pasirašant parodo, ko dar trūksta."
+      ],
+      [
+        "Gaukite parašą",
+        "Jūs ir jūsų darbo vieta pasirašote pirštu telefone. Tada lapas užrakinamas."
+      ],
+      [
+        "Išsiųskite",
+        "Išsiųskite PDF el. paštu ar per WhatsApp arba atsispausdinkite. Jūsų egzempliorius lieka archyve."
+      ]
+    ],
+    "kannTitel": "Ką gali HourNote",
+    "kann": [
+      [
+        "orte",
+        "Kelios darbo vietos",
+        "Kiekvieną sukuriate vieną kartą ir naudojate nuolat. Savaitė keliose vietose telpa bendrame lape arba atskiruose lapuose."
+      ],
+      [
+        "felder",
+        "Visoms sritims",
+        "Slauga, statyba, technika, valymas, apsauga ir kt.: įjunkite tik tuos laukus, kurių reikia, pavyzdžiui, užsakymą, medžiagas ar kelionės laiką."
+      ],
+      [
+        "zwei",
+        "Du egzemplioriai",
+        "Įmonė gauna visus duomenis. Darbo vieta gauna lapą be kelionės, darbuotojo numerio, automobilio numerio, išlaidų ir nuotraukų."
+      ],
+      [
+        "belege",
+        "Išlaidos ir nuotraukos",
+        "Išlaidos su čekio nuotrauka ir atlikto darbo vaizdai pridedami prie PDF, skirto jūsų įmonei."
+      ],
+      [
+        "team",
+        "Komandos lapas",
+        "Vienas lapas keliems žmonėms toje pačioje darbo vietoje, pavyzdžiui, statybvietėje."
+      ],
+      [
+        "ueber",
+        "Viršvalandžiai ir priedai",
+        "Įrašykite privalomas valandas ir priedus iš savo sutarties. Tada programėlė skaičiuoja viršvalandžius ir valandas su priedu."
+      ],
+      [
+        "monat",
+        "Mėnuo ir metai",
+        "Privalomos valandos, viršvalandžiai, nakties, sekmadienių ir švenčių valandos su diagramomis. Taip jas lengva palyginti su algalapiu."
+      ],
+      [
+        "glocke",
+        "Priminimai",
+        "Jei norite, telefonas primena kitą pamainą, trūkstamas valandas ir parašus bei pateikimo terminus."
+      ],
+      [
+        "papier",
+        "Ir popieriuje",
+        "Atsispausdinkite tuščią lapą ir užpildykite ranka. Užpildytą popierinį lapą galite išsaugoti kaip nuotrauką."
+      ]
+    ],
+    "planTitel": "Planuokite, fiksuokite, peržiūrėkite",
+    "plan": [
+      [
+        "zeit",
+        "Darbo laiko fiksavimas",
+        "Pradžia, pertrauka ir pabaiga vienu bakstelėjimu. Vykstantis fiksavimas išlieka ir uždarius programėlę."
+      ],
+      [
+        "plan",
+        "Pamainų grafikas",
+        "Savos pamainos su spalva ir trumpiniu. Dienas ir ištisas savaites kopijuojate su peržiūra, o grafikas iš anksto užpildo naujus lapus. Įprastą savaitę išsaugokite kaip šabloną ir vėliau įrašykite iš naujo."
+      ],
+      [
+        "urlaub",
+        "Atostogos ir poilsis",
+        "Priklausančios, perkeltos ir likusios atostogų dienos vienu žvilgsniu. Taip pat poilsis už viršvalandžius ir savos nebuvimo rūšys."
+      ],
+      [
+        "kalender",
+        "Kalendoriuje",
+        "Jei norite, pamainos rodomos ir telefono kalendoriuje. Pakeitus pamainą, pasikeičia ir įrašas."
+      ],
+      [
+        "widget",
+        "Pradžios ekrane",
+        "Valdiklis rodo kitą pamainą, šios savaitės valandas ir kiek trūksta iki privalomų valandų."
+      ],
+      [
+        "versand",
+        "Išsiųsta akimirksniu",
+        "Gavėjas, tema ir tekstas išsaugoti. Dar kartą pamatote PDF ir gavėją, o kiekvieną siuntimą patvirtinate patys."
+      ]
+    ],
+    "datenTitel": "Jūsų duomenys yra jūsų telefone",
+    "datenText": "Be paskyros, be mūsų serverio, be reklamos ir be sekimo. Mes negalime matyti jūsų įrašų. Iš telefono iškeliauja tik tai, ką patys bendrinate, spausdinate ar išsaugote kaip atsarginę kopiją.",
+    "datenLink": "Skaityti privatumo pareiškimą",
+    "preisTitel": "9,99 € vieną kartą, be prenumeratos",
+    "frei": "Nemokama",
+    "freiPunkte": [
+      "Pirmasis darbo laiko lapas su parašais ir PDF",
+      "Vienas tuščias lapas spausdinti",
+      "Pamainų grafikas, suvestinės ir atsarginė kopija",
+      "Įrašų peržiūra, keitimas, bendrinimas ir trynimas"
+    ],
+    "voll": "Pilnoji versija",
+    "preis": "9,99 €",
+    "einmalig": "vieną kartą",
+    "vollPunkte": [
+      "Kiek norite darbo laiko lapų",
+      "Kiek norite darbo vietų per savaitę",
+      "Kiek norite tuščių lapų spausdinti",
+      "Mokate vieną kartą, be prenumeratos"
+    ],
+    "preisFuss": "Kaina Vokietijoje. Kitose šalyse ji gali skirtis. Parduotuvė prieš perkant parodo tikslią kainą.",
+    "mehr": "Dažni klausimai ir kontaktai"
+  },
+  "support": {
+    "titel": "HourNote pagalba",
+    "beschreibung": "HourNote pagalba: dažni klausimai apie pirkimą, naudojimą ir atsarginę kopiją bei kontaktiniai duomenys.",
+    "h1": "Pagalba",
+    "lead": "Čia rasite atsakymus į dažnus klausimus. Jei jūsiškio nėra, parašykite mums.",
+    "rolle": "Įkūrėjas · Sanus Consult",
+    "motivation": "Iš savo patirties žinau, kaip nemalonu priklausyti nuo įmonių popierinių lapų. Kartais lapo nebūdavo, kartais pirmiausia tekdavo jo ieškoti. Todėl silpnąsias vietas pažįstu iš savo patirties. Dėl to nusprendžiau sukurti HourNote.",
+    "email": "El. paštas",
+    "telefon": "Telefonas",
+    "land": "Vokietija",
+    "hinweis": "Įvykus klaidai mums padeda įrenginio modelis, operacinės sistemos versija ir trumpas aprašymas, kada ji pasireiškia. Prašome nesiųsti mums užpildytų darbo laiko lapų.",
+    "faqTitel": "Dažni klausimai",
+    "faq": [
+      [
+        "Pirkimas ir kaina",
+        [
+          [
+            "Kiek kainuoja HourNote?",
+            "HourNote kainuoja 9,99 € vieną kartą. Sumokate kartą ir toliau naudojate pilnąją versiją be papildomų išlaidų. Prenumeratos nėra. Prieš tai programėlę galite išbandyti nemokamai. Kaina galioja Vokietijoje. Kitose šalyse ji gali skirtis, o parduotuvė ją parodo prieš perkant."
+          ],
+          [
+            "Kas nemokama?",
+            "Atsisiuntimas, pirmasis darbo laiko lapas ir vienas tuščias lapas spausdinti. Pirmasis darbo laiko lapas apima vieną savaitę vienoje darbo vietoje, su parašais ir PDF."
+          ],
+          [
+            "Kuo dar galima naudotis be pirkimo?",
+            "Viską, ką įvedėte, visada galite peržiūrėti, keisti, bendrinti, saugoti kopijoje ir ištrinti. Pamainų grafikas, atostogos, statistika, priminimai, kalendorius ir valdiklis taip pat lieka nemokami. Pilnosios versijos reikia kiekvienam kitam darbo laiko lapui, taip pat antrai darbo vietai tą pačią savaitę, ir papildomiems tuštiems lapams spausdinti."
+          ],
+          [
+            "Turiu naują telefoną. Ar reikia pirkti iš naujo?",
+            "Ne, jei naudojate tą pačią paskyrą toje pačioje parduotuvėje. Atidarykite „Nustatymai“ › „Pilnoji versija“ ir bakstelėkite „Atkurti pirkinį“. Pirkinių perkelti tarp „Apple“ ir „Google“ negalima."
+          ],
+          [
+            "Kaip atgauti pinigus?",
+            "Pirkimą vykdo parduotuvė, todėl pinigų grąžinimo prašykite „Apple“ svetainėje reportaproblem.apple.com arba savo „Google Play“ paskyroje. Jei nepavyksta, parašykite mums."
+          ]
+        ]
+      ],
+      [
+        "Darbo laiko lapai ir parašai",
+        [
+          [
+            "Kaip pasirašoma darbo vietoje?",
+            "Trumpam duokite savo telefoną. Asmuo įveda vardą ir pasirašo pirštu. Jei jūsų darbo vietoje pasirašoma tik popieriuje, atspausdinkite darbo laiko lapą ir tada padėkite jį į archyvą su „Pasirašytas ant popieriaus“."
+          ],
+          [
+            "Ar mano įmonė pripažįsta parašą telefone?",
+            "Tai sprendžia jūsų įmonė, todėl geriausia paklausti prieš pirmą užduotį. Jei reikia parašo popieriuje, galite atspausdinti kiekvieną darbo laiko lapą."
+          ],
+          [
+            "Ar dar galiu pakeisti pasirašytą darbo laiko lapą?",
+            "Taip, su „Keisti“. Pasirašyta versija lieka išsaugota. Pradedate naują, kurią abi pusės turi vėl pasirašyti. Taip parašas visada atitinka valandas darbo laiko lape."
+          ],
+          [
+            "Kaip programėlė skaičiuoja naktines pamainas ir pertraukas?",
+            "Jei pabaiga ankstesnė už pradžią, pamaina tęsiasi po vidurnakčio. Ji priskiriama dienai, kurią prasidėjo. Pertraukas įvedate kaip trukmę arba laikais, ir jos atimamos."
+          ],
+          [
+            "Ar programėlė skaičiuoja viršvalandžius ir priedus?",
+            "Taip, pagal reikšmes, kurias patys įvedate iš savo sutarties ar kolektyvinės sutarties. Programėlė įkainių nesiūlo ir netikrina. Ji skaičiuoja valandas, o ne pinigus. Nieko iš to nėra PDF, apžvalga skirta tik jums."
+          ],
+          [
+            "Ar galiu nufotografuoti popierinį darbo laiko lapą?",
+            "Taip. Nuotrauką priskiriate atitinkamai savaitei ir darbo vietai. Programėlė jos neskaito. Valandas įveskite patys, kad suma ir mėnesio apžvalga būtų teisingos."
+          ],
+          [
+            "Kaip siųsti darbo laiko lapus el. paštu?",
+            "Skiltyje „Savaitė“ › „Siųsti el. paštu“. Pasirinkite darbo laiko lapus ir gavėją, o prieš siųsdami matote, kas kam siunčiama. Tada atsidaro jūsų el. pašto programa, laišką išsiunčiate patys. Gavėjus išsaugote skiltyje „Nustatymai“ › „Kontaktai ir mėgstami“."
+          ],
+          [
+            "Ar kiekvieną savaitę viską reikia įrašyti iš naujo?",
+            "Ne. Programėlė siūlo įprastas darbo vietas, pamainas ir pertraukas. Niekas neįrašoma, kol nebakstelite. Ko dažnai reikia, pažymėkite žvaigždute skiltyje „Kontaktai ir mėgstami“, ir tai bus pirma kiekviename pasirinkime."
+          ],
+          [
+            "Kokioms profesijoms skirta programėlė?",
+            "Visiems, kuriems valandos patvirtinamos skirtingose vietose. Skiltyje „Nustatymai“ pasirinkite savo sritį, ir įsijungs tinkami laukai. Kiekvieną lauką galite keisti atskirai."
+          ],
+          [
+            "Ar galiu išsaugoti įprastą savaitę?",
+            "Taip. Atidarykite darbo laiko lapą ir bakstelėkite „Išsaugoti kaip pavyzdinę savaitę“. Kopijuojami tik laikai, pertraukos ir darbo vietos, niekada parašai ar kvitai. Skiltyje „Pamainų grafikas“ › „Pavyzdinės savaitės“ savaitę įvedate vėl. Laikai laikomi išdirbtais tik juos patikrinus."
+          ],
+          [
+            "Kaip pastebėti, kad darbo laiko lape kažko trūksta?",
+            "Darbo laiko lape bakstelėkite „Patikrinti savaitę“. Parodomi trūkstami duomenys, persidengiantys laikai ir skirtumai nuo grafiko. Ko reikalauja jūsų įmonė, įvedate skiltyje „Nustatymai“ › „Kontaktai ir mėgstami“ prie darbdavio."
+          ]
+        ]
+      ],
+      [
+        "Pamainų grafikas ir laiko fiksavimas",
+        [
+          [
+            "Kaip veikia pamainų grafikas?",
+            "Pradžios puslapyje atidarykite „Pamainų grafikas“ ir įveskite savo pamainas. Su „Kopijuoti dienas“ perkeliate dienas, savaites ar visą šabloną, jei norite, ir kelis kartus. Programėlė pagal grafiką iš anksto užpildo naujus darbo laiko lapus. Jei diena praėjo kitaip, tiesiog ją pakeiskite."
+          ],
+          [
+            "Ar programėlė gali matuoti laiką man dirbant?",
+            "Taip, su „Fiksuoti laiką“ pradžios puslapyje. Bakstelėkite pradžioje, per pertraukas ir pabaigoje. Laikas eina net uždarius programėlę ar iš naujo paleidus telefoną. Pabaigoje viską patikrinate ir įvedate į darbo laiko lapą."
+          ],
+          [
+            "Kaip sekti savo atostogas?",
+            "Atidarykite „Atostogos ir poilsis“ skiltyje „Pamainų grafikas“ ir įveskite, kiek jums priklauso. Programėlė apskaičiuoja likutį. Kiek priklauso, nurodyta jūsų sutartyje, programėlė nieko nesiūlo."
+          ],
+          [
+            "Kas mato, jei įrašau ligos dienas?",
+            "Tik jūs. Šis įrašas savanoriškas ir nerodomas nei PDF, nei valdiklyje, nei kalendoriuje."
+          ],
+          [
+            "Kaip mano pamainos patenka į telefono kalendorių?",
+            "Įjunkite tai skiltyje „Nustatymai“ › „Jūsų telefono kalendorius“ ir pasirinkite kalendorių. Pakeitus pamainą programėlėje, pasikeičia ir įvykis. Pakeitimai kalendoriuje į programėlę negrįžta. Jei jūsų kalendorius sinchronizuojamas su paskyra, pavyzdžiui, „Apple“ ar „Google“, pamainos rodomos ir ten."
+          ],
+          [
+            "Ar yra valdiklis?",
+            "Taip, skirtas „iPhone“ ir „Android“. Palaikykite pirštą pradžios ekrane ir tarp valdiklių pasirinkite HourNote. Jis rodo kitą pamainą ir savaitės valandas. Tai mato ir kiekvienas, kas žiūri į jūsų pradžios ekraną. Darbo vieta valdiklyje rodoma tik tada, jei tai įjungiate."
+          ],
+          [
+            "Ar galiu gauti savo valandas kaip lentelę?",
+            "Taip. Atverkite „Statistika“ ir bakstelėkite „Bendrinti kaip lentelę“. Lentelė atsiveria tokiose programose kaip „Excel“ ir „Numbers“, joje yra visos pamainos."
+          ]
+        ]
+      ],
+      [
+        "Duomenys ir atsarginė kopija",
+        [
+          [
+            "Ar mano duomenys lieka telefone?",
+            "Taip. Jūsų įrašai saugomi jūsų telefone ir mums nesiunčiami. Nėra nei paskyros, nei mūsų serverio, todėl jų matyti negalime. Perduodama tik tai, ką patys bendrinate, spausdinate ar įrašote į kopiją. Jei telefonas naudoja „Apple“ ar „Google“ įrenginio atsarginę kopiją, jūsų įrašai gali būti joje."
+          ],
+          [
+            "Ar galiu užrakinti programėlę?",
+            "Taip. Skiltyje „Nustatymai“ įjunkite „Face ID“, „Touch ID“, piršto atspaudą arba įrenginio kodą. Tada programėlė jo prašo atidarant ir po pertraukos."
+          ],
+          [
+            "Kaip sukurti darbo laiko lapų atsarginę kopiją?",
+            "Bakstelėkite „Sukurti atsarginę kopiją“ skiltyje „Nustatymai“ ir laikykite failą patikimoje vietoje. Failas nešifruotas, jame taip pat yra parašai ir nuotraukos. Jis apsaugotas tik tada, jei kurdami kopiją nustatote slaptažodį."
+          ],
+          [
+            "Kaip pereiti į naują telefoną?",
+            "Sename įrenginyje sukurkite atsarginę kopiją, perkelkite failą į naują ir ten bakstelėkite „Atkurti atsarginę kopiją“ skiltyje „Nustatymai“. Jei turite pilnąją versiją, pirmiausia ten atkurkite pirkinį. Kitaip grįš tik nemokamas darbo laiko lapas."
+          ],
+          [
+            "Kas bus, jei ištrinsiu programėlę?",
+            "Tada jūsų įrašai ištrinami ir iš įrenginio. Prieš tai sukurkite atsarginę kopiją."
+          ]
+        ]
+      ],
+      [
+        "Įrenginiai ir kalbos",
+        [
+          [
+            "Kuriuose įrenginiuose veikia HourNote?",
+            "„iPhone“ ir „iPad“ su operacinės sistemos 16 ar naujesne versija ir „Android“ įrenginiuose su „Android 8“ ar naujesne versija."
+          ],
+          [
+            "Ar galiu padidinti tekstą?",
+            "Taip, įrenginio nustatymuose, ekrano ar pritaikymo neįgaliesiems skiltyje. Programėlė taiko tą dydį."
+          ],
+          [
+            "Negaunu priminimų. Kodėl?",
+            "Įjunkite juos skiltyje „Nustatymai“ › „Priminimai“ ir įrenginio nustatymuose leiskite programėlės pranešimus. Akumuliatoriaus taupymo režimas gali juos vėlinti."
+          ],
+          [
+            "Kokiomis kalbomis veikia HourNote?",
+            "98 kalbomis – tomis pačiomis kaip ši svetainė. PDF kalbą renkatės atskirai nuo programėlės kalbos."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Kokioms profesijoms skirta programėlė?",
+      "Visiems, kuriems valandos patvirtinamos skirtingose vietose. Skiltyje „Nustatymai“ pasirinkite savo sritį, ir įsijungs tinkami laukai. Kiekvieną lauką galite keisti atskirai."
+    ],
+    "krank": [
+      "Kas mato, jei įrašau ligos dienas?",
+      "Tik jūs. Šis įrašas savanoriškas ir nerodomas nei PDF, nei valdiklyje, nei kalendoriuje."
+    ],
+    "widgetOrt": "Darbo vieta valdiklyje rodoma tik tada, jei tai įjungiate."
+  },
+  "datenschutz": {
+    "titel": "HourNote privatumo pareiškimas",
+    "beschreibung": "Programėlės HourNote ir šios svetainės privatumo pareiškimas.",
+    "h1": "Privatumo politika",
+    "lead": "Jis taikomas programėlei HourNote ir šiai svetainei."
+  },
+  "impressum": {
+    "titel": "HourNote teisinė informacija",
+    "beschreibung": "Programėlės HourNote ir šios svetainės teisinė informacija.",
+    "h1": "Leidėjo duomenys",
+    "lead": "Ji taikoma programėlei HourNote ir šiai svetainei."
+  },
+  "agb": {
+    "titel": "HourNote: Sąlygos",
+    "beschreibung": "HourNote: Nemokamas naudojimas ir pilnoji versija, Pirkimas ir mokėjimas, Informacija apie teisę atsisakyti sutarties, Pavyzdinė sutarties atsisakymo forma.",
+    "h1": "Sąlygos"
+  },
+  "webDatenschutz": {
+    "titel": "Ši svetainė",
+    "absaetze": [
+      "Svetainė talpinama „GitHub Pages“, tai GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, JAV, paslauga. Kai atveriate puslapį, „GitHub“ žurnaluose tvarko techniškai būtinus duomenis, tarp jų jūsų IP adresą, laiką, atvertą puslapį, naršyklę ir operacinę sistemą.",
+      "Tai būtina, kad svetainė būtų pasiekiama ir veiktų saugiai. Teisinis pagrindas – mūsų teisėtas interesas tai užtikrinti (BDAR 6 str. 1 d. f p.). Žurnalų apimčiai ir saugojimo trukmei įtakos neturime. Duomenys gali būti perduoti į JAV. Daugiau apie tai rašoma „GitHub“ privatumo pareiškime (docs.github.com/site-policy).",
+      "Svetainė nenaudoja slapukų, nematuoja apsilankymų ir neįkelia kitų teikėjų šriftų, vaizdų ar scenarijų. Tik bakstelėjus nuorodą į išorinį puslapį galioja to puslapio sąlygos."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Nuorodos",
+    "absaetze": [
+      "Šioje svetainėje yra nuorodų į kitų teikėjų puslapius. Už jų turinį atsako tie teikėjai. Dedant nuorodas teisės pažeidimų nebuvo matyti. Sužinoję apie pažeidimą, nuorodą pašalinsime."
+    ]
+  },
+  "fehlt": {
+    "titel": "Puslapis nerastas",
+    "text": "Tokio puslapio nėra arba jo nebėra.",
+    "link": "Į pradžios puslapį"
+  },
+  "storeApple": "Atsisiųskite HourNote iš „App Store“",
+  "storeGoogle": "Atsisiųskite HourNote iš „Google Play“"
+}

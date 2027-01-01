@@ -1,0 +1,366 @@
+{
+  "name": "Íslenska",
+  "ort": "is_IS",
+  "untertitel": "Tímaskýrslur, undirritaðar á staðnum",
+  "zumInhalt": "Fara í efni",
+  "sprache": "Tungumál",
+  "menue": "Síður",
+  "nav": {
+    "start": "Forsíða",
+    "support": "Aðstoð",
+    "datenschutz": "Persónuvernd",
+    "impressum": "Útgefandi",
+    "agb": "Skilmálar"
+  },
+  "start": {
+    "titel": "HourNote: fylltu út, undirritaðu og sendu tímaskýrsluna sem PDF",
+    "beschreibung": "HourNote er tímaskýrsluforritið fyrir öll sem vinna á mismunandi stöðum. Skráðu tímana, fáðu undirskrift á staðnum og deildu PDF-skjalinu. 9,99 € í eitt skipti, engin áskrift.",
+    "h1": "Tímaskýrslan þín, undirrituð strax á staðnum",
+    "lead": "Skráðu tímana, fáðu undirskrift í símanum og sendu tilbúna skýrsluna sem PDF. Fyrir öll sem vinna á mismunandi stöðum.",
+    "kurz": [
+      "9,99 € í eitt skipti, engin áskrift",
+      "Fyrsta tímaskýrslan ókeypis",
+      "Gögnin í símanum þínum, enginn aðgangur"
+    ],
+    "bilder": {
+      "start": "Forsíða með tímum vikunnar",
+      "zettel": "Tímaskýrsla með dögum og vikusamtölu",
+      "unterschrift": "Undirskrift með fingri",
+      "vorschau": "Forskoðun á tilbúnu PDF-skjali"
+    },
+    "bilderHinweis": "Myndir úr forritinu. Öll nöfn og tímar eru skálduð.",
+    "wegTitel": "Svona virkar það",
+    "weg": [
+      [
+        "Skráðu",
+        "Upphaf, lok og hlé duga. Eins daga fyllirðu út í einu og forritið leggur tímana saman, líka á næturvöktum. „Yfirfara vikuna“ sýnir fyrir undirskrift hvað vantar enn."
+      ],
+      [
+        "Fáðu undirskrift",
+        "Þú og vinnustaðurinn undirritið með fingri í símanum. Eftir það er skýrslan læst."
+      ],
+      [
+        "Sendu áfram",
+        "Sendu PDF-skjalið með tölvupósti eða WhatsApp, eða prentaðu það. Þitt eintak verður eftir í safninu."
+      ]
+    ],
+    "kannTitel": "Það sem HourNote getur",
+    "kann": [
+      [
+        "orte",
+        "Margir vinnustaðir",
+        "Þú stofnar hvern stað einu sinni og notar hann aftur og aftur. Vika á mörgum stöðum kemst á sameiginlega skýrslu eða á aðskildar skýrslur."
+      ],
+      [
+        "felder",
+        "Fyrir allar greinar",
+        "Umönnun, byggingarvinna, tækni, þrif, öryggisgæsla og fleira: kveiktu aðeins á þeim reitum sem þú þarft, til dæmis verki, efni eða ferðatíma."
+      ],
+      [
+        "zwei",
+        "Tvö eintök",
+        "Fyrirtækið fær öll gögnin. Vinnustaðurinn fær skýrsluna án ferða, starfsmannanúmers, bílnúmers, útgjalda og mynda."
+      ],
+      [
+        "belege",
+        "Útgjöld og myndir",
+        "Útgjöld með mynd af kvittun og myndir af unnu verki fylgja PDF-skjalinu til fyrirtækisins þíns."
+      ],
+      [
+        "team",
+        "Hópskýrsla",
+        "Ein skýrsla fyrir nokkrar manneskjur á sama vinnustað, til dæmis á byggingarstað."
+      ],
+      [
+        "ueber",
+        "Yfirvinna og álag",
+        "Skráðu skyldutíma og álag úr samningnum þínum. Forritið telur þá yfirvinnu og tíma með álagi."
+      ],
+      [
+        "monat",
+        "Mánuður og ár",
+        "Skyldutímar, yfirvinna, nætur-, sunnudags- og helgidagatímar með línuritum. Þannig er auðvelt að bera þá saman við launaseðilinn."
+      ],
+      [
+        "glocke",
+        "Áminningar",
+        "Ef þú vilt minnir síminn á næstu vakt, á tíma og undirskriftir sem vantar og á skilafresti."
+      ],
+      [
+        "papier",
+        "Líka á pappír",
+        "Prentaðu auða skýrslu og fylltu hana út í höndunum. Útfyllta pappírsskýrslu geturðu geymt sem mynd."
+      ]
+    ],
+    "planTitel": "Skipuleggðu, skráðu, skoðaðu",
+    "plan": [
+      [
+        "zeit",
+        "Tímaskráning",
+        "Upphaf, hlé og lok með einni snertingu. Skráning í gangi varðveitist líka þegar þú lokar forritinu."
+      ],
+      [
+        "plan",
+        "Vaktaplan",
+        "Eigin vaktir með lit og skammstöfun. Þú afritar daga og heilar vikur með forskoðun og vaktaplanið fyllir nýjar skýrslur út fyrir fram. Vistaðu dæmigerða viku sem sniðmát og settu hana inn aftur síðar."
+      ],
+      [
+        "urlaub",
+        "Orlof og frí",
+        "Orlofsréttur, fluttir dagar og eftirstöðvar í einni sýn. Auk þess frí í stað yfirvinnu og eigin tegundir fjarvista."
+      ],
+      [
+        "kalender",
+        "Í dagatalinu",
+        "Ef þú vilt birtast vaktirnar líka í dagatali símans. Breytirðu vakt breytist færslan með."
+      ],
+      [
+        "widget",
+        "Á heimaskjánum",
+        "Græjan sýnir næstu vakt, tíma vikunnar og hve mikið vantar upp á skyldutímana."
+      ],
+      [
+        "versand",
+        "Sent á augabragði",
+        "Viðtakandi, efni og texti eru vistuð. Þú sérð PDF-skjalið og viðtakandann aftur og staðfestir hverja sendingu."
+      ]
+    ],
+    "datenTitel": "Gögnin þín eru í símanum þínum",
+    "datenText": "Enginn aðgangur, enginn netþjónn frá okkur, engar auglýsingar og engin rakning. Við getum ekki séð færslurnar þínar. Aðeins það sem þú deilir, prentar eða tekur öryggisafrit af fer úr símanum.",
+    "datenLink": "Lesa persónuverndaryfirlýsinguna",
+    "preisTitel": "9,99 € í eitt skipti, engin áskrift",
+    "frei": "Ókeypis",
+    "freiPunkte": [
+      "Fyrsta tímaskýrslan þín, með undirskriftum og PDF",
+      "Ein auð skýrsla til prentunar",
+      "Vaktaplan, yfirlit og öryggisafrit",
+      "Að skoða, breyta, deila og eyða því sem þú hefur skráð"
+    ],
+    "voll": "Heildarútgáfa",
+    "preis": "9,99 €",
+    "einmalig": "í eitt skipti",
+    "vollPunkte": [
+      "Eins margar tímaskýrslur og þú vilt",
+      "Eins margir vinnustaðir á viku og þú vilt",
+      "Eins margar auðar skýrslur til prentunar og þú vilt",
+      "Þú borgar einu sinni, engin áskrift"
+    ],
+    "preisFuss": "Verð í Þýskalandi. Það getur verið annað í öðrum löndum. Verslunin sýnir nákvæmt verð áður en þú kaupir.",
+    "mehr": "Algengar spurningar og samband"
+  },
+  "support": {
+    "titel": "Aðstoð með HourNote",
+    "beschreibung": "Aðstoð með HourNote: algengar spurningar um kaup, notkun og öryggisafrit, ásamt tengiliðaupplýsingum.",
+    "h1": "Aðstoð",
+    "lead": "Hér eru svör við algengum spurningum. Ef þína vantar skaltu skrifa okkur.",
+    "rolle": "Stofnandi · Sanus Consult",
+    "motivation": "Ég þekki af eigin raun hvað það er óþægilegt að vera háður pappírsskýrslum fyrirtækja. Stundum var engin skýrsla, stundum þurfti ég fyrst að leita að henni. Ég þekki því veiku punktana af eigin reynslu. Þess vegna ákvað ég að búa til HourNote.",
+    "email": "Netfang",
+    "telefon": "Sími",
+    "land": "Þýskaland",
+    "hinweis": "Ef eitthvað fer úrskeiðis hjálpar okkur að vita gerð tækisins, útgáfu stýrikerfisins og stutta lýsingu á því hvenær það gerist. Vinsamlegast sendu okkur ekki útfylltar tímaskýrslur.",
+    "faqTitel": "Algengar spurningar",
+    "faq": [
+      [
+        "Kaup og verð",
+        [
+          [
+            "Hvað kostar HourNote?",
+            "HourNote kostar 9,99 € í eitt skipti. Þú borgar einu sinni og notar síðan heildarútgáfuna án frekari kostnaðar. Engin áskrift er til. Áður geturðu prófað forritið ókeypis. Verðið gildir í Þýskalandi. Í öðrum löndum getur það verið annað og verslunin sýnir það áður en þú kaupir."
+          ],
+          [
+            "Hvað er ókeypis?",
+            "Niðurhalið, fyrsta tímaskýrslan þín og ein auð tímaskýrsla til prentunar. Fyrsta tímaskýrslan nær yfir eina viku á einum vinnustað, með undirskriftum og PDF."
+          ],
+          [
+            "Hvað get ég notað áfram án kaupa?",
+            "Þú getur alltaf skoðað, breytt, deilt, afritað og eytt öllu sem þú hefur skráð. Vaktaplan, orlof, tölfræði, áminningar, dagatal og græja eru líka áfram ókeypis. Þú þarft heildarútgáfuna fyrir hverja tímaskýrslu í viðbót, líka fyrir annan vinnustað í sömu viku, og fyrir fleiri auðar tímaskýrslur til prentunar."
+          ],
+          [
+            "Ég er með nýjan síma. Þarf ég að kaupa aftur?",
+            "Nei, svo lengi sem þú notar sama reikning í sömu verslun. Opnaðu „Stillingar“ › „Heildarútgáfa“ og ýttu á „Endurheimta kaup“. Ekki er hægt að flytja kaup á milli Apple og Google."
+          ],
+          [
+            "Hvernig fæ ég endurgreitt?",
+            "Verslunin sér um kaupin, biddu því um endurgreiðslu hjá Apple á reportaproblem.apple.com eða á Google Play reikningnum þínum. Ef það gengur ekki skaltu skrifa okkur."
+          ]
+        ]
+      ],
+      [
+        "Tímaskýrslur og undirskriftir",
+        [
+          [
+            "Hvernig skrifar vinnustaðurinn undir?",
+            "Réttu símann þinn yfir augnablik. Viðkomandi skráir nafnið sitt og skrifar undir með fingri. Ef vinnustaðurinn skrifar aðeins undir á pappír prentarðu tímaskýrsluna og setur hana svo í safnið með „Undirrituð á pappír“."
+          ],
+          [
+            "Samþykkir fyrirtækið mitt undirskrift í síma?",
+            "Fyrirtækið þitt ákveður það, því er best að spyrja fyrir fyrsta verkefnið. Ef krafist er undirskriftar á pappír geturðu prentað hverja tímaskýrslu."
+          ],
+          [
+            "Get ég enn breytt undirritaðri tímaskýrslu?",
+            "Já, með „Breyta“. Undirritaða útgáfan geymist. Þú byrjar á nýrri útgáfu sem báðir aðilar þurfa að undirrita aftur. Þannig passar undirskriftin alltaf við tímana á tímaskýrslunni."
+          ],
+          [
+            "Hvernig reiknar forritið næturvaktir og hlé?",
+            "Ef lokin eru á undan upphafinu nær vaktin fram yfir miðnætti. Hún telst til dagsins sem hún hófst. Þú skráir hlé sem lengd eða með tímasetningum og þau eru dregin frá."
+          ],
+          [
+            "Reiknar forritið yfirvinnu og álag?",
+            "Já, með gildunum sem þú skráir úr samningnum þínum eða kjarasamningi. Forritið stingur ekki upp á neinum töxtum og athugar þá ekki. Það telur tíma, ekki peninga. Ekkert af þessu birtist í PDF-skjalinu, yfirlitið er aðeins fyrir þig."
+          ],
+          [
+            "Get ég tekið mynd af tímaskýrslu á pappír?",
+            "Já. Þú setur myndina við rétta viku og vinnustað. Forritið les hana ekki. Skráðu tímana í höndunum svo samtalan og mánaðaryfirlitið séu rétt."
+          ],
+          [
+            "Hvernig sendi ég tímaskýrslur í tölvupósti?",
+            "Undir „Vika“ › „Senda í tölvupósti“. Veldu tímaskýrslur og viðtakanda og áður en þú sendir sérðu hvað fer til hvers. Síðan opnast tölvupóstforritið þitt og þar sendir þú póstinn. Viðtakendur vistast undir „Stillingar“ › „Tengiliðir og eftirlæti“."
+          ],
+          [
+            "Þarf ég að skrá allt upp á nýtt í hverri viku?",
+            "Nei. Forritið stingur upp á vinnustöðum, vöktum og hléum sem þú notar oft. Ekkert er skráð fyrr en þú snertir það. Merktu það sem þú þarft oft með stjörnu undir „Tengiliðir og eftirlæti“ og það kemur fremst í hverju vali."
+          ],
+          [
+            "Fyrir hvaða störf er forritið?",
+            "Fyrir öll sem fá tíma sína staðfesta á mismunandi stöðum. Undir „Stillingar“ velurðu greinina þína og þá kviknar á viðeigandi reitum. Hverjum reit geturðu breytt sérstaklega."
+          ],
+          [
+            "Get ég vistað dæmigerða viku?",
+            "Já. Opnaðu tímaskýrslu og ýttu á „Vista sem vikusniðmát“. Aðeins tímasetningar, hlé og vinnustaðir afritast, aldrei undirskriftir eða kvittanir. Undir „Vaktaplan“ › „Vikusniðmát“ skráirðu vikuna aftur. Tímarnir teljast ekki unnir fyrr en þú hefur yfirfarið þá."
+          ],
+          [
+            "Hvernig tek ég eftir því ef eitthvað vantar á tímaskýrsluna?",
+            "Ýttu á „Yfirfara vikuna“ í tímaskýrslunni. Þar sjást upplýsingar sem vantar, tímar sem skarast og frávik frá planinu. Það sem fyrirtækið þitt krefst skráirðu undir „Stillingar“ › „Tengiliðir og eftirlæti“ hjá vinnuveitandanum."
+          ]
+        ]
+      ],
+      [
+        "Vaktaplan og tímaskráning",
+        [
+          [
+            "Hvernig virkar vaktaplanið?",
+            "Opnaðu „Vaktaplan“ á upphafssíðunni og skráðu vaktirnar þínar. Með „Afrita daga“ flyturðu daga, vikur eða heilt mynstur, oftar en einu sinni ef þú vilt. Forritið notar planið til að fylla út nýjar tímaskýrslur fyrir fram. Ef dagur varð öðruvísi breytirðu honum einfaldlega."
+          ],
+          [
+            "Getur forritið mælt tímann á meðan ég vinn?",
+            "Já, með „Mæla tíma“ á upphafssíðunni. Ýttu í upphafi, í hléum og í lokin. Tíminn heldur áfram þótt þú lokir forritinu eða endurræsir símann. Í lokin yfirferðu allt og skráir það í tímaskýrsluna."
+          ],
+          [
+            "Hvernig held ég utan um orlofið mitt?",
+            "Opnaðu „Orlof og frí“ í „Vaktaplan“ og skráðu orlofsréttinn þinn. Forritið reiknar hvað er eftir. Orlofsrétturinn stendur í samningnum þínum, forritið stingur ekki upp á neinu."
+          ],
+          [
+            "Hver sér það ef ég skrái veikindadaga?",
+            "Aðeins þú. Skráningin er valfrjáls og birtist hvorki í PDF-skjalinu né í græjunni eða dagatalinu."
+          ],
+          [
+            "Hvernig komast vaktirnar mínar í dagatal símans?",
+            "Kveiktu á því undir „Stillingar“ › „Dagatal símans þíns“ og veldu dagatal. Ef þú breytir vakt í forritinu breytist viðburðurinn líka. Breytingar í dagatalinu skila sér ekki í forritið. Ef dagatalið þitt er samstillt við aðgang, til dæmis hjá Apple eða Google, birtast vaktirnar líka þar."
+          ],
+          [
+            "Er til græja?",
+            "Já, fyrir iPhone og Android. Haltu fingri á heimaskjánum og veldu HourNote meðal græjanna. Hún sýnir næstu vakt og tíma vikunnar. Allir sem horfa á heimaskjáinn þinn geta líka séð þetta. Vinnustaðurinn sést aðeins í græjunni ef þú kveikir á því."
+          ],
+          [
+            "Get ég fengið tímana mína sem töflu?",
+            "Já. Opnaðu „Tölfræði“ og snertu „Deila sem töflu“. Töfluna má opna í forritum á borð við Excel og Numbers og í henni eru allar vaktir."
+          ]
+        ]
+      ],
+      [
+        "Gögn og öryggisafrit",
+        [
+          [
+            "Haldast gögnin mín í símanum?",
+            "Já. Færslurnar þínar eru geymdar í símanum þínum og eru ekki sendar til okkar. Enginn reikningur er til og enginn netþjónn frá okkur, svo við getum ekki séð þær. Aðeins það sem þú deilir, prentar eða afritar fer áfram. Ef síminn notar öryggisafrit tækisins hjá Apple eða Google geta færslurnar þínar verið í því."
+          ],
+          [
+            "Get ég læst forritinu?",
+            "Já. Kveiktu á Face ID, Touch ID, fingrafari eða aðgangskóða tækisins í „Stillingar“. Forritið biður þá um það þegar þú opnar það og eftir hlé."
+          ],
+          [
+            "Hvernig tek ég öryggisafrit af tímaskýrslunum mínum?",
+            "Ýttu á „Taka öryggisafrit“ í „Stillingar“ og geymdu skrána á stað sem þú treystir. Skráin er ekki dulkóðuð og inniheldur líka undirskriftir og myndir. Hún er aðeins varin ef þú setur aðgangsorð þegar þú tekur afritið."
+          ],
+          [
+            "Hvernig skipti ég yfir í nýjan síma?",
+            "Taktu öryggisafrit í gamla tækinu, flyttu skrána í það nýja og ýttu þar á „Endurheimta öryggisafrit“ í „Stillingar“. Ef þú ert með heildarútgáfuna skaltu fyrst endurheimta kaupin þar. Annars kemur aðeins ókeypis tímaskýrslan aftur."
+          ],
+          [
+            "Hvað gerist ef ég eyði forritinu?",
+            "Þá er færslunum þínum líka eytt úr tækinu. Taktu fyrst öryggisafrit."
+          ]
+        ]
+      ],
+      [
+        "Tæki og tungumál",
+        [
+          [
+            "Í hvaða tækjum virkar HourNote?",
+            "Í iPhone og iPad með útgáfu 16 af stýrikerfinu eða nýrri og í Android-tækjum með Android 8 eða nýrra."
+          ],
+          [
+            "Get ég stækkað textann?",
+            "Já, í stillingum tækisins undir skjá eða aðgengi. Forritið fylgir þeirri stærð."
+          ],
+          [
+            "Ég fæ engar áminningar. Hvers vegna?",
+            "Kveiktu á þeim undir „Stillingar“ › „Áminningar“ og leyfðu tilkynningar fyrir forritið í stillingum tækisins. Rafhlöðusparnaður getur seinkað þeim."
+          ],
+          [
+            "Á hvaða tungumálum er HourNote?",
+            "Á 98 tungumálum, þeim sömu og þessi vefur. Þú velur tungumál PDF-skjalsins óháð tungumáli forritsins."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Fyrir hvaða störf er forritið?",
+      "Fyrir öll sem fá tíma sína staðfesta á mismunandi stöðum. Undir „Stillingar“ velurðu greinina þína og þá kviknar á viðeigandi reitum. Hverjum reit geturðu breytt sérstaklega."
+    ],
+    "krank": [
+      "Hver sér það ef ég skrái veikindadaga?",
+      "Aðeins þú. Skráningin er valfrjáls og birtist hvorki í PDF-skjalinu né í græjunni eða dagatalinu."
+    ],
+    "widgetOrt": "Vinnustaðurinn sést aðeins í græjunni ef þú kveikir á því."
+  },
+  "datenschutz": {
+    "titel": "Persónuverndaryfirlýsing HourNote",
+    "beschreibung": "Persónuverndaryfirlýsing fyrir forritið HourNote og þennan vef.",
+    "h1": "Persónuverndarstefna",
+    "lead": "Hún gildir fyrir forritið HourNote og þennan vef."
+  },
+  "impressum": {
+    "titel": "Lagalegar upplýsingar um HourNote",
+    "beschreibung": "Lagalegar upplýsingar um forritið HourNote og þennan vef.",
+    "h1": "Útgefandi",
+    "lead": "Þær gilda fyrir forritið HourNote og þennan vef."
+  },
+  "agb": {
+    "titel": "HourNote: Skilmálar",
+    "beschreibung": "HourNote: Ókeypis notkun og heildarútgáfa, Kaup og greiðsla, Upplýsingar um rétt til að falla frá samningi, Staðlað uppsagnareyðublað.",
+    "h1": "Skilmálar"
+  },
+  "webDatenschutz": {
+    "titel": "Þessi vefur",
+    "absaetze": [
+      "Vefurinn er hýstur hjá GitHub Pages, þjónustu GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Bandaríkjunum. Þegar þú opnar síðu vinnur GitHub tæknilega nauðsynleg gögn í annálum, þar á meðal IP-tölu þína, tímann, síðuna sem var opnuð, vafrann og stýrikerfið.",
+      "Þetta er nauðsynlegt til að vefurinn sé aðgengilegur og starfi á öruggan hátt. Lagagrundvöllurinn er lögmætir hagsmunir okkar af því (f-liður 1. mgr. 6. gr. GDPR). Við höfum engin áhrif á umfang annálanna eða hve lengi þeir eru geymdir. Gögn kunna að vera flutt til Bandaríkjanna. Nánar er fjallað um þetta í persónuverndaryfirlýsingu GitHub (docs.github.com/site-policy).",
+      "Vefurinn notar ekki vafrakökur, mælir ekki heimsóknir og sækir ekki letur, myndir eða skriftur frá öðrum. Fyrst þegar þú snertir tengil á ytri síðu gilda skilmálar þeirrar síðu."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Tenglar",
+    "absaetze": [
+      "Á þessum vef eru tenglar á síður annarra aðila. Þeir bera ábyrgð á efni sínu. Þegar tenglarnir voru settir inn voru engin lögbrot sýnileg. Ef við fáum vitneskju um slíkt fjarlægjum við tengilinn."
+    ]
+  },
+  "fehlt": {
+    "titel": "Síða fannst ekki",
+    "text": "Þessi síða er ekki til eða ekki lengur til.",
+    "link": "Á forsíðuna"
+  },
+  "storeApple": "Sæktu HourNote í App Store",
+  "storeGoogle": "Sæktu HourNote í Google Play"
+}

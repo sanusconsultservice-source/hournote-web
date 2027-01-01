@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Katrangan miturut § 5 DDG (undhang-undhang layanan digital Jerman)",
+      "absaetze": [
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman"
+      ]
+    },
+    {
+      "titel": "Kontak",
+      "absaetze": [
+        "Telpon: {telefon}\nEmail: {email}"
+      ]
+    },
+    {
+      "titel": "Pajak pertambahan nilai",
+      "absaetze": [
+        "Nomer identifikasi pajak pertambahan nilai miturut § 27 a undhang-undhang pajak pertambahan nilai Jerman: {ustId}"
+      ]
+    },
+    {
+      "titel": "Sing tanggung jawab isi miturut § 18 ayat 2 MStV",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Panyelesaian padudon konsumen",
+      "absaetze": [
+        "Kita ora kuwajiban lan ora saguh melu proses panyelesaian padudon ing ngarepe badan arbitrase konsumen."
+      ]
+    },
+    {
+      "titel": "Tanggung jawab kanggo isi",
+      "absaetze": [
+        "Isi aplikasi iki digawe kanthi tliti. Sanajan mangkono, kita ora bisa njamin yen isine bener, lengkap lan anyar.",
+        "{app} mbiyantu sampeyan nyathet lan njumlahake jam kerja. Aplikasi ora ngganti nasihat hukum utawa pajak. Priksa isian sampeyan sadurunge nandhatangani lembar jam kerja utawa menehake marang wong liya."
+      ]
+    },
+    {
+      "titel": "Hak cipta",
+      "absaetze": [
+        "Teks, gambar lan kode program aplikasi iki direksa hukum hak cipta Jerman. Nyalin, ngowahi lan nyebarake ngluwihi wates hukum hak cipta butuh idin kanthi tulisan saka panyedhiya. Lembar jam kerja sampeyan dhewe iku duweke sampeyan lan bebas dienggo."
+      ]
+    },
+    {
+      "titel": "Kahanan",
+      "absaetze": [
+        "Desember 2026. Yen versi basa beda-beda, sing lumaku versi Jerman, kajaba hukum sing meksa netepake liya."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Kanthi ringkes",
+      "absaetze": [
+        "{app} nyimpen lembar jam kerja ing piranti sampeyan. Ora ana akun lan kita ora nglakokake server kanggo aplikasi iki. Kita ora bisa weruh isian sampeyan.",
+        "Mung sing sampeyan bagekake, cithak utawa cadangake dhewe sing metu. Aplikasi ora ngemot iklan lan ora ngemot analisis panggunaan."
+      ]
+    },
+    {
+      "titel": "Sing tanggung jawab",
+      "absaetze": [
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman\nTelpon: {telefon}\nEmail: {email}",
+        "Kita tanggung jawab kanggo pangolahan sing kita tindakake dhewe, contone yen sampeyan ngirim email marang kita. Isian ing aplikasi mung ana ing tangan sampeyan."
+      ]
+    },
+    {
+      "titel": "Data apa sing ana ing aplikasi",
+      "absaetze": [
+        "Aplikasi mung nyimpen sing sampeyan isi. Kabeh katrangan sukarela. Kanggo lembar jam kerja paling ora dibutuhake jeneng, papan kerja lan jam kerja.",
+        "Profil: jeneng, gaweyan, perusahaan, nomer telpon, nomer karyawan lan plat nomer kendaraan.",
+        "Papan kerja: jeneng, alamat, nomer telpon, bagean utawa pusat biaya, wong sing dihubungi lan jabatane, zona wektu lan jarak.",
+        "Lembar jam kerja: tanggal, wiwit, rampung lan ngaso, jeneng shift, cathetan lan kothak sing sampeyan uripake, contone jarak lelungan, wektu lelungan, wektu siaga, pesenan, gaweyan sing ditindakake lan bahan.",
+        "Jadwal shift lan cuti: shift sing direncanakake karo wektu lan papan kerja, dina prei, cuti, prei ganti lembur, jinis ora mlebu dhewe, jatah cuti lan cathetan bab iku. Uga kalebu cithakan minggu sing disimpen.",
+        "Dina lara mung yen sampeyan isi. Iki katrangan bab kasarasan sampeyan. Mung kanggo ringkesan sampeyan dhewe lan ora katon ing PDF, widget, notifikasi utawa tanggalan ponsel sampeyan.",
+        "Kontak: jeneng, peran, nomer telpon lan alamat email majikan, wong sing dihubungi lan panampa, ditambah bagean lan wates wektu nyerahake. Kanggo majikan uga nomer karyawan sampeyan, bagean, gaweyan lan katrangan apa sing dijaluk ing lembar jam kerja.",
+        "Cathetan wektu lan pangiriman: wiwit lan ngaso saka cathetan sing lagi lumaku, lan kapan sampeyan ngirim lembar jam kerja endi menyang alamat endi.",
+        "Ragad lan foto: tanggal, kaperluan, jumlah lan dhuwite ragad, foto nota, foto gaweyan lan foto lembar jam kerja kertas, lan katrangan foto sampeyan.",
+        "Tim: jeneng lan jam kerja wong sing sampeyan lebokake ing lembar jam kerja bareng.",
+        "Katrangan kontrak: jam target, tambahan bayaran lan dina preinan, yen sampeyan isi. Aplikasi mung nganggo iki kanggo ngitung ringkesan sampeyan dhewe. Katrangan iki ora katon ing PDF.",
+        "Tandha tangan karo jeneng, peran lan tanggal.",
+        "Ringkesan sasi: jam sing sampeyan isi saka slip gaji.",
+        "Setelan: contone basa, tampilan, bidang usaha, shift lan wektu pangeling."
+      ]
+    },
+    {
+      "titel": "Panyimpenan ing piranti",
+      "absaetze": [
+        "Kabeh isian ana ing panyimpenan aplikasi sing direksa ing piranti sampeyan. Aplikasi ora ngirim marang kita utawa pihak katelu. Aplikasi lumaku tanpa internet; mung tuku sing butuh sambungan.",
+        "Akses menyang panyimpenan iki dibutuhake supaya aplikasi bisa nindakake sing sampeyan jaluk (§ 25 ayat 2 nomer 2 TDDDG).",
+        "Yen sampeyan nganggo cadangan piranti saka sistem operasi, contone cadangan iCloud saka Apple utawa cadangan ing akun Google, data aplikasi bisa melu kaya aplikasi liyane. Sampeyan sing nemtokake ing setelan piranti apa cadangan iki lumaku. Sing lumaku katentuan Apple utawa Google. Kita ora duwe akses.",
+        "Aplikasi ora duwe sandhi dhewe. Mangga reksanen piranti sampeyan nganggo kunci layar."
+      ]
+    },
+    {
+      "titel": "Tandha tangan",
+      "absaetze": [
+        "Tandha tangan disimpen minangka garis supaya katon ing lembar jam kerja. Aplikasi ora nyathet tekanan utawa kacepetane. Aplikasi ora mbandhingake tandha tangan lan ora ngenali sapa wae saka iku.",
+        "Saben tandha tangan persis kanggo siji lembar jam kerja. Aplikasi ora nawakake kanggo lembar liyane."
+      ]
+    },
+    {
+      "titel": "Kamera lan foto",
+      "absaetze": [
+        "Foto mung mlebu aplikasi yen sampeyan njupuk utawa milih dhewe. Kanggo iku aplikasi mbukak kamera utawa pamilih gambar ing piranti sampeyan. Aplikasi ora nggoleki foto sampeyan lan mung weruh gambar sing dipilih.",
+        "Sadurunge nyimpen, aplikasi nyilikake gambar lan nggawe anyar. Papan njupuk lan katrangan tambahan liyane saka kamera ilang. Aplikasi ora maca apa-apa saka gambar, uga ora jam utawa jumlah, lan ora ngenali wong.",
+        "Foto ana ing panyimpenan aplikasi. Yen sampeyan mbusak foto, ragad utawa lembar jam kerja, aplikasi uga mbusak gambar sing kagandheng. Foto asli ing galeri sampeyan ora kena pangaruh."
+      ]
+    },
+    {
+      "titel": "Katrangan bab wong liya",
+      "absaetze": [
+        "Lembar jam kerja bisa ngemot katrangan bab wong liya, contone jeneng, peran lan tandha tangan wong sing negesake jam sampeyan. Isinen mung sing dibutuhake lembar iku. Sampeyan tanggung jawab kanggo katrangan iki, lan yen kanggo gaweyan bisa uga perusahaan sampeyan uga.",
+        "Simpen mung kontak sing dibutuhake kanggo lembar jam kerja, becike alamat kantor.",
+        "Yen sampeyan nggawe lembar jam kerja kanggo tim, isine jeneng lan jam kerja kanca-kanca sampeyan. Rembugen dhisik karo perusahaan apa iki oleh, lan wenehna lembar mung marang sing pancen kudu nampa.",
+        "Aja njupuk foto wong tanpa idine lan aja njupuk foto bab sing wadi, contone dokumen pelanggan utawa papan sing ora oleh difoto.",
+        "Aja ngisi katrangan bab pasien, panghuni utawa pelanggan sing ora kudu ana ing lembar jam kerja."
+      ]
+    },
+    {
+      "titel": "Yen sampeyan mbagekake, nyithak utawa nyadangake",
+      "absaetze": [
+        "Nalika mbagekake, aplikasi nyerahake PDF sing wis dadi marang aplikasi sing sampeyan pilih, contone aplikasi email utawa WhatsApp. Nalika nyithak, PDF mlebu layanan cithak piranti sampeyan. Wiwit iku sing lumaku katentuan panyedhiya kasebut lan panampa.",
+        "Nalika ngirim lewat email, aplikasi mbukak program email sampeyan karo panampa, judhul, teks lan PDF. Sampeyan kudu ngirim dhewe. Aplikasi ora duwe akses menyang kothak layang sampeyan lan ora maca email.",
+        "Salinan kanggo papan kerja ora ngemot jarak lelungan, wektu lelungan, nomer karyawan, plat nomer, ragad utawa foto. Salinan kanggo perusahaan sampeyan ngemot kabeh iku. Yen ana tim ing lembar, kaloro salinan ngemot jeneng lan jam kerjane.",
+        "“Cadangake data” nggawe file karo kabeh isian, tandha tangan lan foto. File iki ora dienkripsi. Simpenen ing panggonan sing sampeyan percaya. File mung direksa yen sampeyan masang sandhi nalika nyadangake.",
+        "“Ekspor jam kanggo {lohnApp}” nggawe file kanggo aplikasi kita sing mriksa slip gaji. Kanggo saben shift isine tanggal, wektu, ngaso, jeneng shift, papan kerja, zona wektu lan perusahaan, ditambah tandha pangenal saka aksara tanpa teges supaya aplikasi liyane ngenali shift iku. Jeneng sampeyan, tandha tangan, foto, cathetan lan katrangan tim ora melu. File iki uga ora dienkripsi. Sampeyan sing nemtokake dikirim menyang ngendi."
+      ]
+    },
+    {
+      "titel": "Idin lan notifikasi",
+      "absaetze": [
+        "Aplikasi njaluk idin ngirim notifikasi mung yen sampeyan nguripake pangeling. Piranti sampeyan dhewe sing njadwalake pangeling, tanpa server. Notifikasi bisa nuduhake shift, wektu, papan kerja lan majikan. Gumantung setelan piranti, iki katon ing layar kunci.",
+        "Aplikasi mung nganggo kamera lan foto yen sampeyan nambah foto. Gumantung pirantine, sampeyan bakal dijaluki idin nganggo kamera. Aplikasi ora ngakses lokasi, mikropon utawa buku alamat piranti sampeyan.",
+        "Yen sampeyan uripake, aplikasi mung bisa dibukak nganggo Face ID, Touch ID, sidik driji utawa kode piranti. Pamriksan ditindakake sistem operasi. Aplikasi mung ngerti apa pamriksan kasil lan ora nampa data rai utawa sidik driji.",
+        "Tanggalan: aplikasi njaluk akses menyang tanggalan mung yen sampeyan uripake. Aplikasi nyathet shift ing kana lan mung ngowahi utawa mbusak acara sing digawe dhewe. Papan kerja lan cuti ditambahake mung yen sampeyan gelem. Aplikasi ora ngolah acara liyane lan ora ngirim menyang ngendi wae. Yen tanggalan kalebu ing sawijining akun, contone ing Apple, Google utawa perusahaan sampeyan, piranti uga ngirim shift menyang kana. Sapa wae sing bisa ndeleng tanggalan iku banjur uga weruh shift sampeyan.",
+        "Widget: yen sampeyan pasang ing layar utama, shift sabanjure, jam minggu iku lan cathetan wektu sing lagi lumaku katon kanthi kabuka ing kana, sanajan aplikasi dikunci. Papan kerja mung katon yen sampeyan uripake."
+      ]
+    },
+    {
+      "titel": "Tanpa iklan, tanpa pelacakan",
+      "absaetze": [
+        "Aplikasi ora ngemot iklan, ora ngemot analisis panggunaan lan ora ngemot tandha pangenal sing bisa dienggo ngenali sampeyan. Kita ora nggawe profil lan ora njupuk kaputusan otomatis."
+      ]
+    },
+    {
+      "titel": "App Store lan Google Play",
+      "absaetze": [
+        "Sampeyan entuk aplikasi saka App Store Apple utawa Google Play. Nalika ngundhuh, mbayar lan nganyari, pengelola toko ngolah data kayata akun pelanggan, data pambayaran lan wektu. Sing tanggung jawab pengelola iku. Sing lumaku kabijakan privasi Apple (apple.com/legal/privacy) lan Google (policies.google.com/privacy).",
+        "Pengelola menehi kita laporan dodolan, lan kita bisa weruh katrangan pesenan siji-siji kayata nomer pesenan, wektu, jumlah lan negara, contone kanggo ngurus dhuwit bali. Kita ora nampa data pambayaran kayata nomer rekening utawa nomer kertu. Dhasar hukume pasal 6 ayat 1 huruf b GDPR (kontrak) lan huruf c GDPR (kuwajiban pajak).",
+        "Yen sampeyan ngidini piranti mbagekake data diagnostik karo pangembang aplikasi, Apple lan Google menehi kita laporan nalika aplikasi macet. Isine katrangan teknis kayata modhel piranti lan versi sistem operasi, nanging dudu lembar jam kerja. Dhasar hukume kapentingan kita sing sah supaya aplikasi lumaku kanthi becik (pasal 6 ayat 1 huruf f GDPR). Sampeyan bisa mateni iki ing setelan piranti kapan wae.",
+        "Yen sampeyan mbiji aplikasi, ulasan iku dikirim marang Apple utawa Google. Jendhelane bisa katon dhewe sepisan, nalika mengko sampeyan mbukak arsip. Iki bisa dipateni ing setelan. Aplikasi ora ngerti apa sampeyan ngrampungake. Ulasan sing wis diterbitake bisa kita waca lan wangsuli kaya wong liya."
+      ]
+    },
+    {
+      "titel": "Tuku ing aplikasi",
+      "absaetze": [
+        "Lembar jam kerja kapisan ing aplikasi lan siji lembar kosong kanggo dicithak iku gratis. Versi lengkap dituku lumantar App Store utawa Google Play. Ing kana aplikasi takon regane lan apa sampeyan wis tuku versi lengkap. Pitakon iki lumaku antarane piranti sampeyan lan Apple utawa Google, ora liwat server kita. Lembar jam kerja sampeyan ora dikirim.",
+        "Ing piranti sampeyan, aplikasi ngelingi apa versi lengkap wis dituku lan apa lembar jam kerja gratis sarta lembar kosong gratis wis dienggo. Iki tetep ana sanajan sampeyan mbusak kabeh data, supaya tumbasan ora ilang. Cathetan bab tumbasan ilang yen aplikasi dibusak. Cathetan yen lembar gratis wis dienggo tetep ana ing piranti sanajan aplikasi dibusak: ing Keychain ing iPhone, ing layanan Google Play ing Android. Yen ora, lembar iku bakal gratis maneh saben dipasang maneh. Cathetan iki ora ngemot katrangan bab sampeyan, lan kita ora nampa. Akses iki dibutuhake supaya aplikasi bisa nindakake sing sampeyan karepake (§ 25 ayat 2 nomer 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Yen sampeyan nulis marang kita",
+      "absaetze": [
+        "Yen sampeyan ngirim email marang kita, kita ngolah alamat lan isine kanggo mangsuli. Dhasar hukume pasal 6 ayat 1 huruf b GDPR yen bab tumbasan sampeyan, yen ora pasal 6 ayat 1 huruf f GDPR. Kapentingan kita sing sah yaiku mangsuli pitakon lan ngapikake aplikasi.",
+        "Yen sampeyan mbukak email saka aplikasi, versi aplikasi, modhel piranti, sistem operasi lan basa wis diisi. Yen sampeyan mbatalake tumbasan, isine jeneng sampeyan lan, yen sampeyan sebutake, nomer pesenan. Sampeyan weruh kabeh dhisik lan ngirim email dhewe.",
+        "Kothak layang kita ana ing Google (Gmail). Data bisa dikirim menyang Amerika Serikat. Katrangane ana ing kabijakan privasi Google (policies.google.com/privacy).",
+        "Kita mbusak pesen sawise ora kita butuhake maneh lan ora ana wektu nyimpen sing diwajibake hukum. Mangga aja ngirimi kita lembar jam kerja sing wis diisi."
+      ]
+    },
+    {
+      "titel": "Sepira suwene data disimpen",
+      "absaetze": [
+        "Isian sampeyan tetep ana ing piranti nganti sampeyan busak. Sampeyan bisa mbusak lembar jam kerja, papan kerja lan shift siji-siji, utawa kabeh data bebarengan ing “Setelan”. Yen aplikasi dibusak, datane uga dibusak saka piranti. Mung cathetan bab lembar jam kerja gratis sing tetep ana, deleng “Tuku ing aplikasi”.",
+        "Iki ora kalebu salinan sing wis sampeyan gawe sadurunge: PDF sing dibagekake, email sing dikirim, file cadangan lan cadangan piranti. Aplikasi mbusak shift saka tanggalan ponsel yen sampeyan mateni tanggalan ing aplikasi utawa mbusak kabeh data. Yen mung aplikasine sing dibusak, shift tetep ana ing tanggalan."
+      ]
+    },
+    {
+      "titel": "Hak sampeyan",
+      "absaetze": [
+        "Sampeyan nduweni hak akses (pasal 15 GDPR), hak mbenerake (pasal 16), hak mbusak (pasal 17), hak matesi pangolahan (pasal 18) lan hak mindhah data (pasal 20).",
+        "Kanggo isian ing aplikasi, sampeyan nindakake hak iki langsung dhewe: sampeyan ndeleng, ngowahi, nyadangake lan mbusak ing piranti sampeyan. Kita ora bisa mbiyantu amarga ora duwe data iku. Kanggo liyane kabeh, cukup pesen tanpa wujud tartamtu menyang {email}."
+      ]
+    },
+    {
+      "titel": "Hak keberatan",
+      "absaetze": [
+        "Yen kita ngolah data adhedhasar kapentingan sing sah (pasal 6 ayat 1 huruf f GDPR), sampeyan bisa ngajokake keberatan kapan wae kanthi alesan saka kahanan sampeyan sing khusus (pasal 21 GDPR). Cukup pesen tanpa wujud tartamtu menyang {email}."
+      ]
+    },
+    {
+      "titel": "Hak ngadu",
+      "absaetze": [
+        "Sampeyan bisa ngadu marang badan pangreksan data, contone ing papan sampeyan manggon utawa kerja. Sing wenang kanggo kita yaiku komisaris negara bagean kanggo pangreksan data lan kabebasan informasi Rheinland-Pfalz, Jerman."
+      ]
+    },
+    {
+      "titel": "Owah-owahan",
+      "absaetze": [
+        "Kita nyocogake kabijakan iki yen aplikasi utawa hukume owah. Versi sing lumaku mesthi ana ing aplikasi iki.",
+        "Kahanan: Desember 2026. Yen versi basa beda-beda, sing lumaku versi Jerman, kajaba hukum sing meksa netepake liya."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Lingkup lan panyedhiya",
+      "absaetze": [
+        "Sarat iki lumaku kanggo aplikasi {app} lan kanggo tuku versi lengkap. Panyedhiyane:",
+        "{firma}\nPemilik: {inhaber}\n{strasse}\n{ort}\nJerman\nTelpon: {telefon}\nEmail: {email}",
+        "Sampeyan ngundhuh aplikasi saka App Store Apple utawa saka Google Play. Katentuan tokone dhewe uga lumaku, lan ing App Store uga prajanjian lisensi standar Apple kanggo aplikasi. Hak sampeyan miturut hukum minangka konsumen tetep wutuh ing kabeh kahanan."
+      ]
+    },
+    {
+      "titel": "Apa sing ditindakake aplikasi",
+      "absaetze": [
+        "Nganggo {app} sampeyan nyathet jam kerja, njaluk ditegesake lan menehake awujud PDF. Aplikasi ngitung nganggo isian sampeyan. Priksa katrangan sampeyan sadurunge nandhatangani utawa menehake lembar jam kerja.",
+        "Perusahaan lan papan kerja sampeyan nemtokake dhewe apa nampa tandha tangan ing ponsel. Aplikasi ora ngganti nasihat hukum utawa pajak."
+      ]
+    },
+    {
+      "titel": "Gratis lan versi lengkap",
+      "absaetze": [
+        "Siji lembar jam kerja, tegese seminggu ing siji papan kerja, lan siji lembar kosong kanggo dicithak iku gratis. Sing wis sampeyan isi mesthi bisa dideleng, diowahi, dibagekake, dicadangake lan dibusak.",
+        "Versi lengkap iku tumbasan sepisan, dudu langganan. Nganggo versi iki sampeyan bisa nggawe lembar jam kerja lan nyithak lembar kosong sakarepe akehe. Versi iki lumaku kanggo akun toko sing dienggo tuku. Ora bisa dipindhah antarane Apple lan Google."
+      ]
+    },
+    {
+      "titel": "Tuku lan mbayar",
+      "absaetze": [
+        "Toko nuduhake rega kalebu pajak sadurunge sampeyan tuku. Kontrak dumadi nalika sampeyan negesake tumbasan ing toko lan toko nampa. Sampeyan mbayar lumantar akun toko lan uga nampa buktine saka kana.",
+        "Ing App Store, Apple tumindak minangka wakil dodolan. Yen sampeyan tuku ing Google Play ing Wilayah Ekonomi Eropa, miturut katentuan Google kontrak tuku iku sampeyan gawe karo Google Commerce Limited.",
+        "Versi lengkap dibukak langsung sawise tuku."
+      ]
+    },
+    {
+      "titel": "Katrangan bab pambatalan",
+      "absaetze": [
+        "Hak mbatalake",
+        "Sampeyan nduweni hak mbatalake kontrak iki sajrone patbelas dina tanpa nyebutake alesan. Wates wektu pambatalan yaiku patbelas dina wiwit dina kontrak digawe.",
+        "Kanggo nindakake hak mbatalake, sampeyan kudu ngandhani kita ({firma}, {inhaber}, {strasse}, {ort}, Jerman, telpon: {telefon}, email: {email}) kanthi pratelan sing cetha (contone layang sing dikirim lewat pos utawa email) bab kaputusan sampeyan mbatalake kontrak iki. Sampeyan bisa nganggo formulir conto pambatalan sing dilampirake, nanging iku ora wajib.",
+        "Hak mbatalake uga bisa sampeyan tindakake kanthi online ing aplikasi ing “{einstellungen}” › “{widerruf}”. Yen sampeyan nganggo fungsi online iki, kita bakal langsung ngirimi sampeyan, ing wadhah data sing awet (contone lewat email), konfirmasi panampa karo isi pratelan pambatalan lan tanggal sarta jam tekane.",
+        "Supaya ora ngliwati wates wektu pambatalan, cukup sampeyan ngirim kabar yen nindakake hak mbatalake sadurunge wates wektu pambatalan entek.",
+        "Akibat saka pambatalan",
+        "Yen sampeyan mbatalake kontrak iki, kita kudu mbalekake kabeh bayaran sing wis kita tampa saka sampeyan, kanthi cepet lan paling suwe sajrone patbelas dina wiwit dina kita nampa kabar bab pambatalan kontrak iki. Kanggo mbalekake, kita nganggo cara mbayar sing padha karo sing sampeyan enggo ing transaksi wiwitan, kajaba wis ana prajanjian liya sing cetha karo sampeyan; ing kahanan apa wae sampeyan ora bakal ditariki ragad amarga pambalekan iki."
+      ]
+    },
+    {
+      "titel": "Pambatalan ing Apple lan Google",
+      "absaetze": [
+        "Sampeyan mbayar lumantar toko, mula dhuwite uga dibalekake lumantar toko. Paling cepet yen sampeyan uga njaluk dhuwit bali ing kana: ing Apple ing reportaproblem.apple.com, ing Google ing akun Google Play sampeyan. Yen ora kasil, tulisa marang kita lan kita bakal ngurus."
+      ]
+    },
+    {
+      "titel": "Formulir conto pambatalan",
+      "absaetze": [
+        "Isi lan kirim bali formulir iki mung yen sampeyan arep mbatalake kontrak.",
+        "Marang {firma}, {inhaber}, {strasse}, {ort}, Jerman, email: {email}\nKanthi iki kula/kita (*) mbatalake kontrak sing kula/kita (*) gawe bab tuku barang iki (*)/layanan iki (*)\nDipesen tanggal (*)/ditampa tanggal (*)\nJeneng konsumen\nAlamat konsumen\nTandha tangan konsumen (mung yen dikabarake ing kertas)\nTanggal",
+        "(*) Orekana sing ora cocog."
+      ]
+    },
+    {
+      "titel": "Hak nganggo",
+      "absaetze": [
+        "Sampeyan oleh nganggo aplikasi ing piranti sampeyan kanggo pribadi lan kanggo gaweyan. Nyalin, ngowahi utawa ngedol maneh mung oleh yen diidini hukum. Lembar jam kerja sampeyan iku duweke sampeyan."
+      ]
+    },
+    {
+      "titel": "Anyaran lan cacat",
+      "absaetze": [
+        "Kita nyedhiyakake anyaran sing dibutuhake supaya aplikasi lumaku miturut prajanjian lan tetep aman. Pasangen sawise ana ing toko. Yen aplikasi ana cacate, sing lumaku hak sampeyan miturut hukum. Ing kahanan iku mangga tulis marang {email}."
+      ]
+    },
+    {
+      "titel": "Data sampeyan",
+      "absaetze": [
+        "Isian sampeyan ana ing piranti sampeyan, ora ing kita. Mula kita ora bisa mbalekake. Cadangna kanthi ajeg nganggo “{sichern}” lan simpenen lembar jam kerja sasuwene sampeyan butuhake."
+      ]
+    },
+    {
+      "titel": "Tanggung jawab",
+      "absaetze": [
+        "Kita tanggung jawab tanpa wates kanggo tumindak sengaja lan kalalen abot, kanggo cilaka tumrap nyawa, awak utawa kasarasan, miturut undhang-undhang tanggung jawab produk Jerman lan sajrone kita wis menehi garansi.",
+        "Ing kalalen entheng, kita mung tanggung jawab yen kita nglanggar kuwajiban sing tanpa iku kontrak ora bisa ditindakake lan sing bisa sampeyan percaya. Tanggung jawabe banjur diwatesi ing kapitunan sing lumrah lan bisa dikira-kira kanggo jinis kontrak iki. Saliyane iku, kita ora tanggung jawab kanggo kalalen entheng."
+      ]
+    },
+    {
+      "titel": "Owah-owahan",
+      "absaetze": [
+        "Yen kita ngowahi sarat iki, versi anyar lumaku kanggo tumbasan sawise iku. Kanggo tumbasan sing wis ditindakake, sarat sing lumaku nalika iku tetep lumaku."
+      ]
+    },
+    {
+      "titel": "Hukum lan padudon",
+      "absaetze": [
+        "Sing lumaku hukum Jerman, tanpa Konvensi PBB bab kontrak dodolan barang internasional. Yen sampeyan manggon ing negara liya, pangreksan saka aturan sing meksa ing negara iku tetep lumaku kanggo sampeyan.",
+        "Kita ora kuwajiban melu proses panyelesaian padudon ing ngarepe badan arbitrase konsumen lan ora melu."
+      ]
+    },
+    {
+      "titel": "Kahanan",
+      "absaetze": [
+        "Desember 2026. Yen versi basa beda-beda, sing lumaku versi Jerman, kajaba hukum sing meksa netepake liya."
+      ]
+    }
+  ]
+}

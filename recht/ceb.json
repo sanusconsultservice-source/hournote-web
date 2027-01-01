@@ -1,0 +1,308 @@
+{
+  "impressum": [
+    {
+      "titel": "Impormasyon sumala sa § 5 DDG (balaod sa Alemanya sa mga digital nga serbisyo)",
+      "absaetze": [
+        "{firma}\nTag-iya: {inhaber}\n{strasse}\n{ort}\nAlemanya"
+      ]
+    },
+    {
+      "titel": "Kontak",
+      "absaetze": [
+        "Telepono: {telefon}\nEmail: {email}"
+      ]
+    },
+    {
+      "titel": "VAT",
+      "absaetze": [
+        "VAT identification number sumala sa § 27 a sa balaod sa VAT sa Alemanya (UStG): {ustId}"
+      ]
+    },
+    {
+      "titel": "Responsable sa sulod sumala sa § 18 (2) MStV (kasabotan sa media sa Alemanya)",
+      "absaetze": [
+        "{inhaber}\n{strasse}\n{ort}"
+      ]
+    },
+    {
+      "titel": "Pagsulbad sa panagbangi sa mga konsumidor",
+      "absaetze": [
+        "Dili kami obligado ug dili usab andam nga moapil sa pagsulbad sa panagbangi atubangan sa arbitration board para sa mga konsumidor."
+      ]
+    },
+    {
+      "titel": "Tulubagon sa sulod",
+      "absaetze": [
+        "Gihimo uban ang pag-amping ang sulod niining app. Apan dili namo magarantiya nga kini husto, kompleto o labing bag-o.",
+        "Ang {app} motabang nimo sa pagtala ug pagsuma sa mga oras sa trabaho. Dili mopuli ang app sa tambag sa balaod o buhis. Susiha ang imong mga gisulod sa dili pa nimo pirmahan ang timesheet o ihatag kini sa uban."
+      ]
+    },
+    {
+      "titel": "Copyright",
+      "absaetze": [
+        "Ang mga teksto, hulagway ug code sa programa niining app gipanalipdan sa balaod sa copyright sa Alemanya. Ang pagkopya, pag-usab ug pag-apod-apod niini nga lapas sa gitugot sa balaod sa copyright nagkinahanglan og sinulat nga pagtugot sa naghatag niini. Imo ang imong kaugalingong mga timesheet ug magamit nimo sila kung unsay imong gusto."
+      ]
+    },
+    {
+      "titel": "Katapusang pag-update",
+      "absaetze": [
+        "Disyembre 2026. Kung magkalahi ang mga bersyon sa pinulongan, ang Aleman nga bersyon ang sundon gawas kung lahi ang giingon sa mandatory nga balaod."
+      ]
+    }
+  ],
+  "datenschutz": [
+    {
+      "titel": "Sa mubo",
+      "absaetze": [
+        "Gitago sa {app} ang imong mga timesheet sa imong device. Walay account ug wala kamiy server para sa app. Dili namo makita ang imong mga gisulod.",
+        "Ang imo rang i-share, iimprinta o i-backup ang mogawas. Walay advertising ug walay analytics ang app."
+      ]
+    },
+    {
+      "titel": "Ang responsable sa data",
+      "absaetze": [
+        "{firma}\nTag-iya: {inhaber}\n{strasse}\n{ort}\nAlemanya\nTelepono: {telefon}\nEmail: {email}",
+        "Responsable kami sa pagproseso nga kami mismo ang naghimo, pananglitan kung padad-an mi nimo og email. Ang mga gisulod sa app naa ra sa imong mga kamot."
+      ]
+    },
+    {
+      "titel": "Unsang data ang naa sa app",
+      "absaetze": [
+        "Ang imo rang gisulod ang gitago sa app. Boluntaryo ang tanang detalye. Para sa timesheet kinahanglan nimo labing menos ang ngalan, trabahoan ug oras sa trabaho.",
+        "Profile: ngalan, katungdanan, kompanya, numero sa telepono, numero sa empleyado ug plaka sa sakyanan.",
+        "Mga trabahoan: ngalan, adres, numero sa telepono, departamento o cost centre, kontak nga tawo ug posisyon, time zone ug distansya.",
+        "Mga timesheet: petsa, sugod, katapusan ug pahulay, ngalan sa shift, mga nota ug ang mga field nga imong gi-on, sama sa distansya sa biyahe, oras sa biyahe, on-call, trabaho, nahimong trabaho ug materyales.",
+        "Iskedyul sa shift ug bakasyon: mga giplano nga shift uban ang oras ug trabahoan, mga adlaw nga walay trabaho, bakasyon, pahulay baylo sa overtime, imong kaugalingong mga klase sa pagkaabsent, imong katungod sa bakasyon ug imong mga nota niini. Apil usab ang mga na-save nga template sa semana.",
+        "Mga adlaw nga nasakit kung imo lang silang isulod. Mga detalye kini sa imong panglawas. Para lang kini sa imong kaugalingong tan-aw ug dili makita sa PDF, sa widget, sa mga notification o sa kalendaryo sa imong telepono.",
+        "Mga kontak: ngalan, papel, numero sa telepono ug email address sa mga employer, kontak nga tawo ug padad-an, dugang ang mga departamento ug dedlayn sa pagsumite. Para sa mga employer, apil usab ang imong numero sa empleyado, departamento, trabaho ug kung unsang mga detalye ang ilang kinahanglan sa timesheet.",
+        "Pagtala sa oras ug pagpadala: sugod ug mga pahulay sa nagdagan nga pagtala, ug kanus-a nimo gipadala ang unsang timesheet sa unsang address.",
+        "Mga gasto ug litrato: petsa, katuyoan, kantidad ug kwarta sa gasto, mga litrato sa resibo, sa imong trabaho ug sa papel nga mga timesheet, ug ang imong mga caption.",
+        "Team: mga ngalan ug oras sa trabaho sa mga tawo nga imong gibutang sa giambitan nga timesheet.",
+        "Mga detalye sa kontrata: gikasabotan nga oras, dugang bayad ug mga holiday, kung imo silang isulod. Gamiton lang sila sa app aron kwentahon ang imong kaugalingong tan-aw. Dili sila makita sa PDF.",
+        "Mga pirma uban ang ngalan, papel ug petsa.",
+        "Tan-aw sa bulan: ang mga oras nga imong gisulod gikan sa imong payslip.",
+        "Mga setting: pananglitan pinulongan, hitsura, industriya, mga shift ug ang oras sa mga pahinumdom."
+      ]
+    },
+    {
+      "titel": "Pagtago sa device",
+      "absaetze": [
+        "Ang tanang gisulod gitago sa gipanalipdan nga storage sa app sa imong device. Dili sila ipadala sa app kanamo o sa uban. Mogana kini nga walay internet; ang pagpalit ra ang nagkinahanglan og koneksyon.",
+        "Gikinahanglan ang access niining storage aron mahimo sa app ang imong gipangayo niini (§ 25 (2) no. 2 TDDDG).",
+        "Kung gamiton nimo ang device backup sa imong operating system, sama sa iCloud backup sa Apple o ang backup sa imong Google account, mahimong apil ang data sa app sama sa ubang mga app. Ikaw ang modesisyon sa mga setting sa imong device kung modagan ba kini nga backup. Ang mga kondisyon sa Apple o Google ang sundon. Wala kamiy access niini.",
+        "Walay kaugalingong password ang app. Palihog panalipdi ang imong device og screen lock."
+      ]
+    },
+    {
+      "titel": "Mga pirma",
+      "absaetze": [
+        "Gitago ang mga pirma isip gidrowing nga mga linya aron makita sila sa timesheet. Dili itala sa app ang pagduot o katulin. Dili kini motandi og mga pirma o moila og tawo pinaagi niini.",
+        "Ang matag pirma para lang gyud sa usa ka timesheet. Dili kini itanyag sa app para sa lain."
+      ]
+    },
+    {
+      "titel": "Camera ug mga litrato",
+      "absaetze": [
+        "Mosulod lang ang litrato sa app kung ikaw mismo ang mokuha o mopili niini. Ablihan sa app ang camera o pilianan sa hulagway sa imong device. Dili kini mangita sa imong mga litrato ug ang imo rang gipili nga hulagway ang makita niini.",
+        "Sa dili pa i-save, pagamyan sa app ang hulagway ug himoon kini og bag-o. Mawala ang lokasyon ug ubang dugang detalye gikan sa camera. Walay basahon ang app gikan sa hulagway, apil ang oras o kantidad, ug dili kini moila og mga tawo.",
+        "Gitago ang mga litrato sa storage sa app. Kung papason nimo ang litrato, gasto o ang timesheet, papason usab sa app ang hulagway nga kabahin niini. Dili maapektohan ang orihinal sa imong photo library."
+      ]
+    },
+    {
+      "titel": "Mga detalye sa ubang tawo",
+      "absaetze": [
+        "Ang timesheet mahimong naay detalye sa uban, sama sa ngalan, papel ug pirma sa tawo nga mokumpirma sa imong mga oras. Isulod lang ang gikinahanglan sa timesheet. Ikaw ang responsable niining mga detalye, ug kung para sa trabaho, posible nga ang imong kompanya usab.",
+        "I-save lang ang mga kontak nga imong gikinahanglan sa imong mga timesheet, mas maayo kung mga address sa trabaho.",
+        "Kung maghupot ka og timesheet para sa team, naa niini ang mga ngalan ug oras sa trabaho sa imong mga kauban. Pangutan-a daan ang imong kompanya kung pwede ba nimo kining buhaton, ug ihatag lang ang timesheet sa mga tawo nga para niini.",
+        "Ayaw pagkuha og litrato ni bisan kinsa nga wala silay pagtugot o sa bisan unsang kompidensyal, sama sa mga dokumento sa customer o mga lugar nga gidili ang pagkuha og litrato.",
+        "Ayaw pagsulod og mga detalye sa pasyente, residente o customer nga dili angay sa timesheet."
+      ]
+    },
+    {
+      "titel": "Kung mag-share, mag-imprinta o mag-backup ka",
+      "absaetze": [
+        "Kung mag-share ka, ihatag sa app ang nahuman nga PDF sa app nga imong gipili, pananglitan sa email app o WhatsApp. Kung mag-imprinta ka, moadto kini sa print service sa imong device. Sukad niana, ang mga kondisyon sa maong naghatag sa serbisyo ug sa nakadawat ang sundon.",
+        "Kung magpadala ka pinaagi sa email, ablihan sa app ang imong email program uban ang padad-an, subject, teksto ug PDF. Ikaw mismo ang kinahanglang mopadala niini. Walay access ang app sa imong mailbox ug dili kini mobasa og mga email.",
+        "Ang kopya para sa trabahoan walay distansya sa biyahe, oras nga wala sa balay, numero sa empleyado, plaka sa sakyanan, gasto o mga litrato. Apil sila sa kopya para sa imong kompanya. Kung naay team sa timesheet, ang duha ka kopya naay mga ngalan ug oras sa trabaho niini.",
+        "Ang “I-backup ang data” mohimo og file nga naay tanang gisulod, pirma ug litrato. Wala kini naka-encrypt. Itago kini sa lugar nga imong gisaligan. Protektado lang kini kung magbutang ka og password sa pag-backup.",
+        "Ang “I-export ang mga oras para sa {lohnApp}” mohimo og file para sa among app nga mosusi sa sweldo. Sa matag shift naa niini ang petsa, oras, pahulay, ngalan sa shift, trabahoan, time zone ug kompanya, dugang ang identifier nga hinimo sa mga karakter nga walay kahulogan diin mailhan sa laing app ang shift. Wala iapil ang imong ngalan, mga pirma, litrato, nota ug mga detalye sa team. Wala usab naka-encrypt kining file. Ikaw ang modesisyon kung asa kini moadto."
+      ]
+    },
+    {
+      "titel": "Mga permiso ug notification",
+      "absaetze": [
+        "Mangayo lang ang app og permiso nga magpadala og mga notification kung i-on nimo ang usa ka pahinumdom. Ang imong device mismo ang mo-iskedyul sa mga pahinumdom, walay server. Mahimong ipakita sa notification ang shift, oras, trabahoan ug employer. Depende sa mga setting sa imong device, makita kini sa lock screen.",
+        "Gamiton lang sa app ang camera ug mga litrato kung magdugang ka og litrato. Depende sa imong device, pangayoan ka og permiso sa paggamit sa camera. Dili mo-access ang app sa imong lokasyon, mikropono o address book sa imong device.",
+        "Kung i-on nimo kini, moabli lang ang app gamit ang Face ID, Touch ID, fingerprint o ang passcode sa imong device. Ang operating system ang mohimo sa pagsusi. Mahibaloan ra sa app kung nakalusot ba ug wala kini makadawat og data sa nawong o fingerprint.",
+        "Kalendaryo: mangayo lang ang app og access sa imong kalendaryo kung i-on nimo kini. Isulod niini didto ang imong mga shift ug ang kaugalingon ra niining gihimo nga mga event ang usbon o papason. Idugang lang ang trabahoan ug bakasyon kung pilion nimo. Dili kini mosusi sa ubang mga event o mopadala niini bisan asa. Kung ang kalendaryo kabahin sa usa ka account, pananglitan sa Apple, Google o imong kompanya, ibalhin usab didto sa imong device ang mga shift. Makita usab sila sa bisan kinsa nga makakita niana nga kalendaryo.",
+        "Widget: kung ibutang nimo kini sa imong home screen, dayag nga makita didto ang imong sunod nga shift, ang mga oras sa semana ug ang nagdagan nga pagtala sa oras, bisan kung naka-lock ang app. Ipakita lang niini ang trabahoan kung i-on nimo kini."
+      ]
+    },
+    {
+      "titel": "Walay advertising, walay tracking",
+      "absaetze": [
+        "Ang app walay advertising, walay analytics ug walay mga identifier nga magamit aron mailhan ka. Wala kami maghimo og mga profile ug walay awtomatikong mga desisyon."
+      ]
+    },
+    {
+      "titel": "App Store ug Google Play",
+      "absaetze": [
+        "Makuha nimo ang app sa App Store sa Apple o sa Google Play. Kung mag-download, mobayad ug mag-update ka, ang nagdumala sa store moproseso og data sama sa imong customer account, mga detalye sa bayad ug oras. Sila ang responsable niini. Ang mga patakaran sa pribasiya sa Apple (apple.com/legal/privacy) ug Google (policies.google.com/privacy) ang sundon.",
+        "Hatagan kami nila og mga report sa halin, ug makita namo ang mga detalye sa tagsa-tagsa ka order sama sa numero sa order, oras, kantidad ug nasod, pananglitan aron atimanon ang refund. Wala kami makadawat og mga detalye sa bayad sama sa numero sa account o card. Ang legal nga basehan mao ang Art. 6 (1) (b) GDPR (kontrata) ug (c) GDPR (obligasyon sa buhis).",
+        "Kung gitugotan nimo ang imong device nga mo-share og diagnostic data sa mga developer sa app, hatagan kami sa Apple ug Google og mga crash report. Naa niini ang teknikal nga detalye sama sa modelo sa device ug bersyon sa operating system, apan walay mga timesheet. Ang legal nga basehan mao ang among lehitimong interes sa app nga mogana og maayo (Art. 6 (1) (f) GDPR). Ma-off nimo kini sa mga setting sa imong device bisan kanus-a.",
+        "Kung i-rate nimo ang app, ipadala nimo ang imong review sa Apple o Google. Mahimong mogawas ang bintana niini sa kaugalingon kausa, kung ablihan nimo ang archive sa ulahi. Ma-off nimo kini sa mga setting. Wala mahibaloi sa app kung gipadala ba nimo kini. Mabasa ug matubag namo ang mga gipatik nga review sama sa tanang uban."
+      ]
+    },
+    {
+      "titel": "Pagpalit sa app",
+      "absaetze": [
+        "Libre ang unang timesheet sa app ug usa ka blangko nga timesheet nga maimprinta. Paliton nimo ang kompletong bersyon sa App Store o Google Play. Mangutana ang app didto sa presyo ug kung napalit na ba nimo ang kompletong bersyon. Kini nga pangutana modagan tali sa imong device ug sa Apple o Google, dili pinaagi sa among server. Dili ipadala ang imong mga timesheet.",
+        "Sa imong device, hinumdoman sa app kung napalit na ba ang kompletong bersyon ug kung nagamit na ba ang libre nga timesheet ug ang libre nga blangko nga timesheet. Magpabilin kini bisan kung papason nimo ang tanang data, aron dili mawala ang imong gipalit. Mawala ang nota bahin sa pagpalit kung tangtangon nimo ang app. Ang nota nga nagamit na ang mga libre nga timesheet magpabilin sa device bisan kung tangtangon nimo ang app: sa Keychain sa iPhone, sa Google Play services sa Android. Kung dili, libre na usab sila human sa matag pag-install. Walay impormasyon bahin kanimo niining nota, ug dili namo kini madawat. Gikinahanglan kini nga access aron mahimo sa app ang imong gusto nga buhaton niini (§ 25 (2) no. 2 TDDDG)."
+      ]
+    },
+    {
+      "titel": "Kung mosulat ka kanamo",
+      "absaetze": [
+        "Kung padad-an mi nimo og email, iproseso namo ang imong address ug ang sulod aron makatubag. Ang legal nga basehan mao ang Art. 6 (1) (b) GDPR kung bahin kini sa imong gipalit, kung dili, ang Art. 6 (1) (f) GDPR. Ang among lehitimong interes mao ang pagtubag sa mga pangutana ug pagpaayo sa app.",
+        "Kung ablihan nimo ang email gikan sa app, nasulat na daan ang bersyon sa app, modelo sa device, operating system ug pinulongan. Kung bawion nimo ang gipalit, ang imong ngalan na lang ang naa niini ug, kung ihatag nimo, ang numero sa order. Makita nimo daan ang tanan ug ikaw mismo ang mopadala sa email.",
+        "Ang among mailbox naa sa Google (Gmail). Mahimong ibalhin ang data sa USA. Ang mga detalye naa sa patakaran sa pribasiya sa Google (policies.google.com/privacy).",
+        "Papason namo ang mga mensahe kung dili na namo sila kinahanglan ug walay panahon sa pagtago nga gimando sa balaod. Palihog ayaw kami padad-i og nasulatan na nga mga timesheet."
+      ]
+    },
+    {
+      "titel": "Unsa kadugay itago ang data",
+      "absaetze": [
+        "Magpabilin sa device ang imong mga gisulod hangtod papason nimo sila. Mapapas nimo ang tagsa-tagsa ka timesheet, trabahoan ug shift, o ang tanang data sa usa ka higayon sa “Mga setting”. Kung tangtangon nimo ang app, mapapas usab sa device ang data niini. Ang nota ra bahin sa mga libre nga timesheet ang mabilin, tan-awa ang “Pagpalit sa app”.",
+        "Dili kini makaapekto sa mga kopya nga imong gihimo kaniadto: gi-share nga mga PDF, napadala nga mga email, mga backup file ug mga device backup. Papason sa app ang mga shift sa kalendaryo sa imong telepono kung i-off nimo ang kalendaryo sa app o papason ang tanang data. Kung tangtangon lang nimo ang app, magpabilin sila sa kalendaryo."
+      ]
+    },
+    {
+      "titel": "Imong mga katungod",
+      "absaetze": [
+        "Naa kay katungod sa access (Art. 15 GDPR), pagkorihir (Art. 16), pagpapas (Art. 17), paglimite sa pagproseso (Art. 18) ug pagbalhin sa data (Art. 20).",
+        "Para sa mga gisulod sa app, ikaw mismo ang direktang mogamit niining mga katungod: tan-awon, usbon, i-backup ug papason nimo sila sa imong device. Dili kami makatabang niini kay wala sila kanamo. Para sa tanang uban pa, igo na ang yano nga mensahe sa {email}."
+      ]
+    },
+    {
+      "titel": "Katungod sa pagsupak",
+      "absaetze": [
+        "Kung moproseso kami og data base sa lehitimong interes (Art. 6 (1) (f) GDPR), makasupak ka bisan kanus-a tungod sa mga hinungdan nga may kalabotan sa imong partikular nga kahimtang (Art. 21 GDPR). Igo na ang yano nga mensahe sa {email}."
+      ]
+    },
+    {
+      "titel": "Katungod sa pagreklamo",
+      "absaetze": [
+        "Makareklamo ka sa awtoridad sa pagpanalipod sa data, pananglitan sa lugar nga imong gipuy-an o gitrabahoan. Ang awtoridad nga responsable kanamo mao ang State Commissioner for Data Protection and Freedom of Information sa Rhineland-Palatinate, Alemanya."
+      ]
+    },
+    {
+      "titel": "Mga kausaban",
+      "absaetze": [
+        "Usbon namo kining patakaran kung mausab ang app o ang balaod. Makita nimo kanunay ang labing bag-ong bersyon dinhi sa app.",
+        "Katapusang pag-update: Disyembre 2026. Kung magkalahi ang mga bersyon sa pinulongan, ang Aleman nga bersyon ang sundon gawas kung lahi ang giingon sa mandatory nga balaod."
+      ]
+    }
+  ],
+  "agb": [
+    {
+      "titel": "Asa magamit kini ug kinsa ang naghatag",
+      "absaetze": [
+        "Kini nga mga kondisyon para sa app nga {app} ug sa pagpalit sa kompletong bersyon. Ang naghatag mao ang:",
+        "{firma}\nTag-iya: {inhaber}\n{strasse}\n{ort}\nAlemanya\nTelepono: {telefon}\nEmail: {email}",
+        "I-download nimo ang app gikan sa App Store sa Apple o sa Google Play. Magamit usab ang kaugalingong mga kondisyon sa store, ug para sa App Store ang standard nga kasabotan sa lisensya sa Apple para sa mga app. Magpabilin sa tanang kahimtang ang imong mga katungod sa balaod isip konsumidor."
+      ]
+    },
+    {
+      "titel": "Unsay mahimo sa app",
+      "absaetze": [
+        "Gamit ang {app} itala nimo ang mga oras sa trabaho, ipakumpirma sila ug ihatag isip PDF. Mokwenta ang app gamit ang imong gisulod. Susiha ang imong mga detalye sa dili pa nimo pirmahan o ihatag ang timesheet.",
+        "Ang imong kompanya ug ang imong trabahoan mismo ang modesisyon kung dawaton ba nila ang pirma sa telepono. Dili mopuli ang app sa tambag sa balaod o buhis."
+      ]
+    },
+    {
+      "titel": "Libre nga paggamit ug kompletong bersyon",
+      "absaetze": [
+        "Libre ang usa ka timesheet, buot ipasabot usa ka semana sa usa ka trabahoan, ug usa ka blangko nga panid nga maimprinta. Makita, mausab, ma-share, ma-backup ug mapapas nimo kanunay ang imong gisulod.",
+        "Ang kompletong bersyon kausa ra nga pagpalit, dili subscription. Makahimo ka og bisan pila ka timesheet ug makaimprinta og bisan pila ka blangko nga panid. Para kini sa account sa store nga imong gigamit sa pagpalit. Dili kini mabalhin tali sa Apple ug Google."
+      ]
+    },
+    {
+      "titel": "Pagpalit ug bayad",
+      "absaetze": [
+        "Ipakita sa store ang presyo apil ang buhis sa dili pa ka mopalit. Mahimo ang kontrata kung kumpirmahon nimo ang pagpalit sa store ug dawaton kini sa store. Mobayad ka pinaagi sa imong account sa store ug didto usab nimo madawat ang resibo.",
+        "Sa App Store, ang Apple ang tigpataliwala sa pagbaligya. Kung mopalit ka sa Google Play sulod sa European Economic Area, ang mga kondisyon sa Google nag-ingon nga ang kontrata sa pagpalit imong gihimo uban sa Google Commerce Limited.",
+        "Maablihan dayon ang kompletong bersyon human sa pagpalit."
+      ]
+    },
+    {
+      "titel": "Mga instruksyon sa pagbawi",
+      "absaetze": [
+        "Katungod sa pagbawi",
+        "Naa kay katungod nga bawion kini nga kontrata sulod sa 14 ka adlaw nga dili mohatag og hinungdan. Ang panahon sa pagbawi matapos human sa 14 ka adlaw gikan sa adlaw nga nahimo ang kontrata.",
+        "Aron gamiton ang katungod sa pagbawi, kinahanglan nimo kaming pahibaloon ({firma}, {inhaber}, {strasse}, {ort}, Alemanya, telepono: {telefon}, email: {email}) sa imong desisyon nga bawion kini nga kontrata pinaagi sa klaro nga pahayag (pananglitan sulat nga gipadala sa koreo o email). Mahimo nimong gamiton ang sampol nga porma sa pagbawi sa ubos, apan dili kini obligado.",
+        "Magamit usab nimo ang imong katungod sa pagbawi online sa app sa “{einstellungen}” › “{widerruf}”. Kung gamiton nimo kini nga online function, ipadala dayon namo kanimo, sa paagi nga matago nimo og dugay (pananglitan pinaagi sa email), ang kumpirmasyon nga nadawat namo kini, uban ang sulod sa pahayag sa pagbawi ug ang petsa ug oras sa pagkadawat niini.",
+        "Aron matuman ang dedlayn sa pagbawi, igo na nga ipadala nimo ang imong pahibalo bahin sa paggamit sa katungod sa pagbawi sa dili pa matapos ang panahon sa pagbawi.",
+        "Mga epekto sa pagbawi",
+        "Kung bawion nimo kini nga kontrata, ibalik dayon namo kanimo ang tanang bayad nga among nadawat gikan nimo, ug sa bisan unsang kahimtang dili molapas sa 14 ka adlaw gikan sa adlaw nga gipahibalo kami sa imong desisyon nga bawion kini nga kontrata. Buhaton namo kini nga pagbalik gamit ang samang paagi sa pagbayad nga imong gigamit sa unang transaksyon, gawas kung tin-aw kang misugot sa lain; sa bisan unsang kahimtang, wala kay bayran nga bayranan tungod niini nga pagbalik."
+      ]
+    },
+    {
+      "titel": "Pagbawi sa Apple ug Google",
+      "absaetze": [
+        "Nagbayad ka pinaagi sa store, busa moagi usab didto ang refund. Labing paspas kung didto usab ka mangayo sa refund: sa Apple sa reportaproblem.apple.com, sa Google sa imong Google Play account. Kung dili kini mogana, sulati kami ug atimanon namo kini."
+      ]
+    },
+    {
+      "titel": "Sampol nga porma sa pagbawi",
+      "absaetze": [
+        "Sulati ug iuli lang kini nga porma kung gusto nimong bawion ang kontrata.",
+        "Kang {firma}, {inhaber}, {strasse}, {ort}, Alemanya, email: {email}\nAko/Kami (*) nagpahibalo nga akong/among (*) gibawi ang akong/among (*) kontrata sa pagpalit sa mosunod nga mga palitonon (*)/sa paghatag sa mosunod nga serbisyo (*)\nGi-order sa (*)/nadawat sa (*)\nNgalan sa (mga) konsumidor\nAdres sa (mga) konsumidor\nPirma sa (mga) konsumidor (kung sa papel lang ipadala kini nga porma)\nPetsa",
+        "(*) Papason ang dili haom."
+      ]
+    },
+    {
+      "titel": "Katungod sa paggamit",
+      "absaetze": [
+        "Magamit nimo ang app sa imong mga device sa pribado ug sa trabaho. Makopya, mausab o mabaligya lang nimo kini pag-usab kung gitugotan sa balaod. Imo ang imong mga timesheet."
+      ]
+    },
+    {
+      "titel": "Mga update ug depekto",
+      "absaetze": [
+        "Ihatag namo ang mga update nga gikinahanglan aron mogana ang app sumala sa gikasabotan ug magpabiling luwas. I-install sila inig naa na sa store. Kung naay depekto ang app, magamit ang imong mga katungod sa balaod. Palihog sulati kami sa {email} niana nga kahimtang."
+      ]
+    },
+    {
+      "titel": "Imong data",
+      "absaetze": [
+        "Naa sa imong device ang imong mga gisulod, wala kanamo. Busa dili namo sila mabalik. I-backup sila kanunay gamit ang “{sichern}” ug itago ang imong mga timesheet samtang gikinahanglan nimo sila."
+      ]
+    },
+    {
+      "titel": "Tulubagon",
+      "absaetze": [
+        "Walay limit ang among tulubagon sa tinuyo ug grabe nga pagpasagad, sa kadaot sa kinabuhi, lawas o panglawas, sumala sa Product Liability Act sa Alemanya ug sa gidak-on sa garantiya nga among gihatag.",
+        "Sa yano nga pagpasagad, manubag lang kami kung among gilapas ang usa ka obligasyon nga kung wala dili matuman ang kontrata ug diin makasalig ka. Ang tulubagon limitado sa kadaot nga kasagaran ug madahom sa ingon niini nga klase sa kontrata. Gawas niana, dili kami manubag sa yano nga pagpasagad."
+      ]
+    },
+    {
+      "titel": "Mga kausaban",
+      "absaetze": [
+        "Kung usbon namo kini nga mga kondisyon, ang bag-ong bersyon para sa mga pagpalit sa ulahi. Para sa pagpalit nga nahimo na nimo, magpabilin ang mga kondisyon nga magamit niadtong panahona."
+      ]
+    },
+    {
+      "titel": "Balaod ug mga panagbangi",
+      "absaetze": [
+        "Ang balaod sa Alemanya ang sundon, wala iapil ang UN Convention on Contracts for the International Sale of Goods. Kung nagpuyo ka sa laing nasod, magpabilin ang panalipod nga gihatag kanimo sa mga mandatory nga lagda nianang nasora.",
+        "Dili kami obligado nga moapil sa pagsulbad sa panagbangi atubangan sa arbitration board para sa mga konsumidor ug dili kami moapil niini."
+      ]
+    },
+    {
+      "titel": "Katapusang pag-update",
+      "absaetze": [
+        "Disyembre 2026. Kung magkalahi ang mga bersyon sa pinulongan, ang Aleman nga bersyon ang sundon gawas kung lahi ang giingon sa mandatory nga balaod."
+      ]
+    }
+  ]
+}

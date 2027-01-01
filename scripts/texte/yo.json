@@ -1,0 +1,366 @@
+{
+  "name": "Yorùbá",
+  "ort": "yo_NG",
+  "untertitel": "Ìwé wákàtí, tí a buwọ́ lù níbẹ̀",
+  "zumInhalt": "Fò lọ sí àkóónú",
+  "sprache": "Èdè",
+  "menue": "Àwọn ojú ìwé",
+  "nav": {
+    "start": "Ìbẹ̀rẹ̀",
+    "support": "Ìrànlọ́wọ́",
+    "datenschutz": "Ìpamọ́ ìwífún",
+    "impressum": "Ìwífún olùtẹ̀jáde",
+    "agb": "Àwọn òfin àti àdéhùn"
+  },
+  "start": {
+    "titel": "HourNote: kún ìwé wákàtí, gba ìbuwọ́lù kí o sì fi ránṣẹ́ bíi PDF",
+    "beschreibung": "HourNote jẹ́ áàpù ìwé wákàtí fún àwọn tó ń ṣiṣẹ́ ní ibi oríṣiríṣi. Tẹ wákàtí, gba ìbuwọ́lù níbẹ̀ kí o sì pín PDF. 9,99 € lẹ́ẹ̀kan, kò sí owó oṣooṣù.",
+    "h1": "Ìwé wákàtí rẹ, tí a buwọ́ lù lójú ẹsẹ̀",
+    "lead": "Tẹ wákàtí, gba ìbuwọ́lù lórí fóònù kí o sì fi ìwé tó ti parí ránṣẹ́ bíi PDF. Fún àwọn tó ń ṣiṣẹ́ ní ibi oríṣiríṣi.",
+    "kurz": [
+      "9,99 € lẹ́ẹ̀kan, kò sí owó oṣooṣù",
+      "Ìwé wákàtí àkọ́kọ́ jẹ́ ọ̀fẹ́",
+      "Ìwífún wà lórí fóònù rẹ, kò sí àkáǹtì"
+    ],
+    "bilder": {
+      "start": "Ojú ìwé ìbẹ̀rẹ̀ pẹ̀lú wákàtí ọ̀sẹ̀ yìí",
+      "zettel": "Ìwé wákàtí pẹ̀lú ọjọ́ àti àpapọ̀ ọ̀sẹ̀",
+      "unterschrift": "Ìbuwọ́lù pẹ̀lú ìka",
+      "vorschau": "Ìwòṣáájú PDF tó ti parí"
+    },
+    "bilderHinweis": "Àwòrán láti inú áàpù. Àròsọ ni gbogbo orúkọ àti wákàtí.",
+    "wegTitel": "Bí ó ṣe ń ṣiṣẹ́",
+    "weg": [
+      [
+        "Tẹ̀ ẹ́ sí i",
+        "Ìbẹ̀rẹ̀, ìparí àti ìsinmi díẹ̀ ti tó. Kún ọjọ́ tó jọra lẹ́ẹ̀kan náà, áàpù náà máa ṣàròpọ̀ wákàtí, pẹ̀lú àsìkò iṣẹ́ òru. “Yẹ ọ̀sẹ̀ wò” máa fi ohun tó kù hàn ọ́ ṣáájú ìbuwọ́lù."
+      ],
+      [
+        "Gba ìbuwọ́lù",
+        "Ìwọ àti ibi iṣẹ́ rẹ máa fi ìka buwọ́ lù ú lórí fóònù. Lẹ́yìn náà a máa ti ìwé náà pa."
+      ],
+      [
+        "Fi ránṣẹ́",
+        "Fi PDF ránṣẹ́ nípasẹ̀ ímeèlì tàbí WhatsApp, tàbí tẹ̀ ẹ́ jáde. Ẹ̀dà tìrẹ máa wà ní ibi ìpamọ́."
+      ]
+    ],
+    "kannTitel": "Ohun tí HourNote lè ṣe",
+    "kann": [
+      [
+        "orte",
+        "Ibi iṣẹ́ púpọ̀",
+        "Tẹ ọ̀kọ̀ọ̀kan sí i lẹ́ẹ̀kan, máa lò ó léraléra. Ọ̀sẹ̀ kan ní ibi púpọ̀ lè wà nínú ìwé kan tàbí nínú ìwé ọ̀tọ̀ọ̀tọ̀."
+      ],
+      [
+        "felder",
+        "Fún gbogbo ẹ̀ka iṣẹ́",
+        "Ìtọ́jú aláìsàn, ìkọ́lé, ìmọ̀ ẹ̀rọ, ìmọ́tótó, ààbò àti bẹ́ẹ̀ bẹ́ẹ̀ lọ: tan àyè tí o nílò nìkan, bí àpẹẹrẹ iṣẹ́, ohun èlò tàbí àkókò ìrìn-àjò."
+      ],
+      [
+        "zwei",
+        "Ẹ̀dà méjì",
+        "Ilé-iṣẹ́ máa gba gbogbo àlàyé. Ibi iṣẹ́ máa gba ìwé láìsí ìrìn-àjò, nọ́ńbà òṣìṣẹ́, nọ́ńbà ọkọ̀, ìnáwó àti fọ́tò."
+      ],
+      [
+        "belege",
+        "Ìnáwó àti fọ́tò",
+        "A máa fi ìnáwó pẹ̀lú fọ́tò rìsíìtì àti àwòrán iṣẹ́ tó ti parí kún PDF ilé-iṣẹ́ rẹ."
+      ],
+      [
+        "team",
+        "Ìwé ẹgbẹ́",
+        "Ìwé kan fún ènìyàn púpọ̀ ní ibi kan náà, bí àpẹẹrẹ ní ibi ìkọ́lé."
+      ],
+      [
+        "ueber",
+        "Wákàtí àfikún àti àfikún owó",
+        "Tẹ wákàtí àdéhùn àti àfikún owó láti inú àdéhùn iṣẹ́ rẹ. Lẹ́yìn náà áàpù náà máa ka wákàtí àfikún àti wákàtí tó ní àfikún owó."
+      ],
+      [
+        "monat",
+        "Oṣù àti ọdún",
+        "Wákàtí àdéhùn, wákàtí àfikún àti wákàtí òru, ọjọ́ Àìkú àti ọjọ́ ìsinmi gbogbogbò pẹ̀lú àwòrán ìṣirò. Nípa bẹ́ẹ̀ ó rọrùn láti fi wọ́n wéra pẹ̀lú ìwé owó iṣẹ́."
+      ],
+      [
+        "glocke",
+        "Ìránnilétí",
+        "Bí o bá fẹ́, fóònù rẹ máa rán ọ létí àsìkò iṣẹ́ tó kàn, wákàtí àti ìbuwọ́lù tó kù àti gbèdéke ìfisílẹ̀."
+      ],
+      [
+        "papier",
+        "Lórí ìwé pẹ̀lú",
+        "Tẹ ìwé òfìfo jáde kí o sì fi ọwọ́ kún un. O lè tọ́jú ìwé tí a ti kún bí fọ́tò."
+      ]
+    ],
+    "planTitel": "Ṣètò, kọ sílẹ̀, wò padà",
+    "plan": [
+      [
+        "zeit",
+        "Kíkọ àkókò sílẹ̀",
+        "Ìbẹ̀rẹ̀, ìsinmi díẹ̀ àti ìparí pẹ̀lú ìtẹ̀ kan. Kíkọ àkókò tó ń lọ lọ́wọ́ máa wà bí o bá tiẹ̀ pa áàpù náà dé."
+      ],
+      [
+        "plan",
+        "Ètò àsìkò iṣẹ́",
+        "Àsìkò iṣẹ́ tìrẹ pẹ̀lú àwọ̀ àti ìkékúrú. O máa ṣe ẹ̀dà ọjọ́ àti odidi ọ̀sẹ̀ pẹ̀lú ìwòṣáájú, ètò náà sì máa kún ìwé tuntun ṣáájú. Fi ọ̀sẹ̀ déédéé pamọ́ bí àwòṣe kí o sì tún un lò lẹ́yìn náà."
+      ],
+      [
+        "urlaub",
+        "Ìsinmi àti ìdípò",
+        "Ẹ̀tọ́ ìsinmi, ọjọ́ tó kù láti ọdún tó kọjá àti ọjọ́ tó ṣẹ́kù ní ibi kan. Bákan náà ìsinmi dípò wákàtí àfikún àti irú àìsí lẹ́nu iṣẹ́ tìrẹ."
+      ],
+      [
+        "kalender",
+        "Nínú kàlẹ́ńdà",
+        "Bí o bá fẹ́, àsìkò iṣẹ́ rẹ máa hàn nínú kàlẹ́ńdà fóònù rẹ pẹ̀lú. Bí o bá yí àsìkò iṣẹ́ padà, ìṣẹ̀lẹ̀ náà máa yí padà pẹ̀lú."
+      ],
+      [
+        "widget",
+        "Lórí ojú ìbẹ̀rẹ̀",
+        "Wíjẹ́ẹ̀tì náà ń fi àsìkò iṣẹ́ rẹ tó kàn, wákàtí ọ̀sẹ̀ yìí àti èyí tó kù kí wákàtí àdéhùn tó pé hàn."
+      ],
+      [
+        "versand",
+        "Ìfiránṣẹ́ kíákíá",
+        "A ti fi olùgbà, àkòrí àti ọ̀rọ̀ pamọ́. O máa tún rí PDF àti olùgbà, ìwọ fúnra rẹ ló sì máa jẹ́rìí sí ìfiránṣẹ́ kọ̀ọ̀kan."
+      ]
+    ],
+    "datenTitel": "Orí fóònù rẹ ni ìwífún rẹ wà",
+    "datenText": "Kò sí àkáǹtì, kò sí sáfà tiwa, kò sí ìpolówó àti ìtọpa. A kò lè rí ohun tí o tẹ̀. Ohun tí o bá pín, tẹ̀ jáde tàbí ṣe ẹ̀dà ìpamọ́ rẹ̀ fúnra rẹ nìkan ló ń kúrò lórí fóònù.",
+    "datenLink": "Ka ìlànà ìpamọ́ ìwífún",
+    "preisTitel": "9,99 € lẹ́ẹ̀kan, kò sí owó oṣooṣù",
+    "frei": "Ọ̀fẹ́",
+    "freiPunkte": [
+      "Ìwé wákàtí rẹ àkọ́kọ́, pẹ̀lú ìbuwọ́lù àti PDF",
+      "Ìwé òfìfo kan láti tẹ̀ jáde",
+      "Ètò àsìkò iṣẹ́, ìṣirò àti ẹ̀dà ìpamọ́",
+      "Wíwo, yíyí padà, pínpín àti pípa ohun tí o tẹ̀ rẹ́"
+    ],
+    "voll": "Ẹ̀yà kíkún",
+    "preis": "9,99 €",
+    "einmalig": "lẹ́ẹ̀kan",
+    "vollPunkte": [
+      "Iyekíye ìwé wákàtí",
+      "Iyekíye ibi iṣẹ́ lọ́sẹ̀",
+      "Iyekíye ìwé òfìfo láti tẹ̀ jáde",
+      "Ìsanwó kan, kò sí owó oṣooṣù"
+    ],
+    "preisFuss": "Iye owó ní Jẹ́mánì. Ní orílẹ̀-èdè mìíràn ó lè yàtọ̀. Ilé ìtajà máa fi iye owó gan-an hàn ọ́ kí o tó rà á.",
+    "mehr": "Ìbéèrè tó wọ́pọ̀ àti ìkànsí"
+  },
+  "support": {
+    "titel": "Ìrànlọ́wọ́ fún HourNote",
+    "beschreibung": "Ìrànlọ́wọ́ fún HourNote: ìbéèrè tó wọ́pọ̀ nípa rírà, ìlò àti ẹ̀dà ìpamọ́, àti àlàyé ìkànsí.",
+    "h1": "Ìrànlọ́wọ́",
+    "lead": "Níbí ni o ti máa rí ìdáhùn sí ìbéèrè tó wọ́pọ̀. Bí tìrẹ kò bá sí níbẹ̀, kọ̀wé sí wa.",
+    "rolle": "Olùdásílẹ̀ · Sanus Consult",
+    "motivation": "Mo mọ̀ láti inú ìrírí mi bí ó ṣe ń bí ni nínú láti gbẹ́kẹ̀ lé ìwé tí àwọn ilé-iṣẹ́ ń fúnni. Nígbà mìíràn kò sí ìwé, nígbà mìíràn mo gbọ́dọ̀ kọ́kọ́ wá wọn. Ìdí nìyẹn tí mo fi mọ àwọn àléébù rẹ̀ fúnra mi. Nítorí náà ni mo ṣe pinnu láti ṣẹ̀dá HourNote.",
+    "email": "Ímeèlì",
+    "telefon": "Fóònù",
+    "land": "Jẹ́mánì",
+    "hinweis": "Bí àṣìṣe bá wà, àwòṣe ẹ̀rọ, ẹ̀yà ètò ìṣiṣẹ́ àti àpèjúwe kúkúrú nípa ìgbà tó ń ṣẹlẹ̀ máa ràn wá lọ́wọ́. Jọ̀wọ́ má ṣe fi ìwé wákàtí tí a ti kún ránṣẹ́ sí wa.",
+    "faqTitel": "Ìbéèrè tó wọ́pọ̀",
+    "faq": [
+      [
+        "Rírà àti iye owó",
+        [
+          [
+            "Èló ni HourNote?",
+            "HourNote jẹ́ 9,99 € lẹ́ẹ̀kan. Ẹ̀ẹ̀kan ni o máa sanwó, lẹ́yìn náà o máa lo ẹ̀yà kíkún láìsí owó mìíràn. Kò sí owó oṣooṣù. Ṣáájú ìyẹn o lè dán áàpù náà wò lọ́fẹ̀ẹ́. Iye owó náà wà fún Jẹ́mánì. Ní orílẹ̀-èdè mìíràn ó lè yàtọ̀, ilé ìtajà sì máa fi hàn ọ́ kí o tó rà á."
+          ],
+          [
+            "Kí ló jẹ́ ọ̀fẹ́?",
+            "Ìgbàsílẹ̀ áàpù, ìwé wákàtí rẹ àkọ́kọ́ àti ìwé wákàtí òfìfo kan láti tẹ̀ jáde. Ìwé wákàtí àkọ́kọ́ kárí ọ̀sẹ̀ kan ní ibi iṣẹ́ kan, pẹ̀lú ìbuwọ́lù àti PDF."
+          ],
+          [
+            "Kí ni mo ṣì lè lò láìrà?",
+            "O lè wo, yí padà, pín, ṣe ẹ̀dà ìpamọ́ àti pa gbogbo ohun tí o tẹ̀ rẹ́ nígbàkigbà. Ètò àsìkò iṣẹ́, ìsinmi, ìṣirò, ìránnilétí, kàlẹ́ńdà àti wíjẹ́ẹ̀tì náà jẹ́ ọ̀fẹ́. O nílò ẹ̀yà kíkún fún gbogbo ìwé wákàtí mìíràn, pẹ̀lú ibi iṣẹ́ kejì ní ọ̀sẹ̀ kan náà, àti fún ìwé wákàtí òfìfo mìíràn láti tẹ̀ jáde."
+          ],
+          [
+            "Mo ní fóònù tuntun. Ṣé mo gbọ́dọ̀ tún rà á?",
+            "Rárá, níwọ̀n ìgbà tí o bá ń lo àkáǹtì kan náà ní ilé ìtajà kan náà. Ṣí “Ètò” › “Ẹ̀yà kíkún” kí o sì tẹ “Dá ohun tí o rà padà”. A kò lè gbé rírà láàárín Apple àti Google."
+          ],
+          [
+            "Báwo ni mo ṣe lè gba owó mi padà?",
+            "Ilé ìtajà ló ń bójú tó rírà náà, nítorí náà jọ̀wọ́ béèrè ìdápadà owó lọ́wọ́ Apple ní reportaproblem.apple.com tàbí nínú àkáǹtì Google Play rẹ. Bí ìyẹn kò bá ṣiṣẹ́, kọ̀wé sí wa."
+          ]
+        ]
+      ],
+      [
+        "Ìwé wákàtí àti ìbuwọ́lù",
+        [
+          [
+            "Báwo ni ibi iṣẹ́ ṣe ń buwọ́ lù ú?",
+            "Fi fóònù rẹ lé ẹni náà lọ́wọ́ fún ìgbà díẹ̀. Ẹni náà máa tẹ orúkọ rẹ̀, ó sì máa fi ìka buwọ́ lù ú. Bí ibi iṣẹ́ rẹ bá ń buwọ́ lu ìwé nìkan, tẹ ìwé wákàtí náà jáde, lẹ́yìn náà fi í sí ibi ìpamọ́ pẹ̀lú “Ti buwọ́ lù ú lórí bébà”."
+          ],
+          [
+            "Ṣé ilé-iṣẹ́ mi máa gba ìbuwọ́lù lórí fóònù?",
+            "Ọwọ́ ilé-iṣẹ́ rẹ ni ìyẹn wà, nítorí náà ó dára jù láti béèrè ṣáájú iṣẹ́ rẹ àkọ́kọ́. Bí ó bá nílò ìbuwọ́lù lórí ìwé, o lè tẹ gbogbo ìwé wákàtí jáde."
+          ],
+          [
+            "Ṣé mo ṣì lè yí ìwé wákàtí tí a ti buwọ́ lù padà?",
+            "Bẹ́ẹ̀ ni, pẹ̀lú “Ṣe àyípadà”. A máa tọ́jú ẹ̀yà tí a buwọ́ lù. O máa bẹ̀rẹ̀ tuntun, èyí tí ẹ̀gbẹ́ méjèèjì gbọ́dọ̀ tún buwọ́ lù. Nípa bẹ́ẹ̀, ìbuwọ́lù náà máa ń bá wákàtí inú ìwé náà mu nígbà gbogbo."
+          ],
+          [
+            "Báwo ni áàpù náà ṣe ń bójú tó àsìkò iṣẹ́ òru àti ìsinmi díẹ̀?",
+            "Bí ìparí bá ṣáájú ìbẹ̀rẹ̀, àsìkò iṣẹ́ náà kọjá ọ̀gànjọ́ òru. Ọjọ́ tí ó bẹ̀rẹ̀ ni a máa kà á sí. O máa tẹ ìsinmi díẹ̀ bí iye àkókò tàbí pẹ̀lú aago, a sì máa yọ ọ́ kúrò."
+          ],
+          [
+            "Ṣé áàpù náà ń ṣírò wákàtí àfikún àti àfikún owó?",
+            "Bẹ́ẹ̀ ni, pẹ̀lú iye tí o tẹ̀ fúnra rẹ láti inú àdéhùn iṣẹ́ rẹ tàbí àdéhùn àjọṣe òṣìṣẹ́. Áàpù náà kì í dábàá ìwọ̀n kankan, kì í sì í yẹ̀ wọ́n wò. Wákàtí ni ó ń kà, kì í ṣe owó. Kò sí èyí tó ń hàn nínú PDF; ìwọ nìkan ni àkópọ̀ náà wà fún."
+          ],
+          [
+            "Ṣé mo lè ya fọ́tò ìwé wákàtí orí bébà?",
+            "Bẹ́ẹ̀ ni. O máa fi fọ́tò náà sí abẹ́ ọ̀sẹ̀ àti ibi iṣẹ́ tó tọ́. Áàpù náà kì í kà á. Tẹ àwọn wákàtí náà fúnra rẹ kí àpapọ̀ àti àkópọ̀ oṣù lè tọ̀nà."
+          ],
+          [
+            "Báwo ni mo ṣe lè fi ìwé wákàtí ránṣẹ́ nípasẹ̀ ímeèlì?",
+            "Lábẹ́ “Ọ̀sẹ̀” › “Fi í-meèlì ránṣẹ́”. Yan ìwé wákàtí àti olùgbà kan, ṣáájú ìfiránṣẹ́ o máa rí ohun tó ń lọ sọ́dọ̀ ẹni kọ̀ọ̀kan. Lẹ́yìn náà áàpù ímeèlì rẹ máa ṣí; ìwọ fúnra rẹ ló máa fi ímeèlì náà ránṣẹ́. Fi àwọn olùgbà pamọ́ lábẹ́ “Ètò” › “Ènìyàn”."
+          ],
+          [
+            "Ṣé mo gbọ́dọ̀ tún gbogbo nǹkan tẹ̀ lọ́sọ̀ọ̀sẹ̀?",
+            "Rárá. Áàpù náà máa dábàá ibi iṣẹ́, àsìkò iṣẹ́ àti ìsinmi díẹ̀ tó wọ́pọ̀. A kì í tẹ nǹkan kan sí i títí o fi máa tẹ àbá náà. Fi ìràwọ̀ sàmì sí ohun tí o ń lò lóòrèkóòrè lábẹ́ “Ènìyàn”, nígbà náà ó máa wà ní àkọ́kọ́ nínú gbogbo àṣàyàn."
+          ],
+          [
+            "Iṣẹ́ wo ni áàpù náà wà fún?",
+            "Fún ẹnikẹ́ni tó nílò ìjẹ́rìísí wákàtí rẹ̀ ní ibi oríṣiríṣi. Yan ẹ̀ka iṣẹ́ rẹ lábẹ́ “Ètò”, nígbà náà àwọn àyè tó bá a mu máa tàn. O lè yí àyè kọ̀ọ̀kan padà."
+          ],
+          [
+            "Ṣé mo lè fi ọ̀sẹ̀ déédéé pamọ́?",
+            "Bẹ́ẹ̀ ni. Ṣí ìwé wákàtí kan kí o sì tẹ “Fi pamọ́ gẹ́gẹ́ bí àwòṣe ọ̀sẹ̀”. Àkókò, ìsinmi díẹ̀ àti ibi iṣẹ́ nìkan ni a ń ṣe ẹ̀dà wọn, kì í ṣe ìbuwọ́lù tàbí rìsíìtì láéláé. Lábẹ́ “Ètò àsìkò iṣẹ́” › “Àwọn àwòṣe ọ̀sẹ̀” o máa tún ọ̀sẹ̀ náà tẹ̀. A máa ka àwọn àkókò náà bí èyí tí a ṣiṣẹ́ nìkan nígbà tí o bá ti yẹ̀ wọ́n wò."
+          ],
+          [
+            "Báwo ni mo ṣe máa mọ̀ bí nǹkan bá kù nínú ìwé wákàtí?",
+            "Tẹ “Yẹ ọ̀sẹ̀ wò” nínú ìwé wákàtí. Ó máa ń to àlàyé tó kù, àkókò tó forí kanra àti ìyàtọ̀ sí ètò náà. O máa tẹ ohun tí ilé-iṣẹ́ rẹ nílò lábẹ́ “Ètò” › “Ènìyàn” nínú ìtẹ̀sínú agbanisíṣẹ́ náà."
+          ]
+        ]
+      ],
+      [
+        "Ètò àsìkò iṣẹ́ àti kíkọ àkókò sílẹ̀",
+        [
+          [
+            "Báwo ni ètò àsìkò iṣẹ́ ṣe ń ṣiṣẹ́?",
+            "Ṣí “Ètò àsìkò iṣẹ́” ní ojú ìwé ìbẹ̀rẹ̀ kí o sì tẹ àwọn àsìkò iṣẹ́ rẹ. Pẹ̀lú “Ṣe ẹ̀dà àwọn ọjọ́” o lè gbé ọjọ́, ọ̀sẹ̀ tàbí odidi ìlànà kan lọ, ní ọ̀pọ̀ ìgbà bí o bá fẹ́. Áàpù náà ń lo ètò náà láti kún ìwé wákàtí tuntun ṣáájú. Bí ọjọ́ kan bá yàtọ̀, kàn yí i padà."
+          ],
+          [
+            "Ṣé áàpù náà lè ka àkókò iṣẹ́ mi bí mo ṣe ń ṣe é?",
+            "Bẹ́ẹ̀ ni, pẹ̀lú “Ṣàkọsílẹ̀ àkókò” ní ojú ìwé ìbẹ̀rẹ̀. Tẹ̀ ẹ́ ní ìbẹ̀rẹ̀, fún ìsinmi díẹ̀ àti ní ìparí. Àkókò náà máa ń lọ bí o bá tiẹ̀ pa áàpù náà dé tàbí tún fóònù rẹ tàn. Ní ìparí o máa yẹ ohun gbogbo wò, o sì máa tẹ̀ ẹ́ sínú ìwé wákàtí."
+          ],
+          [
+            "Báwo ni mo ṣe lè tọpinpin ìsinmi mi?",
+            "Ṣí “Ìsinmi àti ìdípò” nínú “Ètò àsìkò iṣẹ́” kí o sì tẹ ẹ̀tọ́ rẹ. Áàpù náà máa ṣírò èyí tó kù. Inú àdéhùn iṣẹ́ rẹ ni o ti máa rí ẹ̀tọ́ náà; áàpù náà kì í dábàá kankan."
+          ],
+          [
+            "Ta ló máa rí i bí mo bá tẹ ọjọ́ àìsàn?",
+            "Ìwọ nìkan. Àlàyé náà kò pọn dandan, kì í sì í hàn nínú PDF, wíjẹ́ẹ̀tì tàbí kàlẹ́ńdà."
+          ],
+          [
+            "Báwo ni àsìkò iṣẹ́ mi ṣe ń wọ kàlẹ́ńdà fóònù mi?",
+            "Tàn án lábẹ́ “Ètò” › “Kàlẹ́ńdà fóònù rẹ” kí o sì yan kàlẹ́ńdà kan. Bí o bá yí àsìkò iṣẹ́ kan padà nínú áàpù, ìṣẹ̀lẹ̀ náà máa yí padà pẹ̀lú. Àyípadà tí a ṣe nínú kàlẹ́ńdà kì í padà sínú áàpù. Bí kàlẹ́ńdà rẹ bá ń bára mu pẹ̀lú àkáǹtì kan, bí àpẹẹrẹ ti Apple tàbí Google, àwọn àsìkò iṣẹ́ náà máa hàn níbẹ̀ pẹ̀lú."
+          ],
+          [
+            "Ṣé wíjẹ́ẹ̀tì wà?",
+            "Bẹ́ẹ̀ ni, fún iPhone àti Android. Tẹ ojú ìbẹ̀rẹ̀ mọ́lẹ̀ kí o sì yan HourNote láàárín àwọn wíjẹ́ẹ̀tì. Ó ń fi àsìkò iṣẹ́ rẹ tó kàn àti wákàtí ọ̀sẹ̀ hàn. Ẹnikẹ́ni tó bá wo ojú ìbẹ̀rẹ̀ rẹ lè rí èyí pẹ̀lú. Ibi iṣẹ́ máa hàn lórí wíjẹ́ẹ̀tì nìkan bí o bá tàn án."
+          ],
+          [
+            "Ṣé mo lè gba wákàtí mi bíi tábìlì?",
+            "Bẹ́ẹ̀ ni. Ṣí “Ìṣirò” kí o sì tẹ “Pín gẹ́gẹ́ bíi ìwé ìṣirò”. Tábìlì náà máa ṣí nínú áàpù bíi Excel àti Numbers, ó sì ní gbogbo àsìkò iṣẹ́ nínú."
+          ]
+        ]
+      ],
+      [
+        "Ìwífún àti ẹ̀dà ìpamọ́",
+        [
+          [
+            "Ṣé ìwífún mi máa wà lórí fóònù mi?",
+            "Bẹ́ẹ̀ ni. Orí fóònù rẹ ni a ń tọ́jú ohun tí o tẹ̀ sí, a kì í sì í fi í ránṣẹ́ sí wa. Kò sí àkáǹtì àti sáfà tiwa, nítorí náà a kò lè rí wọn. Ohun tí o bá pín, tẹ̀ jáde tàbí ṣe ẹ̀dà ìpamọ́ rẹ̀ fúnra rẹ nìkan ló ń jáde lọ. Bí fóònù rẹ bá ń lo ẹ̀dà ìpamọ́ ẹ̀rọ Apple tàbí Google, ohun tí o tẹ̀ lè wà nínú rẹ̀."
+          ],
+          [
+            "Ṣé mo lè ti áàpù náà pa?",
+            "Bẹ́ẹ̀ ni. Nínú “Ètò”, tan Face ID, Touch ID, ìtẹ̀ka tàbí kóòdù ẹ̀rọ rẹ. Lẹ́yìn náà áàpù náà máa béèrè rẹ̀ nígbà tí o bá ṣí i àti lẹ́yìn ìgbà díẹ̀."
+          ],
+          [
+            "Báwo ni mo ṣe lè ṣe ẹ̀dà ìpamọ́ ìwé wákàtí mi?",
+            "Tẹ “Ṣe ẹ̀dà ìpamọ́ ìwífún” nínú “Ètò” kí o sì tọ́jú fáìlì náà sí ibi tí o gbẹ́kẹ̀ lé. A kò fi kóòdù pa fáìlì náà mọ́, ó sì ní ìbuwọ́lù àti fọ́tò nínú pẹ̀lú. Ó ní ààbò nìkan bí o bá ṣètò ọ̀rọ̀ aṣínà nígbà tí o ń ṣe ẹ̀dà ìpamọ́."
+          ],
+          [
+            "Báwo ni mo ṣe lè kó lọ sí fóònù tuntun?",
+            "Ṣe ẹ̀dà ìpamọ́ ìwífún rẹ lórí ẹ̀rọ àtijọ́, gbé fáìlì náà lọ sí tuntun kí o sì tẹ “Dá ẹ̀dà ìpamọ́ padà” nínú “Ètò” níbẹ̀. Bí o bá ní ẹ̀yà kíkún, kọ́kọ́ dá ohun tí o rà padà níbẹ̀. Bí bẹ́ẹ̀ kọ́, ìwé wákàtí ọ̀fẹ́ nìkan ló máa padà."
+          ],
+          [
+            "Kí ló máa ṣẹlẹ̀ bí mo bá pa áàpù náà rẹ́?",
+            "A máa pa ohun tí o tẹ̀ rẹ́ kúrò lórí ẹ̀rọ náà pẹ̀lú. Kọ́kọ́ ṣe ẹ̀dà ìpamọ́."
+          ]
+        ]
+      ],
+      [
+        "Ẹ̀rọ àti èdè",
+        [
+          [
+            "Orí àwọn ẹ̀rọ wo ni HourNote ti ń ṣiṣẹ́?",
+            "iPhone àti iPad tó ní ẹ̀yà 16 tàbí tó tuntun jù nínú ètò ìṣiṣẹ́ wọn, àti àwọn ẹ̀rọ Android tó ní Android 8 tàbí tó tuntun jù."
+          ],
+          [
+            "Ṣé mo lè mú ọ̀rọ̀ náà tóbi sí i?",
+            "Bẹ́ẹ̀ ni, nínú ètò ẹ̀rọ rẹ lábẹ́ ojú ìfihàn tàbí ìrọ̀rùn lílò. Áàpù náà máa ń tẹ̀ lé ìwọ̀n yẹn."
+          ],
+          [
+            "N kì í gba ìránnilétí kankan. Kí ló dé?",
+            "Tàn wọ́n lábẹ́ “Ètò” › “Ìránnilétí” kí o sì gba ìfitónilétí láyè fún áàpù náà nínú ètò ẹ̀rọ rẹ. Ètò tó ń fi bátìrì pamọ́ lè dá wọn dúró."
+          ],
+          [
+            "Èdè wo ni HourNote wà?",
+            "Ní èdè 98, àwọn kan náà tó wà lórí ojú òpó wẹ́ẹ̀bù yìí. O máa yan èdè PDF lọ́tọ̀ sí èdè áàpù."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Iṣẹ́ wo ni áàpù náà wà fún?",
+      "Fún ẹnikẹ́ni tó nílò ìjẹ́rìísí wákàtí rẹ̀ ní ibi oríṣiríṣi. Yan ẹ̀ka iṣẹ́ rẹ lábẹ́ “Ètò”, nígbà náà àwọn àyè tó bá a mu máa tàn. O lè yí àyè kọ̀ọ̀kan padà."
+    ],
+    "krank": [
+      "Ta ló máa rí i bí mo bá tẹ ọjọ́ àìsàn?",
+      "Ìwọ nìkan. Àlàyé náà kò pọn dandan, kì í sì í hàn nínú PDF, wíjẹ́ẹ̀tì tàbí kàlẹ́ńdà."
+    ],
+    "widgetOrt": "Ibi iṣẹ́ máa hàn lórí wíjẹ́ẹ̀tì nìkan bí o bá tàn án."
+  },
+  "datenschutz": {
+    "titel": "Ìlànà ìpamọ́ ìwífún HourNote",
+    "beschreibung": "Ìlànà ìpamọ́ ìwífún fún áàpù HourNote àti ojú òpó wẹ́ẹ̀bù yìí.",
+    "h1": "Ìlànà ìpamọ́ ìwífún",
+    "lead": "Ó kan áàpù HourNote àti ojú òpó wẹ́ẹ̀bù yìí."
+  },
+  "impressum": {
+    "titel": "Ìsọfúnni òfin HourNote",
+    "beschreibung": "Ìsọfúnni òfin fún áàpù HourNote àti ojú òpó wẹ́ẹ̀bù yìí.",
+    "h1": "Ìwífún olùtẹ̀jáde",
+    "lead": "Ó kan áàpù HourNote àti ojú òpó wẹ́ẹ̀bù yìí."
+  },
+  "agb": {
+    "titel": "HourNote: Àwọn òfin àti àdéhùn",
+    "beschreibung": "HourNote: Ìlò ọ̀fẹ́ àti ẹ̀yà kíkún, Rírà àti ìsanwó, Ìtọ́ni nípa fífa ọwọ́ sẹ́yìn, Fọ́ọ̀mù àwòṣe fún fífa ọwọ́ sẹ́yìn.",
+    "h1": "Àwọn òfin àti àdéhùn"
+  },
+  "webDatenschutz": {
+    "titel": "Ojú òpó wẹ́ẹ̀bù yìí",
+    "absaetze": [
+      "Orí GitHub Pages ni ojú òpó wẹ́ẹ̀bù yìí wà, iṣẹ́ GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Nígbà tí o bá ṣí ojú ìwé kan, GitHub máa lo ìwífún tí ìmọ̀ ẹ̀rọ nílò nínú àkọsílẹ̀ rẹ̀, pẹ̀lú àdírẹ́sì IP rẹ, àkókò, ojú ìwé tí a ṣí, aṣàwákiri àti ètò ìṣiṣẹ́.",
+      "Èyí pọn dandan kí ojú òpó wẹ́ẹ̀bù náà lè wà ní àrọ́wọ́tó kó sì ní ààbò. Ìpìlẹ̀ òfin rẹ̀ ni ìfẹ́ tó bófin mu tí a ní sí èyí (Art. 6 (1) (f) GDPR). A kò ní agbára lórí ìwọ̀n tàbí bí àkọsílẹ̀ yìí ṣe ń pẹ́ tó. Ó ṣeé ṣe kí a gbé ìwífún lọ sí USA. Àlàyé síwájú sí i wà nínú ìlànà ìpamọ́ GitHub (docs.github.com/site-policy).",
+      "Ojú òpó wẹ́ẹ̀bù náà kì í fi kúkì sílẹ̀, kì í ka ìbẹ̀wò, kì í sì í gba irú lẹ́tà, àwòrán tàbí kóòdù láti ọ̀dọ̀ olùpèsè mìíràn. Nígbà tí o bá tẹ ìsopọ̀ sí ojú ìwé ìta nìkan ni ìlànà ojú ìwé náà máa ń ṣiṣẹ́."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Àwọn ìsopọ̀",
+    "absaetze": [
+      "Ojú òpó wẹ́ẹ̀bù yìí ní ìsopọ̀ sí ojú ìwé àwọn olùpèsè mìíràn. Àwọn olùpèsè náà ló ń dáhùn fún àkóónú wọn. Nígbà tí a fi ìsopọ̀ náà sí i, a kò rí ìrúfin kankan. Bí a bá gbọ́ nípa ọ̀kan, a máa yọ ìsopọ̀ náà kúrò."
+    ]
+  },
+  "fehlt": {
+    "titel": "A kò rí ojú ìwé náà",
+    "text": "Ojú ìwé yìí kò sí tàbí kò sí mọ́.",
+    "link": "Lọ sí ojú ìwé ìbẹ̀rẹ̀"
+  },
+  "storeApple": "Gba HourNote sílẹ̀ ní App Store",
+  "storeGoogle": "Gba HourNote sílẹ̀ ní Google Play"
+}

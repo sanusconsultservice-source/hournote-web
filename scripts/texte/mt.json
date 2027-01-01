@@ -1,0 +1,366 @@
+{
+  "name": "Malti",
+  "ort": "mt_MT",
+  "untertitel": "Folji tas-sigħat, iffirmati fuq il-post",
+  "zumInhalt": "Mur għall-kontenut",
+  "sprache": "Lingwa",
+  "menue": "Paġni",
+  "nav": {
+    "start": "Bidu",
+    "support": "Għajnuna",
+    "datenschutz": "Privatezza",
+    "impressum": "Avviż legali",
+    "agb": "Termini"
+  },
+  "start": {
+    "titel": "HourNote: imla folja tas-sigħat, ħalliha tiġi ffirmata u ibgħatha bħala PDF",
+    "beschreibung": "HourNote hija l-app għall-folji tas-sigħat jekk taħdem f’postijiet li jinbidlu. Daħħal is-sigħat, ħallihom jiġu ffirmati fuq il-post u aqsam il-PDF. €9.99 darba, mingħajr abbonament.",
+    "h1": "Il-folja tas-sigħat tiegħek, iffirmata mill-ewwel",
+    "lead": "Daħħal is-sigħat, ħallihom jiġu ffirmati fuq it-telefown u ibgħat il-folja lesta bħala PDF. Għal kull min jaħdem f’postijiet li jinbidlu.",
+    "kurz": [
+      "€9.99 darba, mingħajr abbonament",
+      "L-ewwel folja tas-sigħat hija bla ħlas",
+      "Data fuq it-telefown tiegħek, l-ebda kont"
+    ],
+    "bilder": {
+      "start": "Paġna ewlenija bis-sigħat ta’ din il-ġimgħa",
+      "zettel": "Folja tas-sigħat bil-jiem u t-total tal-ġimgħa",
+      "unterschrift": "Firma bis-saba’",
+      "vorschau": "Eżempju tal-PDF lest"
+    },
+    "bilderHinweis": "Stampi mill-app. L-ismijiet u l-ħinijiet kollha huma ivvintati.",
+    "wegTitel": "Kif taħdem",
+    "weg": [
+      [
+        "Daħħal",
+        "Bidu, tmiem u waqfa huma biżżejjed. Jiem indaqs timlihom f’daqqa, u l-app tgħodd is-sigħat, anke għal xiftijiet ta’ bil-lejl. “Iċċekkja l-ġimgħa” jurik x’inhu nieqes qabel l-iffirmar."
+      ],
+      [
+        "Ħalliha tiġi ffirmata",
+        "Int u l-post tax-xogħol tiffirmaw b’subgħajkom fuq it-telefown. Wara dan il-folja tas-sigħat tkun imsakkra."
+      ],
+      [
+        "Ibgħat",
+        "Ibgħat il-PDF bl-email jew WhatsApp, jew ipprintjah. Il-kopja tiegħek tinsab fl-arkivju."
+      ]
+    ],
+    "kannTitel": "X’tista’ tagħmel HourNote",
+    "kann": [
+      [
+        "orte",
+        "Diversi postijiet tax-xogħol",
+        "Daħħal kull post darba u użah kemm-il darba trid. Ġimgħa b’diversi postijiet tidħol fuq folja komuni waħda jew fuq folji separati."
+      ],
+      [
+        "felder",
+        "Għal kull industrija",
+        "Kura, kostruzzjoni, teknoloġija, tindif, sigurtà u aktar: ixgħel biss il-kaxxi li għandek bżonn, pereżempju kompitu, materjali jew ħin tal-ivvjaġġar."
+      ],
+      [
+        "zwei",
+        "Żewġ kopji",
+        "Il-kumpanija tirċievi d-dettalji kollha. Il-post tax-xogħol jirċievi folja mingħajr distanza tal-ivvjaġġar, numru tal-persunal, pjanċa tal-vettura, spejjeż u ritratti."
+      ],
+      [
+        "belege",
+        "Spejjeż u ritratti",
+        "Spejjeż b’ritratt tal-irċevuta u ritratti tax-xogħol magħmul jidħlu fil-PDF għall-kumpanija tiegħek."
+      ],
+      [
+        "team",
+        "Folja tat-tim",
+        "Folja waħda għal diversi nies fl-istess post, pereżempju fuq sit ta’ kostruzzjoni."
+      ],
+      [
+        "ueber",
+        "Sahra u żidiet",
+        "Daħħal is-sigħat tal-kuntratt u ż-żidiet mill-kuntratt tiegħek. L-app imbagħad tgħodd is-sahra u s-sigħat b’żieda."
+      ],
+      [
+        "monat",
+        "Xahar u sena",
+        "Sigħat tal-kuntratt, sahra, sigħat ta’ bil-lejl, tal-Ħadd u tal-festi pubbliċi b’grafiki. Hekk tqabbilhom faċilment mal-karta tal-paga tiegħek."
+      ],
+      [
+        "glocke",
+        "Tfakkiriet",
+        "Jekk trid, it-telefown ifakkrek fix-xift li jmiss, f’sigħat u firem neqsin u fl-iskadenzi għas-sottomissjoni."
+      ],
+      [
+        "papier",
+        "Fuq il-karta wkoll",
+        "Ipprintja folja tas-sigħat vojta u imlieha bl-idejn. Folja tal-karta mimlija tista’ żżommha bħala ritratt."
+      ]
+    ],
+    "planTitel": "Ippjana, irreġistra, iċċekkja",
+    "plan": [
+      [
+        "zeit",
+        "Irreġistra l-ħin",
+        "Bidu, waqfa u tmiem b’tektika waħda. Reġistrazzjoni għaddejja tibqa’, anke jekk tagħlaq l-app."
+      ],
+      [
+        "plan",
+        "Skeda",
+        "It-tipi ta’ xift tiegħek b’kulur u abbrevjazzjoni. Jiem u ġimgħat sħaħ tikkupjahom b’dehra bil-quddiem, u l-iskeda timla minn qabel folji tas-sigħat ġodda. Ġimgħa tipika tista’ tissejvjaha bħala mudell u terġa’ ddaħħalha aktar tard."
+      ],
+      [
+        "urlaub",
+        "Vaganzi u ħin liberu",
+        "Id-dritt għall-vaganzi tiegħek, il-jiem trasferiti u dak li fadal, f’post wieħed. Ukoll ħin liberu minflok sahra u tipi ta’ assenza tiegħek."
+      ],
+      [
+        "kalender",
+        "Fil-kalendarju",
+        "Jekk trid, ix-xiftijiet tiegħek jidhru wkoll fil-kalendarju tat-telefown. Jekk tbiddel xift, jinbidel ukoll l-avveniment."
+      ],
+      [
+        "widget",
+        "Fuq l-iskrin ewlieni",
+        "Il-widget juri x-xift li jmiss, is-sigħat ta’ din il-ġimgħa u kemm għad fadal għas-sigħat tal-kuntratt."
+      ],
+      [
+        "versand",
+        "Mibgħuta malajr",
+        "Ir-riċevitur, is-suġġett u t-test huma ssejvjati. Terġa’ tara l-PDF u r-riċevitur u tikkonferma kull darba li tibgħat int stess."
+      ]
+    ],
+    "datenTitel": "Id-data tiegħek tinsab fuq it-telefown tiegħek",
+    "datenText": "L-ebda kont, l-ebda server tagħna, l-ebda reklamar u l-ebda traċċar. Ma nistgħux naraw id-data tiegħek. Joħroġ mit-telefown biss dak li taqsam, tipprinta jew tagħmel kopja ta’ riżerva tiegħu int stess.",
+    "datenLink": "Aqra l-politika tal-privatezza",
+    "preisTitel": "€9.99 darba, mingħajr abbonament",
+    "frei": "Bla ħlas",
+    "freiPunkte": [
+      "L-ewwel folja tas-sigħat tiegħek, bil-firem u l-PDF",
+      "Folja tas-sigħat vojta waħda biex tipprinta",
+      "Skeda, ħarsiet ġenerali u kopja ta’ riżerva",
+      "Ara, biddel, aqsam u ħassar dak li ddaħħal"
+    ],
+    "voll": "Verżjoni sħiħa",
+    "preis": "€9.99",
+    "einmalig": "darba",
+    "vollPunkte": [
+      "Kemm trid folji tas-sigħat",
+      "Kemm trid postijiet tax-xogħol fil-ġimgħa",
+      "Kemm trid folji tas-sigħat vojta biex tipprinta",
+      "Ħlas wieħed, l-ebda abbonament"
+    ],
+    "preisFuss": "Prezz fil-Ġermanja. F’pajjiżi oħra jista’ jvarja. Il-ħanut jurik il-prezz eżatt qabel ma tixtri.",
+    "mehr": "Mistoqsijiet frekwenti u kuntatt"
+  },
+  "support": {
+    "titel": "Għajnuna għal HourNote",
+    "beschreibung": "Għajnuna għal HourNote: mistoqsijiet frekwenti dwar xiri, użu u kopja ta’ riżerva, u dettalji ta’ kuntatt.",
+    "h1": "Għajnuna",
+    "lead": "Hawn issib risposti għal mistoqsijiet frekwenti. Jekk il-mistoqsija tiegħek mhijiex hawn, iktbilna.",
+    "rolle": "Fundatur · Sanus Consult",
+    "motivation": "Naf mill-esperjenza tiegħi kemm hu skomdu li tiddependi fuq il-folji tal-karta tal-kumpanija. Xi drabi ma kienx hemm, xi drabi kelli nfittixhom l-ewwel. Għalhekk naf id-dgħufijiet mill-qrib. Din hija r-raġuni li għamilt HourNote.",
+    "email": "Email",
+    "telefon": "Telefown",
+    "land": "Il-Ġermanja",
+    "hinweis": "F’każ ta’ żball, jgħinuna l-mudell tal-apparat, il-verżjoni tas-sistema operattiva u deskrizzjoni qasira ta’ meta jseħħ l-iżball. Jekk jogħġbok tibgħatilniex folji tas-sigħat mimlija.",
+    "faqTitel": "Mistoqsijiet frekwenti",
+    "faq": [
+      [
+        "Xiri u prezz",
+        [
+          [
+            "Kemm tiswa HourNote?",
+            "HourNote tiswa €9.99 darba. Tħallas darba u mbagħad tuża l-verżjoni sħiħa mingħajr aktar spejjeż. M’hemmx abbonament. L-ewwel tista’ tipprova l-app bla ħlas. Il-prezz japplika għall-Ġermanja. F’pajjiżi oħra jista’ jvarja, u l-ħanut jurihulek qabel ma tixtri."
+          ],
+          [
+            "X’inhu bla ħlas?",
+            "It-tniżżil, l-ewwel folja tas-sigħat tiegħek u folja tas-sigħat vojta waħda biex tipprinta. L-ewwel folja tas-sigħat tkopri ġimgħa waħda f’post tax-xogħol wieħed, bil-firem u l-PDF."
+          ],
+          [
+            "X’nista’ nibqa’ nuża mingħajr ma nixtri?",
+            "Dejjem tista’ tara, tbiddel, taqsam, tagħmel kopja ta’ riżerva u tħassar dak kollu li daħħalt. L-iskeda tax-xiftijiet, il-vaganzi, l-istatistika, it-tfakkiriet, il-kalendarju u l-widget jibqgħu bla ħlas ukoll. Għandek bżonn il-verżjoni sħiħa għal kull folja tas-sigħat oħra, inkluż it-tieni post tax-xogħol fl-istess ġimgħa, u għal aktar folji tas-sigħat vojta biex tipprinta."
+          ],
+          [
+            "Għandi telefown ġdid. Irrid nerġa’ nixtri?",
+            "Le, sakemm tuża l-istess kont fl-istess ħanut. Iftaħ “Settings” › “Verżjoni sħiħa” u miss “Irkupra x-xirja”. Ix-xiri ma jistax jiġi ttrasferit bejn Apple u Google."
+          ],
+          [
+            "Kif nikseb rifużjoni?",
+            "Ix-xirja tieħu ħsiebha l-ħanut, għalhekk jekk jogħġbok itlob rifużjoni minn Apple fuq reportaproblem.apple.com jew fil-kont Google Play tiegħek. Jekk dan ma jaħdimx, iktbilna."
+          ]
+        ]
+      ],
+      [
+        "Folji tas-sigħat u firem",
+        [
+          [
+            "Kif jiffirma l-post tax-xogħol?",
+            "Għaddi t-telefown tiegħek għal mument. Il-persuna ddaħħal isimha u tiffirma b’subgħajha. Jekk il-post tax-xogħol tiegħek jiffirma biss fuq il-karta, ipprintja l-folja tas-sigħat u mbagħad poġġiha fl-arkivju b’“Iffirmata fuq il-karta”."
+          ],
+          [
+            "Il-kumpanija tiegħi se taċċetta firma fuq telefown?",
+            "Dan jiddependi mill-kumpanija tiegħek, għalhekk l-aħjar tistaqsi qabel l-ewwel assenjazzjoni tiegħek. Jekk titlob firma fuq il-karta, tista’ tipprinta kull folja tas-sigħat."
+          ],
+          [
+            "Nista’ nbiddel folja tas-sigħat iffirmata?",
+            "Iva, b’“Agħmel bidliet”. Il-verżjoni ffirmata tinżamm. Tibda waħda ġdida, li ż-żewġ naħat iridu jerġgħu jiffirmaw. Hekk il-firma dejjem taqbel mas-sigħat fuq il-folja tas-sigħat."
+          ],
+          [
+            "Kif tittratta l-app ix-xiftijiet ta’ bil-lejl u l-waqfiet?",
+            "Jekk it-tmiem huwa qabel il-bidu, ix-xift jaqbeż nofsillejl. Jgħodd għall-jum li beda fih. Il-waqfiet iddaħħalhom bħala tul ta’ ħin jew b’ħinijiet, u jitnaqqsu."
+          ],
+          [
+            "L-app taħdem is-sahra u ż-żidiet?",
+            "Iva, bil-valuri li ddaħħal int stess mill-kuntratt jew mill-ftehim kollettiv tiegħek. L-app ma tissuġġerixxi u ma tiċċekkja l-ebda rata. Tgħodd sigħat, mhux flus. Xejn minn dan ma jidher fil-PDF; il-ħarsa ġenerali hija għalik biss."
+          ],
+          [
+            "Nista’ nieħu ritratt ta’ folja tas-sigħat tal-karta?",
+            "Iva. Tqiegħed ir-ritratt taħt il-ġimgħa u l-post tax-xogħol it-tajba. L-app ma taqrahx. Daħħal is-sigħat int stess biex it-total u l-ħarsa lejn ix-xahar ikunu korretti."
+          ],
+          [
+            "Kif nibgħat folji tas-sigħat bl-email?",
+            "Taħt “Ġimgħa” › “Ibgħat bl-email”. Agħżel il-folji tas-sigħat u riċevitur, u qabel tibgħat tara x’imur għand min. Imbagħad jinfetaħ il-programm tal-email tiegħek; l-email tibgħatha int stess. Issejvja r-riċevituri taħt “Settings” › “Kuntatti”."
+          ],
+          [
+            "Irrid nerġa’ ndaħħal kollox kull ġimgħa?",
+            "Le. L-app tissuġġerixxi l-postijiet tax-xogħol, ix-xiftijiet u l-waqfiet tas-soltu tiegħek. Ma jiddaħħal xejn qabel ma tmiss is-suġġeriment. Agħti stilla lil dak li tuża spiss taħt “Kuntatti”, u jkun fuq nett f’kull għażla."
+          ],
+          [
+            "Għal liema xogħlijiet hija l-app?",
+            "Għal kull min jeħtieġ konferma tas-sigħat tiegħu f’postijiet li jinbidlu. Agħżel l-industrija tiegħek f’“Settings”, u jinxtegħlu l-kaxxi adattati. Kull kaxxa tista’ tbiddilha wkoll waħedha."
+          ],
+          [
+            "Nista’ nissejvja ġimgħa tipika?",
+            "Iva. Iftaħ folja tas-sigħat u miss “Issejvja bħala mudell tal-ġimgħa”. Jiġu kkupjati biss ħinijiet, waqfiet u postijiet tax-xogħol, qatt firem jew irċevuti. Taħt “Skeda” › “Mudelli tal-ġimgħa” terġa’ ddaħħal il-ġimgħa. Il-ħinijiet jgħoddu bħala maħduma biss meta tiċċekkjahom."
+          ],
+          [
+            "Kif ninduna jekk xi ħaġa tkun nieqsa mill-folja tas-sigħat?",
+            "Miss “Iċċekkja l-ġimgħa” fil-folja tas-sigħat. Telenka dettalji neqsin, ħinijiet li jikkoinċidu u differenzi mill-iskeda. Dak li titlob il-kumpanija tiegħek iddaħħlu taħt “Settings” › “Kuntatti” fl-entrata ta’ min iħaddem."
+          ]
+        ]
+      ],
+      [
+        "Skeda u reġistrazzjoni tal-ħin",
+        [
+          [
+            "Kif taħdem l-iskeda tax-xiftijiet?",
+            "Iftaħ “Skeda” fil-paġna ewlenija u daħħal ix-xiftijiet tiegħek. B’“Ikkopja l-jiem” tittrasferixxi jiem, ġimgħat jew mudell sħiħ, kemm-il darba jekk trid. L-app tuża l-iskeda biex timla minn qabel folji tas-sigħat ġodda. Jekk jum kien differenti, sempliċement ibdlu."
+          ],
+          [
+            "L-app tista’ tkejjel il-ħin waqt li nkun qed naħdem?",
+            "Iva, b’“Irreġistra l-ħin” fil-paġna ewlenija. Miss fil-bidu, għall-waqfiet u fit-tmiem. Il-ħin jibqa’ għaddej anke jekk tagħlaq l-app jew terġa’ tixgħel it-telefown. Fl-aħħar tiċċekkja kollox u ddaħħlu fil-folja tas-sigħat."
+          ],
+          [
+            "Kif inżomm kont tal-vaganzi tiegħi?",
+            "Iftaħ “Vaganzi u ħin liberu” f’“Skeda” u daħħal id-dritt tiegħek. L-app taħdem kemm fadal. Id-dritt issibu fil-kuntratt tiegħek; l-app ma tissuġġerixxix wieħed."
+          ],
+          [
+            "Min jara jekk indaħħal jiem ta’ mard?",
+            "Int biss. Id-dettall huwa volontarju u ma jidhirx fil-PDF, fil-widget u lanqas fil-kalendarju."
+          ],
+          [
+            "Kif jidħlu x-xiftijiet tiegħi fil-kalendarju tat-telefown?",
+            "Ixgħelha taħt “Settings” › “Il-kalendarju tat-telefown tiegħek” u agħżel kalendarju. Jekk tbiddel xift fl-app, jinbidel ukoll l-avveniment. Il-bidliet li jsiru fil-kalendarju ma jerġgħux lura lejn l-app. Jekk il-kalendarju tiegħek jiġi ssinkronizzat ma’ kont, pereżempju ma’ Apple jew Google, ix-xiftijiet jidhru hemm ukoll."
+          ],
+          [
+            "Hemm widget?",
+            "Iva, għal iPhone u Android. Żomm subgħajk fuq l-iskrin ewlieni u agħżel HourNote fost il-widgets. Juri x-xift li jmiss tiegħek u s-sigħat tal-ġimgħa. Kull min iħares lejn l-iskrin ewlieni tiegħek jista’ jara dan ukoll. Il-post tax-xogħol jidher fil-widget biss jekk tixgħel dan."
+          ],
+          [
+            "Nista’ nikseb is-sigħat tiegħi bħala tabella?",
+            "Iva. Iftaħ “Statistika” u miss “Aqsam bħala spreadsheet”. It-tabella tinfetaħ fi programmi bħal Excel u Numbers, u fiha kull xift."
+          ]
+        ]
+      ],
+      [
+        "Data u kopja ta’ riżerva",
+        [
+          [
+            "Id-data tiegħi tibqa’ fuq it-telefown?",
+            "Iva. Dak li ddaħħal jinħażen fuq it-telefown tiegħek u ma jintbagħatx lilna. M’hemm l-ebda kont u l-ebda server tagħna, għalhekk ma nistgħux narawh. Jingħadda biss dak li taqsam, tipprinta jew tagħmel kopja ta’ riżerva tiegħu int stess. Jekk it-telefown tiegħek juża l-kopja ta’ riżerva tal-apparat ta’ Apple jew Google, dak li ddaħħal jista’ jkun inkluż fiha."
+          ],
+          [
+            "Nista’ nsakkar l-app?",
+            "Iva. F’“Settings”, ixgħel Face ID, Touch ID, il-marka tas-saba’ jew il-kodiċi tal-apparat tiegħek. L-app imbagħad titolbu meta tiftaħha u wara pawża."
+          ],
+          [
+            "Kif nagħmel kopja ta’ riżerva tal-folji tas-sigħat tiegħi?",
+            "Miss “Agħmel kopja ta’ riżerva” f’“Settings” u żomm il-fajl f’post li tafda. Il-fajl mhuwiex kriptat u fih ukoll firem u ritratti. Huwa protett biss jekk tissettja password meta tagħmel il-kopja ta’ riżerva."
+          ],
+          [
+            "Kif ngħaddi għal telefown ġdid?",
+            "Agħmel kopja ta’ riżerva tad-data tiegħek fuq l-apparat il-qadim, ittrasferixxi l-fajl fuq il-ġdid u miss “Reġġa’ lura kopja ta’ riżerva” f’“Settings” hemm. Jekk għandek il-verżjoni sħiħa, l-ewwel irkupra x-xirja tiegħek hemm. Inkella terġa’ lura biss il-folja tas-sigħat bla ħlas."
+          ],
+          [
+            "X’jiġri jekk inħassar l-app?",
+            "Dak li ddaħħal jitħassar mill-apparat ukoll. L-ewwel agħmel kopja ta’ riżerva."
+          ]
+        ]
+      ],
+      [
+        "Apparati u lingwi",
+        [
+          [
+            "Fuq liema apparati taħdem HourNote?",
+            "iPhones u iPads bil-verżjoni 16 tas-sistema operattiva jew aktar ġdida, u apparati Android b’Android 8 jew aktar ġdid."
+          ],
+          [
+            "Nista’ nagħmel it-test akbar?",
+            "Iva, fis-settings tal-apparat tiegħek taħt display jew aċċessibbiltà. L-app issegwi dak id-daqs."
+          ],
+          [
+            "Ma nirċievi l-ebda tfakkira. Għaliex?",
+            "Ixgħelhom taħt “Settings” › “Tfakkiriet” u ħalli n-notifiki għall-app fis-settings tal-apparat tiegħek. L-iffrankar tal-batterija jista’ jdewwimhom."
+          ],
+          [
+            "B’liema lingwi hija disponibbli HourNote?",
+            "Bi 98 lingwa, l-istess bħal fuq dan is-sit. Il-lingwa tal-PDF tagħżilha separatament mill-lingwa tal-app."
+          ]
+        ]
+      ]
+    ],
+    "berufe": [
+      "Għal liema xogħlijiet hija l-app?",
+      "Għal kull min jeħtieġ konferma tas-sigħat tiegħu f’postijiet li jinbidlu. Agħżel l-industrija tiegħek f’“Settings”, u jinxtegħlu l-kaxxi adattati. Kull kaxxa tista’ tbiddilha wkoll waħedha."
+    ],
+    "krank": [
+      "Min jara jekk indaħħal jiem ta’ mard?",
+      "Int biss. Id-dettall huwa volontarju u ma jidhirx fil-PDF, fil-widget u lanqas fil-kalendarju."
+    ],
+    "widgetOrt": "Il-post tax-xogħol jidher fil-widget biss jekk tixgħel dan."
+  },
+  "datenschutz": {
+    "titel": "Politika tal-privatezza ta’ HourNote",
+    "beschreibung": "Politika tal-privatezza għall-app HourNote u dan is-sit.",
+    "h1": "Politika tal-privatezza",
+    "lead": "Tapplika għall-app HourNote u għal dan is-sit."
+  },
+  "impressum": {
+    "titel": "Avviż legali ta’ HourNote",
+    "beschreibung": "Avviż legali għall-app HourNote u dan is-sit.",
+    "h1": "Avviż legali",
+    "lead": "Japplika għall-app HourNote u għal dan is-sit."
+  },
+  "agb": {
+    "titel": "HourNote: Termini",
+    "beschreibung": "HourNote: Użu bla ħlas u verżjoni sħiħa, Xiri u ħlas, Struzzjonijiet dwar l-irtirar, Formola mudell ta’ rtirar.",
+    "h1": "Termini"
+  },
+  "webDatenschutz": {
+    "titel": "Dan is-sit",
+    "absaetze": [
+      "Is-sit huwa ospitat minn GitHub Pages, servizz ta’ GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, l-Istati Uniti. Meta tiftaħ paġna, GitHub jipproċessa fil-logs tas-server tiegħu data teknikament meħtieġa, bħall-indirizz IP tiegħek, il-ħin, il-paġna miftuħa, il-browser u s-sistema operattiva.",
+      "Dan huwa meħtieġ biex is-sit ikun disponibbli u sigur. Il-bażi legali hija l-interess leġittimu tagħna f’dan (l-Artikolu 6(1)(f) GDPR). M’għandniex influwenza fuq l-ambitu u ż-żmien taż-żamma ta’ dawn il-logs. Id-data tista’ tiġi ttrasferita lejn l-Istati Uniti. Aktar dwar dan hemm fil-politika tal-privatezza ta’ GitHub (docs.github.com/site-policy).",
+      "Is-sit ma jpoġġix cookies, ma jkejjilx iż-żjarat u ma jgħabbix fonts, stampi jew skripts minn fornituri oħra. Biss meta tmiss link għal paġna esterna japplikaw ir-regoli ta’ dik il-paġna."
+    ]
+  },
+  "webImpressum": {
+    "titel": "Links",
+    "absaetze": [
+      "Fuq dan is-sit hemm links għal paġni ta’ fornituri oħra. Huma stess responsabbli għall-kontenut tagħhom. Meta tpoġġew il-links, ma kien jidher l-ebda ksur tal-liġi. Jekk insiru nafu b’wieħed, inneħħu l-link."
+    ]
+  },
+  "fehlt": {
+    "titel": "Il-paġna ma nstabitx",
+    "text": "Din il-paġna ma teżistix, jew ma għadhiex teżisti.",
+    "link": "Lejn il-paġna ewlenija"
+  },
+  "storeApple": "Niżżel HourNote mill-App Store",
+  "storeGoogle": "Niżżel HourNote minn Google Play"
+}
